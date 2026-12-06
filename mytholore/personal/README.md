@@ -32,6 +32,7 @@ personal/
 |---|-------|--------|------------------|-------|--------|----------|
 | 01 | *The Crucible of Choice* | `01-the-crucible-of-choice/` | The terror and freedom of owning every choice | Cinematic rap metal / nu-metal / hard rock | Writing | — |
 | 02 | *Love Is a Verb* | `02-love-is-a-verb/` | A forty-year marriage told backwards: love as a choice, not a feeling | Epic dramatic hip hop: organ, harpsichord, acoustic guitar (duets) | Writing | — |
+| 03 | *Burn the Palace* | `03-burn-the-palace/` | Two siblings lead a revolution, win, and slowly become what they fought | Symphonic metal rap: war drums, organ, cellos, choir (duets) | Writing | — |
 | 04 | *Masks and Mirrors* | `04-masks-and-mirrors/` | The war between identity and image, and the freedom of being seen | Dark cinematic orchestral hip hop | Writing | — |
 | 10 | *Questions Without Answers* | `10-questions-without-answers/` | The biggest questions, and living meaningfully without the answers | Philosophical orchestral rap | Writing | — |
 
