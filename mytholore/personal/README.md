@@ -34,6 +34,7 @@ personal/
 | 02 | *Love Is a Verb* | `02-love-is-a-verb/` | A forty-year marriage told backwards: love as a choice, not a feeling | Epic dramatic hip hop: organ, harpsichord, acoustic guitar (duets) | Writing | — |
 | 03 | *Burn the Palace* | `03-burn-the-palace/` | Two siblings lead a revolution, win, and slowly become what they fought | Symphonic metal rap: war drums, organ, cellos, choir (duets) | Writing | — |
 | 04 | *Masks and Mirrors* | `04-masks-and-mirrors/` | The war between identity and image, and the freedom of being seen | Dark cinematic orchestral hip hop | Writing | — |
+| 05 | *The Thing I Built* | `05-the-thing-i-built/` | An engineer and the mind she built: what a creator owes what she creates | High-energy symphonic metal with harpsichord and organ (duets) | Writing | — |
 | 10 | *Questions Without Answers* | `10-questions-without-answers/` | The biggest questions, and living meaningfully without the answers | Philosophical orchestral rap | Writing | — |
 
 ## Ideas (not started)
