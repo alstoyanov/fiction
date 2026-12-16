@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I walk beyond the halls that held me"
+   }
+  ],
+  "sung": "I walk beyond the halls that held me"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No guard, no court, no voice remains"
+   }
+  ],
+  "sung": "No guard, no court, no voice remains"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The world beyond these broken kingdoms"
+   }
+  ],
+  "sung": "The world beyond these broken kingdoms"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Does not recall what once was claimed"
+   }
+  ],
+  "sung": "Does not recall what once was claimed"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The silks are gone, the gold abandoned"
+   }
+  ],
+  "sung": "The silks are gone, the gold abandoned"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No weight of rule upon my hand"
+   }
+  ],
+  "sung": "No weight of rule upon my hand"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet in their absence lingers something"
+   }
+  ],
+  "sung": "Yet in their absence lingers something"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I cannot lose, nor understand"
+   }
+  ],
+  "sung": "I cannot lose, nor understand"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What still remains"
+   }
+  ],
+  "sung": "What still remains"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "When all is gone"
+   }
+  ],
+  "sung": "When all is gone"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile walks alone"
+   }
+  ],
+  "sung": "The queen in exile walks alone"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No throne to claim, no place called home"
+   }
+  ],
+  "sung": "No throne to claim, no place called home"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile bears the cost"
+   }
+  ],
+  "sung": "The queen in exile bears the cost"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Of all that was… and all that’s lost"
+   }
+  ],
+  "sung": "Of all that was… and all that’s lost"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No crown remains to hide the truth"
+   }
+  ],
+  "sung": "No crown remains to hide the truth"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No court to shelter fading youth"
+   }
+  ],
+  "sung": "No court to shelter fading youth"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile cannot flee"
+   }
+  ],
+  "sung": "The queen in exile cannot flee"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From what she was… from what will be"
+   }
+  ],
+  "sung": "From what she was… from what will be"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Guinevere, a name that once was spoken"
+   }
+  ],
+  "sung": "Guinevere, a name that once was spoken"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Now fades like breath in winter air"
+   }
+  ],
+  "sung": "Now fades like breath in winter air"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice remains to call it forward"
+   }
+  ],
+  "sung": "No voice remains to call it forward"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No one remains to truly care"
+   }
+  ],
+  "sung": "No one remains to truly care"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The love that shaped the fall of kingdoms"
+   }
+  ],
+  "sung": "The love that shaped the fall of kingdoms"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The choice that none could reconcile"
+   }
+  ],
+  "sung": "The choice that none could reconcile"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Still echoes in the quiet moments"
+   }
+  ],
+  "sung": "Still echoes in the quiet moments"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That stretch across each empty mile"
+   }
+  ],
+  "sung": "That stretch across each empty mile"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No judgment comes"
+   }
+  ],
+  "sung": "No judgment comes"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet none is gone"
+   }
+  ],
+  "sung": "Yet none is gone"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile walks alone"
+   }
+  ],
+  "sung": "The queen in exile walks alone"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No throne to claim, no place called home"
+   }
+  ],
+  "sung": "No throne to claim, no place called home"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile bears the cost"
+   }
+  ],
+  "sung": "The queen in exile bears the cost"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Of all that was… and all that’s lost"
+   }
+  ],
+  "sung": "Of all that was… and all that’s lost"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No crown remains to hide the truth"
+   }
+  ],
+  "sung": "No crown remains to hide the truth"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No court to shelter fading youth"
+   }
+  ],
+  "sung": "No court to shelter fading youth"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile cannot flee"
+   }
+  ],
+  "sung": "The queen in exile cannot flee"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From what she was… from what will be"
+   }
+  ],
+  "sung": "From what she was… from what will be"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No war was mine to fight or conquer"
+   }
+  ],
+  "sung": "No war was mine to fight or conquer"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No blade I raised, no land I claimed"
+   }
+  ],
+  "sung": "No blade I raised, no land I claimed"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet still I carry all the silence"
+   }
+  ],
+  "sung": "Yet still I carry all the silence"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Of those who fell without a name"
+   }
+  ],
+  "sung": "Of those who fell without a name"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For every choice that shaped the ending"
+   }
+  ],
+  "sung": "For every choice that shaped the ending"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Was never mine alone to bear"
+   }
+  ],
+  "sung": "Was never mine alone to bear"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet here I stand beyond the story"
+   }
+  ],
+  "sung": "Yet here I stand beyond the story"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "With no one left… and none to share"
+   }
+  ],
+  "sung": "With no one left… and none to share"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No blame…"
+   }
+  ],
+  "sung": "No blame…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No grace…"
+   }
+  ],
+  "sung": "No grace…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No place…"
+   }
+  ],
+  "sung": "No place…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile walks alone"
+   }
+  ],
+  "sung": "The queen in exile walks alone"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A living echo overthrown"
+   }
+  ],
+  "sung": "A living echo overthrown"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile cannot mend"
+   }
+  ],
+  "sung": "The queen in exile cannot mend"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A world that reached its silent end"
+   }
+  ],
+  "sung": "A world that reached its silent end"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth remains to set her free"
+   }
+  ],
+  "sung": "No truth remains to set her free"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No past she can undo or be"
+   }
+  ],
+  "sung": "No past she can undo or be"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The queen in exile fades away…"
+   }
+  ],
+  "sung": "The queen in exile fades away…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Into the gray… into the gray…"
+   }
+  ],
+  "sung": "Into the gray… into the gray…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I remain…"
+   }
+  ],
+  "sung": "And I remain…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where nothing does…"
+   }
+  ],
+  "sung": "Where nothing does…"
+ }
+]

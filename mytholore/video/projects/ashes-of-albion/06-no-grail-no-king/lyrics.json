@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The roads still stretch across the land"
+   }
+  ],
+  "sung": "The roads still stretch across the land"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none remain who know their end"
+   }
+  ],
+  "sung": "But none remain who know their end"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No guiding light, no sacred calling"
+   }
+  ],
+  "sung": "No guiding light, no sacred calling"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No higher truth to comprehend"
+   }
+  ],
+  "sung": "No higher truth to comprehend"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The throne is cold, the sky is empty"
+   }
+  ],
+  "sung": "The throne is cold, the sky is empty"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice descends from realms above"
+   }
+  ],
+  "sung": "No voice descends from realms above"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No sign remains of what once guided"
+   }
+  ],
+  "sung": "No sign remains of what once guided"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The hand of justice, law, or love"
+   }
+  ],
+  "sung": "The hand of justice, law, or love"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No sign…"
+   }
+  ],
+  "sung": "No sign…"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No call…"
+   }
+  ],
+  "sung": "No call…"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king, no path, no sign"
+   }
+  ],
+  "sung": "No Grail, no king, no path, no sign"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth beyond, no grand design"
+   }
+  ],
+  "sung": "No truth beyond, no grand design"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king, no voice to hear"
+   }
+  ],
+  "sung": "No Grail, no king, no voice to hear"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No reason left to draw us near"
+   }
+  ],
+  "sung": "No reason left to draw us near"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No hand to lead, no light to bring"
+   }
+  ],
+  "sung": "No hand to lead, no light to bring"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No sacred truth in anything"
+   }
+  ],
+  "sung": "No sacred truth in anything"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king… the world remains…"
+   }
+  ],
+  "sung": "No Grail, no king… the world remains…"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Untouched by gods, untouched by names…"
+   }
+  ],
+  "sung": "Untouched by gods, untouched by names…"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They speak of times when things had meaning"
+   }
+  ],
+  "sung": "They speak of times when things had meaning"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "When right and wrong were clearly drawn"
+   }
+  ],
+  "sung": "When right and wrong were clearly drawn"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "When kings were crowned by more than power"
+   }
+  ],
+  "sung": "When kings were crowned by more than power"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And faith was something to rely on"
+   }
+  ],
+  "sung": "And faith was something to rely on"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But all of that has turned to fragments"
+   }
+  ],
+  "sung": "But all of that has turned to fragments"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To broken tales no one can prove"
+   }
+  ],
+  "sung": "To broken tales no one can prove"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what once lived within their stories"
+   }
+  ],
+  "sung": "For what once lived within their stories"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Has long since vanished… does not move"
+   }
+  ],
+  "sung": "Has long since vanished… does not move"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A fading past"
+   }
+  ],
+  "sung": "A fading past"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "An empty now"
+   }
+  ],
+  "sung": "An empty now"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king, no path, no sign"
+   }
+  ],
+  "sung": "No Grail, no king, no path, no sign"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth beyond, no grand design"
+   }
+  ],
+  "sung": "No truth beyond, no grand design"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king, no voice to hear"
+   }
+  ],
+  "sung": "No Grail, no king, no voice to hear"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No reason left to draw us near"
+   }
+  ],
+  "sung": "No reason left to draw us near"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No hand to lead, no light to bring"
+   }
+  ],
+  "sung": "No hand to lead, no light to bring"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No sacred truth in anything"
+   }
+  ],
+  "sung": "No sacred truth in anything"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king… the world remains…"
+   }
+  ],
+  "sung": "No Grail, no king… the world remains…"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Untouched by gods, untouched by names…"
+   }
+  ],
+  "sung": "Untouched by gods, untouched by names…"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Men rise to claim what’s left of power"
+   }
+  ],
+  "sung": "Men rise to claim what’s left of power"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To shape a rule from fear and need"
+   }
+  ],
+  "sung": "To shape a rule from fear and need"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But nothing binds them to a purpose"
+   }
+  ],
+  "sung": "But nothing binds them to a purpose"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond survival, want, and greed"
+   }
+  ],
+  "sung": "Beyond survival, want, and greed"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For when the sacred leaves the world"
+   }
+  ],
+  "sung": "For when the sacred leaves the world"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And kings no longer hold the line"
+   }
+  ],
+  "sung": "And kings no longer hold the line"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What’s left is not a greater freedom—"
+   }
+  ],
+  "sung": "What’s left is not a greater freedom—"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But something empty… undefined"
+   }
+  ],
+  "sung": "But something empty… undefined"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No gods…"
+   }
+  ],
+  "sung": "No gods…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No throne…"
+   }
+  ],
+  "sung": "No throne…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No truth…"
+   }
+  ],
+  "sung": "No truth…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Alone…"
+   }
+  ],
+  "sung": "Alone…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king, no path, no sign"
+   }
+  ],
+  "sung": "No Grail, no king, no path, no sign"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains to call it divine"
+   }
+  ],
+  "sung": "No voice remains to call it divine"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king, no light to guide"
+   }
+  ],
+  "sung": "No Grail, no king, no light to guide"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Only the world… stripped down inside"
+   }
+  ],
+  "sung": "Only the world… stripped down inside"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth remains, no hand to bring"
+   }
+  ],
+  "sung": "No truth remains, no hand to bring"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A meaning back to anything"
+   }
+  ],
+  "sung": "A meaning back to anything"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail, no king… and none will come…"
+   }
+  ],
+  "sung": "No Grail, no king… and none will come…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "For all that was… is truly done…"
+   }
+  ],
+  "sung": "For all that was… is truly done…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And still…"
+   }
+  ],
+  "sung": "And still…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "We go on…"
+   }
+  ],
+  "sung": "We go on…"
+ }
+]

@@ -1,0 +1,2001 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "robot",
+    "text": "Step one: be good."
+   }
+  ],
+  "sung": "Step one: be good.",
+  "start": 8.86,
+  "end": 11.74,
+  "words": [
+   8.86,
+   8.86,
+   11.08,
+   11.26
+  ],
+  "p": 0.42
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "robot",
+    "text": "Step two: fit in."
+   }
+  ],
+  "sung": "Step two: fit in.",
+  "start": 13.54,
+  "end": 16.84,
+  "words": [
+   13.54,
+   13.86,
+   16.24,
+   16.4
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "robot",
+    "text": "Step three: get the paper."
+   }
+  ],
+  "sung": "Step three: get the paper.",
+  "start": 18.66,
+  "end": 20.34,
+  "words": [
+   18.66,
+   18.9,
+   19.54,
+   19.74,
+   19.84
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "robot",
+    "text": "Step four: get the job."
+   }
+  ],
+  "sung": "Step four: get the job.",
+  "start": 21.82,
+  "end": 23.56,
+  "words": [
+   21.82,
+   22.08,
+   22.66,
+   22.84,
+   22.98
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 5,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "robot",
+    "text": "Step five: get the loan."
+   }
+  ],
+  "sung": "Step five: get the loan.",
+  "start": 23.82,
+  "end": 25.38,
+  "words": [
+   23.82,
+   24.02,
+   24.78,
+   24.82,
+   24.9
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 6,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "robot",
+    "text": "Step six: get old."
+   }
+  ],
+  "sung": "Step six: get old.",
+  "start": 25.38,
+  "end": 26.7,
+  "words": [
+   25.38,
+   25.4,
+   26.04,
+   26.24
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 7,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "robot",
+    "text": "Step seven..."
+   }
+  ],
+  "sung": "Step seven...",
+  "start": 26.7,
+  "end": 29.32,
+  "words": [
+   26.7,
+   26.7
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 8,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nah."
+   }
+  ],
+  "sung": "Nah.",
+  "start": 29.88,
+  "end": 30.8,
+  "words": [
+   29.88
+  ],
+  "p": 0.06,
+  "check": "does he say Nah here?"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They handed me a map the day that I could hold a crayon,"
+   }
+  ],
+  "sung": "They handed me a map the day that I could hold a crayon,",
+  "start": 40.08,
+  "end": 42.74,
+  "words": [
+   40.08,
+   40.08,
+   40.36,
+   40.58,
+   40.84,
+   40.94,
+   41.12,
+   41.26,
+   41.44,
+   41.58,
+   41.72,
+   41.9,
+   42.1
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "a dotted line from cradle to a coffin with a payment plan on,"
+   }
+  ],
+  "sung": "a dotted line from cradle to a coffin with a payment plan on,",
+  "start": 42.74,
+  "end": 45.56,
+  "words": [
+   42.74,
+   42.74,
+   42.92,
+   43.14,
+   43.3,
+   43.52,
+   43.78,
+   43.94,
+   44.18,
+   44.4,
+   44.6,
+   44.82,
+   45.08
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "\"go to school, get the grades, get the cap and the gown,"
+   }
+  ],
+  "sung": "\"go to school, get the grades, get the cap and the gown,",
+  "start": 45.56,
+  "end": 47.98,
+  "words": [
+   45.56,
+   45.66,
+   45.82,
+   46.12,
+   46.32,
+   46.46,
+   46.84,
+   46.96,
+   47.1,
+   47.28,
+   47.44,
+   47.64
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "get the cubicle, the car, the kids, the house in the right part of town,\""
+   }
+  ],
+  "sung": "get the cubicle, the car, the kids, the house in the right part of town,\"",
+  "start": 47.98,
+  "end": 50.68,
+  "words": [
+   47.98,
+   48.0,
+   48.12,
+   48.58,
+   48.7,
+   48.94,
+   49.04,
+   49.34,
+   49.34,
+   49.52,
+   49.68,
+   49.84,
+   49.94,
+   50.14,
+   50.36
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every billboard is a signpost and every parent is a guide,"
+   }
+  ],
+  "sung": "every billboard is a signpost and every parent is a guide,",
+  "start": 50.68,
+  "end": 53.46,
+  "words": [
+   50.68,
+   50.88,
+   51.24,
+   51.42,
+   51.64,
+   51.88,
+   52.1,
+   52.36,
+   52.62,
+   52.86,
+   53.1
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every guidance counsellor's got a brochure for your life,"
+   }
+  ],
+  "sung": "every guidance counsellor's got a brochure for your life,",
+  "start": 53.46,
+  "end": 55.72,
+  "words": [
+   53.46,
+   53.62,
+   53.92,
+   54.48,
+   54.62,
+   54.74,
+   55.02,
+   55.2,
+   55.34
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and they call it \"the path\" like it was carved out by God,"
+   }
+  ],
+  "sung": "and they call it \"the path\" like it was carved out by God,",
+  "start": 55.72,
+  "end": 58.38,
+  "words": [
+   55.72,
+   55.72,
+   55.8,
+   56.04,
+   56.18,
+   56.32,
+   56.72,
+   56.82,
+   56.94,
+   57.08,
+   57.4,
+   57.68,
+   57.88
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but I put my hand against it, and it's paper. It's a fraud."
+   }
+  ],
+  "sung": "but I put my hand against it, and it's paper. It's a fraud.",
+  "start": 58.38,
+  "end": 60.88,
+  "words": [
+   58.38,
+   58.42,
+   58.54,
+   58.68,
+   58.86,
+   59.06,
+   59.34,
+   59.58,
+   59.72,
+   59.82,
+   60.24,
+   60.34,
+   60.4
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 17,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "See, the path is a product, the path is a sale,"
+   }
+  ],
+  "sung": "See, the path is a product, the path is a sale,",
+  "start": 60.88,
+  "end": 63.24,
+  "words": [
+   60.88,
+   61.14,
+   61.32,
+   61.42,
+   61.58,
+   61.7,
+   62.24,
+   62.24,
+   62.52,
+   62.68,
+   62.78
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 18,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the path is a treadmill they convinced you was a trail,"
+   }
+  ],
+  "sung": "the path is a treadmill they convinced you was a trail,",
+  "start": 63.24,
+  "end": 65.9,
+  "words": [
+   63.24,
+   63.34,
+   63.62,
+   63.82,
+   63.96,
+   64.36,
+   64.58,
+   64.84,
+   65.06,
+   65.24,
+   65.44
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 19,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you can run on it for forty years and never leave the gym,"
+   }
+  ],
+  "sung": "you can run on it for forty years and never leave the gym,",
+  "start": 65.9,
+  "end": 68.54,
+  "words": [
+   65.9,
+   66.0,
+   66.16,
+   66.36,
+   66.5,
+   66.64,
+   66.82,
+   67.04,
+   67.28,
+   67.44,
+   67.66,
+   67.9,
+   68.04
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 20,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it was never built for you, it was built for them."
+   }
+  ],
+  "sung": "it was never built for you, it was built for them.",
+  "start": 68.54,
+  "end": 70.9,
+  "words": [
+   68.54,
+   68.56,
+   68.7,
+   68.92,
+   69.12,
+   69.36,
+   69.7,
+   69.78,
+   69.92,
+   70.1,
+   70.32
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 21,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I tore up the map and threw the pieces in the air,"
+   }
+  ],
+  "sung": "So I tore up the map and threw the pieces in the air,",
+  "start": 70.9,
+  "end": 73.52,
+  "words": [
+   70.9,
+   70.9,
+   71.08,
+   71.58,
+   71.68,
+   71.86,
+   72.06,
+   72.22,
+   72.34,
+   72.5,
+   72.76,
+   73.02,
+   73.2
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 22,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "looked down at my feet, and there was nothing there,"
+   }
+  ],
+  "sung": "looked down at my feet, and there was nothing there,",
+  "start": 73.52,
+  "end": 76.08,
+  "words": [
+   73.52,
+   73.64,
+   73.92,
+   74.16,
+   74.38,
+   74.7,
+   74.76,
+   74.9,
+   75.06,
+   75.44
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 23,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no line, no arrows, no \"you are here\"..."
+   }
+  ],
+  "sung": "no line, no arrows, no \"you are here\"...",
+  "start": 76.08,
+  "end": 79.24,
+  "words": [
+   76.08,
+   76.26,
+   76.74,
+   76.96,
+   77.42,
+   77.52,
+   77.9,
+   78.26
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 24,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just ground."
+   }
+  ],
+  "sung": "just ground.",
+  "start": 79.24,
+  "end": 80.18,
+  "words": [
+   79.24,
+   79.36
+  ],
+  "p": 0.32
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!",
+  "start": 80.78,
+  "end": 83.32,
+  "words": [
+   80.78,
+   80.78,
+   81.02,
+   81.36
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)",
+  "start": 83.32,
+  "end": 84.8,
+  "words": [
+   83.32,
+   83.34,
+   83.58,
+   83.88
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only the ground where I'm standing!"
+   }
+  ],
+  "sung": "Only the ground where I'm standing!",
+  "start": 84.8,
+  "end": 86.76,
+  "words": [
+   84.8,
+   84.82,
+   85.1,
+   85.32,
+   85.54,
+   85.84
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!",
+  "start": 87.24,
+  "end": 90.64,
+  "words": [
+   87.24,
+   87.68,
+   88.34,
+   88.9
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)",
+  "start": 90.64,
+  "end": 92.36,
+  "words": [
+   90.64,
+   90.92,
+   91.24,
+   91.54
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I'll make one with my own two feet!"
+   }
+  ],
+  "sung": "So I'll make one with my own two feet!",
+  "start": 92.36,
+  "end": 95.64,
+  "words": [
+   92.36,
+   92.4,
+   92.58,
+   92.76,
+   93.46,
+   93.92,
+   94.14,
+   94.36,
+   94.86
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every step I take, I'm the first one here,"
+   }
+  ],
+  "sung": "Every step I take, I'm the first one here,",
+  "start": 95.64,
+  "end": 98.34,
+  "words": [
+   95.64,
+   95.96,
+   96.2,
+   96.4,
+   97.02,
+   97.16,
+   97.26,
+   97.52,
+   97.9
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "they can keep their road, I'll walk the wilderness!"
+   }
+  ],
+  "sung": "they can keep their road, I'll walk the wilderness!",
+  "start": 98.34,
+  "end": 100.88,
+  "words": [
+   98.34,
+   98.38,
+   98.52,
+   98.74,
+   98.94,
+   99.4,
+   99.56,
+   99.64,
+   99.88
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path..."
+   }
+  ],
+  "sung": "There is no path...",
+  "start": 100.88,
+  "end": 102.48,
+  "words": [
+   100.88,
+   101.08,
+   101.36,
+   101.74
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "till I walk it!"
+   }
+  ],
+  "sung": "till I walk it!",
+  "start": 103.34,
+  "end": 104.25,
+  "words": [
+   103.34,
+   103.48,
+   103.66,
+   104.0
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And yeah, I've failed, I failed so loud the neighbours heard it,"
+   }
+  ],
+  "sung": "And yeah, I've failed, I failed so loud the neighbours heard it,",
+  "start": 104.56,
+  "end": 106.68,
+  "words": [
+   104.56,
+   104.56,
+   104.84,
+   105.0,
+   105.2,
+   105.24,
+   105.34,
+   105.52,
+   105.7,
+   105.88,
+   106.1,
+   106.36
+  ],
+  "p": 0.55
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "lost money, lost face, lost a year, and I deserved it,"
+   }
+  ],
+  "sung": "lost money, lost face, lost a year, and I deserved it,",
+  "start": 106.68,
+  "end": 109.08,
+  "words": [
+   106.68,
+   106.74,
+   107.22,
+   107.38,
+   107.78,
+   107.92,
+   108.1,
+   108.34,
+   108.42,
+   108.58,
+   108.82
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause trial and error is the only teacher who ain't lying,"
+   }
+  ],
+  "sung": "'cause trial and error is the only teacher who ain't lying,",
+  "start": 109.08,
+  "end": 111.64,
+  "words": [
+   109.08,
+   109.18,
+   109.46,
+   109.72,
+   109.94,
+   110.16,
+   110.34,
+   110.56,
+   110.86,
+   111.1,
+   111.26
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every wrong turn's a lesson that you can't learn without trying,"
+   }
+  ],
+  "sung": "every wrong turn's a lesson that you can't learn without trying,",
+  "start": 111.64,
+  "end": 114.22,
+  "words": [
+   111.64,
+   111.84,
+   112.02,
+   112.36,
+   112.42,
+   112.62,
+   112.84,
+   112.98,
+   113.2,
+   113.34,
+   113.64
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you want safe? Go on, take the escalator up,"
+   }
+  ],
+  "sung": "you want safe? Go on, take the escalator up,",
+  "start": 114.22,
+  "end": 116.78,
+  "words": [
+   114.22,
+   114.26,
+   114.4,
+   114.8,
+   114.92,
+   115.36,
+   115.56,
+   115.76,
+   116.3
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "stand still and let it carry you, and tell me that's enough,"
+   }
+  ],
+  "sung": "stand still and let it carry you, and tell me that's enough,",
+  "start": 116.78,
+  "end": 119.22,
+  "words": [
+   116.78,
+   116.84,
+   117.14,
+   117.32,
+   117.48,
+   117.58,
+   117.86,
+   118.08,
+   118.26,
+   118.38,
+   118.54,
+   118.78
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 41,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but I'd rather climb a cliff and fall and climb it again"
+   }
+  ],
+  "sung": "but I'd rather climb a cliff and fall and climb it again",
+  "start": 119.22,
+  "end": 121.72,
+  "words": [
+   119.22,
+   119.38,
+   119.54,
+   119.78,
+   120.06,
+   120.16,
+   120.28,
+   120.42,
+   120.66,
+   120.78,
+   121.0,
+   121.14
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 42,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "than ride a staircase to the top of somebody else's plan,"
+   }
+  ],
+  "sung": "than ride a staircase to the top of somebody else's plan,",
+  "start": 121.72,
+  "end": 124.36,
+  "words": [
+   121.72,
+   121.72,
+   121.92,
+   122.02,
+   122.32,
+   122.54,
+   122.66,
+   122.86,
+   123.0,
+   123.44,
+   123.76
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 43,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "do you hear me? This is for the kid who doesn't fit the form,"
+   }
+  ],
+  "sung": "do you hear me? This is for the kid who doesn't fit the form,",
+  "start": 124.36,
+  "end": 126.88,
+  "words": [
+   124.36,
+   124.42,
+   124.6,
+   124.74,
+   125.04,
+   125.08,
+   125.24,
+   125.4,
+   125.52,
+   125.74,
+   125.88,
+   126.2,
+   126.34,
+   126.44
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 44,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "for the one who ticks \"other\" 'cause the boxes are all wrong,"
+   }
+  ],
+  "sung": "for the one who ticks \"other\" 'cause the boxes are all wrong,",
+  "start": 126.88,
+  "end": 129.44,
+  "words": [
+   126.88,
+   127.0,
+   127.18,
+   127.32,
+   127.42,
+   127.7,
+   128.1,
+   128.22,
+   128.38,
+   128.68,
+   128.92,
+   129.04
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 45,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you are not behind, 'cause \"behind\" requires a line,"
+   }
+  ],
+  "sung": "you are not behind, 'cause \"behind\" requires a line,",
+  "start": 129.44,
+  "end": 131.98,
+  "words": [
+   129.44,
+   129.52,
+   129.66,
+   129.84,
+   130.42,
+   130.46,
+   131.16,
+   131.4,
+   131.6
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 46,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the line was just a story that they sold you about time."
+   }
+  ],
+  "sung": "and the line was just a story that they sold you about time.",
+  "start": 131.98,
+  "end": 134.62,
+  "words": [
+   131.98,
+   132.06,
+   132.24,
+   132.38,
+   132.52,
+   132.7,
+   132.82,
+   133.12,
+   133.3,
+   133.46,
+   133.64,
+   133.82,
+   134.06
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 47,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So tear up the map and throw the pieces in the air,"
+   }
+  ],
+  "sung": "So tear up the map and throw the pieces in the air,",
+  "start": 134.62,
+  "end": 137.08,
+  "words": [
+   134.62,
+   134.62,
+   134.9,
+   135.22,
+   135.38,
+   135.54,
+   135.74,
+   135.84,
+   136.02,
+   136.26,
+   136.54,
+   136.7
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 48,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "look down at your feet, there's nothing there,"
+   }
+  ],
+  "sung": "look down at your feet, there's nothing there,",
+  "start": 137.08,
+  "end": 139.62,
+  "words": [
+   137.08,
+   137.18,
+   137.42,
+   137.74,
+   137.88,
+   138.34,
+   138.6,
+   138.96
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 49,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no line, no arrows, no \"you are here\"..."
+   }
+  ],
+  "sung": "no line, no arrows, no \"you are here\"...",
+  "start": 139.62,
+  "end": 142.72,
+  "words": [
+   139.62,
+   139.8,
+   140.24,
+   140.48,
+   140.9,
+   141.04,
+   141.34,
+   141.74
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 50,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just ground."
+   }
+  ],
+  "sung": "just ground.",
+  "start": 142.72,
+  "end": 144.3,
+  "words": [
+   142.72,
+   142.88
+  ],
+  "p": 0.39
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!",
+  "start": 144.3,
+  "end": 146.74,
+  "words": [
+   144.3,
+   144.3,
+   144.56,
+   144.88
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 52,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)",
+  "start": 146.74,
+  "end": 148.36,
+  "words": [
+   146.74,
+   146.84,
+   147.1,
+   147.4
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 53,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only the ground where I'm standing!"
+   }
+  ],
+  "sung": "Only the ground where I'm standing!",
+  "start": 148.36,
+  "end": 150.14,
+  "words": [
+   148.36,
+   148.36,
+   148.56,
+   148.84,
+   149.06,
+   149.34
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 54,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!",
+  "start": 150.72,
+  "end": 154.14,
+  "words": [
+   150.72,
+   151.18,
+   151.86,
+   152.46
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 55,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)",
+  "start": 154.14,
+  "end": 155.76,
+  "words": [
+   154.14,
+   154.44,
+   154.74,
+   155.06
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 56,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I'll make one with my own two feet!"
+   }
+  ],
+  "sung": "So I'll make one with my own two feet!",
+  "start": 155.76,
+  "end": 159.22,
+  "words": [
+   155.76,
+   155.9,
+   156.14,
+   156.32,
+   156.98,
+   157.44,
+   157.66,
+   157.9,
+   158.32
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 57,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every step I take, I'm the first one here,"
+   }
+  ],
+  "sung": "Every step I take, I'm the first one here,",
+  "start": 159.22,
+  "end": 161.84,
+  "words": [
+   159.22,
+   159.62,
+   159.72,
+   159.94,
+   160.54,
+   160.68,
+   160.96,
+   161.06,
+   161.42
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 58,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "they can keep their road, I'll walk the wilderness!"
+   }
+  ],
+  "sung": "they can keep their road, I'll walk the wilderness!",
+  "start": 161.84,
+  "end": 164.34,
+  "words": [
+   161.84,
+   161.92,
+   162.04,
+   162.24,
+   162.48,
+   162.92,
+   163.1,
+   163.18,
+   163.4
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 59,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path..."
+   }
+  ],
+  "sung": "There is no path...",
+  "start": 164.34,
+  "end": 166.56,
+  "words": [
+   164.34,
+   164.64,
+   164.88,
+   165.24
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 60,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "till I walk it!"
+   }
+  ],
+  "sung": "till I walk it!",
+  "start": 166.86,
+  "end": 167.75,
+  "words": [
+   166.86,
+   166.98,
+   167.18,
+   167.5
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 61,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "No map! No line! No script! No sign!"
+   }
+  ],
+  "sung": "No map! No line! No script! No sign!",
+  "start": 168.1,
+  "end": 172.82,
+  "words": [
+   168.1,
+   168.32,
+   169.46,
+   169.6,
+   170.7,
+   170.88,
+   171.98,
+   172.1
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 62,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "No map! No line! No script! No sign!"
+   }
+  ],
+  "sung": "No map! No line! No script! No sign!",
+  "start": 172.82,
+  "end": 177.24,
+  "words": [
+   172.82,
+   172.82,
+   173.48,
+   173.5,
+   174.74,
+   174.74,
+   175.38,
+   175.38
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 63,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Just a compass in my chest, and it's pointing where I'm going!"
+   }
+  ],
+  "sung": "Just a compass in my chest, and it's pointing where I'm going!",
+  "start": 177.24,
+  "end": 180.3,
+  "words": [
+   177.24,
+   177.8,
+   178.0,
+   178.24,
+   178.44,
+   178.6,
+   179.02,
+   179.08,
+   179.26,
+   179.48,
+   179.7,
+   179.92
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So here's the truth that nobody put on a poster:"
+   }
+  ],
+  "sung": "So here's the truth that nobody put on a poster:",
+  "start": 190.28,
+  "end": 192.56,
+  "words": [
+   190.28,
+   190.3,
+   190.56,
+   190.68,
+   190.82,
+   191.0,
+   191.34,
+   191.62,
+   191.82,
+   191.96
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the wilderness is scary, and it doesn't hand out trophies,"
+   }
+  ],
+  "sung": "the wilderness is scary, and it doesn't hand out trophies,",
+  "start": 192.56,
+  "end": 195.22,
+  "words": [
+   192.56,
+   192.56,
+   192.96,
+   193.18,
+   193.62,
+   193.72,
+   193.86,
+   194.16,
+   194.34,
+   194.52
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 66,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "nobody's gonna clap for you, nobody's gonna know,"
+   }
+  ],
+  "sung": "nobody's gonna clap for you, nobody's gonna know,",
+  "start": 195.22,
+  "end": 197.42,
+  "words": [
+   195.22,
+   195.48,
+   195.66,
+   195.96,
+   196.1,
+   196.36,
+   196.74,
+   196.94
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 67,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there'll be nights you want the map back, nights you beg for a sign to show,"
+   }
+  ],
+  "sung": "there'll be nights you want the map back, nights you beg for a sign to show,",
+  "start": 197.42,
+  "end": 200.26,
+  "words": [
+   197.42,
+   197.6,
+   197.68,
+   197.82,
+   198.0,
+   198.14,
+   198.28,
+   198.44,
+   198.74,
+   198.78,
+   198.92,
+   199.18,
+   199.4,
+   199.56,
+   199.76,
+   199.86
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 68,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "nights you'll stand there in the dark and wish somebody drew a line,"
+   }
+  ],
+  "sung": "nights you'll stand there in the dark and wish somebody drew a line,",
+  "start": 200.26,
+  "end": 202.92,
+  "words": [
+   200.26,
+   200.38,
+   200.54,
+   200.72,
+   200.86,
+   201.02,
+   201.14,
+   201.36,
+   201.5,
+   201.64,
+   202.02,
+   202.26,
+   202.5
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 69,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but look behind you. Look. There's footprints in the snow now, mine."
+   }
+  ],
+  "sung": "but look behind you. Look. There's footprints in the snow now, mine.",
+  "start": 202.92,
+  "end": 205.66,
+  "words": [
+   202.92,
+   203.12,
+   203.22,
+   203.5,
+   203.78,
+   203.96,
+   204.28,
+   204.28,
+   204.54,
+   204.66,
+   204.84,
+   205.18
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 70,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That's a path. That's yours. You made it with your feet,"
+   }
+  ],
+  "sung": "That's a path. That's yours. You made it with your feet,",
+  "start": 205.66,
+  "end": 208.16,
+  "words": [
+   205.66,
+   205.82,
+   205.94,
+   206.26,
+   206.5,
+   206.78,
+   206.9,
+   207.06,
+   207.2,
+   207.34,
+   207.48
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 71,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and somebody's gonna follow it someday, down the street."
+   }
+  ],
+  "sung": "and somebody's gonna follow it someday, down the street.",
+  "start": 208.16,
+  "end": 210.8,
+  "words": [
+   208.16,
+   208.16,
+   208.68,
+   208.86,
+   209.2,
+   209.44,
+   210.02,
+   210.24,
+   210.42
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!",
+  "start": 212.94,
+  "end": 214.54,
+  "words": [
+   212.94,
+   212.94,
+   213.2,
+   213.5
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 73,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)",
+  "start": 214.54,
+  "end": 216.92,
+  "words": [
+   214.54,
+   214.72,
+   215.4,
+   216.0
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 74,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only the ground where I'm standing!"
+   }
+  ],
+  "sung": "Only the ground where I'm standing!",
+  "start": 216.92,
+  "end": 219.0,
+  "words": [
+   216.92,
+   216.98,
+   217.2,
+   217.48,
+   217.72,
+   218.08
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 75,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!",
+  "start": 219.38,
+  "end": 222.8,
+  "words": [
+   219.38,
+   219.9,
+   220.48,
+   221.12
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 76,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)",
+  "start": 222.8,
+  "end": 224.42,
+  "words": [
+   222.8,
+   223.04,
+   223.38,
+   223.68
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 77,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I'll make one with my own two feet!"
+   }
+  ],
+  "sung": "So I'll make one with my own two feet!",
+  "start": 224.42,
+  "end": 227.92,
+  "words": [
+   224.42,
+   224.54,
+   224.78,
+   224.98,
+   225.62,
+   226.1,
+   226.3,
+   226.54,
+   227.04
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 78,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every step I take, I'm the first one here,"
+   }
+  ],
+  "sung": "Every step I take, I'm the first one here,",
+  "start": 227.92,
+  "end": 230.5,
+  "words": [
+   227.92,
+   228.12,
+   228.36,
+   228.6,
+   229.12,
+   229.32,
+   229.48,
+   229.7,
+   230.06
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 79,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "they can keep their road, I'll walk the wilderness!"
+   }
+  ],
+  "sung": "they can keep their road, I'll walk the wilderness!",
+  "start": 230.5,
+  "end": 233.0,
+  "words": [
+   230.5,
+   230.54,
+   230.7,
+   230.86,
+   231.12,
+   231.48,
+   231.72,
+   231.84,
+   232.04
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 80,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no path..."
+   }
+  ],
+  "sung": "There is no path...",
+  "start": 233.0,
+  "end": 234.82,
+  "words": [
+   233.0,
+   233.24,
+   233.52,
+   233.84
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 81,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "till I walk it!"
+   }
+  ],
+  "sung": "till I walk it!",
+  "start": 235.58,
+  "end": 236.39,
+  "words": [
+   235.58,
+   235.62,
+   235.82,
+   236.14
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 82,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "robot",
+    "text": "Step one..."
+   }
+  ],
+  "sung": "Step one...",
+  "start": 238.5,
+  "end": 239.3,
+  "words": [
+   238.5,
+   238.75
+  ],
+  "p": 0.04
+ },
+ {
+  "id": 83,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Whatever I say it is."
+   }
+  ],
+  "sung": "Whatever I say it is.",
+  "start": 242.36,
+  "end": 243.58,
+  "words": [
+   242.36,
+   242.58,
+   242.86,
+   243.14,
+   243.3
+  ],
+  "p": 0.72
+ }
+]

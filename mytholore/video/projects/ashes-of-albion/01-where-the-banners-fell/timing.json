@@ -1,0 +1,1317 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No horns remain…"
+   }
+  ],
+  "sung": "No horns remain…",
+  "start": 4.08,
+  "end": 6.35,
+  "hold": 3.0,
+  "words": [
+   4.08,
+   4.5,
+   5.32
+  ]
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No victory claimed…"
+   }
+  ],
+  "sung": "No victory claimed…",
+  "start": 11.84,
+  "end": 14.3,
+  "hold": 3.0,
+  "words": [
+   11.84,
+   12.24,
+   13.1
+  ]
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The field lies still where fire once answered"
+   }
+  ],
+  "sung": "The field lies still where fire once answered",
+  "start": 33.88,
+  "end": 37.5,
+  "hold": 1.0,
+  "words": [
+   33.88,
+   34.06,
+   34.52,
+   34.82,
+   35.36,
+   35.74,
+   36.26,
+   36.66
+  ]
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where steel had sung and bodies fell"
+   }
+  ],
+  "sung": "Where steel had sung and bodies fell",
+  "start": 39.9,
+  "end": 43.32,
+  "hold": 1.0,
+  "words": [
+   39.9,
+   40.02,
+   40.62,
+   40.98,
+   41.52,
+   42.02,
+   42.7
+  ]
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now only wind moves through the silence"
+   }
+  ],
+  "sung": "Now only wind moves through the silence",
+  "start": 46.14,
+  "end": 49.96,
+  "hold": 1.0,
+  "words": [
+   46.14,
+   46.4,
+   46.98,
+   47.56,
+   48.04,
+   48.5,
+   48.8
+  ]
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where kings and broken soldiers dwell"
+   }
+  ],
+  "sung": "Where kings and broken soldiers dwell",
+  "start": 52.96,
+  "end": 56.38,
+  "hold": 1.0,
+  "words": [
+   52.96,
+   53.26,
+   53.8,
+   54.14,
+   54.68,
+   55.76
+  ]
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The earth is dark with what was taken"
+   }
+  ],
+  "sung": "The earth is dark with what was taken",
+  "start": 60.22,
+  "end": 63.58,
+  "hold": 1.0,
+  "words": [
+   60.22,
+   60.42,
+   60.82,
+   61.06,
+   61.68,
+   62.04,
+   62.56,
+   62.82
+  ]
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The sky unchanged, unmoved above"
+   }
+  ],
+  "sung": "The sky unchanged, unmoved above",
+  "start": 65.42,
+  "end": 70.2,
+  "hold": 1.0,
+  "words": [
+   65.42,
+   65.56,
+   66.08,
+   68.0,
+   69.64
+  ]
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hand remains to claim the glory"
+   }
+  ],
+  "sung": "No hand remains to claim the glory",
+  "start": 72.2,
+  "end": 75.9,
+  "hold": 1.0,
+  "words": [
+   72.2,
+   72.56,
+   73.14,
+   73.74,
+   74.2,
+   74.74,
+   75.06
+  ]
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice remains to speak of love"
+   }
+  ],
+  "sung": "No voice remains to speak of love",
+  "start": 77.44,
+  "end": 80.8,
+  "hold": 1.0,
+  "words": [
+   77.44,
+   77.78,
+   78.28,
+   78.98,
+   79.44,
+   79.94,
+   80.34
+  ]
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They stood…"
+   }
+  ],
+  "sung": "They stood…",
+  "start": 81.9,
+  "end": 82.75,
+  "hold": 1.0,
+  "words": [
+   81.9,
+   82.14
+  ]
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They fell…"
+   }
+  ],
+  "sung": "They fell…",
+  "start": 83.68,
+  "end": 84.7,
+  "hold": 1.2,
+  "words": [
+   83.68,
+   83.9
+  ]
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where the\nbanners fell"
+   }
+  ],
+  "sung": "Where the banners fell,",
+  "start": 86.22,
+  "end": 87.95,
+  "hold": 1.0,
+  "words": [
+   86.22,
+   86.52,
+   86.8,
+   87.42
+  ]
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "no kingdom stands"
+   }
+  ],
+  "sung": "no kingdom stands",
+  "start": 88.2,
+  "end": 89.95,
+  "hold": 1.0,
+  "words": [
+   88.2,
+   88.3,
+   89.04
+  ]
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only ash and empty lands"
+   }
+  ],
+  "sung": "Only ash and empty lands",
+  "start": 90.22,
+  "end": 93.2,
+  "hold": 1.0,
+  "words": [
+   90.22,
+   90.72,
+   91.56,
+   92.04,
+   92.56
+  ]
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where the banners fell, no songs remain"
+   }
+  ],
+  "sung": "Where the banners fell, no songs remain",
+  "start": 93.54,
+  "end": 96.84,
+  "hold": 1.0,
+  "words": [
+   93.54,
+   93.62,
+   93.8,
+   94.44,
+   95.2,
+   95.28,
+   96.1
+  ]
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only silence, only pain"
+   }
+  ],
+  "sung": "Only silence, only pain",
+  "start": 97.2,
+  "end": 100.05,
+  "hold": 1.0,
+  "words": [
+   97.2,
+   97.74,
+   98.96,
+   99.52
+  ]
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No victory carved,"
+   }
+  ],
+  "sung": "No victory carved,",
+  "start": 100.28,
+  "end": 103.1,
+  "hold": 1.0,
+  "words": [
+   100.28,
+   100.64,
+   101.3
+  ]
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no truth to tell"
+   }
+  ],
+  "sung": "no truth to tell",
+  "start": 103.58,
+  "end": 105.5,
+  "hold": 1.0,
+  "words": [
+   103.58,
+   104.0,
+   104.5,
+   104.86
+  ]
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only the ground"
+   }
+  ],
+  "sung": "Only the ground",
+  "start": 107.24,
+  "end": 109.6,
+  "hold": 1.0,
+  "words": [
+   107.24,
+   107.9,
+   108.4
+  ]
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "where the banners fell"
+   }
+  ],
+  "sung": "where the banners fell",
+  "start": 110.78,
+  "end": 112.58,
+  "hold": 1.0,
+  "words": [
+   110.78,
+   111.02,
+   111.3,
+   111.94
+  ]
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Mordred lies among the nameless"
+   }
+  ],
+  "sung": "Mordred lies among the nameless",
+  "start": 118.94,
+  "end": 122.16,
+  "hold": 1.0,
+  "words": [
+   118.94,
+   119.76,
+   120.42,
+   120.94,
+   121.52
+  ]
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No crown to mark what he became"
+   }
+  ],
+  "sung": "No crown to mark what he became",
+  "start": 122.98,
+  "end": 126.4,
+  "hold": 1.0,
+  "words": [
+   122.98,
+   123.28,
+   123.8,
+   124.12,
+   124.7,
+   125.2,
+   125.6
+  ]
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No throne to hold, no voice to answer"
+   }
+  ],
+  "sung": "No throne to hold, no voice to answer",
+  "start": 128.24,
+  "end": 131.9,
+  "hold": 1.0,
+  "words": [
+   128.24,
+   128.5,
+   129.06,
+   129.36,
+   130.3,
+   130.38,
+   130.84,
+   131.22
+  ]
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No legacy to shape his name"
+   }
+  ],
+  "sung": "No legacy to shape his name",
+  "start": 133.48,
+  "end": 137.18,
+  "hold": 1.0,
+  "words": [
+   133.48,
+   133.88,
+   134.72,
+   135.5,
+   136.18,
+   136.48
+  ]
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And somewhere lost among the fallen"
+   }
+  ],
+  "sung": "And somewhere lost among the fallen",
+  "start": 139.92,
+  "end": 144.1,
+  "hold": 1.0,
+  "words": [
+   139.92,
+   140.82,
+   141.64,
+   142.34,
+   142.96,
+   143.4
+  ]
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A king who will not rise again"
+   }
+  ],
+  "sung": "A king who will not rise again",
+  "start": 145.78,
+  "end": 149.24,
+  "hold": 1.0,
+  "words": [
+   145.78,
+   146.14,
+   146.62,
+   147.1,
+   147.5,
+   147.88,
+   148.44
+  ]
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No light descends, no hand to carry"
+   }
+  ],
+  "sung": "No light descends, no hand to carry",
+  "start": 151.04,
+  "end": 154.6,
+  "hold": 1.0,
+  "words": [
+   151.04,
+   151.36,
+   151.86,
+   153.08,
+   153.16,
+   153.64,
+   153.96
+  ]
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No meaning left in how it ends"
+   }
+  ],
+  "sung": "No meaning left in how it ends",
+  "start": 156.28,
+  "end": 159.75,
+  "hold": 1.0,
+  "words": [
+   156.28,
+   156.64,
+   157.22,
+   158.1,
+   158.48,
+   158.84,
+   159.2
+  ]
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No right…"
+   }
+  ],
+  "sung": "No right…",
+  "start": 160.7,
+  "end": 161.6,
+  "hold": 1.0,
+  "words": [
+   160.7,
+   161.08
+  ]
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No wrong…"
+   }
+  ],
+  "sung": "No wrong…",
+  "start": 162.46,
+  "end": 163.45,
+  "hold": 1.3,
+  "words": [
+   162.46,
+   162.78
+  ]
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where the\nbanners fell"
+   }
+  ],
+  "sung": "Where the banners fell,",
+  "start": 165.05,
+  "end": 166.8,
+  "hold": 1.0,
+  "words": [
+   165.05,
+   165.27,
+   165.61,
+   166.25
+  ]
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "no kingdom stands"
+   }
+  ],
+  "sung": "no kingdom stands",
+  "start": 166.88,
+  "end": 168.75,
+  "hold": 1.0,
+  "words": [
+   166.88,
+   167.14,
+   167.78
+  ]
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only ash and empty lands"
+   }
+  ],
+  "sung": "Only ash and empty lands",
+  "start": 169.08,
+  "end": 171.84,
+  "hold": 1.0,
+  "words": [
+   169.08,
+   169.58,
+   170.4,
+   170.88,
+   171.38
+  ]
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where the banners fell, no songs remain"
+   }
+  ],
+  "sung": "Where the banners fell, no songs remain",
+  "start": 172.14,
+  "end": 175.56,
+  "hold": 1.0,
+  "words": [
+   172.14,
+   172.36,
+   172.64,
+   173.28,
+   174.04,
+   174.12,
+   174.9
+  ]
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only silence, only pain"
+   }
+  ],
+  "sung": "Only silence, only pain",
+  "start": 176.08,
+  "end": 178.8,
+  "hold": 1.0,
+  "words": [
+   176.08,
+   176.58,
+   177.68,
+   178.36
+  ]
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No victory carved,"
+   }
+  ],
+  "sung": "No victory carved,",
+  "start": 178.95,
+  "end": 181.95,
+  "hold": 1.0,
+  "words": [
+   178.95,
+   179.45,
+   180.13
+  ]
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no truth to tell"
+   }
+  ],
+  "sung": "no truth to tell",
+  "start": 182.5,
+  "end": 184.3,
+  "hold": 1.0,
+  "words": [
+   182.5,
+   182.84,
+   183.34,
+   183.72
+  ]
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only the ground"
+   }
+  ],
+  "sung": "Only the ground",
+  "start": 186.08,
+  "end": 188.1,
+  "hold": 1.0,
+  "words": [
+   186.08,
+   186.7,
+   187.18
+  ]
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "where the banners fell"
+   }
+  ],
+  "sung": "where the banners fell",
+  "start": 189.56,
+  "end": 191.4,
+  "hold": 2.5,
+  "words": [
+   189.56,
+   189.86,
+   190.12,
+   190.78
+  ]
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The crows will come, the rain will follow"
+   }
+  ],
+  "sung": "The crows will come, the rain will follow",
+  "start": 197.6,
+  "end": 201.04,
+  "hold": 1.0,
+  "words": [
+   197.6,
+   197.96,
+   198.4,
+   198.62,
+   199.36,
+   199.58,
+   200.04,
+   200.4
+  ]
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The earth will take what once was known"
+   }
+  ],
+  "sung": "The earth will take what once was known",
+  "start": 201.36,
+  "end": 204.38,
+  "hold": 1.0,
+  "words": [
+   201.36,
+   201.46,
+   201.82,
+   202.1,
+   202.66,
+   203.06,
+   203.52,
+   203.84
+  ]
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And all that fought for crown and glory"
+   }
+  ],
+  "sung": "And all that fought for crown and glory",
+  "start": 205.62,
+  "end": 208.86,
+  "hold": 1.0,
+  "words": [
+   205.62,
+   205.88,
+   206.26,
+   206.54,
+   207.04,
+   207.32,
+   207.82,
+   208.26
+  ]
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Will fade as if it was not sown"
+   }
+  ],
+  "sung": "Will fade as if it was not sown",
+  "start": 209.74,
+  "end": 213.08,
+  "hold": 1.0,
+  "words": [
+   209.74,
+   210.02,
+   210.62,
+   210.96,
+   211.34,
+   211.7,
+   212.04,
+   212.44
+  ]
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No tale survives in truth or honor"
+   }
+  ],
+  "sung": "No tale survives in truth or honor",
+  "start": 215.78,
+  "end": 219.46,
+  "hold": 1.0,
+  "words": [
+   215.78,
+   216.18,
+   216.68,
+   217.64,
+   218.0,
+   218.46,
+   218.92
+  ]
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No final word to make it whole"
+   }
+  ],
+  "sung": "No final word to make it whole",
+  "start": 220.14,
+  "end": 223.68,
+  "hold": 1.0,
+  "words": [
+   220.14,
+   220.52,
+   221.16,
+   221.8,
+   222.32,
+   222.74,
+   223.16
+  ]
+ },
+ {
+  "id": 47,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was built on blood and longing"
+   }
+  ],
+  "sung": "For what was built on blood and longing",
+  "start": 225.54,
+  "end": 229.1,
+  "hold": 1.0,
+  "words": [
+   225.54,
+   225.96,
+   226.2,
+   226.6,
+   227.16,
+   227.62,
+   227.98,
+   228.38
+  ]
+ },
+ {
+  "id": 48,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Returns at last to silent soil"
+   }
+  ],
+  "sung": "Returns at last to silent soil",
+  "start": 230.88,
+  "end": 234.36,
+  "hold": 1.0,
+  "words": [
+   230.88,
+   231.56,
+   231.88,
+   232.4,
+   232.8,
+   233.6
+  ]
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No legend…"
+   }
+  ],
+  "sung": "No legend…",
+  "start": 236.92,
+  "end": 238.2,
+  "hold": 1.0,
+  "words": [
+   236.92,
+   237.22
+  ]
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No name…"
+   }
+  ],
+  "sung": "No name…",
+  "start": 238.76,
+  "end": 239.66,
+  "hold": 1.0,
+  "words": [
+   238.76,
+   238.96
+  ]
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No rising…"
+   }
+  ],
+  "sung": "No rising…",
+  "start": 240.46,
+  "end": 241.78,
+  "hold": 1.0,
+  "words": [
+   240.46,
+   240.74
+  ]
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No flame…"
+   }
+  ],
+  "sung": "No flame…",
+  "start": 242.22,
+  "end": 243.24,
+  "hold": 2.0,
+  "words": [
+   242.22,
+   242.4
+  ]
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where the\nbanners fell"
+   }
+  ],
+  "sung": "Where the banners fell,",
+  "start": 246.52,
+  "end": 248.28,
+  "hold": 1.0,
+  "words": [
+   246.52,
+   246.8,
+   247.08,
+   247.74
+  ]
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "no kingdom stands"
+   }
+  ],
+  "sung": "no kingdom stands",
+  "start": 248.4,
+  "end": 250.06,
+  "hold": 1.0,
+  "words": [
+   248.4,
+   248.64,
+   249.28
+  ]
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No guiding voice, no steady hand"
+   }
+  ],
+  "sung": "No guiding voice, no steady hand",
+  "start": 250.2,
+  "end": 253.4,
+  "hold": 1.0,
+  "words": [
+   250.2,
+   250.38,
+   251.06,
+   251.92,
+   252.06,
+   252.64
+  ]
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where the banners fell, all fades away"
+   }
+  ],
+  "sung": "Where the banners fell, all fades away",
+  "start": 253.58,
+  "end": 256.96,
+  "hold": 1.0,
+  "words": [
+   253.58,
+   253.8,
+   254.1,
+   254.8,
+   255.42,
+   255.66,
+   256.42
+  ]
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No dawn remains to follow day"
+   }
+  ],
+  "sung": "No dawn remains to follow day",
+  "start": 257.12,
+  "end": 260.26,
+  "hold": 1.0,
+  "words": [
+   257.12,
+   257.38,
+   257.9,
+   258.7,
+   259.1,
+   259.78
+  ]
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No victory carved,"
+   }
+  ],
+  "sung": "No victory carved,",
+  "start": 260.3,
+  "end": 263.3,
+  "hold": 1.0,
+  "words": [
+   260.3,
+   260.92,
+   261.62
+  ]
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no truth to tell"
+   }
+  ],
+  "sung": "no truth to tell",
+  "start": 264.02,
+  "end": 265.85,
+  "hold": 1.0,
+  "words": [
+   264.02,
+   264.34,
+   264.84,
+   265.16
+  ]
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only the end…"
+   }
+  ],
+  "sung": "Only the end…",
+  "start": 267.6,
+  "end": 269.5,
+  "hold": 1.0,
+  "words": [
+   267.6,
+   268.16,
+   268.8
+  ]
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "where the\nbanners fell…"
+   }
+  ],
+  "sung": "where the banners fell…",
+  "start": 271.06,
+  "end": 273.0,
+  "hold": 2.5,
+  "words": [
+   271.06,
+   271.3,
+   271.54,
+   272.28
+  ]
+ },
+ {
+  "id": 62,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And nothing…"
+   }
+  ],
+  "sung": "And nothing…",
+  "start": 278.95,
+  "end": 280.3,
+  "hold": 1.9,
+  "words": [
+   278.95,
+   279.47
+  ]
+ },
+ {
+  "id": 63,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Remains…"
+   }
+  ],
+  "sung": "Remains…",
+  "start": 282.44,
+  "end": 283.72,
+  "hold": 6.5,
+  "words": [
+   282.44
+  ]
+ }
+]

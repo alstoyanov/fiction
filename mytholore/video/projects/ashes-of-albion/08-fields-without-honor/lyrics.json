@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The lines are drawn across the valley"
+   }
+  ],
+  "sung": "The lines are drawn across the valley"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "As they have been so many times"
+   }
+  ],
+  "sung": "As they have been so many times"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none can say what cause divides them"
+   }
+  ],
+  "sung": "But none can say what cause divides them"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No greater truth, no sacred lines"
+   }
+  ],
+  "sung": "No greater truth, no sacred lines"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The armor worn is cracked and faded"
+   }
+  ],
+  "sung": "The armor worn is cracked and faded"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The blades still cut, the bodies fall"
+   }
+  ],
+  "sung": "The blades still cut, the bodies fall"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet nothing rises from the conflict"
+   }
+  ],
+  "sung": "Yet nothing rises from the conflict"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No meaning left within it all"
+   }
+  ],
+  "sung": "No meaning left within it all"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They fight…"
+   }
+  ],
+  "sung": "They fight…"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They fall…"
+   }
+  ],
+  "sung": "They fall…"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, blood in the ground"
+   }
+  ],
+  "sung": "Fields without honor, blood in the ground"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains to name what’s found"
+   }
+  ],
+  "sung": "No voice remains to name what’s found"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, war without name"
+   }
+  ],
+  "sung": "Fields without honor, war without name"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No one remembers why it came"
+   }
+  ],
+  "sung": "No one remembers why it came"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No glory won, no story told"
+   }
+  ],
+  "sung": "No glory won, no story told"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth remains for them to hold"
+   }
+  ],
+  "sung": "No truth remains for them to hold"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, endlessly"
+   }
+  ],
+  "sung": "Fields without honor, endlessly"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Repeat the same futility"
+   }
+  ],
+  "sung": "Repeat the same futility"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They raise their banners out of habit"
+   }
+  ],
+  "sung": "They raise their banners out of habit"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not out of pride, nor out of right"
+   }
+  ],
+  "sung": "Not out of pride, nor out of right"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what they serve has long been hollow"
+   }
+  ],
+  "sung": "For what they serve has long been hollow"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet still they march, yet still they fight"
+   }
+  ],
+  "sung": "Yet still they march, yet still they fight"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Mordred is not there to lead them"
+   }
+  ],
+  "sung": "Mordred is not there to lead them"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nor any king to draw the line"
+   }
+  ],
+  "sung": "Nor any king to draw the line"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet still they kill, and still they follow"
+   }
+  ],
+  "sung": "Yet still they kill, and still they follow"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A pattern etched beyond design"
+   }
+  ],
+  "sung": "A pattern etched beyond design"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No cause…"
+   }
+  ],
+  "sung": "No cause…"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, blood in the ground"
+   }
+  ],
+  "sung": "Fields without honor, blood in the ground"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains to name what’s found"
+   }
+  ],
+  "sung": "No voice remains to name what’s found"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, war without name"
+   }
+  ],
+  "sung": "Fields without honor, war without name"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No one remembers why it came"
+   }
+  ],
+  "sung": "No one remembers why it came"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No glory won, no story told"
+   }
+  ],
+  "sung": "No glory won, no story told"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth remains for them to hold"
+   }
+  ],
+  "sung": "No truth remains for them to hold"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, endlessly"
+   }
+  ],
+  "sung": "Fields without honor, endlessly"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Repeat the same futility"
+   }
+  ],
+  "sung": "Repeat the same futility"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The young still fall as those before them"
+   }
+  ],
+  "sung": "The young still fall as those before them"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The old still send them to their end"
+   }
+  ],
+  "sung": "The old still send them to their end"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And none can break the silent motion"
+   }
+  ],
+  "sung": "And none can break the silent motion"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That turns the foe into a friend"
+   }
+  ],
+  "sung": "That turns the foe into a friend"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For when the cause is long forgotten"
+   }
+  ],
+  "sung": "For when the cause is long forgotten"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And only violence fills the space"
+   }
+  ],
+  "sung": "And only violence fills the space"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The war becomes its own existence"
+   }
+  ],
+  "sung": "The war becomes its own existence"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A hollow cycle none can face"
+   }
+  ],
+  "sung": "A hollow cycle none can face"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No right…"
+   }
+  ],
+  "sung": "No right…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No wrong…"
+   }
+  ],
+  "sung": "No wrong…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Prolonged…"
+   }
+  ],
+  "sung": "Prolonged…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, dust and bone"
+   }
+  ],
+  "sung": "Fields without honor, dust and bone"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No one remains to call it home"
+   }
+  ],
+  "sung": "No one remains to call it home"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, ever the same"
+   }
+  ],
+  "sung": "Fields without honor, ever the same"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth survives to give it name"
+   }
+  ],
+  "sung": "No truth survives to give it name"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No victory, no loss to claim"
+   }
+  ],
+  "sung": "No victory, no loss to claim"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No difference left in war or blame"
+   }
+  ],
+  "sung": "No difference left in war or blame"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor slowly fade…"
+   }
+  ],
+  "sung": "Fields without honor slowly fade…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Yet still… the same… is always made…"
+   }
+  ],
+  "sung": "Yet still… the same… is always made…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And still they march…"
+   }
+  ],
+  "sung": "And still they march…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And still they fall…"
+   }
+  ],
+  "sung": "And still they fall…"
+ }
+]

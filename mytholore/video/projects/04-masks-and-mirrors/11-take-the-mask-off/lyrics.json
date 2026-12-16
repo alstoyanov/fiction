@@ -1,0 +1,827 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Same stage."
+   }
+  ],
+  "sung": "Same stage."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Same lights."
+   }
+  ],
+  "sung": "Same lights."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Same crowd."
+   }
+  ],
+  "sung": "Same crowd."
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Different ending."
+   }
+  ],
+  "sung": "Different ending."
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm standing in the spotlight with my fingers on the edge,"
+   }
+  ],
+  "sung": "I'm standing in the spotlight with my fingers on the edge,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the crowd is getting quiet like they know I'm on a ledge,"
+   }
+  ],
+  "sung": "and the crowd is getting quiet like they know I'm on a ledge,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the glue is pulling skin, and the skin is pulling back,"
+   }
+  ],
+  "sung": "and the glue is pulling skin, and the skin is pulling back,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's screaming \"keep it on, man, you'll lose it all for that,\""
+   }
+  ],
+  "sung": "and it's screaming \"keep it on, man, you'll lose it all for that,\""
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "lose the jokes, lose the job, lose the friends who loved the show,"
+   }
+  ],
+  "sung": "lose the jokes, lose the job, lose the friends who loved the show,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "lose the \"proud of you\" from Dad, lose the people I don't know,"
+   }
+  ],
+  "sung": "lose the \"proud of you\" from Dad, lose the people I don't know,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm counting what it costs me, and the number's getting high,"
+   }
+  ],
+  "sung": "and I'm counting what it costs me, and the number's getting high,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but I've already paid double every night to live a lie,"
+   }
+  ],
+  "sung": "but I've already paid double every night to live a lie,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "so I dig my nails in deeper and I pull with all I've got,"
+   }
+  ],
+  "sung": "so I dig my nails in deeper and I pull with all I've got,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's tearing like a bandage from a wound that I forgot,"
+   }
+  ],
+  "sung": "and it's tearing like a bandage from a wound that I forgot,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the porcelain is cracking from the forehead to the jaw,"
+   }
+  ],
+  "sung": "and the porcelain is cracking from the forehead to the jaw,"
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the whole house holds its breath, and I let them see it all."
+   }
+  ],
+  "sung": "and the whole house holds its breath, and I let them see it all."
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more smiling on cue! No more laughing on command!"
+   }
+  ],
+  "sung": "No more smiling on cue! No more laughing on command!"
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more changing what I think for a clap from a stranger's hand!"
+   }
+  ],
+  "sung": "No more changing what I think for a clap from a stranger's hand!"
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more bowing to the balcony! No more playing to the crowd!"
+   }
+  ],
+  "sung": "No more bowing to the balcony! No more playing to the crowd!"
+ },
+ {
+  "id": 20,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "This is me, this is me, and I'm saying it out loud..."
+   }
+  ],
+  "sung": "This is me, this is me, and I'm saying it out loud..."
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE MASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let the whole room see!"
+   }
+  ],
+  "sung": "Let the whole room see!"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every crack, every scar,"
+   }
+  ],
+  "sung": "Every crack, every scar,"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "every piece of me!"
+   }
+  ],
+  "sung": "every piece of me!"
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "If they leave, let 'em leave,"
+   }
+  ],
+  "sung": "If they leave, let 'em leave,"
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I'm not acting anymore!"
+   }
+  ],
+  "sung": "I'm not acting anymore!"
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE MASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!"
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let it, let it, let it hit the floor!"
+   }
+  ],
+  "sung": "Let it, let it, let it hit the floor!"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Yeah, yeah, yeah!"
+   }
+  ],
+  "sung": "Yeah, yeah, yeah!"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Here's the stranger from the mirror, and he's tired, and he's real,"
+   }
+  ],
+  "sung": "Here's the stranger from the mirror, and he's tired, and he's real,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the \"never better\" liar, and he's telling how I feel,"
+   }
+  ],
+  "sung": "here's the \"never better\" liar, and he's telling how I feel,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the man in the kitchen with the cereal and the shame,"
+   }
+  ],
+  "sung": "here's the man in the kitchen with the cereal and the shame,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the ding I didn't answer, I don't need you to say my name,"
+   }
+  ],
+  "sung": "here's the ding I didn't answer, I don't need you to say my name,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the hypocrite, both faces, and they've finally made peace,"
+   }
+  ],
+  "sung": "here's the hypocrite, both faces, and they've finally made peace,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the critics in my head, and I'm cancelling their lease,"
+   }
+  ],
+  "sung": "here's the critics in my head, and I'm cancelling their lease,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the gold frame with no picture, and I'm taking it off the wall,"
+   }
+  ],
+  "sung": "here's the gold frame with no picture, and I'm taking it off the wall,"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the hundred in the glass, and I'm the hand that broke them all,"
+   }
+  ],
+  "sung": "here's the hundred in the glass, and I'm the hand that broke them all,"
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the box out of the closet, and the notebooks from that year,"
+   }
+  ],
+  "sung": "here's the box out of the closet, and the notebooks from that year,"
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the kid who hid inside the frame, and I'm telling him \"you're here,\""
+   }
+  ],
+  "sung": "here's the kid who hid inside the frame, and I'm telling him \"you're here,\""
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's ugly, and it's honest, and it's shaking, and it's mine,"
+   }
+  ],
+  "sung": "and it's ugly, and it's honest, and it's shaking, and it's mine,"
+ },
+ {
+  "id": 41,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's the first thing I have ever shown you that wasn't polished up to shine."
+   }
+  ],
+  "sung": "and it's the first thing I have ever shown you that wasn't polished up to shine."
+ },
+ {
+  "id": 42,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more smiling on cue! No more laughing on command!"
+   }
+  ],
+  "sung": "No more smiling on cue! No more laughing on command!"
+ },
+ {
+  "id": 43,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more changing what I think for a clap from a stranger's hand!"
+   }
+  ],
+  "sung": "No more changing what I think for a clap from a stranger's hand!"
+ },
+ {
+  "id": 44,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more bowing to the balcony! No more playing to the crowd!"
+   }
+  ],
+  "sung": "No more bowing to the balcony! No more playing to the crowd!"
+ },
+ {
+  "id": 45,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "This is me, this is me, and I'm saying it out loud..."
+   }
+  ],
+  "sung": "This is me, this is me, and I'm saying it out loud..."
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE MASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!"
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let the whole room see!"
+   }
+  ],
+  "sung": "Let the whole room see!"
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every crack, every scar,"
+   }
+  ],
+  "sung": "Every crack, every scar,"
+ },
+ {
+  "id": 49,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "every piece of me!"
+   }
+  ],
+  "sung": "every piece of me!"
+ },
+ {
+  "id": 50,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "If they leave, let 'em leave,"
+   }
+  ],
+  "sung": "If they leave, let 'em leave,"
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I'm not acting anymore!"
+   }
+  ],
+  "sung": "I'm not acting anymore!"
+ },
+ {
+  "id": 52,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE MASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!"
+ },
+ {
+  "id": 53,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let it, let it, let it hit the floor!"
+   }
+  ],
+  "sung": "Let it, let it, let it hit the floor!"
+ },
+ {
+  "id": 54,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "This is me."
+   }
+  ],
+  "sung": "This is me."
+ },
+ {
+  "id": 55,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Some of them are leaving."
+   }
+  ],
+  "sung": "Some of them are leaving."
+ },
+ {
+  "id": 56,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Let them."
+   }
+  ],
+  "sung": "Let them."
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And it hurts, and it hurts, and it hurts..."
+   }
+  ],
+  "sung": "And it hurts, and it hurts, and it hurts..."
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Yeah, it hurts, I'm not gonna lie about the lying,"
+   }
+  ],
+  "sung": "Yeah, it hurts, I'm not gonna lie about the lying,"
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "there's a cost to every honest word, a little bit of dying,"
+   }
+  ],
+  "sung": "there's a cost to every honest word, a little bit of dying,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and some of them were never friends, they were customers who paid,"
+   }
+  ],
+  "sung": "and some of them were never friends, they were customers who paid,"
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and some of them I'll miss for good, and I'll miss them every day,"
+   }
+  ],
+  "sung": "and some of them I'll miss for good, and I'll miss them every day,"
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the ones still sitting in the dark with the mask down on the floor,"
+   }
+  ],
+  "sung": "but the ones still sitting in the dark with the mask down on the floor,"
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "they're the first ones in my life who ever saw me, and that's worth more"
+   }
+  ],
+  "sung": "they're the first ones in my life who ever saw me, and that's worth more"
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "than the roses, than the thunder, than the curtain call and the applause,"
+   }
+  ],
+  "sung": "than the roses, than the thunder, than the curtain call and the applause,"
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'll take one pair of eyes that know me over every crowd that ever was."
+   }
+  ],
+  "sung": "I'll take one pair of eyes that know me over every crowd that ever was."
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE MASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!"
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let the whole room see!"
+   }
+  ],
+  "sung": "Let the whole room see!"
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every crack, every scar,"
+   }
+  ],
+  "sung": "Every crack, every scar,"
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "every piece of me!"
+   }
+  ],
+  "sung": "every piece of me!"
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "If they leave, let 'em leave,"
+   }
+  ],
+  "sung": "If they leave, let 'em leave,"
+ },
+ {
+  "id": 71,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I'm not acting anymore!"
+   }
+  ],
+  "sung": "I'm not acting anymore!"
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE MASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!"
+ },
+ {
+  "id": 73,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Let it hit the floor!)"
+   }
+  ],
+  "sung": "(Let it hit the floor!)"
+ },
+ {
+  "id": 74,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "There."
+   }
+  ],
+  "sung": "There."
+ },
+ {
+  "id": 75,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "That's my face."
+   }
+  ],
+  "sung": "That's my face."
+ }
+]

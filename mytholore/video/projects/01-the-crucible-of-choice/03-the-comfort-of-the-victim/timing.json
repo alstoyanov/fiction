@@ -1,0 +1,1806 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Come on in."
+   }
+  ],
+  "sung": "Come on in.",
+  "start": 5.34,
+  "end": 6.14,
+  "words": [
+   5.34,
+   5.46,
+   5.66
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Take your shoes off."
+   }
+  ],
+  "sung": "Take your shoes off.",
+  "start": 8.96,
+  "end": 10.06,
+  "words": [
+   8.96,
+   9.14,
+   9.32,
+   9.6
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nobody here ever has to change."
+   }
+  ],
+  "sung": "Nobody here ever has to change.",
+  "start": 11.16,
+  "end": 12.92,
+  "words": [
+   11.16,
+   11.44,
+   11.74,
+   11.94,
+   12.12,
+   12.32
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Welcome to the waiting room, the chairs are soft as pity,"
+   }
+  ],
+  "sung": "Welcome to the waiting room, the chairs are soft as pity,",
+  "start": 23.42,
+  "end": 25.8,
+  "words": [
+   23.42,
+   23.42,
+   23.66,
+   23.86,
+   24.1,
+   24.4,
+   24.48,
+   24.64,
+   24.82,
+   24.96,
+   25.12
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "everybody's got a story and the story's always \"it's them, see,\""
+   }
+  ],
+  "sung": "everybody's got a story and the story's always \"it's them, see,\"",
+  "start": 25.8,
+  "end": 28.64,
+  "words": [
+   25.8,
+   26.12,
+   26.26,
+   26.4,
+   26.7,
+   26.92,
+   27.04,
+   27.46,
+   27.66,
+   28.06,
+   28.26
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the guy in the corner blames his ex, the girl beside him blames the town,"
+   }
+  ],
+  "sung": "the guy in the corner blames his ex, the girl beside him blames the town,",
+  "start": 28.64,
+  "end": 31.58,
+  "words": [
+   28.64,
+   28.7,
+   28.98,
+   29.18,
+   29.38,
+   29.54,
+   29.84,
+   30.02,
+   30.18,
+   30.3,
+   30.44,
+   30.74,
+   30.92,
+   31.08,
+   31.28
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I've been here so long there's a cushion with my shape pressed down,"
+   }
+  ],
+  "sung": "and I've been here so long there's a cushion with my shape pressed down,",
+  "start": 31.58,
+  "end": 34.18,
+  "words": [
+   31.58,
+   31.6,
+   31.84,
+   31.9,
+   32.04,
+   32.2,
+   32.52,
+   32.74,
+   32.86,
+   33.12,
+   33.32,
+   33.5,
+   33.66,
+   33.8
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I got a list in my pocket, laminated, colour-coded,"
+   }
+  ],
+  "sung": "I got a list in my pocket, laminated, colour-coded,",
+  "start": 34.18,
+  "end": 36.82,
+  "words": [
+   34.18,
+   34.18,
+   34.36,
+   34.56,
+   34.84,
+   34.96,
+   35.12,
+   35.36,
+   36.18
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every wrong that's ever done me, every door the world has closed, it's"
+   }
+  ],
+  "sung": "every wrong that's ever done me, every door the world has closed, it's",
+  "start": 36.82,
+  "end": 39.76,
+  "words": [
+   36.82,
+   37.08,
+   37.2,
+   37.44,
+   37.64,
+   37.82,
+   38.14,
+   38.3,
+   38.5,
+   38.66,
+   38.84,
+   39.0,
+   39.3
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "heavier than it looks, but I carry it with pride,"
+   }
+  ],
+  "sung": "heavier than it looks, but I carry it with pride,",
+  "start": 39.76,
+  "end": 41.7,
+  "words": [
+   39.76,
+   39.76,
+   40.1,
+   40.26,
+   40.5,
+   40.54,
+   40.64,
+   40.86,
+   41.08,
+   41.2
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause as long as I'm the injured one, I never have to try,"
+   }
+  ],
+  "sung": "'cause as long as I'm the injured one, I never have to try,",
+  "start": 41.7,
+  "end": 44.18,
+  "words": [
+   41.7,
+   41.72,
+   41.92,
+   42.06,
+   42.24,
+   42.44,
+   42.56,
+   42.82,
+   43.12,
+   43.14,
+   43.56,
+   43.68,
+   43.78
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and yeah, it's warm in here, the heater runs on resentment,"
+   }
+  ],
+  "sung": "and yeah, it's warm in here, the heater runs on resentment,",
+  "start": 44.18,
+  "end": 46.84,
+  "words": [
+   44.18,
+   44.18,
+   44.4,
+   44.52,
+   44.7,
+   44.82,
+   45.36,
+   45.44,
+   45.68,
+   46.08,
+   46.26
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the coffee's brewed from \"if only,\" every cup of it is endless,"
+   }
+  ],
+  "sung": "the coffee's brewed from \"if only,\" every cup of it is endless,",
+  "start": 46.84,
+  "end": 49.44,
+  "words": [
+   46.84,
+   46.9,
+   47.28,
+   47.38,
+   47.58,
+   47.7,
+   48.08,
+   48.3,
+   48.54,
+   48.72,
+   48.88,
+   49.04
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and nobody's gonna make you leave, nobody's gonna ask"
+   }
+  ],
+  "sung": "and nobody's gonna make you leave, nobody's gonna ask",
+  "start": 49.44,
+  "end": 51.86,
+  "words": [
+   49.44,
+   49.48,
+   50.0,
+   50.34,
+   50.44,
+   50.58,
+   50.86,
+   51.28,
+   51.46
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "why you never walked out of the door. We're all wearing the same mask."
+   }
+  ],
+  "sung": "why you never walked out of the door. We're all wearing the same mask.",
+  "start": 51.86,
+  "end": 55.52,
+  "words": [
+   51.86,
+   52.06,
+   52.22,
+   52.48,
+   52.72,
+   52.9,
+   53.06,
+   53.18,
+   53.4,
+   53.58,
+   53.68,
+   53.92,
+   54.12,
+   54.42
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It doesn't hurt in here..."
+   }
+  ],
+  "sung": "It doesn't hurt in here...",
+  "start": 55.52,
+  "end": 60.38,
+  "words": [
+   55.52,
+   55.52,
+   56.16,
+   56.66,
+   57.9
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it doesn't hurt in here..."
+   }
+  ],
+  "sung": "it doesn't hurt in here...",
+  "start": 60.38,
+  "end": 63.02,
+  "words": [
+   60.38,
+   60.46,
+   61.28,
+   61.86,
+   62.2
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "that's how you know it's killing you..."
+   }
+  ],
+  "sung": "that's how you know it's killing you...",
+  "start": 63.02,
+  "end": 65.58,
+  "words": [
+   63.02,
+   63.24,
+   63.46,
+   63.72,
+   64.1,
+   64.52,
+   64.72
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It's so warm in the arms of my excuses,"
+   }
+  ],
+  "sung": "It's so warm in the arms of my excuses,",
+  "start": 65.58,
+  "end": 71.06,
+  "words": [
+   65.58,
+   65.86,
+   66.14,
+   66.98,
+   67.36,
+   67.66,
+   68.02,
+   68.32,
+   68.72
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "so safe when nothing is my fault,"
+   }
+  ],
+  "sung": "so safe when nothing is my fault,",
+  "start": 71.06,
+  "end": 74.56,
+  "words": [
+   71.06,
+   71.08,
+   72.0,
+   72.52,
+   73.26,
+   73.7,
+   74.04
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I keep the wound wide open so they'll never ask me"
+   }
+  ],
+  "sung": "I keep the wound wide open so they'll never ask me",
+  "start": 74.56,
+  "end": 80.52,
+  "words": [
+   74.56,
+   74.8,
+   75.06,
+   75.32,
+   75.74,
+   76.62,
+   77.2,
+   77.64,
+   78.28,
+   78.78,
+   79.56
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "to stand up and walk."
+   }
+  ],
+  "sung": "to stand up and walk.",
+  "start": 80.64,
+  "end": 85.1,
+  "words": [
+   80.64,
+   80.64,
+   81.2,
+   82.04,
+   82.76
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Oh, the comfort of the victim,"
+   }
+  ],
+  "sung": "Oh, the comfort of the victim,",
+  "start": 85.2,
+  "end": 87.88,
+  "words": [
+   85.2,
+   85.52,
+   85.78,
+   86.2,
+   86.74,
+   86.96
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's a blanket and a grave,"
+   }
+  ],
+  "sung": "it's a blanket and a grave,",
+  "start": 87.88,
+  "end": 90.02,
+  "words": [
+   87.88,
+   88.02,
+   88.18,
+   88.78,
+   89.34,
+   89.62
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'd rather be broken than be responsible"
+   }
+  ],
+  "sung": "I'd rather be broken than be responsible",
+  "start": 90.02,
+  "end": 93.16,
+  "words": [
+   90.02,
+   90.28,
+   90.5,
+   90.84,
+   91.38,
+   91.88,
+   92.04
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "for being saved."
+   }
+  ],
+  "sung": "for being saved.",
+  "start": 94.98,
+  "end": 96.6,
+  "words": [
+   94.98,
+   95.24,
+   95.72
+  ],
+  "p": 0.42
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Let me tell you 'bout the payoff, 'cause it never comes for free:"
+   }
+  ],
+  "sung": "Let me tell you 'bout the payoff, 'cause it never comes for free:",
+  "start": 100.38,
+  "end": 103.02,
+  "words": [
+   100.38,
+   100.38,
+   100.5,
+   100.7,
+   100.88,
+   101.04,
+   101.24,
+   101.5,
+   101.72,
+   101.86,
+   102.1,
+   102.32,
+   102.52
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "when it's everybody's fault, then it's nobody's on me,"
+   }
+  ],
+  "sung": "when it's everybody's fault, then it's nobody's on me,",
+  "start": 103.02,
+  "end": 105.4,
+  "words": [
+   103.02,
+   103.02,
+   103.22,
+   103.88,
+   104.04,
+   104.16,
+   104.34,
+   104.88,
+   105.06
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I get the sympathy, the \"poor thing,\" the pass for every miss,"
+   }
+  ],
+  "sung": "I get the sympathy, the \"poor thing,\" the pass for every miss,",
+  "start": 105.4,
+  "end": 108.18,
+  "words": [
+   105.4,
+   105.42,
+   105.56,
+   105.72,
+   106.26,
+   106.42,
+   106.58,
+   106.84,
+   107.0,
+   107.18,
+   107.36,
+   107.62
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I get to hate the world and never change a single bit,"
+   }
+  ],
+  "sung": "I get to hate the world and never change a single bit,",
+  "start": 108.18,
+  "end": 110.68,
+  "words": [
+   108.18,
+   108.3,
+   108.46,
+   108.62,
+   108.74,
+   108.94,
+   109.1,
+   109.26,
+   109.48,
+   109.76,
+   109.94,
+   110.18
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I get to watch the winners and say \"they had it easy,\""
+   }
+  ],
+  "sung": "I get to watch the winners and say \"they had it easy,\"",
+  "start": 110.68,
+  "end": 113.02,
+  "words": [
+   110.68,
+   110.86,
+   111.02,
+   111.18,
+   111.32,
+   111.54,
+   111.76,
+   112.02,
+   112.18,
+   112.48,
+   112.68,
+   112.88
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I get to sit and call it justice when the losers come and see me,"
+   }
+  ],
+  "sung": "I get to sit and call it justice when the losers come and see me,",
+  "start": 113.02,
+  "end": 115.72,
+  "words": [
+   113.02,
+   113.14,
+   113.3,
+   113.46,
+   113.62,
+   113.8,
+   113.98,
+   114.12,
+   114.34,
+   114.6,
+   114.78,
+   114.96,
+   115.22,
+   115.38,
+   115.54
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I get to star in my own tragedy and never write a scene,"
+   }
+  ],
+  "sung": "I get to star in my own tragedy and never write a scene,",
+  "start": 115.72,
+  "end": 118.26,
+  "words": [
+   115.72,
+   115.72,
+   115.86,
+   115.98,
+   116.18,
+   116.36,
+   116.52,
+   116.66,
+   117.06,
+   117.34,
+   117.56,
+   117.82,
+   117.92
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I get to keep my hands clean, 'cause my hands don't touch a thing,"
+   }
+  ],
+  "sung": "I get to keep my hands clean, 'cause my hands don't touch a thing,",
+  "start": 118.26,
+  "end": 120.96,
+  "words": [
+   118.26,
+   118.3,
+   118.42,
+   118.58,
+   118.74,
+   118.92,
+   119.16,
+   119.62,
+   119.68,
+   119.88,
+   120.08,
+   120.24,
+   120.38,
+   120.48
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the rent is getting higher in this beautiful hotel,"
+   }
+  ],
+  "sung": "but the rent is getting higher in this beautiful hotel,",
+  "start": 120.96,
+  "end": 123.68,
+  "words": [
+   120.96,
+   121.04,
+   121.16,
+   121.42,
+   121.52,
+   121.74,
+   122.08,
+   122.32,
+   122.52,
+   122.84
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it costs another year for every story that I tell,"
+   }
+  ],
+  "sung": "it costs another year for every story that I tell,",
+  "start": 123.68,
+  "end": 126.0,
+  "words": [
+   123.68,
+   123.78,
+   123.92,
+   124.3,
+   124.54,
+   124.76,
+   124.96,
+   125.3,
+   125.56,
+   125.68
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it cost the friend who stopped calling, and the job I never chased,"
+   }
+  ],
+  "sung": "it cost the friend who stopped calling, and the job I never chased,",
+  "start": 126.0,
+  "end": 128.62,
+  "words": [
+   126.0,
+   126.02,
+   126.2,
+   126.32,
+   126.56,
+   126.66,
+   126.88,
+   127.42,
+   127.5,
+   127.6,
+   127.82,
+   127.94,
+   128.16
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it cost the man I could have been, and I'm watching him get erased."
+   }
+  ],
+  "sung": "it cost the man I could have been, and I'm watching him get erased.",
+  "start": 128.62,
+  "end": 132.58,
+  "words": [
+   128.62,
+   128.62,
+   128.74,
+   128.9,
+   129.08,
+   129.26,
+   129.42,
+   129.58,
+   129.88,
+   129.92,
+   130.34,
+   130.34,
+   130.54,
+   130.72
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 39,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It doesn't hurt in here..."
+   }
+  ],
+  "sung": "It doesn't hurt in here...",
+  "start": 132.68,
+  "end": 137.84,
+  "words": [
+   132.68,
+   132.76,
+   133.52,
+   134.04,
+   135.44
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 40,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it doesn't hurt in here..."
+   }
+  ],
+  "sung": "it doesn't hurt in here...",
+  "start": 137.86,
+  "end": 140.32,
+  "words": [
+   137.86,
+   137.86,
+   138.6,
+   139.22,
+   139.54
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 41,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "that's how you know it's killing you..."
+   }
+  ],
+  "sung": "that's how you know it's killing you...",
+  "start": 140.32,
+  "end": 142.5,
+  "words": [
+   140.32,
+   140.58,
+   140.8,
+   141.08,
+   141.5,
+   141.84,
+   142.06
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It's so warm in the arms of my excuses,"
+   }
+  ],
+  "sung": "It's so warm in the arms of my excuses,",
+  "start": 142.94,
+  "end": 148.42,
+  "words": [
+   142.94,
+   143.12,
+   143.48,
+   144.36,
+   144.72,
+   145.0,
+   145.36,
+   145.68,
+   146.06
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "so safe when nothing is my fault,"
+   }
+  ],
+  "sung": "so safe when nothing is my fault,",
+  "start": 148.42,
+  "end": 151.9,
+  "words": [
+   148.42,
+   148.42,
+   149.3,
+   149.82,
+   150.6,
+   151.04,
+   151.44
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I keep the wound wide open so they'll never ask me"
+   }
+  ],
+  "sung": "I keep the wound wide open so they'll never ask me",
+  "start": 151.9,
+  "end": 157.74,
+  "words": [
+   151.9,
+   152.12,
+   152.36,
+   152.72,
+   153.06,
+   153.96,
+   154.5,
+   154.96,
+   155.66,
+   156.16,
+   156.88
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "to stand up and walk."
+   }
+  ],
+  "sung": "to stand up and walk.",
+  "start": 157.74,
+  "end": 162.44,
+  "words": [
+   157.74,
+   157.8,
+   158.44,
+   159.36,
+   160.02
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Oh, the comfort of the victim,"
+   }
+  ],
+  "sung": "Oh, the comfort of the victim,",
+  "start": 162.72,
+  "end": 165.2,
+  "words": [
+   162.72,
+   162.78,
+   162.96,
+   163.54,
+   164.04,
+   164.28
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's a blanket and a grave,"
+   }
+  ],
+  "sung": "it's a blanket and a grave,",
+  "start": 165.2,
+  "end": 167.34,
+  "words": [
+   165.2,
+   165.38,
+   165.58,
+   166.08,
+   166.68,
+   166.9
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'd rather be broken than be responsible"
+   }
+  ],
+  "sung": "I'd rather be broken than be responsible",
+  "start": 167.34,
+  "end": 170.48,
+  "words": [
+   167.34,
+   167.62,
+   167.84,
+   168.16,
+   168.76,
+   169.2,
+   169.38
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 49,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "for being saved."
+   }
+  ],
+  "sung": "for being saved.",
+  "start": 172.44,
+  "end": 174.1,
+  "words": [
+   172.44,
+   172.66,
+   173.2
+  ],
+  "p": 0.09
+ },
+ {
+  "id": 50,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It was real."
+   }
+  ],
+  "sung": "It was real.",
+  "start": 176.93,
+  "end": 177.57,
+  "words": [
+   176.93,
+   176.93,
+   177.09
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What they did to me was real."
+   }
+  ],
+  "sung": "What they did to me was real.",
+  "start": 179.37,
+  "end": 180.85,
+  "words": [
+   179.37,
+   179.47,
+   179.63,
+   179.85,
+   180.05,
+   180.19,
+   180.41
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 52,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "BUT WHAT I DO WITH IT IS MINE!"
+   }
+  ],
+  "sung": "BUT WHAT I DO WITH IT IS MINE!",
+  "start": 181.55,
+  "end": 183.75,
+  "words": [
+   181.55,
+   181.63,
+   181.89,
+   182.19,
+   182.51,
+   182.75,
+   182.95,
+   183.23
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I'm reading my own list now, one line at a time,"
+   }
+  ],
+  "sung": "So I'm reading my own list now, one line at a time,",
+  "start": 192.4,
+  "end": 195.76,
+  "words": [
+   192.4,
+   192.66,
+   193.44,
+   193.6,
+   193.86,
+   194.06,
+   194.26,
+   194.68,
+   194.82,
+   195.02,
+   195.18,
+   195.32
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm splitting it in columns: what was theirs, and what is mine,"
+   }
+  ],
+  "sung": "and I'm splitting it in columns: what was theirs, and what is mine,",
+  "start": 195.76,
+  "end": 198.24,
+  "words": [
+   195.76,
+   195.76,
+   195.96,
+   196.16,
+   196.44,
+   196.62,
+   197.02,
+   197.06,
+   197.26,
+   197.5,
+   197.6,
+   197.72,
+   197.88
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "what they broke, I didn't ask for, I won't pretend I did,"
+   }
+  ],
+  "sung": "what they broke, I didn't ask for, I won't pretend I did,",
+  "start": 198.24,
+  "end": 200.68,
+  "words": [
+   198.24,
+   198.38,
+   198.5,
+   198.7,
+   198.88,
+   199.2,
+   199.46,
+   199.7,
+   199.82,
+   200.12,
+   200.28,
+   200.5
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but every year I stayed in here, I signed for like a kid"
+   }
+  ],
+  "sung": "but every year I stayed in here, I signed for like a kid",
+  "start": 200.68,
+  "end": 203.26,
+  "words": [
+   200.68,
+   200.8,
+   201.06,
+   201.24,
+   201.42,
+   201.62,
+   201.76,
+   202.02,
+   202.12,
+   202.4,
+   202.76,
+   202.86,
+   203.04
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "who keeps on picking at the scab to show the nurse it's bleeding,"
+   }
+  ],
+  "sung": "who keeps on picking at the scab to show the nurse it's bleeding,",
+  "start": 203.26,
+  "end": 205.82,
+  "words": [
+   203.26,
+   203.36,
+   203.54,
+   203.7,
+   203.92,
+   204.16,
+   204.32,
+   204.5,
+   204.62,
+   204.8,
+   204.98,
+   205.14,
+   205.36
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause if it heals, I lose the reason that I give for never leaving,"
+   }
+  ],
+  "sung": "'cause if it heals, I lose the reason that I give for never leaving,",
+  "start": 205.82,
+  "end": 208.74,
+  "words": [
+   205.82,
+   205.92,
+   206.1,
+   206.28,
+   206.5,
+   206.6,
+   206.72,
+   206.9,
+   207.2,
+   207.4,
+   207.52,
+   207.66,
+   207.86,
+   208.1
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it's cold outside the waiting room, I'm not gonna lie,"
+   }
+  ],
+  "sung": "and it's cold outside the waiting room, I'm not gonna lie,",
+  "start": 208.74,
+  "end": 211.04,
+  "words": [
+   208.74,
+   208.74,
+   208.84,
+   208.98,
+   209.26,
+   209.48,
+   209.74,
+   210.1,
+   210.2,
+   210.3,
+   210.52
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's wind out there, and weather, and the chance that I could try"
+   }
+  ],
+  "sung": "there's wind out there, and weather, and the chance that I could try",
+  "start": 211.04,
+  "end": 213.64,
+  "words": [
+   211.04,
+   211.12,
+   211.34,
+   211.44,
+   211.62,
+   211.72,
+   212.12,
+   212.22,
+   212.32,
+   212.54,
+   212.72,
+   212.88,
+   213.0
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and fail, and fail in public, with nobody left to blame,"
+   }
+  ],
+  "sung": "and fail, and fail in public, with nobody left to blame,",
+  "start": 213.64,
+  "end": 217.52,
+  "words": [
+   213.64,
+   213.64,
+   214.2,
+   214.34,
+   214.46,
+   214.62,
+   215.6,
+   215.74,
+   216.14,
+   216.38,
+   216.58
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but I'd rather freeze out there than stay in here and stay the same."
+   }
+  ],
+  "sung": "but I'd rather freeze out there than stay in here and stay the same.",
+  "start": 217.96,
+  "end": 224.24,
+  "words": [
+   217.96,
+   218.34,
+   218.54,
+   218.72,
+   219.1,
+   219.5,
+   219.8,
+   220.72,
+   220.98,
+   221.14,
+   221.4,
+   222.0,
+   222.2,
+   222.32
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It was warm in the arms of my excuses,"
+   }
+  ],
+  "sung": "It was warm in the arms of my excuses,",
+  "start": 224.24,
+  "end": 229.76,
+  "words": [
+   224.24,
+   224.24,
+   224.94,
+   226.38,
+   227.2,
+   227.5,
+   227.86,
+   228.14,
+   228.56
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it was safe when nothing was my fault,"
+   }
+  ],
+  "sung": "it was safe when nothing was my fault,",
+  "start": 229.76,
+  "end": 234.32,
+  "words": [
+   229.76,
+   229.8,
+   230.58,
+   231.66,
+   232.26,
+   233.06,
+   233.46,
+   233.8
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I kept the wound wide open so they'd never ask me"
+   }
+  ],
+  "sung": "I kept the wound wide open so they'd never ask me",
+  "start": 234.32,
+  "end": 240.14,
+  "words": [
+   234.32,
+   234.52,
+   234.8,
+   235.16,
+   235.56,
+   236.44,
+   237.02,
+   237.42,
+   238.22,
+   238.64,
+   239.3
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "to stand up and walk."
+   }
+  ],
+  "sung": "to stand up and walk.",
+  "start": 240.14,
+  "end": 244.9,
+  "words": [
+   240.14,
+   240.32,
+   240.94,
+   241.84,
+   242.56
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Oh, the comfort of the victim,"
+   }
+  ],
+  "sung": "Oh, the comfort of the victim,",
+  "start": 245.18,
+  "end": 247.58,
+  "words": [
+   245.18,
+   245.22,
+   245.52,
+   246.38,
+   246.48,
+   246.72
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's a blanket and a grave,"
+   }
+  ],
+  "sung": "it's a blanket and a grave,",
+  "start": 247.58,
+  "end": 249.8,
+  "words": [
+   247.58,
+   247.82,
+   247.98,
+   248.5,
+   249.1,
+   249.38
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'd rather be cold and responsible"
+   }
+  ],
+  "sung": "I'd rather be cold and responsible",
+  "start": 249.8,
+  "end": 252.94,
+  "words": [
+   249.8,
+   250.08,
+   250.26,
+   250.62,
+   251.26,
+   251.68
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "than warm and in a grave."
+   }
+  ],
+  "sung": "than warm and in a grave.",
+  "start": 254.24,
+  "end": 256.36,
+  "words": [
+   254.24,
+   254.38,
+   254.9,
+   255.26,
+   255.5,
+   255.6
+  ],
+  "p": 0.17
+ },
+ {
+  "id": 71,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Keep the chair."
+   }
+  ],
+  "sung": "Keep the chair.",
+  "start": 260.72,
+  "end": 261.48,
+  "words": [
+   260.72,
+   260.8,
+   261.0
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 72,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm not coming back."
+   }
+  ],
+  "sung": "I'm not coming back.",
+  "start": 263.16,
+  "end": 264.2,
+  "words": [
+   263.16,
+   263.32,
+   263.46,
+   263.76
+  ],
+  "p": 0.96
+ }
+]

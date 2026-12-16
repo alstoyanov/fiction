@@ -1,0 +1,1908 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The house is on fire."
+   }
+  ],
+  "sung": "The house is on fire.",
+  "start": 4.56,
+  "end": 5.7,
+  "words": [
+   4.56,
+   4.66,
+   4.9,
+   5.12,
+   5.24
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It was always going to be on fire."
+   }
+  ],
+  "sung": "It was always going to be on fire.",
+  "start": 9.18,
+  "end": 10.68,
+  "words": [
+   9.18,
+   9.28,
+   9.44,
+   9.68,
+   9.86,
+   9.94,
+   10.06,
+   10.2
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The only question left..."
+   }
+  ],
+  "sung": "The only question left...",
+  "start": 13.68,
+  "end": 14.88,
+  "words": [
+   13.68,
+   13.8,
+   14.0,
+   14.4
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "is what I do in it."
+   }
+  ],
+  "sung": "is what I do in it.",
+  "start": 16.72,
+  "end": 17.69,
+  "words": [
+   16.72,
+   16.82,
+   16.96,
+   17.1,
+   17.3,
+   17.44
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Phone rings at three, and it's the news that you don't want,"
+   }
+  ],
+  "sung": "Phone rings at three, and it's the news that you don't want,",
+  "start": 32.8,
+  "end": 36.72,
+  "words": [
+   32.8,
+   33.78,
+   34.0,
+   34.16,
+   35.08,
+   35.2,
+   35.36,
+   35.5,
+   35.7,
+   35.84,
+   36.0,
+   36.2
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "somebody's sick, somebody's gone, somebody's done,"
+   }
+  ],
+  "sung": "somebody's sick, somebody's gone, somebody's done,",
+  "start": 36.72,
+  "end": 38.7,
+  "words": [
+   36.72,
+   36.94,
+   37.2,
+   37.56,
+   37.9,
+   38.34
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "market crashed, job's gone, landlord at the door,"
+   }
+  ],
+  "sung": "market crashed, job's gone, landlord at the door,",
+  "start": 38.7,
+  "end": 41.68,
+  "words": [
+   38.7,
+   38.88,
+   39.38,
+   39.64,
+   40.1,
+   40.48,
+   40.8,
+   40.94
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "world up on the screen like it's gearing up for war,"
+   }
+  ],
+  "sung": "world up on the screen like it's gearing up for war,",
+  "start": 41.68,
+  "end": 44.14,
+  "words": [
+   41.68,
+   41.84,
+   42.02,
+   42.14,
+   42.3,
+   42.62,
+   42.82,
+   43.1,
+   43.42,
+   43.52,
+   43.7
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm trying to hold the walls up with my bare hands,"
+   }
+  ],
+  "sung": "and I'm trying to hold the walls up with my bare hands,",
+  "start": 44.14,
+  "end": 46.64,
+  "words": [
+   44.14,
+   44.2,
+   44.4,
+   44.56,
+   44.72,
+   44.86,
+   45.06,
+   45.26,
+   45.4,
+   45.54,
+   45.72,
+   46.02
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "like if I push hard enough, I'll make the chaos understand,"
+   }
+  ],
+  "sung": "like if I push hard enough, I'll make the chaos understand,",
+  "start": 46.64,
+  "end": 49.38,
+  "words": [
+   46.64,
+   46.78,
+   46.94,
+   47.08,
+   47.28,
+   47.66,
+   48.06,
+   48.16,
+   48.38,
+   48.48,
+   48.72
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "like if I worry long enough, I'm gonna stop the rain,"
+   }
+  ],
+  "sung": "like if I worry long enough, I'm gonna stop the rain,",
+  "start": 49.38,
+  "end": 52.22,
+  "words": [
+   49.38,
+   49.5,
+   49.66,
+   49.84,
+   50.12,
+   50.34,
+   50.76,
+   50.88,
+   51.0,
+   51.42,
+   51.54
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "like if I scream at the storm, it's gonna listen and change,"
+   }
+  ],
+  "sung": "like if I scream at the storm, it's gonna listen and change,",
+  "start": 52.22,
+  "end": 55.1,
+  "words": [
+   52.22,
+   52.22,
+   52.34,
+   52.52,
+   52.86,
+   53.04,
+   53.16,
+   53.54,
+   53.64,
+   53.8,
+   54.2,
+   54.46
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but it doesn't. It doesn't. The fire doesn't care,"
+   }
+  ],
+  "sung": "but it doesn't. It doesn't. The fire doesn't care,",
+  "start": 55.1,
+  "end": 57.94,
+  "words": [
+   55.1,
+   55.2,
+   55.3,
+   55.84,
+   55.94,
+   56.46,
+   56.58,
+   56.9,
+   57.38
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it doesn't read my prayers, it doesn't know I'm there,"
+   }
+  ],
+  "sung": "it doesn't read my prayers, it doesn't know I'm there,",
+  "start": 57.94,
+  "end": 60.52,
+  "words": [
+   57.94,
+   58.02,
+   58.4,
+   58.48,
+   58.64,
+   59.28,
+   59.38,
+   59.74,
+   59.88,
+   60.12
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I spent my whole life thinking control was a wall,"
+   }
+  ],
+  "sung": "and I spent my whole life thinking control was a wall,",
+  "start": 60.52,
+  "end": 63.2,
+  "words": [
+   60.52,
+   60.54,
+   60.66,
+   60.84,
+   61.04,
+   61.32,
+   61.62,
+   61.88,
+   62.38,
+   62.62,
+   62.74
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "when control was just a fist I had clenched around it all."
+   }
+  ],
+  "sung": "when control was just a fist I had clenched around it all.",
+  "start": 63.2,
+  "end": 65.98,
+  "words": [
+   63.2,
+   63.3,
+   63.62,
+   63.8,
+   63.98,
+   64.14,
+   64.3,
+   64.54,
+   64.82,
+   65.04,
+   65.36,
+   65.56
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So let go of the walls, let go of the walls,"
+   }
+  ],
+  "sung": "So let go of the walls, let go of the walls,",
+  "start": 65.98,
+  "end": 68.8,
+  "words": [
+   65.98,
+   65.98,
+   66.16,
+   66.54,
+   66.72,
+   66.86,
+   67.38,
+   67.42,
+   67.84,
+   68.1,
+   68.24
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the ceiling's coming down, and the ceiling always falls,"
+   }
+  ],
+  "sung": "the ceiling's coming down, and the ceiling always falls,",
+  "start": 68.8,
+  "end": 71.4,
+  "words": [
+   68.8,
+   68.88,
+   69.28,
+   69.48,
+   70.02,
+   70.1,
+   70.26,
+   70.52,
+   70.86
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the one thing in this building that the fire can't take"
+   }
+  ],
+  "sung": "but the one thing in this building that the fire can't take",
+  "start": 71.4,
+  "end": 74.06,
+  "words": [
+   71.4,
+   71.46,
+   71.62,
+   71.78,
+   71.96,
+   72.14,
+   72.26,
+   72.56,
+   72.8,
+   72.94,
+   73.26,
+   73.7
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 20,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "is the choice of who I am while everything else breaks..."
+   }
+  ],
+  "sung": "is the choice of who I am while everything else breaks...",
+  "start": 74.06,
+  "end": 77.58,
+  "words": [
+   74.06,
+   74.18,
+   74.32,
+   74.54,
+   74.72,
+   74.86,
+   75.06,
+   75.24,
+   75.42,
+   75.84,
+   76.3
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!",
+  "start": 77.58,
+  "end": 79.94,
+  "words": [
+   77.58,
+   77.58,
+   77.84,
+   78.82,
+   78.96,
+   79.18
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can't stop the fire, but I choose which way I turn!"
+   }
+  ],
+  "sung": "I can't stop the fire, but I choose which way I turn!",
+  "start": 79.94,
+  "end": 82.68,
+  "words": [
+   79.94,
+   80.0,
+   80.16,
+   80.3,
+   80.5,
+   80.8,
+   81.02,
+   81.18,
+   81.32,
+   81.5,
+   81.68,
+   81.88
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Everything I love could be ashes in an hour,"
+   }
+  ],
+  "sung": "Everything I love could be ashes in an hour,",
+  "start": 82.68,
+  "end": 85.64,
+  "words": [
+   82.68,
+   83.0,
+   83.22,
+   83.52,
+   83.72,
+   83.98,
+   84.18,
+   84.46,
+   84.7
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the fire doesn't get my power!"
+   }
+  ],
+  "sung": "but the fire doesn't get my power!",
+  "start": 85.64,
+  "end": 88.34,
+  "words": [
+   85.64,
+   85.74,
+   85.98,
+   86.44,
+   86.98,
+   87.12,
+   87.3
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!",
+  "start": 88.34,
+  "end": 90.52,
+  "words": [
+   88.34,
+   88.52,
+   88.78,
+   89.72,
+   89.88,
+   90.06
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the middle of the flames, I'm the one who chooses!"
+   }
+  ],
+  "sung": "In the middle of the flames, I'm the one who chooses!",
+  "start": 90.52,
+  "end": 93.8,
+  "words": [
+   90.52,
+   90.58,
+   90.78,
+   90.98,
+   91.24,
+   91.36,
+   91.84,
+   91.96,
+   92.08,
+   92.38,
+   92.64
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "My hands, my voice, my heart, my word!"
+   }
+  ],
+  "sung": "My hands, my voice, my heart, my word!",
+  "start": 93.8,
+  "end": 99.38,
+  "words": [
+   93.8,
+   94.04,
+   94.5,
+   94.7,
+   95.22,
+   95.44,
+   95.9,
+   96.18
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN!",
+  "start": 99.38,
+  "end": 99.96,
+  "words": [
+   99.38,
+   99.4,
+   99.64
+  ],
+  "p": 0.48
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There was a man in a camp who lost his wife and his name,"
+   }
+  ],
+  "sung": "There was a man in a camp who lost his wife and his name,",
+  "start": 99.96,
+  "end": 102.78,
+  "words": [
+   99.96,
+   99.96,
+   100.12,
+   100.26,
+   100.48,
+   100.64,
+   100.76,
+   101.06,
+   101.3,
+   101.48,
+   101.64,
+   101.86,
+   102.0,
+   102.16
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "lost his work and his weight, lost his family to the flames,"
+   }
+  ],
+  "sung": "lost his work and his weight, lost his family to the flames,",
+  "start": 102.78,
+  "end": 105.3,
+  "words": [
+   102.78,
+   102.84,
+   103.0,
+   103.2,
+   103.36,
+   103.5,
+   103.72,
+   103.84,
+   104.04,
+   104.4,
+   104.66,
+   104.84
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and he wrote that they could strip him of everything but one:"
+   }
+  ],
+  "sung": "and he wrote that they could strip him of everything but one:",
+  "start": 105.3,
+  "end": 107.98,
+  "words": [
+   105.3,
+   105.38,
+   105.52,
+   105.7,
+   105.9,
+   106.02,
+   106.2,
+   106.42,
+   106.6,
+   106.78,
+   107.18,
+   107.38
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the way he'd meet the morning, every morning, till it's done,"
+   }
+  ],
+  "sung": "the way he'd meet the morning, every morning, till it's done,",
+  "start": 107.98,
+  "end": 110.68,
+  "words": [
+   107.98,
+   108.06,
+   108.26,
+   108.5,
+   108.6,
+   108.8,
+   109.06,
+   109.42,
+   109.72,
+   109.94,
+   110.2
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm sitting here complaining 'cause the Wi-Fi's slow,"
+   }
+  ],
+  "sung": "and I'm sitting here complaining 'cause the Wi-Fi's slow,",
+  "start": 110.68,
+  "end": 112.92,
+  "words": [
+   110.68,
+   110.74,
+   111.08,
+   111.08,
+   111.32,
+   111.76,
+   111.98,
+   112.24,
+   112.62
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause somebody cut me off, 'cause the plan didn't go,"
+   }
+  ],
+  "sung": "'cause somebody cut me off, 'cause the plan didn't go,",
+  "start": 112.92,
+  "end": 115.68,
+  "words": [
+   112.92,
+   113.04,
+   113.46,
+   113.7,
+   113.96,
+   114.26,
+   114.4,
+   114.64,
+   114.9,
+   115.24
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I let it run my day, I let it run my blood,"
+   }
+  ],
+  "sung": "and I let it run my day, I let it run my blood,",
+  "start": 115.68,
+  "end": 118.38,
+  "words": [
+   115.68,
+   115.8,
+   115.98,
+   116.14,
+   116.3,
+   116.52,
+   116.56,
+   116.98,
+   116.98,
+   117.18,
+   117.32,
+   117.44,
+   117.66
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "let every spark that hits me burn me up like I'm made of wood,"
+   }
+  ],
+  "sung": "let every spark that hits me burn me up like I'm made of wood,",
+  "start": 118.38,
+  "end": 121.18,
+  "words": [
+   118.38,
+   118.38,
+   118.58,
+   118.86,
+   119.02,
+   119.14,
+   119.34,
+   119.52,
+   119.74,
+   119.92,
+   120.22,
+   120.46,
+   120.58,
+   120.76
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "nah. I'm iron. Put me in it. I'll come out a blade,"
+   }
+  ],
+  "sung": "nah. I'm iron. Put me in it. I'll come out a blade,",
+  "start": 121.18,
+  "end": 123.62,
+  "words": [
+   121.18,
+   121.42,
+   121.42,
+   121.8,
+   121.9,
+   122.1,
+   122.28,
+   122.54,
+   122.64,
+   122.78,
+   122.96,
+   123.06
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every fire that tried to end me is the fire where I'm made,"
+   }
+  ],
+  "sung": "every fire that tried to end me is the fire where I'm made,",
+  "start": 123.62,
+  "end": 126.36,
+  "words": [
+   123.62,
+   123.72,
+   123.98,
+   124.12,
+   124.3,
+   124.48,
+   124.66,
+   124.84,
+   125.0,
+   125.12,
+   125.4,
+   125.68,
+   125.9
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can't pick the weather, and I can't pick the flood,"
+   }
+  ],
+  "sung": "I can't pick the weather, and I can't pick the flood,",
+  "start": 126.36,
+  "end": 128.68,
+  "words": [
+   126.36,
+   126.38,
+   126.58,
+   126.7,
+   126.88,
+   127.42,
+   127.62,
+   127.72,
+   127.94,
+   128.04,
+   128.16
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but I pick the man still standing when they're digging through the mud."
+   }
+  ],
+  "sung": "but I pick the man still standing when they're digging through the mud.",
+  "start": 128.68,
+  "end": 131.46,
+  "words": [
+   128.68,
+   128.76,
+   128.94,
+   129.1,
+   129.22,
+   129.4,
+   129.52,
+   129.86,
+   130.08,
+   130.52,
+   130.52,
+   130.78,
+   130.92
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 41,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So let go of the walls, let go of the walls,"
+   }
+  ],
+  "sung": "So let go of the walls, let go of the walls,",
+  "start": 131.46,
+  "end": 134.22,
+  "words": [
+   131.46,
+   131.46,
+   131.68,
+   131.96,
+   132.16,
+   132.3,
+   132.86,
+   132.96,
+   133.3,
+   133.5,
+   133.68
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 42,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the ceiling's coming down, and the ceiling always falls,"
+   }
+  ],
+  "sung": "the ceiling's coming down, and the ceiling always falls,",
+  "start": 134.22,
+  "end": 136.84,
+  "words": [
+   134.22,
+   134.34,
+   134.72,
+   134.92,
+   135.52,
+   135.58,
+   135.72,
+   135.98,
+   136.3
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 43,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the one thing in this building that the fire can't take"
+   }
+  ],
+  "sung": "but the one thing in this building that the fire can't take",
+  "start": 136.84,
+  "end": 139.52,
+  "words": [
+   136.84,
+   136.9,
+   137.08,
+   137.24,
+   137.42,
+   137.6,
+   137.72,
+   138.02,
+   138.26,
+   138.38,
+   138.7,
+   139.16
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 44,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "is the choice of who I am while everything else breaks..."
+   }
+  ],
+  "sung": "is the choice of who I am while everything else breaks...",
+  "start": 139.52,
+  "end": 143.06,
+  "words": [
+   139.52,
+   139.62,
+   139.8,
+   140.0,
+   140.18,
+   140.32,
+   140.52,
+   140.7,
+   140.88,
+   141.36,
+   141.72
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!",
+  "start": 143.06,
+  "end": 145.34,
+  "words": [
+   143.06,
+   143.06,
+   143.32,
+   144.26,
+   144.42,
+   144.66
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can't stop the fire, but I choose which way I turn!"
+   }
+  ],
+  "sung": "I can't stop the fire, but I choose which way I turn!",
+  "start": 145.34,
+  "end": 148.1,
+  "words": [
+   145.34,
+   145.44,
+   145.6,
+   145.74,
+   145.96,
+   146.24,
+   146.46,
+   146.64,
+   146.78,
+   146.98,
+   147.14,
+   147.34
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Everything I love could be ashes in an hour,"
+   }
+  ],
+  "sung": "Everything I love could be ashes in an hour,",
+  "start": 148.1,
+  "end": 151.06,
+  "words": [
+   148.1,
+   148.44,
+   148.72,
+   148.96,
+   149.18,
+   149.44,
+   149.64,
+   149.92,
+   150.18
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the fire doesn't get my power!"
+   }
+  ],
+  "sung": "but the fire doesn't get my power!",
+  "start": 151.06,
+  "end": 153.28,
+  "words": [
+   151.06,
+   151.2,
+   151.44,
+   151.88,
+   152.4,
+   152.54,
+   152.78
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 49,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!",
+  "start": 153.74,
+  "end": 155.92,
+  "words": [
+   153.74,
+   153.96,
+   154.22,
+   155.1,
+   155.34,
+   155.54
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 50,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the middle of the flames, I'm the one who chooses!"
+   }
+  ],
+  "sung": "In the middle of the flames, I'm the one who chooses!",
+  "start": 155.92,
+  "end": 159.24,
+  "words": [
+   155.92,
+   156.02,
+   156.24,
+   156.44,
+   156.68,
+   156.8,
+   157.18,
+   157.4,
+   157.52,
+   157.84,
+   158.08
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "My hands, my voice, my heart, my word!"
+   }
+  ],
+  "sung": "My hands, my voice, my heart, my word!",
+  "start": 159.24,
+  "end": 164.68,
+  "words": [
+   159.24,
+   159.5,
+   159.96,
+   160.16,
+   160.64,
+   160.88,
+   161.36,
+   161.66
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 52,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN!",
+  "start": 164.68,
+  "end": 166.2,
+  "words": [
+   164.68,
+   164.84,
+   165.1
+  ],
+  "p": 0.32
+ },
+ {
+  "id": 76,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN!",
+  "start": 168.46,
+  "end": 171.3,
+  "words": [
+   168.46,
+   170.16,
+   170.5
+  ],
+  "p": 0.32,
+  "check": "sung a second time"
+ },
+ {
+  "id": 53,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Breathe in the smoke."
+   }
+  ],
+  "sung": "Breathe in the smoke.",
+  "start": 176.06,
+  "end": 178.78,
+  "words": [
+   176.06,
+   176.44,
+   177.08,
+   177.26
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 54,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Breathe out the fear."
+   }
+  ],
+  "sung": "Breathe out the fear.",
+  "start": 178.78,
+  "end": 181.26,
+  "words": [
+   178.78,
+   179.24,
+   179.78,
+   180.0
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 55,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm not in control of the fire..."
+   }
+  ],
+  "sung": "I'm not in control of the fire...",
+  "start": 181.26,
+  "end": 184.7,
+  "words": [
+   181.26,
+   181.46,
+   181.72,
+   182.5,
+   183.0,
+   183.26,
+   183.38
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 56,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm in control of here."
+   }
+  ],
+  "sung": "I'm in control of here.",
+  "start": 184.7,
+  "end": 186.96,
+  "words": [
+   184.7,
+   185.14,
+   185.34,
+   185.82,
+   186.14
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I'm standing in the doorway and the beams are coming down,"
+   }
+  ],
+  "sung": "So I'm standing in the doorway and the beams are coming down,",
+  "start": 196.82,
+  "end": 199.48,
+  "words": [
+   196.82,
+   196.88,
+   197.08,
+   197.38,
+   197.62,
+   197.78,
+   198.06,
+   198.32,
+   198.42,
+   198.66,
+   198.82,
+   199.04
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm carrying out the ones I can, I'm not running from the sound,"
+   }
+  ],
+  "sung": "and I'm carrying out the ones I can, I'm not running from the sound,",
+  "start": 199.48,
+  "end": 202.5,
+  "words": [
+   199.48,
+   199.52,
+   199.74,
+   199.98,
+   200.36,
+   200.48,
+   200.7,
+   200.84,
+   201.24,
+   201.38,
+   201.5,
+   201.76,
+   202.02,
+   202.18
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'll mourn the ones I couldn't, and I'll own the ones I lost,"
+   }
+  ],
+  "sung": "I'll mourn the ones I couldn't, and I'll own the ones I lost,",
+  "start": 202.5,
+  "end": 204.98,
+  "words": [
+   202.5,
+   202.64,
+   202.72,
+   202.88,
+   203.08,
+   203.22,
+   203.66,
+   203.76,
+   203.96,
+   204.08,
+   204.24,
+   204.42,
+   204.58
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'll stop asking why it happened and I'll start paying the cost,"
+   }
+  ],
+  "sung": "I'll stop asking why it happened and I'll start paying the cost,",
+  "start": 204.98,
+  "end": 207.76,
+  "words": [
+   204.98,
+   205.14,
+   205.3,
+   205.58,
+   205.8,
+   206.0,
+   206.28,
+   206.46,
+   206.62,
+   206.78,
+   207.06,
+   207.3
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I won't pretend I'm fearless, I'm shaking in my skin,"
+   }
+  ],
+  "sung": "and I won't pretend I'm fearless, I'm shaking in my skin,",
+  "start": 207.76,
+  "end": 210.62,
+  "words": [
+   207.76,
+   207.84,
+   208.02,
+   208.2,
+   208.48,
+   208.84,
+   209.22,
+   209.4,
+   209.64,
+   209.86,
+   210.0
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but shaking isn't quitting, and the shaking lets me in"
+   }
+  ],
+  "sung": "but shaking isn't quitting, and the shaking lets me in",
+  "start": 210.62,
+  "end": 213.16,
+  "words": [
+   210.62,
+   210.68,
+   211.04,
+   211.44,
+   211.92,
+   211.94,
+   212.04,
+   212.38,
+   212.62,
+   212.88
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "to the only room the fire never reaches, and it's mine:"
+   }
+  ],
+  "sung": "to the only room the fire never reaches, and it's mine:",
+  "start": 213.16,
+  "end": 216.08,
+  "words": [
+   213.16,
+   213.22,
+   213.42,
+   213.7,
+   213.96,
+   214.1,
+   214.4,
+   214.76,
+   215.28,
+   215.34,
+   215.56
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the space between what happens and the second I decide."
+   }
+  ],
+  "sung": "the space between what happens and the second I decide.",
+  "start": 216.08,
+  "end": 219.36,
+  "words": [
+   216.08,
+   216.16,
+   216.52,
+   216.64,
+   216.86,
+   217.14,
+   217.36,
+   217.54,
+   217.82,
+   218.1
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!",
+  "start": 222.12,
+  "end": 224.44,
+  "words": [
+   222.12,
+   222.12,
+   222.4,
+   223.38,
+   223.5,
+   223.72
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can't stop the fire, but I choose which way I turn!"
+   }
+  ],
+  "sung": "I can't stop the fire, but I choose which way I turn!",
+  "start": 224.44,
+  "end": 227.2,
+  "words": [
+   224.44,
+   224.52,
+   224.72,
+   224.82,
+   225.04,
+   225.36,
+   225.56,
+   225.7,
+   225.86,
+   226.04,
+   226.24,
+   226.4
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Everything I love could be ashes in an hour,"
+   }
+  ],
+  "sung": "Everything I love could be ashes in an hour,",
+  "start": 227.2,
+  "end": 230.18,
+  "words": [
+   227.2,
+   227.56,
+   227.8,
+   228.04,
+   228.26,
+   228.52,
+   228.72,
+   229.02,
+   229.26
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the fire doesn't get my power!"
+   }
+  ],
+  "sung": "but the fire doesn't get my power!",
+  "start": 230.18,
+  "end": 232.9,
+  "words": [
+   230.18,
+   230.28,
+   230.48,
+   230.98,
+   231.52,
+   231.66,
+   231.84
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!",
+  "start": 232.9,
+  "end": 235.0,
+  "words": [
+   232.9,
+   233.04,
+   233.34,
+   234.2,
+   234.42,
+   234.62
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the middle of the flames, I'm the one who chooses!"
+   }
+  ],
+  "sung": "In the middle of the flames, I'm the one who chooses!",
+  "start": 235.0,
+  "end": 238.32,
+  "words": [
+   235.0,
+   235.12,
+   235.28,
+   235.54,
+   235.78,
+   235.88,
+   236.36,
+   236.5,
+   236.64,
+   236.92,
+   237.2
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 71,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "My hands, my voice, my heart, my word!"
+   }
+  ],
+  "sung": "My hands, my voice, my heart, my word!",
+  "start": 238.32,
+  "end": 243.76,
+  "words": [
+   238.32,
+   238.6,
+   239.08,
+   239.28,
+   239.76,
+   240.0,
+   240.44,
+   240.74
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN!",
+  "start": 243.76,
+  "end": 246.92,
+  "words": [
+   243.76,
+   243.94,
+   244.26
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 73,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It burned."
+   }
+  ],
+  "sung": "It burned.",
+  "start": 251.78,
+  "end": 252.32,
+  "words": [
+   251.78,
+   251.94
+  ],
+  "p": 0.4
+ },
+ {
+  "id": 74,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm still here."
+   }
+  ],
+  "sung": "I'm still here.",
+  "start": 254.46,
+  "end": 255.09,
+  "words": [
+   254.46,
+   254.66,
+   254.84
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 75,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I chose to be."
+   }
+  ],
+  "sung": "I chose to be.",
+  "start": 257.36,
+  "end": 258.23,
+  "words": [
+   257.36,
+   257.46,
+   257.7,
+   257.98
+  ],
+  "p": 0.98
+ }
+]

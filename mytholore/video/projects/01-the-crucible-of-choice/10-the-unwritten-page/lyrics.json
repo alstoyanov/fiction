@@ -1,0 +1,365 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Blank."
+   }
+  ],
+  "sung": "Blank."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It's so..."
+   }
+  ],
+  "sung": "It's so..."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "white."
+   }
+  ],
+  "sung": "white."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I've been staring at this page for an hour, maybe more,"
+   }
+  ],
+  "sung": "I've been staring at this page for an hour, maybe more,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no cage to blame, no judge, no fire, no fork, no war,"
+   }
+  ],
+  "sung": "no cage to blame, no judge, no fire, no fork, no war,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "just a pen in my hand and a silence so loud"
+   }
+  ],
+  "sung": "just a pen in my hand and a silence so loud"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I can hear my own heart trying to talk itself out,"
+   }
+  ],
+  "sung": "I can hear my own heart trying to talk itself out,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "'cause the old me always knew exactly what to write:"
+   }
+  ],
+  "sung": "'cause the old me always knew exactly what to write:"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "\"They did it, it's their fault, I'll start tomorrow night,\""
+   }
+  ],
+  "sung": "\"They did it, it's their fault, I'll start tomorrow night,\""
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the old excuses gather and they tap against the glass,"
+   }
+  ],
+  "sung": "and the old excuses gather and they tap against the glass,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "like old friends at the window saying \"one more, for the past.\""
+   }
+  ],
+  "sung": "like old friends at the window saying \"one more, for the past.\""
+ },
+ {
+  "id": 12,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And I'm scared. I'll say it. I'm more scared than I have been,"
+   }
+  ],
+  "sung": "And I'm scared. I'll say it. I'm more scared than I have been,"
+ },
+ {
+  "id": 13,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "'cause the cage at least had corners, I could feel where it began,"
+   }
+  ],
+  "sung": "'cause the cage at least had corners, I could feel where it began,"
+ },
+ {
+  "id": 14,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I could touch the walls at night, I could tell you where they stood,"
+   }
+  ],
+  "sung": "I could touch the walls at night, I could tell you where they stood,"
+ },
+ {
+  "id": 15,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and this page has got no edges, and nobody says it's good,"
+   }
+  ],
+  "sung": "and this page has got no edges, and nobody says it's good,"
+ },
+ {
+  "id": 16,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no one's gonna grade it, no one's gonna mark it right,"
+   }
+  ],
+  "sung": "no one's gonna grade it, no one's gonna mark it right,"
+ },
+ {
+  "id": 17,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no one's gonna write it if I don't, not today, not tonight,"
+   }
+  ],
+  "sung": "no one's gonna write it if I don't, not today, not tonight,"
+ },
+ {
+  "id": 18,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's just me and the empty and the weight of every word,"
+   }
+  ],
+  "sung": "it's just me and the empty and the weight of every word,"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every sentence is a promise, every promise can be heard,"
+   }
+  ],
+  "sung": "every sentence is a promise, every promise can be heard,"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the cursor of my heartbeat keeps on blinking in the dark:"
+   }
+  ],
+  "sung": "and the cursor of my heartbeat keeps on blinking in the dark:"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "\"go on.\" \"Go on.\" \"Go on.\" \"Go on.\""
+   }
+  ],
+  "sung": "\"go on.\" \"Go on.\" \"Go on.\" \"Go on.\""
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Just make a mark."
+   }
+  ],
+  "sung": "Just make a mark."
+ },
+ {
+  "id": 23,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "No more excuses."
+   }
+  ],
+  "sung": "No more excuses."
+ },
+ {
+  "id": 24,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "No more architects."
+   }
+  ],
+  "sung": "No more architects."
+ },
+ {
+  "id": 25,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "No more clay. No more victims. No more verdicts."
+   }
+  ],
+  "sung": "No more clay. No more victims. No more verdicts."
+ },
+ {
+  "id": 26,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Just this."
+   }
+  ],
+  "sung": "Just this."
+ },
+ {
+  "id": 27,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "A pen."
+   }
+  ],
+  "sung": "A pen."
+ },
+ {
+  "id": 28,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "A page."
+   }
+  ],
+  "sung": "A page."
+ },
+ {
+  "id": 29,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And a man who finally knows"
+   }
+  ],
+  "sung": "And a man who finally knows"
+ },
+ {
+  "id": 30,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "that nobody is coming"
+   }
+  ],
+  "sung": "that nobody is coming"
+ },
+ {
+  "id": 31,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "to write it for him."
+   }
+  ],
+  "sung": "to write it for him."
+ },
+ {
+  "id": 32,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So."
+   }
+  ],
+  "sung": "So."
+ },
+ {
+  "id": 33,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Here's the first word."
+   }
+  ],
+  "sung": "Here's the first word."
+ }
+]

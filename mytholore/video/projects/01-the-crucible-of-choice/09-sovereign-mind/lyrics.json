@@ -1,0 +1,717 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "The door..."
+   }
+  ],
+  "sung": "The door..."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it was never locked."
+   }
+  ],
+  "sung": "it was never locked."
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Walked out of the cage, and the sky was too wide,"
+   }
+  ],
+  "sung": "Walked out of the cage, and the sky was too wide,"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I was squinting at the sun like I'd never been outside,"
+   }
+  ],
+  "sung": "I was squinting at the sun like I'd never been outside,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no guard on the tower, 'cause the guard was me,"
+   }
+  ],
+  "sung": "no guard on the tower, 'cause the guard was me,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I fired him this morning, told him \"hand me the key,\""
+   }
+  ],
+  "sung": "and I fired him this morning, told him \"hand me the key,\""
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "then I found it in my pocket where it always was,"
+   }
+  ],
+  "sung": "then I found it in my pocket where it always was,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "under lint and under fear and under \"just because,\""
+   }
+  ],
+  "sung": "under lint and under fear and under \"just because,\""
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I laughed till I cried, 'cause it was there the whole time,"
+   }
+  ],
+  "sung": "and I laughed till I cried, 'cause it was there the whole time,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the scariest thing I know is: all of this is mine,"
+   }
+  ],
+  "sung": "and the scariest thing I know is: all of this is mine,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "mine, the mornings and the mistakes and the weight,"
+   }
+  ],
+  "sung": "mine, the mornings and the mistakes and the weight,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "mine, the wins I'll never blame on luck or on fate,"
+   }
+  ],
+  "sung": "mine, the wins I'll never blame on luck or on fate,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "mine, the losses that I own and never pass around,"
+   }
+  ],
+  "sung": "mine, the losses that I own and never pass around,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm the king of a kingdom where I'm the only one crowned."
+   }
+  ],
+  "sung": "I'm the king of a kingdom where I'm the only one crowned."
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And it's heavy, oh, it's heavy, I can feel it in my spine,"
+   }
+  ],
+  "sung": "And it's heavy, oh, it's heavy, I can feel it in my spine,"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but it's the good kind of heavy, like a hand that's holding mine..."
+   }
+  ],
+  "sung": "but it's the good kind of heavy, like a hand that's holding mine..."
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I write the story, every line!"
+   }
+  ],
+  "sung": "I write the story, every line!"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "No more excuses, no more chains,"
+   }
+  ],
+  "sung": "No more excuses, no more chains,"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And if I fall, the fall is mine!"
+   }
+  ],
+  "sung": "And if I fall, the fall is mine!"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "The page is open, the ink is fire,"
+   }
+  ],
+  "sung": "The page is open, the ink is fire,"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "To the boy in the room with his head in his hands,"
+   }
+  ],
+  "sung": "To the boy in the room with his head in his hands,"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I see you. I was you. And I finally understand:"
+   }
+  ],
+  "sung": "I see you. I was you. And I finally understand:"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "nobody was coming. And that's the best news yet,"
+   }
+  ],
+  "sung": "nobody was coming. And that's the best news yet,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "'cause if nobody was coming, then there's nobody to wait for,"
+   }
+  ],
+  "sung": "'cause if nobody was coming, then there's nobody to wait for,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no permission that I need, no approval that I ache for,"
+   }
+  ],
+  "sung": "no permission that I need, no approval that I ache for,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I got the clay and the tools, I got the map that I drew,"
+   }
+  ],
+  "sung": "I got the clay and the tools, I got the map that I drew,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I got the fire that I stood in, and I came out of it new,"
+   }
+  ],
+  "sung": "I got the fire that I stood in, and I came out of it new,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I took the fork in the ash and I never looked back,"
+   }
+  ],
+  "sung": "I took the fork in the ash and I never looked back,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I walked out of the cage, and I walked off the track,"
+   }
+  ],
+  "sung": "I walked out of the cage, and I walked off the track,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I faced the judge in the mirror and I asked him for time,"
+   }
+  ],
+  "sung": "I faced the judge in the mirror and I asked him for time,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and he said \"Go.\" So I'm going. Now watch me climb."
+   }
+  ],
+  "sung": "and he said \"Go.\" So I'm going. Now watch me climb."
+ },
+ {
+  "id": 36,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And it's heavy, oh, it's heavy, I can feel it in my spine,"
+   }
+  ],
+  "sung": "And it's heavy, oh, it's heavy, I can feel it in my spine,"
+ },
+ {
+  "id": 37,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but it's the good kind of heavy, like a hand that's holding mine..."
+   }
+  ],
+  "sung": "but it's the good kind of heavy, like a hand that's holding mine..."
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I write the story, every line!"
+   }
+  ],
+  "sung": "I write the story, every line!"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "No more excuses, no more chains,"
+   }
+  ],
+  "sung": "No more excuses, no more chains,"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And if I fall, the fall is mine!"
+   }
+  ],
+  "sung": "And if I fall, the fall is mine!"
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "The page is open, the ink is fire,"
+   }
+  ],
+  "sung": "The page is open, the ink is fire,"
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Sovereign doesn't mean I'm never gonna break."
+   }
+  ],
+  "sung": "Sovereign doesn't mean I'm never gonna break."
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Sovereign means the pieces are mine to remake."
+   }
+  ],
+  "sung": "Sovereign means the pieces are mine to remake."
+ },
+ {
+  "id": 48,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So I'm running, I'm running, I can feel my lungs burn,"
+   }
+  ],
+  "sung": "So I'm running, I'm running, I can feel my lungs burn,"
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every lesson in my bones and every page that I turn,"
+   }
+  ],
+  "sung": "every lesson in my bones and every page that I turn,"
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'll still be scared, I'll still be wrong, I'll still get hurt,"
+   }
+  ],
+  "sung": "I'll still be scared, I'll still be wrong, I'll still get hurt,"
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but I'll be the one who's choosing, and that's what makes it worth,"
+   }
+  ],
+  "sung": "but I'll be the one who's choosing, and that's what makes it worth,"
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's not freedom from the weight, it's the strength to hold the weight,"
+   }
+  ],
+  "sung": "it's not freedom from the weight, it's the strength to hold the weight,"
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's not living without fear, it's refusing fear the gate,"
+   }
+  ],
+  "sung": "it's not living without fear, it's refusing fear the gate,"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's not \"the world owes me,\" it's \"I owe the world my best,\""
+   }
+  ],
+  "sung": "it's not \"the world owes me,\" it's \"I owe the world my best,\""
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's a sovereign mind and a heart that's beating in my chest."
+   }
+  ],
+  "sung": "it's a sovereign mind and a heart that's beating in my chest."
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!"
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I write the story, every line!"
+   }
+  ],
+  "sung": "I write the story, every line!"
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more excuses, no more chains,"
+   }
+  ],
+  "sung": "No more excuses, no more chains,"
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!"
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!"
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "And if I fall, the fall is mine!"
+   }
+  ],
+  "sung": "And if I fall, the fall is mine!"
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "The page is open, the ink is fire,"
+   }
+  ],
+  "sung": "The page is open, the ink is fire,"
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!"
+ },
+ {
+  "id": 64,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Okay."
+   }
+  ],
+  "sung": "Okay."
+ },
+ {
+  "id": 65,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Now what?"
+   }
+  ],
+  "sung": "Now what?"
+ }
+]

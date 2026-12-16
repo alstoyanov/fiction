@@ -1,0 +1,299 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Sometimes, at night, I can feel them."
+   }
+  ],
+  "sung": "Sometimes, at night, I can feel them."
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Threads."
+   }
+  ],
+  "sung": "Threads."
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "One at the wrist. One at the throat. One behind the eyes."
+   }
+  ],
+  "sung": "One at the wrist. One at the throat. One behind the eyes."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Running up into a dark I can't see the top of."
+   }
+  ],
+  "sung": "Running up into a dark I can't see the top of."
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Genes. Grief. Chemistry. The town I was born in."
+   }
+  ],
+  "sung": "Genes. Grief. Chemistry. The town I was born in."
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "The first time someone told me I was nothing."
+   }
+  ],
+  "sung": "The first time someone told me I was nothing."
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And when I lift my hand,"
+   }
+  ],
+  "sung": "And when I lift my hand,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I don't know if I lifted it..."
+   }
+  ],
+  "sung": "I don't know if I lifted it..."
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "or if something, somewhere... pulled."
+   }
+  ],
+  "sung": "or if something, somewhere... pulled."
+ },
+ {
+  "id": 10,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "The philosophers argue about it in rooms with good lighting."
+   }
+  ],
+  "sung": "The philosophers argue about it in rooms with good lighting."
+ },
+ {
+  "id": 11,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Chains of cause, going all the way back to the first star."
+   }
+  ],
+  "sung": "Chains of cause, going all the way back to the first star."
+ },
+ {
+  "id": 12,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And maybe they're right."
+   }
+  ],
+  "sung": "And maybe they're right."
+ },
+ {
+  "id": 13,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Maybe every choice I'll ever make was written in the dust"
+   }
+  ],
+  "sung": "Maybe every choice I'll ever make was written in the dust"
+ },
+ {
+  "id": 14,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "before there was anyone to read it."
+   }
+  ],
+  "sung": "before there was anyone to read it."
+ },
+ {
+  "id": 15,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Maybe free will is just a story the puppet tells"
+   }
+  ],
+  "sung": "Maybe free will is just a story the puppet tells"
+ },
+ {
+  "id": 16,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "so the strings don't hurt so much."
+   }
+  ],
+  "sung": "so the strings don't hurt so much."
+ },
+ {
+  "id": 17,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "But here is what I know."
+   }
+  ],
+  "sung": "But here is what I know."
+ },
+ {
+  "id": 18,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Even if the threads are real..."
+   }
+  ],
+  "sung": "Even if the threads are real..."
+ },
+ {
+  "id": 19,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "nobody else can feel them pulling but me."
+   }
+  ],
+  "sung": "nobody else can feel them pulling but me."
+ },
+ {
+  "id": 20,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Nobody else can choose to lean against them."
+   }
+  ],
+  "sung": "Nobody else can choose to lean against them."
+ },
+ {
+  "id": 21,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So maybe freedom isn't the absence of strings."
+   }
+  ],
+  "sung": "So maybe freedom isn't the absence of strings."
+ },
+ {
+  "id": 22,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Maybe it's the weight of knowing"
+   }
+  ],
+  "sung": "Maybe it's the weight of knowing"
+ },
+ {
+  "id": 23,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm the only one who'll ever answer"
+   }
+  ],
+  "sung": "I'm the only one who'll ever answer"
+ },
+ {
+  "id": 24,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "for the dance."
+   }
+  ],
+  "sung": "for the dance."
+ },
+ {
+  "id": 25,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Illusion... or burden."
+   }
+  ],
+  "sung": "Illusion... or burden."
+ },
+ {
+  "id": 26,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Either way..."
+   }
+  ],
+  "sung": "Either way..."
+ },
+ {
+  "id": 27,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's mine to carry."
+   }
+  ],
+  "sung": "it's mine to carry."
+ }
+]

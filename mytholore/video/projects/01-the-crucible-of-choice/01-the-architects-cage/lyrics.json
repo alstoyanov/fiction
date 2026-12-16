@@ -1,0 +1,937 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Tick."
+   }
+  ],
+  "sung": "Tick."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Tick."
+   }
+  ],
+  "sung": "Tick."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Shh... listen."
+   }
+  ],
+  "sung": "Shh... listen."
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "That's not the clock on the wall."
+   }
+  ],
+  "sung": "That's not the clock on the wall."
+ },
+ {
+  "id": 5,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "That's the sound of me building it."
+   }
+  ],
+  "sung": "That's the sound of me building it."
+ },
+ {
+  "id": 6,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Brick by brick."
+   }
+  ],
+  "sung": "Brick by brick."
+ },
+ {
+  "id": 7,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Every night."
+   }
+  ],
+  "sung": "Every night."
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I woke up in a room with no windows, no handle, no light,"
+   }
+  ],
+  "sung": "I woke up in a room with no windows, no handle, no light,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I swore that somebody locked me in here in the middle of the night,"
+   }
+  ],
+  "sung": "I swore that somebody locked me in here in the middle of the night,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "so I hammered on the walls till my knuckles were raw and I screamed at the sky,"
+   }
+  ],
+  "sung": "so I hammered on the walls till my knuckles were raw and I screamed at the sky,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "\"Who did this to me?\" And the echo came back, and it answered me: \"I.\""
+   }
+  ],
+  "sung": "\"Who did this to me?\" And the echo came back, and it answered me: \"I.\""
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Wait, rewind it, I'm the one who designed it,"
+   }
+  ],
+  "sung": "Wait, rewind it, I'm the one who designed it,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every corner was measured, every bolt is aligned with"
+   }
+  ],
+  "sung": "every corner was measured, every bolt is aligned with"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every \"later,\" every \"maybe,\" every \"not today,\""
+   }
+  ],
+  "sung": "every \"later,\" every \"maybe,\" every \"not today,\""
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every fear that I fed, every chance I gave away,"
+   }
+  ],
+  "sung": "every fear that I fed, every chance I gave away,"
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "there's blueprints on the table and they're signed in my name,"
+   }
+  ],
+  "sung": "there's blueprints on the table and they're signed in my name,"
+ },
+ {
+  "id": 17,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I drew a door on the plans, then I painted it the same"
+   }
+  ],
+  "sung": "I drew a door on the plans, then I painted it the same"
+ },
+ {
+  "id": 18,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "colour as the wall so I'd never have to see it,"
+   }
+  ],
+  "sung": "colour as the wall so I'd never have to see it,"
+ },
+ {
+  "id": 19,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "built a prison out of habits and I learned to call it freedom,"
+   }
+  ],
+  "sung": "built a prison out of habits and I learned to call it freedom,"
+ },
+ {
+  "id": 20,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm the mason, I'm the mortar, I'm the bricks and the bars,"
+   }
+  ],
+  "sung": "I'm the mason, I'm the mortar, I'm the bricks and the bars,"
+ },
+ {
+  "id": 21,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm the guard up on the tower, I'm the one counting the scars,"
+   }
+  ],
+  "sung": "I'm the guard up on the tower, I'm the one counting the scars,"
+ },
+ {
+  "id": 22,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I told myself it's fate, it's the way that I was made,"
+   }
+  ],
+  "sung": "and I told myself it's fate, it's the way that I was made,"
+ },
+ {
+  "id": 23,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but fate don't carry cement. I'm the one who laid it."
+   }
+  ],
+  "sung": "but fate don't carry cement. I'm the one who laid it."
+ },
+ {
+  "id": 24,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Tick... every second that I spend in here's a stone,"
+   }
+  ],
+  "sung": "Tick... every second that I spend in here's a stone,"
+ },
+ {
+  "id": 25,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "tick... and every stone has got my fingerprints alone,"
+   }
+  ],
+  "sung": "tick... and every stone has got my fingerprints alone,"
+ },
+ {
+  "id": 26,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "tick... I'm not the victim of the walls, I'm their creator,"
+   }
+  ],
+  "sung": "tick... I'm not the victim of the walls, I'm their creator,"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the only one who's keeping me inside is the architect..."
+   }
+  ],
+  "sung": "and the only one who's keeping me inside is the architect..."
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every bar I bent, every lock I made!"
+   }
+  ],
+  "sung": "Every bar I bent, every lock I made!"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Nobody threw away the key,"
+   }
+  ],
+  "sung": "Nobody threw away the key,"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "it's been rusting in the hand of me!"
+   }
+  ],
+  "sung": "it's been rusting in the hand of me!"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "And the door was never locked,"
+   }
+  ],
+  "sung": "And the door was never locked,"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I just never pushed it!"
+   }
+  ],
+  "sung": "I just never pushed it!"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Second floor of the building, here's the hall of excuses,"
+   }
+  ],
+  "sung": "Second floor of the building, here's the hall of excuses,"
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the wallpaper says \"they did it,\" the carpet says \"what's the use,\" it's"
+   }
+  ],
+  "sung": "the wallpaper says \"they did it,\" the carpet says \"what's the use,\" it's"
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "a museum of the moments that I never took a swing,"
+   }
+  ],
+  "sung": "a museum of the moments that I never took a swing,"
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "with a plaque on every one: \"it wasn't really anything,\""
+   }
+  ],
+  "sung": "with a plaque on every one: \"it wasn't really anything,\""
+ },
+ {
+  "id": 41,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "there's a window that I bricked up 'cause the view was too bright,"
+   }
+  ],
+  "sung": "there's a window that I bricked up 'cause the view was too bright,"
+ },
+ {
+  "id": 42,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "there's a mirror that I covered 'cause it looked at me right,"
+   }
+  ],
+  "sung": "there's a mirror that I covered 'cause it looked at me right,"
+ },
+ {
+  "id": 43,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "there's a clock that I unplugged 'cause it was counting too loud,"
+   }
+  ],
+  "sung": "there's a clock that I unplugged 'cause it was counting too loud,"
+ },
+ {
+  "id": 44,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and a staircase to the roof that I pretend I never found,"
+   }
+  ],
+  "sung": "and a staircase to the roof that I pretend I never found,"
+ },
+ {
+  "id": 45,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I called it my depression, I called it my dad,"
+   }
+  ],
+  "sung": "I called it my depression, I called it my dad,"
+ },
+ {
+  "id": 46,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I called it the city, the cards that I had,"
+   }
+  ],
+  "sung": "I called it the city, the cards that I had,"
+ },
+ {
+  "id": 47,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and some of that's real, yeah, I won't call it fake,"
+   }
+  ],
+  "sung": "and some of that's real, yeah, I won't call it fake,"
+ },
+ {
+  "id": 48,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the walls that I'm in are the walls that I make."
+   }
+  ],
+  "sung": "but the walls that I'm in are the walls that I make."
+ },
+ {
+  "id": 49,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Tick... every second that I spend in here's a stone,"
+   }
+  ],
+  "sung": "Tick... every second that I spend in here's a stone,"
+ },
+ {
+  "id": 50,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "tick... and every stone has got my fingerprints alone,"
+   }
+  ],
+  "sung": "tick... and every stone has got my fingerprints alone,"
+ },
+ {
+  "id": 51,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "tick... I'm not the victim of the walls, I'm their creator,"
+   }
+  ],
+  "sung": "tick... I'm not the victim of the walls, I'm their creator,"
+ },
+ {
+  "id": 52,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the only one who's keeping me inside is the architect..."
+   }
+  ],
+  "sung": "and the only one who's keeping me inside is the architect..."
+ },
+ {
+  "id": 53,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!"
+ },
+ {
+  "id": 54,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every bar I bent, every lock I made!"
+   }
+  ],
+  "sung": "Every bar I bent, every lock I made!"
+ },
+ {
+  "id": 55,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Nobody threw away the key,"
+   }
+  ],
+  "sung": "Nobody threw away the key,"
+ },
+ {
+  "id": 56,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "it's been rusting in the hand of me!"
+   }
+  ],
+  "sung": "it's been rusting in the hand of me!"
+ },
+ {
+  "id": 57,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!"
+ },
+ {
+  "id": 58,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)"
+ },
+ {
+  "id": 59,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)"
+ },
+ {
+  "id": 60,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "And the door was never locked,"
+   }
+  ],
+  "sung": "And the door was never locked,"
+ },
+ {
+  "id": 61,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I just never pushed it!"
+   }
+  ],
+  "sung": "I just never pushed it!"
+ },
+ {
+  "id": 62,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "If I built it..."
+   }
+  ],
+  "sung": "If I built it..."
+ },
+ {
+  "id": 63,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "If I built it, I can break it."
+   }
+  ],
+  "sung": "If I built it, I can break it."
+ },
+ {
+  "id": 64,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "IF I BUILT IT, I CAN BREAK IT!"
+   }
+  ],
+  "sung": "IF I BUILT IT, I CAN BREAK IT!"
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So I'm pulling out the blueprints and I'm reading every line,"
+   }
+  ],
+  "sung": "So I'm pulling out the blueprints and I'm reading every line,"
+ },
+ {
+  "id": 66,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every \"I can't\" is a beam that holds the roof up on my mind,"
+   }
+  ],
+  "sung": "every \"I can't\" is a beam that holds the roof up on my mind,"
+ },
+ {
+  "id": 67,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "take a hammer to the first one and the ceiling starts to shake,"
+   }
+  ],
+  "sung": "take a hammer to the first one and the ceiling starts to shake,"
+ },
+ {
+  "id": 68,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "dust is filling up my lungs and I'm laughing, I'm awake,"
+   }
+  ],
+  "sung": "dust is filling up my lungs and I'm laughing, I'm awake,"
+ },
+ {
+  "id": 69,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's terrifying, nobody to blame and nobody to save me,"
+   }
+  ],
+  "sung": "and it's terrifying, nobody to blame and nobody to save me,"
+ },
+ {
+  "id": 70,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "nobody to hate but the face in the glass, and he made me,"
+   }
+  ],
+  "sung": "nobody to hate but the face in the glass, and he made me,"
+ },
+ {
+  "id": 71,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but if he made the bars, then he can make a door,"
+   }
+  ],
+  "sung": "but if he made the bars, then he can make a door,"
+ },
+ {
+  "id": 72,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm done waiting on a hand to pull me off the floor."
+   }
+  ],
+  "sung": "and I'm done waiting on a hand to pull me off the floor."
+ },
+ {
+  "id": 73,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!"
+ },
+ {
+  "id": 74,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every bar I bent, every lock I made!"
+   }
+  ],
+  "sung": "Every bar I bent, every lock I made!"
+ },
+ {
+  "id": 75,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Nobody threw away the key,"
+   }
+  ],
+  "sung": "Nobody threw away the key,"
+ },
+ {
+  "id": 76,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "it's been rusting in the hand of me!"
+   }
+  ],
+  "sung": "it's been rusting in the hand of me!"
+ },
+ {
+  "id": 77,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!"
+ },
+ {
+  "id": 78,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)"
+ },
+ {
+  "id": 79,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)"
+ },
+ {
+  "id": 80,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "And the door was never locked,"
+   }
+  ],
+  "sung": "And the door was never locked,"
+ },
+ {
+  "id": 81,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I just never pushed it!"
+   }
+  ],
+  "sung": "I just never pushed it!"
+ },
+ {
+  "id": 82,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Tick."
+   }
+  ],
+  "sung": "Tick."
+ },
+ {
+  "id": 83,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Tick."
+   }
+  ],
+  "sung": "Tick."
+ },
+ {
+  "id": 84,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "The walls are still standing."
+   }
+  ],
+  "sung": "The walls are still standing."
+ },
+ {
+  "id": 85,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "But now I know whose they are."
+   }
+  ],
+  "sung": "But now I know whose they are."
+ }
+]

@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They gather close in fading firelight"
+   }
+  ],
+  "sung": "They gather close in fading firelight"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To tell the tales of what once stood"
+   }
+  ],
+  "sung": "To tell the tales of what once stood"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A king who ruled with hand of justice"
+   }
+  ],
+  "sung": "A king who ruled with hand of justice"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Who shaped the world for greater good"
+   }
+  ],
+  "sung": "Who shaped the world for greater good"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But every voice that tells the story"
+   }
+  ],
+  "sung": "But every voice that tells the story"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Speaks a version of their own"
+   }
+  ],
+  "sung": "Speaks a version of their own"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And what was once a living presence"
+   }
+  ],
+  "sung": "And what was once a living presence"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now shifts in ways that can’t be known"
+   }
+  ],
+  "sung": "Now shifts in ways that can’t be known"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A name remains…"
+   }
+  ],
+  "sung": "A name remains…"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But not the man…"
+   }
+  ],
+  "sung": "But not the man…"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king is all they know"
+   }
+  ],
+  "sung": "The once was king is all they know"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A distant tale from long ago"
+   }
+  ],
+  "sung": "A distant tale from long ago"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king, no longer real"
+   }
+  ],
+  "sung": "The once was king, no longer real"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A fading truth they try to feel"
+   }
+  ],
+  "sung": "A fading truth they try to feel"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains, no hand to guide"
+   }
+  ],
+  "sung": "No voice remains, no hand to guide"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No proof of all they hold inside"
+   }
+  ],
+  "sung": "No proof of all they hold inside"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king becomes a sound…"
+   }
+  ],
+  "sung": "The once was king becomes a sound…"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "That slowly breaks… and drifts unbound…"
+   }
+  ],
+  "sung": "That slowly breaks… and drifts unbound…"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "King Arthur is shaped by every telling"
+   }
+  ],
+  "sung": "King Arthur is shaped by every telling"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A hero here, a myth elsewhere"
+   }
+  ],
+  "sung": "A hero here, a myth elsewhere"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A man, a god, a fleeting symbol"
+   }
+  ],
+  "sung": "A man, a god, a fleeting symbol"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth remains beneath the air"
+   }
+  ],
+  "sung": "No truth remains beneath the air"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Some say he waits beyond the waters"
+   }
+  ],
+  "sung": "Some say he waits beyond the waters"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To rise again when time demands"
+   }
+  ],
+  "sung": "To rise again when time demands"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none can say what that would mean now"
+   }
+  ],
+  "sung": "But none can say what that would mean now"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Or who would follow such commands"
+   }
+  ],
+  "sung": "Or who would follow such commands"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A hope remains…"
+   }
+  ],
+  "sung": "A hope remains…"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Without a form…"
+   }
+  ],
+  "sung": "Without a form…"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king is all they know"
+   }
+  ],
+  "sung": "The once was king is all they know"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A distant tale from long ago"
+   }
+  ],
+  "sung": "A distant tale from long ago"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king, no longer real"
+   }
+  ],
+  "sung": "The once was king, no longer real"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A fading truth they try to feel"
+   }
+  ],
+  "sung": "A fading truth they try to feel"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains, no hand to guide"
+   }
+  ],
+  "sung": "No voice remains, no hand to guide"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No proof of all they hold inside"
+   }
+  ],
+  "sung": "No proof of all they hold inside"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king becomes a sound…"
+   }
+  ],
+  "sung": "The once was king becomes a sound…"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "That slowly breaks… and drifts unbound…"
+   }
+  ],
+  "sung": "That slowly breaks… and drifts unbound…"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The truth is lost between the retelling"
+   }
+  ],
+  "sung": "The truth is lost between the retelling"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No single voice can claim it whole"
+   }
+  ],
+  "sung": "No single voice can claim it whole"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was lived cannot be captured"
+   }
+  ],
+  "sung": "For what was lived cannot be captured"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In borrowed words or second soul"
+   }
+  ],
+  "sung": "In borrowed words or second soul"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And as the years begin to bury"
+   }
+  ],
+  "sung": "And as the years begin to bury"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What once was known beneath the earth"
+   }
+  ],
+  "sung": "What once was known beneath the earth"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The king becomes not what he once was"
+   }
+  ],
+  "sung": "The king becomes not what he once was"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But what the living give him worth"
+   }
+  ],
+  "sung": "But what the living give him worth"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No man…"
+   }
+  ],
+  "sung": "No man…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No throne…"
+   }
+  ],
+  "sung": "No throne…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only story…"
+   }
+  ],
+  "sung": "Only story…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Overgrown…"
+   }
+  ],
+  "sung": "Overgrown…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king is all that stays"
+   }
+  ],
+  "sung": "The once was king is all that stays"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A shifting echo through the days"
+   }
+  ],
+  "sung": "A shifting echo through the days"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king cannot return"
+   }
+  ],
+  "sung": "The once was king cannot return"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "For none remain who truly learn"
+   }
+  ],
+  "sung": "For none remain who truly learn"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth remains to make it whole"
+   }
+  ],
+  "sung": "No truth remains to make it whole"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No living voice, no binding role"
+   }
+  ],
+  "sung": "No living voice, no binding role"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once was king fades into song…"
+   }
+  ],
+  "sung": "The once was king fades into song…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Where he has lived… all along…"
+   }
+  ],
+  "sung": "Where he has lived… all along…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And in the end…"
+   }
+  ],
+  "sung": "And in the end…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He is a story…"
+   }
+  ],
+  "sung": "He is a story…"
+ }
+]

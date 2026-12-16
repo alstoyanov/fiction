@@ -1,0 +1,1252 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The halls are gone where voices gathered"
+   }
+  ],
+  "sung": "The halls are gone where voices gathered",
+  "start": 31.49,
+  "end": 35.88,
+  "words": [
+   31.49,
+   31.54,
+   32.18,
+   32.64,
+   33.18,
+   33.86,
+   34.84
+  ]
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No echoes left to carry through"
+   }
+  ],
+  "sung": "No echoes left to carry through",
+  "start": 36.46,
+  "end": 40.67,
+  "words": [
+   36.46,
+   36.52,
+   37.32,
+   38.26,
+   38.84,
+   39.64
+  ]
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The songs that once defined a people"
+   }
+  ],
+  "sung": "The songs that once defined a people",
+  "start": 41.28,
+  "end": 45.82,
+  "words": [
+   41.28,
+   41.44,
+   42.04,
+   42.44,
+   43.14,
+   44.44,
+   45.1
+  ]
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now drift beyond all memory’s view"
+   }
+  ],
+  "sung": "Now drift beyond all memory’s view",
+  "start": 46.14,
+  "end": 50.5,
+  "words": [
+   46.14,
+   46.38,
+   47.1,
+   47.92,
+   48.98,
+   49.94
+  ]
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hand remains to play the melodies"
+   }
+  ],
+  "sung": "No hand remains to play the melodies",
+  "start": 50.54,
+  "end": 55.24,
+  "words": [
+   50.54,
+   50.76,
+   51.18,
+   51.84,
+   52.26,
+   52.96,
+   53.86
+  ]
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No breath remains to shape the words"
+   }
+  ],
+  "sung": "No breath remains to shape the words",
+  "start": 55.26,
+  "end": 59.52,
+  "words": [
+   55.26,
+   55.62,
+   55.92,
+   56.74,
+   57.08,
+   57.8,
+   58.56
+  ]
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was passed from voice to voice"
+   }
+  ],
+  "sung": "For what was passed from voice to voice",
+  "start": 60.08,
+  "end": 63.78,
+  "words": [
+   60.08,
+   60.58,
+   60.8,
+   61.04,
+   61.6,
+   62.0,
+   62.7,
+   63.2
+  ]
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Has reached a point where none have heard"
+   }
+  ],
+  "sung": "Has reached a point where none have heard",
+  "start": 63.8,
+  "end": 68.83,
+  "words": [
+   63.8,
+   64.58,
+   65.3,
+   65.68,
+   66.14,
+   66.76,
+   67.54,
+   68.0
+  ]
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They fade…"
+   }
+  ],
+  "sung": "They fade…",
+  "start": 73.98,
+  "end": 75.38,
+  "words": [
+   73.98,
+   74.3
+  ]
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They fall…"
+   }
+  ],
+  "sung": "They fall…",
+  "start": 75.95,
+  "end": 76.55,
+  "words": [
+   75.95,
+   76.0
+  ]
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings, lost in the air"
+   }
+  ],
+  "sung": "Songs no one sings, lost in the air",
+  "start": 77.62,
+  "end": 82.59,
+  "words": [
+   77.62,
+   78.11,
+   78.57,
+   79.01,
+   79.99,
+   80.43,
+   81.35,
+   81.85
+  ]
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice remains to place them there"
+   }
+  ],
+  "sung": "No voice remains to place them there",
+  "start": 82.6,
+  "end": 87.31,
+  "words": [
+   82.6,
+   82.91,
+   83.59,
+   84.61,
+   85.07,
+   85.67,
+   86.33
+  ]
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings, gone without trace"
+   }
+  ],
+  "sung": "Songs no one sings, gone without trace",
+  "start": 87.31,
+  "end": 91.71,
+  "words": [
+   87.31,
+   87.71,
+   88.19,
+   88.73,
+   89.93,
+   90.07,
+   90.83
+  ]
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No sound, no time, no resting place"
+   }
+  ],
+  "sung": "No sound, no time, no resting place",
+  "start": 91.73,
+  "end": 96.47,
+  "words": [
+   91.73,
+   91.93,
+   92.93,
+   93.11,
+   94.19,
+   94.73,
+   95.57
+  ]
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No meaning held, no truth retained"
+   }
+  ],
+  "sung": "No meaning held, no truth retained",
+  "start": 96.49,
+  "end": 100.19,
+  "words": [
+   96.49,
+   96.77,
+   97.27,
+   98.05,
+   98.21,
+   98.71
+  ]
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No living heart to keep them named"
+   }
+  ],
+  "sung": "No living heart to keep them named",
+  "start": 100.21,
+  "end": 105.11,
+  "words": [
+   100.21,
+   100.85,
+   101.61,
+   102.57,
+   102.95,
+   103.49,
+   104.07
+  ]
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings have slipped away…"
+   }
+  ],
+  "sung": "Songs no one sings have slipped away…",
+  "start": 105.13,
+  "end": 110.23,
+  "words": [
+   105.13,
+   105.49,
+   105.99,
+   106.43,
+   107.27,
+   107.77,
+   108.57
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond all night…"
+   }
+  ],
+  "sung": "Beyond all night…",
+  "start": 110.3,
+  "end": 112.3,
+  "words": [
+   110.3,
+   110.97,
+   111.63
+  ]
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "beyond all day…"
+   }
+  ],
+  "sung": "beyond all day…",
+  "start": 113.8,
+  "end": 116.3,
+  "words": [
+   113.8,
+   114.63,
+   115.47
+  ]
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They spoke of kings and sacred moments"
+   }
+  ],
+  "sung": "They spoke of kings and sacred moments",
+  "start": 133.33,
+  "end": 137.54,
+  "words": [
+   133.33,
+   133.41,
+   133.75,
+   134.11,
+   134.65,
+   135.21,
+   136.05
+  ]
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Of quests that none could understand"
+   }
+  ],
+  "sung": "Of quests that none could understand",
+  "start": 138.05,
+  "end": 141.81,
+  "words": [
+   138.05,
+   138.17,
+   138.43,
+   138.81,
+   139.19,
+   140.07
+  ]
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Of bonds that shaped a fleeting order"
+   }
+  ],
+  "sung": "Of bonds that shaped a fleeting order",
+  "start": 142.69,
+  "end": 146.85,
+  "words": [
+   142.69,
+   142.89,
+   143.23,
+   143.49,
+   144.11,
+   144.57,
+   145.27
+  ]
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That slipped away from mortal hands"
+   }
+  ],
+  "sung": "That slipped away from mortal hands",
+  "start": 147.29,
+  "end": 150.98,
+  "words": [
+   147.29,
+   147.55,
+   147.97,
+   148.63,
+   149.33,
+   150.15
+  ]
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But now those words have lost their meaning"
+   }
+  ],
+  "sung": "But now those words have lost their meaning",
+  "start": 152.11,
+  "end": 156.23,
+  "words": [
+   152.11,
+   152.29,
+   152.67,
+   152.97,
+   153.55,
+   154.09,
+   154.43,
+   155.09
+  ]
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Or never reached the ones who live"
+   }
+  ],
+  "sung": "Or never reached the ones who live",
+  "start": 156.28,
+  "end": 160.36,
+  "words": [
+   156.28,
+   156.45,
+   156.99,
+   158.19,
+   158.61,
+   159.09,
+   159.55
+  ]
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For time has taken what was carried"
+   }
+  ],
+  "sung": "For time has taken what was carried",
+  "start": 160.96,
+  "end": 165.65,
+  "words": [
+   160.96,
+   161.11,
+   161.77,
+   162.33,
+   163.15,
+   163.85,
+   164.35
+  ]
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And left behind nothing to give"
+   }
+  ],
+  "sung": "And left behind nothing to give",
+  "start": 165.67,
+  "end": 170.07,
+  "words": [
+   165.67,
+   165.93,
+   166.19,
+   167.35,
+   168.39,
+   169.13
+  ]
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice…"
+   }
+  ],
+  "sung": "No voice…",
+  "start": 171.23,
+  "end": 172.9,
+  "words": [
+   171.23,
+   171.61
+  ]
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No sound…"
+   }
+  ],
+  "sung": "No sound…",
+  "start": 173.77,
+  "end": 174.81,
+  "words": [
+   173.77,
+   173.95
+  ]
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings, lost in the air"
+   }
+  ],
+  "sung": "Songs no one sings, lost in the air",
+  "start": 177.19,
+  "end": 181.96,
+  "words": [
+   177.19,
+   177.57,
+   178.03,
+   178.47,
+   179.51,
+   179.93,
+   180.77,
+   181.19
+  ]
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice remains to place them there"
+   }
+  ],
+  "sung": "No voice remains to place them there",
+  "start": 181.98,
+  "end": 186.63,
+  "words": [
+   181.98,
+   182.27,
+   182.99,
+   184.09,
+   184.45,
+   185.07,
+   185.67
+  ]
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings, gone without trace"
+   }
+  ],
+  "sung": "Songs no one sings, gone without trace",
+  "start": 186.65,
+  "end": 191.07,
+  "words": [
+   186.65,
+   187.01,
+   187.55,
+   187.99,
+   189.23,
+   189.47,
+   190.13
+  ]
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No sound, no time, no resting place"
+   }
+  ],
+  "sung": "No sound, no time, no resting place",
+  "start": 191.09,
+  "end": 195.75,
+  "words": [
+   191.09,
+   191.25,
+   192.23,
+   192.47,
+   193.47,
+   194.09,
+   194.79
+  ]
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No meaning held, no truth retained"
+   }
+  ],
+  "sung": "No meaning held, no truth retained",
+  "start": 195.78,
+  "end": 199.29,
+  "words": [
+   195.78,
+   196.07,
+   196.53,
+   197.29,
+   197.49,
+   198.01
+  ]
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No living heart to keep them named"
+   }
+  ],
+  "sung": "No living heart to keep them named",
+  "start": 199.31,
+  "end": 204.27,
+  "words": [
+   199.31,
+   200.03,
+   200.89,
+   201.81,
+   202.17,
+   202.77,
+   203.33
+  ]
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings have slipped away…"
+   }
+  ],
+  "sung": "Songs no one sings have slipped away…",
+  "start": 204.29,
+  "end": 209.2,
+  "words": [
+   204.29,
+   204.73,
+   205.23,
+   205.85,
+   206.59,
+   206.97,
+   207.69
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond all night…"
+   }
+  ],
+  "sung": "Beyond all night…",
+  "start": 209.3,
+  "end": 211.4,
+  "words": [
+   209.3,
+   210.0,
+   210.7
+  ]
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "beyond all day…"
+   }
+  ],
+  "sung": "beyond all day…",
+  "start": 212.9,
+  "end": 215.9,
+  "words": [
+   212.9,
+   213.9,
+   214.9
+  ]
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No child will hear the names once spoken"
+   }
+  ],
+  "sung": "No child will hear the names once spoken",
+  "start": 232.42,
+  "end": 237.1,
+  "words": [
+   232.42,
+   232.47,
+   232.89,
+   233.19,
+   233.63,
+   234.01,
+   234.61,
+   235.09
+  ]
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No story passed from old to young"
+   }
+  ],
+  "sung": "No story passed from old to young",
+  "start": 237.12,
+  "end": 241.69,
+  "words": [
+   237.12,
+   237.17,
+   237.77,
+   238.29,
+   238.85,
+   239.27,
+   239.83
+  ]
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what survives is not the telling"
+   }
+  ],
+  "sung": "For what survives is not the telling",
+  "start": 241.71,
+  "end": 245.83,
+  "words": [
+   241.71,
+   241.99,
+   242.27,
+   243.15,
+   243.43,
+   243.89,
+   244.49
+  ]
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But only what is left unsung"
+   }
+  ],
+  "sung": "But only what is left unsung",
+  "start": 245.85,
+  "end": 249.99,
+  "words": [
+   245.85,
+   246.17,
+   246.93,
+   247.65,
+   248.01,
+   248.81
+  ]
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And in that absence lies a silence"
+   }
+  ],
+  "sung": "And in that absence lies a silence",
+  "start": 251.17,
+  "end": 255.77,
+  "words": [
+   251.17,
+   251.43,
+   251.69,
+   252.13,
+   252.91,
+   253.73,
+   254.15
+  ]
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "More final than the fall of stone"
+   }
+  ],
+  "sung": "More final than the fall of stone",
+  "start": 255.79,
+  "end": 259.63,
+  "words": [
+   255.79,
+   256.03,
+   256.55,
+   257.19,
+   257.71,
+   258.11,
+   258.65
+  ]
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what is lost within forgetting"
+   }
+  ],
+  "sung": "For what is lost within forgetting",
+  "start": 260.47,
+  "end": 265.11,
+  "words": [
+   260.47,
+   260.83,
+   261.17,
+   261.37,
+   261.89,
+   262.69
+  ]
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Is something never to be known"
+   }
+  ],
+  "sung": "Is something never to be known",
+  "start": 265.4,
+  "end": 269.39,
+  "words": [
+   265.4,
+   265.45,
+   265.97,
+   266.57,
+   267.57,
+   268.09
+  ]
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No memory…"
+   }
+  ],
+  "sung": "No memory…",
+  "start": 270.32,
+  "end": 271.75,
+  "words": [
+   270.32,
+   270.55
+  ]
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No sound…"
+   }
+  ],
+  "sung": "No sound…",
+  "start": 272.81,
+  "end": 273.77,
+  "words": [
+   272.81,
+   272.95
+  ]
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No past…"
+   }
+  ],
+  "sung": "No past…",
+  "start": 275.13,
+  "end": 276.58,
+  "words": [
+   275.13,
+   275.45
+  ]
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Unbound…"
+   }
+  ],
+  "sung": "Unbound…",
+  "start": 278.05,
+  "end": 281.31,
+  "words": [
+   278.05
+  ]
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings, no trace remains"
+   }
+  ],
+  "sung": "Songs no one sings, no trace remains",
+  "start": 281.33,
+  "end": 285.57,
+  "words": [
+   281.33,
+   281.61,
+   282.05,
+   282.49,
+   283.57,
+   283.93,
+   284.59
+  ]
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No echo caught in time or name"
+   }
+  ],
+  "sung": "No echo caught in time or name",
+  "start": 285.59,
+  "end": 290.57,
+  "words": [
+   285.59,
+   285.91,
+   286.35,
+   287.11,
+   287.77,
+   289.07,
+   289.63
+  ]
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings are truly gone"
+   }
+  ],
+  "sung": "Songs no one sings are truly gone",
+  "start": 290.59,
+  "end": 295.01,
+  "words": [
+   290.59,
+   290.99,
+   291.49,
+   291.95,
+   292.77,
+   293.39,
+   294.01
+  ]
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No past to hold, no thread to draw on"
+   }
+  ],
+  "sung": "No past to hold, no thread to draw on",
+  "start": 295.03,
+  "end": 299.73,
+  "words": [
+   295.03,
+   295.27,
+   295.57,
+   295.89,
+   296.61,
+   296.91,
+   297.67,
+   298.41,
+   298.91
+  ]
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice remains, no truth to bring"
+   }
+  ],
+  "sung": "No voice remains, no truth to bring",
+  "start": 299.75,
+  "end": 303.47,
+  "words": [
+   299.75,
+   300.03,
+   300.31,
+   301.55,
+   301.71,
+   302.11,
+   302.67
+  ]
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No memory of anything"
+   }
+  ],
+  "sung": "No memory of anything",
+  "start": 303.49,
+  "end": 308.25,
+  "words": [
+   303.49,
+   304.01,
+   305.13,
+   306.29
+  ]
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Songs no one sings fade into none…"
+   }
+  ],
+  "sung": "Songs no one sings fade into none…",
+  "start": 308.31,
+  "end": 312.78,
+  "words": [
+   308.31,
+   308.59,
+   309.15,
+   309.59,
+   310.45,
+   311.19,
+   312.03
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "As if they never… had begun…"
+   }
+  ],
+  "sung": "As if they never… had begun…",
+  "start": 313.47,
+  "end": 318.63,
+  "words": [
+   313.47,
+   313.71,
+   314.03,
+   314.41,
+   317.15,
+   317.69
+  ]
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And silence…"
+   }
+  ],
+  "sung": "And silence…",
+  "start": 322.9,
+  "end": 324.4,
+  "words": [
+   322.9,
+   323.36
+  ]
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Takes all…"
+   }
+  ],
+  "sung": "Takes all…",
+  "start": 326.7,
+  "end": 329.4,
+  "words": [
+   326.7,
+   328.17
+  ]
+ }
+]

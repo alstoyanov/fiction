@@ -25,3 +25,15 @@ stems/
 
 # OS
 .DS_Store
+
+# Lyric videos: environment and rendered files
+video/.venv/
+__pycache__/
+video/projects/**/bg/
+video/projects/**/cache/
+video/projects/**/timeline/
+video/projects/**/*.mp4
+video/projects/**/proof.ass
+video/projects/**/job*.json
+video/depth/
+video/projects/**/vocals.wav

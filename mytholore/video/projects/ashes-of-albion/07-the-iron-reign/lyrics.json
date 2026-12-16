@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where once a king was crowned by honor"
+   }
+  ],
+  "sung": "Where once a king was crowned by honor"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now power rises, stripped and bare"
+   }
+  ],
+  "sung": "Now power rises, stripped and bare"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No sacred right, no voice of justice"
+   }
+  ],
+  "sung": "No sacred right, no voice of justice"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only the will of those who dare"
+   }
+  ],
+  "sung": "Only the will of those who dare"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The throne is taken, not inherited"
+   }
+  ],
+  "sung": "The throne is taken, not inherited"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No blessing marks the hand that claims"
+   }
+  ],
+  "sung": "No blessing marks the hand that claims"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what now rules is not a kingdom"
+   }
+  ],
+  "sung": "For what now rules is not a kingdom"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But shifting force without a name"
+   }
+  ],
+  "sung": "But shifting force without a name"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No oath…"
+   }
+  ],
+  "sung": "No oath…"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No law…"
+   }
+  ],
+  "sung": "No law…"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign begins to rise"
+   }
+  ],
+  "sung": "The iron reign begins to rise"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth remains behind its eyes"
+   }
+  ],
+  "sung": "No truth remains behind its eyes"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign does not pretend"
+   }
+  ],
+  "sung": "The iron reign does not pretend"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "To serve a cause, to reach an end"
+   }
+  ],
+  "sung": "To serve a cause, to reach an end"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No crown to bless, no god to see"
+   }
+  ],
+  "sung": "No crown to bless, no god to see"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No bond of shared identity"
+   }
+  ],
+  "sung": "No bond of shared identity"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign will take its place"
+   }
+  ],
+  "sung": "The iron reign will take its place"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And grind the world to cold embrace"
+   }
+  ],
+  "sung": "And grind the world to cold embrace"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Mordred lives beyond the battlefield"
+   }
+  ],
+  "sung": "Mordred lives beyond the battlefield"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not in body, but in design"
+   }
+  ],
+  "sung": "Not in body, but in design"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what he broke has left an opening"
+   }
+  ],
+  "sung": "For what he broke has left an opening"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where lesser hands now draw the line"
+   }
+  ],
+  "sung": "Where lesser hands now draw the line"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No single ruler holds dominion"
+   }
+  ],
+  "sung": "No single ruler holds dominion"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But many rise to carve their share"
+   }
+  ],
+  "sung": "But many rise to carve their share"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And every claim is born from silence"
+   }
+  ],
+  "sung": "And every claim is born from silence"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where none remain who truly care"
+   }
+  ],
+  "sung": "Where none remain who truly care"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No unity"
+   }
+  ],
+  "sung": "No unity"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No whole"
+   }
+  ],
+  "sung": "No whole"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign begins to rise"
+   }
+  ],
+  "sung": "The iron reign begins to rise"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth remains behind its eyes"
+   }
+  ],
+  "sung": "No truth remains behind its eyes"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign does not pretend"
+   }
+  ],
+  "sung": "The iron reign does not pretend"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "To serve a cause, to reach an end"
+   }
+  ],
+  "sung": "To serve a cause, to reach an end"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No crown to bless, no god to see"
+   }
+  ],
+  "sung": "No crown to bless, no god to see"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No bond of shared identity"
+   }
+  ],
+  "sung": "No bond of shared identity"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign will take its place"
+   }
+  ],
+  "sung": "The iron reign will take its place"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And grind the world to cold embrace"
+   }
+  ],
+  "sung": "And grind the world to cold embrace"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The fields are worked, the wars continue"
+   }
+  ],
+  "sung": "The fields are worked, the wars continue"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none can say for what they stand"
+   }
+  ],
+  "sung": "But none can say for what they stand"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was once a greater purpose"
+   }
+  ],
+  "sung": "For what was once a greater purpose"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Has slipped away from mortal hands"
+   }
+  ],
+  "sung": "Has slipped away from mortal hands"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And in its place, a harder order"
+   }
+  ],
+  "sung": "And in its place, a harder order"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Takes its shape in fear and need"
+   }
+  ],
+  "sung": "Takes its shape in fear and need"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not bound by honor, oath, or meaning"
+   }
+  ],
+  "sung": "Not bound by honor, oath, or meaning"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But only by the will to lead"
+   }
+  ],
+  "sung": "But only by the will to lead"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No faith…"
+   }
+  ],
+  "sung": "No faith…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No grace…"
+   }
+  ],
+  "sung": "No grace…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No soul…"
+   }
+  ],
+  "sung": "No soul…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only place…"
+   }
+  ],
+  "sung": "Only place…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign will never fall"
+   }
+  ],
+  "sung": "The iron reign will never fall"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "For nothing stands beneath it all"
+   }
+  ],
+  "sung": "For nothing stands beneath it all"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign does not decay"
+   }
+  ],
+  "sung": "The iron reign does not decay"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "It feeds on what has gone away"
+   }
+  ],
+  "sung": "It feeds on what has gone away"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No past remains, no truth to bring"
+   }
+  ],
+  "sung": "No past remains, no truth to bring"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No memory of a better king"
+   }
+  ],
+  "sung": "No memory of a better king"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The iron reign is all that stays…"
+   }
+  ],
+  "sung": "The iron reign is all that stays…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A colder end to fading days…"
+   }
+  ],
+  "sung": "A colder end to fading days…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And still…"
+   }
+  ],
+  "sung": "And still…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It holds…"
+   }
+  ],
+  "sung": "It holds…"
+ }
+]

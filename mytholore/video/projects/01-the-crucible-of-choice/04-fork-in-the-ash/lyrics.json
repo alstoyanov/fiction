@@ -1,0 +1,761 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Left."
+   }
+  ],
+  "sung": "Left."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Right."
+   }
+  ],
+  "sung": "Right."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Left."
+   }
+  ],
+  "sung": "Left."
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Right."
+   }
+  ],
+  "sung": "Right."
+ },
+ {
+  "id": 5,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Both of them burning."
+   }
+  ],
+  "sung": "Both of them burning."
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Heart rate's at one-forty and the ground is still warm,"
+   }
+  ],
+  "sung": "Heart rate's at one-forty and the ground is still warm,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "two roads through the ashes where the old life was before,"
+   }
+  ],
+  "sung": "two roads through the ashes where the old life was before,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "left road's the safe one: paycheck, porch and a name,"
+   }
+  ],
+  "sung": "left road's the safe one: paycheck, porch and a name,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "right road's the dream with no net, no floor, no frame,"
+   }
+  ],
+  "sung": "right road's the dream with no net, no floor, no frame,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "left road, I lose the fire, slow, a little every year,"
+   }
+  ],
+  "sung": "left road, I lose the fire, slow, a little every year,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "right road, I lose the people who have always kept me here,"
+   }
+  ],
+  "sung": "right road, I lose the people who have always kept me here,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm counting, I'm counting, I'm counting every cost,"
+   }
+  ],
+  "sung": "and I'm counting, I'm counting, I'm counting every cost,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every road I take's a list of everything I've lost,"
+   }
+  ],
+  "sung": "every road I take's a list of everything I've lost,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the clock is in my chest and it's beating like a fist,"
+   }
+  ],
+  "sung": "and the clock is in my chest and it's beating like a fist,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "standing still's a choice too, and it's the worst one on the list."
+   }
+  ],
+  "sung": "standing still's a choice too, and it's the worst one on the list."
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Can't breathe, choose!"
+   }
+  ],
+  "sung": "Can't breathe, choose!"
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Can't think, choose!"
+   }
+  ],
+  "sung": "Can't think, choose!"
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Every second that I stand here is a second that I lose!"
+   }
+  ],
+  "sung": "Every second that I stand here is a second that I lose!"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Standing at the fork in the ash!"
+   }
+  ],
+  "sung": "Standing at the fork in the ash!"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Both roads are burning! Both roads are burning!"
+   }
+  ],
+  "sung": "Both roads are burning! Both roads are burning!"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "No path without a price,"
+   }
+  ],
+  "sung": "No path without a price,"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no door without a sacrifice!"
+   }
+  ],
+  "sung": "no door without a sacrifice!"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Standing at the fork in the ash!"
+   }
+  ],
+  "sung": "Standing at the fork in the ash!"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And the road behind is gone, there's no returning!"
+   }
+  ],
+  "sung": "And the road behind is gone, there's no returning!"
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I can bleed for what I chose,"
+   }
+  ],
+  "sung": "I can bleed for what I chose,"
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "or bleed for what I didn't!"
+   }
+  ],
+  "sung": "or bleed for what I didn't!"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Mind's a browser and there's a hundred tabs open,"
+   }
+  ],
+  "sung": "Mind's a browser and there's a hundred tabs open,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every one of them's a future and in every one I'm choking,"
+   }
+  ],
+  "sung": "every one of them's a future and in every one I'm choking,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "in this one I'm rich, and I'm lonely in a tower,"
+   }
+  ],
+  "sung": "in this one I'm rich, and I'm lonely in a tower,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "in this one I'm loved, and I'm bitter by the hour,"
+   }
+  ],
+  "sung": "in this one I'm loved, and I'm bitter by the hour,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "in this one I'm forty and I never took the leap,"
+   }
+  ],
+  "sung": "in this one I'm forty and I never took the leap,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "in this one I leapt, and now I'm crying in my sleep,"
+   }
+  ],
+  "sung": "in this one I leapt, and now I'm crying in my sleep,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "simulations stacking up like bodies on the floor,"
+   }
+  ],
+  "sung": "simulations stacking up like bodies on the floor,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every one I close's a someone I won't be anymore,"
+   }
+  ],
+  "sung": "every one I close's a someone I won't be anymore,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "'cause that's what choosing is: it's a murder of the maybes,"
+   }
+  ],
+  "sung": "'cause that's what choosing is: it's a murder of the maybes,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's a funeral for every other me who couldn't save me,"
+   }
+  ],
+  "sung": "it's a funeral for every other me who couldn't save me,"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm frozen, I'm frozen, I'm a statue made of \"what if,\""
+   }
+  ],
+  "sung": "and I'm frozen, I'm frozen, I'm a statue made of \"what if,\""
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "while the fire eats the crossroads and it doesn't care which I pick."
+   }
+  ],
+  "sung": "while the fire eats the crossroads and it doesn't care which I pick."
+ },
+ {
+  "id": 39,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Can't breathe, choose!"
+   }
+  ],
+  "sung": "Can't breathe, choose!"
+ },
+ {
+  "id": 40,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Can't think, choose!"
+   }
+  ],
+  "sung": "Can't think, choose!"
+ },
+ {
+  "id": 41,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Every second that I stand here is a second that I lose!"
+   }
+  ],
+  "sung": "Every second that I stand here is a second that I lose!"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Standing at the fork in the ash!"
+   }
+  ],
+  "sung": "Standing at the fork in the ash!"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Both roads are burning! Both roads are burning!"
+   }
+  ],
+  "sung": "Both roads are burning! Both roads are burning!"
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "No path without a price,"
+   }
+  ],
+  "sung": "No path without a price,"
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no door without a sacrifice!"
+   }
+  ],
+  "sung": "no door without a sacrifice!"
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Standing at the fork in the ash!"
+   }
+  ],
+  "sung": "Standing at the fork in the ash!"
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And the road behind is gone, there's no returning!"
+   }
+  ],
+  "sung": "And the road behind is gone, there's no returning!"
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I can bleed for what I chose,"
+   }
+  ],
+  "sung": "I can bleed for what I chose,"
+ },
+ {
+  "id": 49,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "or bleed for what I didn't!"
+   }
+  ],
+  "sung": "or bleed for what I didn't!"
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Breathe."
+   }
+  ],
+  "sung": "Breathe."
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "There is no right road."
+   }
+  ],
+  "sung": "There is no right road."
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "There's only the road you walk..."
+   }
+  ],
+  "sung": "There's only the road you walk..."
+ },
+ {
+  "id": 53,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the one you don't."
+   }
+  ],
+  "sung": "and the one you don't."
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So I kneel down in the ash and put my palm against the ground,"
+   }
+  ],
+  "sung": "So I kneel down in the ash and put my palm against the ground,"
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's still warm from all the bridges and the years that I burned down,"
+   }
+  ],
+  "sung": "it's still warm from all the bridges and the years that I burned down,"
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I take a handful of it and I rub it on my face,"
+   }
+  ],
+  "sung": "and I take a handful of it and I rub it on my face,"
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "let it mark me like a soldier for whatever takes its place,"
+   }
+  ],
+  "sung": "let it mark me like a soldier for whatever takes its place,"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I won't know if I was right, I won't know it for years,"
+   }
+  ],
+  "sung": "I won't know if I was right, I won't know it for years,"
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'll miss the other me, I'll owe him all my tears,"
+   }
+  ],
+  "sung": "I'll miss the other me, I'll owe him all my tears,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but a man who never chooses lets the fire choose for him,"
+   }
+  ],
+  "sung": "but a man who never chooses lets the fire choose for him,"
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "so I'm stepping off the line now. Let the burning begin."
+   }
+  ],
+  "sung": "so I'm stepping off the line now. Let the burning begin."
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Standing at the fork in the ash!"
+   }
+  ],
+  "sung": "Standing at the fork in the ash!"
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Both roads are burning! Both roads are burning!"
+   }
+  ],
+  "sung": "Both roads are burning! Both roads are burning!"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "No path without a price,"
+   }
+  ],
+  "sung": "No path without a price,"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no door without a sacrifice!"
+   }
+  ],
+  "sung": "no door without a sacrifice!"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Standing at the fork in the ash!"
+   }
+  ],
+  "sung": "Standing at the fork in the ash!"
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And the road behind is gone, there's no returning!"
+   }
+  ],
+  "sung": "And the road behind is gone, there's no returning!"
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I will bleed for what I chose,"
+   }
+  ],
+  "sung": "I will bleed for what I chose,"
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and not for what I didn't!"
+   }
+  ],
+  "sung": "and not for what I didn't!"
+ }
+]

@@ -1,0 +1,1061 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Same stage."
+   }
+  ],
+  "sung": "Same stage.",
+  "start": 13.8,
+  "end": 14.9,
+  "p": 0.36,
+  "hold": 1.0
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Same lights."
+   }
+  ],
+  "sung": "Same lights.",
+  "start": 16.2,
+  "end": 17.4,
+  "p": 0.96,
+  "hold": 1.0
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Same crowd."
+   }
+  ],
+  "sung": "Same crowd.",
+  "start": 18.75,
+  "end": 20.0,
+  "p": 0.97,
+  "hold": 1.2
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Different ending."
+   }
+  ],
+  "sung": "Different ending.",
+  "start": 22.45,
+  "end": 23.6,
+  "p": 0.02,
+  "hold": 2.2
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm standing in the spotlight with my fingers on the edge,"
+   }
+  ],
+  "sung": "I'm standing in the spotlight with my fingers on the edge,",
+  "start": 48.4,
+  "end": 50.94,
+  "p": 0.81
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the crowd is getting quiet like they know I'm on a ledge,"
+   }
+  ],
+  "sung": "and the crowd is getting quiet like they know I'm on a ledge,",
+  "start": 50.98,
+  "end": 53.28,
+  "p": 0.87
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the glue is pulling skin, and the skin is pulling back,"
+   }
+  ],
+  "sung": "and the glue is pulling skin, and the skin is pulling back,",
+  "start": 53.42,
+  "end": 55.8,
+  "p": 0.92
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's screaming \"keep it on, man, you'll lose it all for that,\""
+   }
+  ],
+  "sung": "and it's screaming \"keep it on, man, you'll lose it all for that,\"",
+  "start": 55.88,
+  "end": 58.2,
+  "p": 0.82
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "lose the jokes, lose the job, lose the friends who loved the show,"
+   }
+  ],
+  "sung": "lose the jokes, lose the job, lose the friends who loved the show,",
+  "start": 58.28,
+  "end": 60.76,
+  "p": 0.88
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "lose the \"proud of you\" from Dad, lose the people I don't know,"
+   }
+  ],
+  "sung": "lose the \"proud of you\" from Dad, lose the people I don't know,",
+  "start": 60.76,
+  "end": 63.18,
+  "p": 0.74
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm counting what it costs me, and the number's getting high,"
+   }
+  ],
+  "sung": "and I'm counting what it costs me, and the number's getting high,",
+  "start": 63.36,
+  "end": 65.62,
+  "p": 0.72
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but I've already paid double every night to live a lie,"
+   }
+  ],
+  "sung": "but I've already paid double every night to live a lie,",
+  "start": 65.72,
+  "end": 68.06,
+  "p": 0.94
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "so I dig my nails in deeper and I pull with all I've got,"
+   }
+  ],
+  "sung": "so I dig my nails in deeper and I pull with all I've got,",
+  "start": 68.16,
+  "end": 70.54,
+  "p": 0.89
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's tearing like a bandage from a wound that I forgot,"
+   }
+  ],
+  "sung": "and it's tearing like a bandage from a wound that I forgot,",
+  "start": 70.66,
+  "end": 73.08,
+  "p": 0.86
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the porcelain is cracking from the forehead to the jaw,"
+   }
+  ],
+  "sung": "and the porcelain is cracking from the forehead to the jaw,",
+  "start": 73.1,
+  "end": 75.54,
+  "p": 0.96
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the whole house holds its breath, and I let them see it all."
+   }
+  ],
+  "sung": "and the whole house holds its breath, and I let them see it all.",
+  "start": 75.64,
+  "end": 78.56,
+  "p": 0.8
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more smiling on cue! No more laughing on command!"
+   }
+  ],
+  "sung": "No more smiling on cue! No more laughing on command!",
+  "start": 78.56,
+  "end": 83.32,
+  "p": 0.75
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more changing what I think for a clap from a stranger's hand!"
+   }
+  ],
+  "sung": "No more changing what I think for a clap from a stranger's hand!",
+  "start": 83.52,
+  "end": 88.1,
+  "p": 0.92
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more bowing to the balcony! No more playing to the crowd!"
+   }
+  ],
+  "sung": "No more bowing to the balcony! No more playing to the crowd!",
+  "start": 88.1,
+  "end": 93.2,
+  "p": 0.94
+ },
+ {
+  "id": 20,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "This is me, this is me, and I'm saying it out loud..."
+   }
+  ],
+  "sung": "This is me, this is me, and I'm saying it out loud...",
+  "start": 93.26,
+  "end": 98.18,
+  "p": 0.83
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE\nMASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!",
+  "start": 98.2,
+  "end": 99.46,
+  "p": 0.83
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let the whole\nroom see!"
+   }
+  ],
+  "sung": "Let the whole room see!",
+  "start": 99.6,
+  "end": 100.94,
+  "p": 0.86
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every crack,\nevery scar"
+   }
+  ],
+  "sung": "Every crack, every scar,",
+  "start": 100.96,
+  "end": 102.26,
+  "p": 0.85
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "every piece\nof me!"
+   }
+  ],
+  "sung": "every piece of me!",
+  "start": 102.4,
+  "end": 103.38,
+  "p": 0.73
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "If they leave,\nlet 'em leave"
+   }
+  ],
+  "sung": "If they leave, let 'em leave,",
+  "start": 103.42,
+  "end": 104.7,
+  "p": 0.69
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I'm not acting\nanymore!"
+   }
+  ],
+  "sung": "I'm not acting anymore!",
+  "start": 104.78,
+  "end": 108.04,
+  "p": 0.79
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE\nMASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!",
+  "start": 108.08,
+  "end": 109.4,
+  "p": 0.82
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let it, let it, let it hit the floor!"
+   }
+  ],
+  "sung": "Let it, let it, let it hit the floor!",
+  "start": 111.72,
+  "end": 114.3,
+  "p": 0.54
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Yeah, yeah, yeah!"
+   }
+  ],
+  "sung": "Yeah, yeah, yeah!",
+  "start": 115.74,
+  "end": 117.28,
+  "p": 0.81
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Here's the stranger from the mirror, and he's tired, and he's real,"
+   }
+  ],
+  "sung": "Here's the stranger from the mirror, and he's tired, and he's real,",
+  "start": 117.6,
+  "end": 120.06,
+  "p": 0.81
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the \"never better\" liar, and he's telling how I feel,"
+   }
+  ],
+  "sung": "here's the \"never better\" liar, and he's telling how I feel,",
+  "start": 120.18,
+  "end": 122.46,
+  "p": 0.77
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the man in the kitchen with the cereal and the shame,"
+   }
+  ],
+  "sung": "here's the man in the kitchen with the cereal and the shame,",
+  "start": 122.56,
+  "end": 125.1,
+  "p": 0.89
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the ding I didn't answer, I don't need you to say my name,"
+   }
+  ],
+  "sung": "here's the ding I didn't answer, I don't need you to say my name,",
+  "start": 125.1,
+  "end": 127.7,
+  "p": 0.87
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the hypocrite, both faces, and they've finally made peace,"
+   }
+  ],
+  "sung": "here's the hypocrite, both faces, and they've finally made peace,",
+  "start": 127.9,
+  "end": 130.26,
+  "p": 0.76
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the critics in my head, and I'm cancelling their lease,"
+   }
+  ],
+  "sung": "here's the critics in my head, and I'm cancelling their lease,",
+  "start": 130.66,
+  "end": 133.0,
+  "p": 0.87
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the gold frame with no picture, and I'm taking it off the wall,"
+   }
+  ],
+  "sung": "here's the gold frame with no picture, and I'm taking it off the wall,",
+  "start": 133.04,
+  "end": 135.46,
+  "p": 0.88
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the hundred in the glass, and I'm the hand that broke them all,"
+   }
+  ],
+  "sung": "here's the hundred in the glass, and I'm the hand that broke them all,",
+  "start": 135.5,
+  "end": 137.9,
+  "p": 0.89
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the box out of the closet, and the notebooks from that year,"
+   }
+  ],
+  "sung": "here's the box out of the closet, and the notebooks from that year,",
+  "start": 137.98,
+  "end": 140.36,
+  "p": 0.96
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "here's the kid who hid inside the frame, and I'm telling him \"you're here,\""
+   }
+  ],
+  "sung": "here's the kid who hid inside the frame, and I'm telling him \"you're here,\"",
+  "start": 140.44,
+  "end": 142.84,
+  "p": 0.74
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's ugly, and it's honest, and it's shaking, and it's mine,"
+   }
+  ],
+  "sung": "and it's ugly, and it's honest, and it's shaking, and it's mine,",
+  "start": 143.04,
+  "end": 145.32,
+  "p": 0.81
+ },
+ {
+  "id": 41,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's the first thing\nI have ever shown you\nthat wasn't polished up to shine."
+   }
+  ],
+  "sung": "and it's the first thing I have ever shown you that wasn't polished up to shine.",
+  "start": 145.34,
+  "end": 148.72,
+  "p": 0.9
+ },
+ {
+  "id": 42,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more smiling on cue! No more laughing on command!"
+   }
+  ],
+  "sung": "No more smiling on cue! No more laughing on command!",
+  "start": 148.92,
+  "end": 153.56,
+  "p": 0.84
+ },
+ {
+  "id": 43,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more changing what I think for a clap from a stranger's hand!"
+   }
+  ],
+  "sung": "No more changing what I think for a clap from a stranger's hand!",
+  "start": 153.56,
+  "end": 158.52,
+  "p": 0.95
+ },
+ {
+  "id": 44,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No more bowing to the balcony! No more playing to the crowd!"
+   }
+  ],
+  "sung": "No more bowing to the balcony! No more playing to the crowd!",
+  "start": 158.52,
+  "end": 163.7,
+  "p": 0.9
+ },
+ {
+  "id": 45,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "This is me, this is me, and I'm saying it out loud..."
+   }
+  ],
+  "sung": "This is me, this is me, and I'm saying it out loud...",
+  "start": 163.7,
+  "end": 168.46,
+  "p": 0.77
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE\nMASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!",
+  "start": 168.56,
+  "end": 169.9,
+  "p": 0.81
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let the whole\nroom see!"
+   }
+  ],
+  "sung": "Let the whole room see!",
+  "start": 169.9,
+  "end": 171.26,
+  "p": 0.83
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every crack,\nevery scar"
+   }
+  ],
+  "sung": "Every crack, every scar,",
+  "start": 171.26,
+  "end": 172.52,
+  "p": 0.79
+ },
+ {
+  "id": 49,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "every piece\nof me!"
+   }
+  ],
+  "sung": "every piece of me!",
+  "start": 172.52,
+  "end": 173.66,
+  "p": 0.73
+ },
+ {
+  "id": 50,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "If they leave,\nlet 'em leave"
+   }
+  ],
+  "sung": "If they leave, let 'em leave,",
+  "start": 173.66,
+  "end": 174.92,
+  "p": 0.87
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I'm not acting\nanymore!"
+   }
+  ],
+  "sung": "I'm not acting anymore!",
+  "start": 174.98,
+  "end": 178.24,
+  "p": 0.86
+ },
+ {
+  "id": 52,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE\nMASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!",
+  "start": 178.24,
+  "end": 179.55,
+  "p": 0.97
+ },
+ {
+  "id": 53,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let it, let it, let it hit the floor!"
+   }
+  ],
+  "sung": "Let it, let it, let it hit the floor!",
+  "start": 181.92,
+  "end": 184.45,
+  "p": 0.34
+ },
+ {
+  "id": 54,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "This is me."
+   }
+  ],
+  "sung": "This is me.",
+  "start": 189.5,
+  "end": 190.15,
+  "p": 0.44,
+  "hold": 2.5
+ },
+ {
+  "id": 55,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Some of them are leaving."
+   }
+  ],
+  "sung": "Some of them are leaving.",
+  "start": 193.85,
+  "end": 194.75,
+  "p": 0.82,
+  "hold": 1.6
+ },
+ {
+  "id": 56,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Let them."
+   }
+  ],
+  "sung": "Let them.",
+  "start": 197.64,
+  "end": 198.0,
+  "p": 0.0,
+  "hold": 2.6
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And it hurts, and it hurts, and it hurts..."
+   }
+  ],
+  "sung": "And it hurts, and it hurts, and it hurts...",
+  "start": 205.62,
+  "end": 209.3,
+  "p": 0.63
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Yeah, it hurts, I'm not gonna lie about the lying,"
+   }
+  ],
+  "sung": "Yeah, it hurts, I'm not gonna lie about the lying,",
+  "start": 209.5,
+  "end": 211.2,
+  "p": 0.63
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "there's a cost to every honest word, a little bit of dying,"
+   }
+  ],
+  "sung": "there's a cost to every honest word, a little bit of dying,",
+  "start": 211.4,
+  "end": 213.8,
+  "p": 0.89
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and some of them were never friends, they were customers who paid,"
+   }
+  ],
+  "sung": "and some of them were never friends, they were customers who paid,",
+  "start": 213.84,
+  "end": 216.1,
+  "p": 0.85
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and some of them I'll miss for good, and I'll miss them every day,"
+   }
+  ],
+  "sung": "and some of them I'll miss for good, and I'll miss them every day,",
+  "start": 216.1,
+  "end": 218.54,
+  "p": 0.89
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the ones still sitting in the dark with the mask down on the floor,"
+   }
+  ],
+  "sung": "but the ones still sitting in the dark with the mask down on the floor,",
+  "start": 218.62,
+  "end": 221.08,
+  "p": 0.88
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "they're the first ones in my life who ever saw me, and that's worth more"
+   }
+  ],
+  "sung": "they're the first ones in my life who ever saw me, and that's worth more",
+  "start": 221.08,
+  "end": 223.78,
+  "p": 0.91
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "than the roses, than the thunder, than the curtain call and the applause,"
+   }
+  ],
+  "sung": "than the roses, than the thunder, than the curtain call and the applause,",
+  "start": 224.0,
+  "end": 226.2,
+  "p": 0.73
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'll take one pair of eyes that know me\nover every crowd that ever was."
+   }
+  ],
+  "sung": "I'll take one pair of eyes that know me over every crowd that ever was.",
+  "start": 226.28,
+  "end": 229.25,
+  "p": 0.78
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE\nMASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!",
+  "start": 230.45,
+  "end": 232.1,
+  "p": 0.8
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let the whole\nroom see!"
+   }
+  ],
+  "sung": "Let the whole room see!",
+  "start": 232.1,
+  "end": 233.3,
+  "p": 0.8
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every crack,\nevery scar"
+   }
+  ],
+  "sung": "Every crack, every scar,",
+  "start": 233.3,
+  "end": 234.66,
+  "p": 0.87
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "every piece\nof me!"
+   }
+  ],
+  "sung": "every piece of me!",
+  "start": 234.66,
+  "end": 235.82,
+  "p": 0.83
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "If they leave,\nlet 'em leave"
+   }
+  ],
+  "sung": "If they leave, let 'em leave,",
+  "start": 235.84,
+  "end": 237.04,
+  "p": 0.86
+ },
+ {
+  "id": 71,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "I'm not acting\nanymore!"
+   }
+  ],
+  "sung": "I'm not acting anymore!",
+  "start": 237.06,
+  "end": 239.0,
+  "p": 0.73
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "TAKE THE\nMASK OFF!"
+   }
+  ],
+  "sung": "TAKE THE MASK OFF!",
+  "start": 242.8,
+  "end": 244.4,
+  "p": 0.57
+ },
+ {
+  "id": 73,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Let it hit\nthe floor!"
+   }
+  ],
+  "sung": "(Let it hit the floor!)",
+  "start": 246.88,
+  "end": 249.0,
+  "p": 0.45
+ },
+ {
+  "id": 74,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "There."
+   }
+  ],
+  "sung": "There.",
+  "start": 256.12,
+  "end": 256.6,
+  "p": 0.34,
+  "hold": 2.2
+ },
+ {
+  "id": 75,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "That's my face."
+   }
+  ],
+  "sung": "That's my face.",
+  "start": 261.75,
+  "end": 262.65,
+  "p": 0.95,
+  "hold": 6
+ }
+]

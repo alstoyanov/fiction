@@ -1,0 +1,827 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "The house is on fire."
+   }
+  ],
+  "sung": "The house is on fire."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It was always going to be on fire."
+   }
+  ],
+  "sung": "It was always going to be on fire."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "The only question left..."
+   }
+  ],
+  "sung": "The only question left..."
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "is what I do in it."
+   }
+  ],
+  "sung": "is what I do in it."
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Phone rings at three, and it's the news that you don't want,"
+   }
+  ],
+  "sung": "Phone rings at three, and it's the news that you don't want,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "somebody's sick, somebody's gone, somebody's done,"
+   }
+  ],
+  "sung": "somebody's sick, somebody's gone, somebody's done,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "market crashed, job's gone, landlord at the door,"
+   }
+  ],
+  "sung": "market crashed, job's gone, landlord at the door,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "world up on the screen like it's gearing up for war,"
+   }
+  ],
+  "sung": "world up on the screen like it's gearing up for war,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm trying to hold the walls up with my bare hands,"
+   }
+  ],
+  "sung": "and I'm trying to hold the walls up with my bare hands,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "like if I push hard enough, I'll make the chaos understand,"
+   }
+  ],
+  "sung": "like if I push hard enough, I'll make the chaos understand,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "like if I worry long enough, I'm gonna stop the rain,"
+   }
+  ],
+  "sung": "like if I worry long enough, I'm gonna stop the rain,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "like if I scream at the storm, it's gonna listen and change,"
+   }
+  ],
+  "sung": "like if I scream at the storm, it's gonna listen and change,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but it doesn't. It doesn't. The fire doesn't care,"
+   }
+  ],
+  "sung": "but it doesn't. It doesn't. The fire doesn't care,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it doesn't read my prayers, it doesn't know I'm there,"
+   }
+  ],
+  "sung": "it doesn't read my prayers, it doesn't know I'm there,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I spent my whole life thinking control was a wall,"
+   }
+  ],
+  "sung": "and I spent my whole life thinking control was a wall,"
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "when control was just a fist I had clenched around it all."
+   }
+  ],
+  "sung": "when control was just a fist I had clenched around it all."
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So let go of the walls, let go of the walls,"
+   }
+  ],
+  "sung": "So let go of the walls, let go of the walls,"
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the ceiling's coming down, and the ceiling always falls,"
+   }
+  ],
+  "sung": "the ceiling's coming down, and the ceiling always falls,"
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the one thing in this building that the fire can't take"
+   }
+  ],
+  "sung": "but the one thing in this building that the fire can't take"
+ },
+ {
+  "id": 20,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "is the choice of who I am while everything else breaks..."
+   }
+  ],
+  "sung": "is the choice of who I am while everything else breaks..."
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I can't stop the fire, but I choose which way I turn!"
+   }
+  ],
+  "sung": "I can't stop the fire, but I choose which way I turn!"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Everything I love could be ashes in an hour,"
+   }
+  ],
+  "sung": "Everything I love could be ashes in an hour,"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the fire doesn't get my power!"
+   }
+  ],
+  "sung": "but the fire doesn't get my power!"
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!"
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "In the middle of the flames, I'm the one who chooses!"
+   }
+  ],
+  "sung": "In the middle of the flames, I'm the one who chooses!"
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "My hands, my voice, my heart, my word!"
+   }
+  ],
+  "sung": "My hands, my voice, my heart, my word!"
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN!"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "There was a man in a camp who lost his wife and his name,"
+   }
+  ],
+  "sung": "There was a man in a camp who lost his wife and his name,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "lost his work and his weight, lost his family to the flames,"
+   }
+  ],
+  "sung": "lost his work and his weight, lost his family to the flames,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and he wrote that they could strip him of everything but one:"
+   }
+  ],
+  "sung": "and he wrote that they could strip him of everything but one:"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the way he'd meet the morning, every morning, till it's done,"
+   }
+  ],
+  "sung": "the way he'd meet the morning, every morning, till it's done,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm sitting here complaining 'cause the Wi-Fi's slow,"
+   }
+  ],
+  "sung": "and I'm sitting here complaining 'cause the Wi-Fi's slow,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "'cause somebody cut me off, 'cause the plan didn't go,"
+   }
+  ],
+  "sung": "'cause somebody cut me off, 'cause the plan didn't go,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I let it run my day, I let it run my blood,"
+   }
+  ],
+  "sung": "and I let it run my day, I let it run my blood,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "let every spark that hits me burn me up like I'm made of wood,"
+   }
+  ],
+  "sung": "let every spark that hits me burn me up like I'm made of wood,"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "nah. I'm iron. Put me in it. I'll come out a blade,"
+   }
+  ],
+  "sung": "nah. I'm iron. Put me in it. I'll come out a blade,"
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every fire that tried to end me is the fire where I'm made,"
+   }
+  ],
+  "sung": "every fire that tried to end me is the fire where I'm made,"
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I can't pick the weather, and I can't pick the flood,"
+   }
+  ],
+  "sung": "I can't pick the weather, and I can't pick the flood,"
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but I pick the man still standing when they're digging through the mud."
+   }
+  ],
+  "sung": "but I pick the man still standing when they're digging through the mud."
+ },
+ {
+  "id": 41,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So let go of the walls, let go of the walls,"
+   }
+  ],
+  "sung": "So let go of the walls, let go of the walls,"
+ },
+ {
+  "id": 42,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the ceiling's coming down, and the ceiling always falls,"
+   }
+  ],
+  "sung": "the ceiling's coming down, and the ceiling always falls,"
+ },
+ {
+  "id": 43,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the one thing in this building that the fire can't take"
+   }
+  ],
+  "sung": "but the one thing in this building that the fire can't take"
+ },
+ {
+  "id": 44,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "is the choice of who I am while everything else breaks..."
+   }
+  ],
+  "sung": "is the choice of who I am while everything else breaks..."
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!"
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I can't stop the fire, but I choose which way I turn!"
+   }
+  ],
+  "sung": "I can't stop the fire, but I choose which way I turn!"
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Everything I love could be ashes in an hour,"
+   }
+  ],
+  "sung": "Everything I love could be ashes in an hour,"
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the fire doesn't get my power!"
+   }
+  ],
+  "sung": "but the fire doesn't get my power!"
+ },
+ {
+  "id": 49,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!"
+ },
+ {
+  "id": 50,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "In the middle of the flames, I'm the one who chooses!"
+   }
+  ],
+  "sung": "In the middle of the flames, I'm the one who chooses!"
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "My hands, my voice, my heart, my word!"
+   }
+  ],
+  "sung": "My hands, my voice, my heart, my word!"
+ },
+ {
+  "id": 52,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN!"
+ },
+ {
+  "id": 53,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Breathe in the smoke."
+   }
+  ],
+  "sung": "Breathe in the smoke."
+ },
+ {
+  "id": 54,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Breathe out the fear."
+   }
+  ],
+  "sung": "Breathe out the fear."
+ },
+ {
+  "id": 55,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm not in control of the fire..."
+   }
+  ],
+  "sung": "I'm not in control of the fire..."
+ },
+ {
+  "id": 56,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm in control of here."
+   }
+  ],
+  "sung": "I'm in control of here."
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So I'm standing in the doorway and the beams are coming down,"
+   }
+  ],
+  "sung": "So I'm standing in the doorway and the beams are coming down,"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm carrying out the ones I can, I'm not running from the sound,"
+   }
+  ],
+  "sung": "and I'm carrying out the ones I can, I'm not running from the sound,"
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'll mourn the ones I couldn't, and I'll own the ones I lost,"
+   }
+  ],
+  "sung": "I'll mourn the ones I couldn't, and I'll own the ones I lost,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'll stop asking why it happened and I'll start paying the cost,"
+   }
+  ],
+  "sung": "I'll stop asking why it happened and I'll start paying the cost,"
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I won't pretend I'm fearless, I'm shaking in my skin,"
+   }
+  ],
+  "sung": "and I won't pretend I'm fearless, I'm shaking in my skin,"
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but shaking isn't quitting, and the shaking lets me in"
+   }
+  ],
+  "sung": "but shaking isn't quitting, and the shaking lets me in"
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "to the only room the fire never reaches, and it's mine:"
+   }
+  ],
+  "sung": "to the only room the fire never reaches, and it's mine:"
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the space between what happens and the second I decide."
+   }
+  ],
+  "sung": "the space between what happens and the second I decide."
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I can't stop the fire, but I choose which way I turn!"
+   }
+  ],
+  "sung": "I can't stop the fire, but I choose which way I turn!"
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Everything I love could be ashes in an hour,"
+   }
+  ],
+  "sung": "Everything I love could be ashes in an hour,"
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the fire doesn't get my power!"
+   }
+  ],
+  "sung": "but the fire doesn't get my power!"
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN! LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN! LET IT BURN!"
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "In the middle of the flames, I'm the one who chooses!"
+   }
+  ],
+  "sung": "In the middle of the flames, I'm the one who chooses!"
+ },
+ {
+  "id": 71,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "My hands, my voice, my heart, my word!"
+   }
+  ],
+  "sung": "My hands, my voice, my heart, my word!"
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "LET IT BURN!"
+   }
+  ],
+  "sung": "LET IT BURN!"
+ },
+ {
+  "id": 73,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It burned."
+   }
+  ],
+  "sung": "It burned."
+ },
+ {
+  "id": 74,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm still here."
+   }
+  ],
+  "sung": "I'm still here."
+ },
+ {
+  "id": 75,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I chose to be."
+   }
+  ],
+  "sung": "I chose to be."
+ }
+]

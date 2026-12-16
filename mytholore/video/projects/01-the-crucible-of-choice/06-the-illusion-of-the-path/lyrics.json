@@ -1,0 +1,915 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Step one: be good."
+   }
+  ],
+  "sung": "Step one: be good."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Step two: fit in."
+   }
+  ],
+  "sung": "Step two: fit in."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Step three: get the paper."
+   }
+  ],
+  "sung": "Step three: get the paper."
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Step four: get the job."
+   }
+  ],
+  "sung": "Step four: get the job."
+ },
+ {
+  "id": 5,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Step five: get the loan."
+   }
+  ],
+  "sung": "Step five: get the loan."
+ },
+ {
+  "id": 6,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Step six: get old."
+   }
+  ],
+  "sung": "Step six: get old."
+ },
+ {
+  "id": 7,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Step seven..."
+   }
+  ],
+  "sung": "Step seven..."
+ },
+ {
+  "id": 8,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Nah."
+   }
+  ],
+  "sung": "Nah."
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "They handed me a map the day that I could hold a crayon,"
+   }
+  ],
+  "sung": "They handed me a map the day that I could hold a crayon,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "a dotted line from cradle to a coffin with a payment plan on,"
+   }
+  ],
+  "sung": "a dotted line from cradle to a coffin with a payment plan on,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "\"go to school, get the grades, get the cap and the gown,"
+   }
+  ],
+  "sung": "\"go to school, get the grades, get the cap and the gown,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "get the cubicle, the car, the kids, the house in the right part of town,\""
+   }
+  ],
+  "sung": "get the cubicle, the car, the kids, the house in the right part of town,\""
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every billboard is a signpost and every parent is a guide,"
+   }
+  ],
+  "sung": "every billboard is a signpost and every parent is a guide,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every guidance counsellor's got a brochure for your life,"
+   }
+  ],
+  "sung": "every guidance counsellor's got a brochure for your life,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and they call it \"the path\" like it was carved out by God,"
+   }
+  ],
+  "sung": "and they call it \"the path\" like it was carved out by God,"
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but I put my hand against it, and it's paper. It's a fraud."
+   }
+  ],
+  "sung": "but I put my hand against it, and it's paper. It's a fraud."
+ },
+ {
+  "id": 17,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "See, the path is a product, the path is a sale,"
+   }
+  ],
+  "sung": "See, the path is a product, the path is a sale,"
+ },
+ {
+  "id": 18,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the path is a treadmill they convinced you was a trail,"
+   }
+  ],
+  "sung": "the path is a treadmill they convinced you was a trail,"
+ },
+ {
+  "id": 19,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "you can run on it for forty years and never leave the gym,"
+   }
+  ],
+  "sung": "you can run on it for forty years and never leave the gym,"
+ },
+ {
+  "id": 20,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it was never built for you, it was built for them."
+   }
+  ],
+  "sung": "it was never built for you, it was built for them."
+ },
+ {
+  "id": 21,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So I tore up the map and threw the pieces in the air,"
+   }
+  ],
+  "sung": "So I tore up the map and threw the pieces in the air,"
+ },
+ {
+  "id": 22,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "looked down at my feet, and there was nothing there,"
+   }
+  ],
+  "sung": "looked down at my feet, and there was nothing there,"
+ },
+ {
+  "id": 23,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no line, no arrows, no \"you are here\"..."
+   }
+  ],
+  "sung": "no line, no arrows, no \"you are here\"..."
+ },
+ {
+  "id": 24,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "just ground."
+   }
+  ],
+  "sung": "just ground."
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!"
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)"
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Only the ground where I'm standing!"
+   }
+  ],
+  "sung": "Only the ground where I'm standing!"
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "So I'll make one with my own two feet!"
+   }
+  ],
+  "sung": "So I'll make one with my own two feet!"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every step I take, I'm the first one here,"
+   }
+  ],
+  "sung": "Every step I take, I'm the first one here,"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "they can keep their road, I'll walk the wilderness!"
+   }
+  ],
+  "sung": "they can keep their road, I'll walk the wilderness!"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path..."
+   }
+  ],
+  "sung": "There is no path..."
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "till I walk it!"
+   }
+  ],
+  "sung": "till I walk it!"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "And yeah, I've failed, I failed so loud the neighbours heard it,"
+   }
+  ],
+  "sung": "And yeah, I've failed, I failed so loud the neighbours heard it,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "lost money, lost face, lost a year, and I deserved it,"
+   }
+  ],
+  "sung": "lost money, lost face, lost a year, and I deserved it,"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "'cause trial and error is the only teacher who ain't lying,"
+   }
+  ],
+  "sung": "'cause trial and error is the only teacher who ain't lying,"
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every wrong turn's a lesson that you can't learn without trying,"
+   }
+  ],
+  "sung": "every wrong turn's a lesson that you can't learn without trying,"
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "you want safe? Go on, take the escalator up,"
+   }
+  ],
+  "sung": "you want safe? Go on, take the escalator up,"
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "stand still and let it carry you, and tell me that's enough,"
+   }
+  ],
+  "sung": "stand still and let it carry you, and tell me that's enough,"
+ },
+ {
+  "id": 41,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but I'd rather climb a cliff and fall and climb it again"
+   }
+  ],
+  "sung": "but I'd rather climb a cliff and fall and climb it again"
+ },
+ {
+  "id": 42,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "than ride a staircase to the top of somebody else's plan,"
+   }
+  ],
+  "sung": "than ride a staircase to the top of somebody else's plan,"
+ },
+ {
+  "id": 43,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "do you hear me? This is for the kid who doesn't fit the form,"
+   }
+  ],
+  "sung": "do you hear me? This is for the kid who doesn't fit the form,"
+ },
+ {
+  "id": 44,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "for the one who ticks \"other\" 'cause the boxes are all wrong,"
+   }
+  ],
+  "sung": "for the one who ticks \"other\" 'cause the boxes are all wrong,"
+ },
+ {
+  "id": 45,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "you are not behind, 'cause \"behind\" requires a line,"
+   }
+  ],
+  "sung": "you are not behind, 'cause \"behind\" requires a line,"
+ },
+ {
+  "id": 46,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and the line was just a story that they sold you about time."
+   }
+  ],
+  "sung": "and the line was just a story that they sold you about time."
+ },
+ {
+  "id": 47,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So tear up the map and throw the pieces in the air,"
+   }
+  ],
+  "sung": "So tear up the map and throw the pieces in the air,"
+ },
+ {
+  "id": 48,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "look down at your feet, there's nothing there,"
+   }
+  ],
+  "sung": "look down at your feet, there's nothing there,"
+ },
+ {
+  "id": 49,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "no line, no arrows, no \"you are here\"..."
+   }
+  ],
+  "sung": "no line, no arrows, no \"you are here\"..."
+ },
+ {
+  "id": 50,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "just ground."
+   }
+  ],
+  "sung": "just ground."
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!"
+ },
+ {
+  "id": 52,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)"
+ },
+ {
+  "id": 53,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Only the ground where I'm standing!"
+   }
+  ],
+  "sung": "Only the ground where I'm standing!"
+ },
+ {
+  "id": 54,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!"
+ },
+ {
+  "id": 55,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)"
+ },
+ {
+  "id": 56,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "So I'll make one with my own two feet!"
+   }
+  ],
+  "sung": "So I'll make one with my own two feet!"
+ },
+ {
+  "id": 57,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every step I take, I'm the first one here,"
+   }
+  ],
+  "sung": "Every step I take, I'm the first one here,"
+ },
+ {
+  "id": 58,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "they can keep their road, I'll walk the wilderness!"
+   }
+  ],
+  "sung": "they can keep their road, I'll walk the wilderness!"
+ },
+ {
+  "id": 59,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path..."
+   }
+  ],
+  "sung": "There is no path..."
+ },
+ {
+  "id": 60,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "till I walk it!"
+   }
+  ],
+  "sung": "till I walk it!"
+ },
+ {
+  "id": 61,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No map! No line! No script! No sign!"
+   }
+  ],
+  "sung": "No map! No line! No script! No sign!"
+ },
+ {
+  "id": 62,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "No map! No line! No script! No sign!"
+   }
+  ],
+  "sung": "No map! No line! No script! No sign!"
+ },
+ {
+  "id": 63,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Just a compass in my chest, and it's pointing where I'm going!"
+   }
+  ],
+  "sung": "Just a compass in my chest, and it's pointing where I'm going!"
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So here's the truth that nobody put on a poster:"
+   }
+  ],
+  "sung": "So here's the truth that nobody put on a poster:"
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the wilderness is scary, and it doesn't hand out trophies,"
+   }
+  ],
+  "sung": "the wilderness is scary, and it doesn't hand out trophies,"
+ },
+ {
+  "id": 66,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "nobody's gonna clap for you, nobody's gonna know,"
+   }
+  ],
+  "sung": "nobody's gonna clap for you, nobody's gonna know,"
+ },
+ {
+  "id": 67,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "there'll be nights you want the map back, nights you beg for a sign to show,"
+   }
+  ],
+  "sung": "there'll be nights you want the map back, nights you beg for a sign to show,"
+ },
+ {
+  "id": 68,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "nights you'll stand there in the dark and wish somebody drew a line,"
+   }
+  ],
+  "sung": "nights you'll stand there in the dark and wish somebody drew a line,"
+ },
+ {
+  "id": 69,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but look behind you. Look. There's footprints in the snow now, mine."
+   }
+  ],
+  "sung": "but look behind you. Look. There's footprints in the snow now, mine."
+ },
+ {
+  "id": 70,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "That's a path. That's yours. You made it with your feet,"
+   }
+  ],
+  "sung": "That's a path. That's yours. You made it with your feet,"
+ },
+ {
+  "id": 71,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and somebody's gonna follow it someday, down the street."
+   }
+  ],
+  "sung": "and somebody's gonna follow it someday, down the street."
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!"
+ },
+ {
+  "id": 73,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)"
+ },
+ {
+  "id": 74,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Only the ground where I'm standing!"
+   }
+  ],
+  "sung": "Only the ground where I'm standing!"
+ },
+ {
+  "id": 75,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path!"
+   }
+  ],
+  "sung": "There is no path!"
+ },
+ {
+  "id": 76,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(There is no path!)"
+   }
+  ],
+  "sung": "(There is no path!)"
+ },
+ {
+  "id": 77,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "So I'll make one with my own two feet!"
+   }
+  ],
+  "sung": "So I'll make one with my own two feet!"
+ },
+ {
+  "id": 78,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Every step I take, I'm the first one here,"
+   }
+  ],
+  "sung": "Every step I take, I'm the first one here,"
+ },
+ {
+  "id": 79,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "they can keep their road, I'll walk the wilderness!"
+   }
+  ],
+  "sung": "they can keep their road, I'll walk the wilderness!"
+ },
+ {
+  "id": 80,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "There is no path..."
+   }
+  ],
+  "sung": "There is no path..."
+ },
+ {
+  "id": 81,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "till I walk it!"
+   }
+  ],
+  "sung": "till I walk it!"
+ },
+ {
+  "id": 82,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Step one..."
+   }
+  ],
+  "sung": "Step one..."
+ },
+ {
+  "id": 83,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Whatever I say it is."
+   }
+  ],
+  "sung": "Whatever I say it is."
+ }
+]

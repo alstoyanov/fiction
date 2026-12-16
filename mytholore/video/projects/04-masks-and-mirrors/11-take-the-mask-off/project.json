@@ -1,0 +1,23 @@
+{
+ "title": {"text": "TAKE THE MASK OFF", "start": 39.4, "end": 45.5},
+ "darken": 0.0,
+ "backgrounds": [
+  {"file": "bg/01.jpeg", "start": 0, "text": {"y": 0.45, "width": 0.7}},
+  {"file": "bg/02.jpeg", "start": 47.0, "text": {"y": 0.4, "width": 0.8}},
+  {"file": "bg/03.jpeg", "start": 98.0, "fade": 0.2, "text": {"x": 0.63, "y": 0.47, "width": 0.62}},
+  {"file": "bg/04.jpeg", "start": 115.0, "fade": 1.0, "text": {"y": 0.38, "width": 0.84}},
+  {"file": "bg/03.jpeg", "start": 168.4, "fade": 0.2, "text": {"x": 0.63, "y": 0.47, "width": 0.62}},
+  {"file": "bg/05.jpeg", "start": 187.5, "text": {"y": 0.42, "width": 0.84}},
+  {"file": "bg/06.jpeg", "start": 230.3, "fade": 0.2, "text": {"x": 0.45, "y": 0.4, "width": 0.56}}
+ ],
+ "style": {
+  "font": "Cinzel-ExtraBold.ttf", "max_size": 0.9, "extrude": 0.12, "bevel": 0.018,
+  "metallic": 0.85, "roughness": 0.25, "bump": 0.1, "emission": 0.14, "glow": 0.4,
+  "light": 1.0, "env_strength": 1.5, "key": [1, 0.97, 0.92], "rim": [1, 0.62, 0.35], "samples": 16,
+  "side": [0.1, 0.015, 0.02],
+  "voices": {
+   "lead": [0.88, 0.88, 0.9], "male": [0.88, 0.88, 0.9], "female": [0.88, 0.88, 0.9],
+   "both": [1, 0.74, 0.4], "choir": [1, 0.72, 0.38]
+  }
+ }
+}

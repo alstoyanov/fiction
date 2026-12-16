@@ -1,0 +1,794 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Come on in."
+   }
+  ],
+  "sung": "Come on in."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Take your shoes off."
+   }
+  ],
+  "sung": "Take your shoes off."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Nobody here ever has to change."
+   }
+  ],
+  "sung": "Nobody here ever has to change."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Welcome to the waiting room, the chairs are soft as pity,"
+   }
+  ],
+  "sung": "Welcome to the waiting room, the chairs are soft as pity,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "everybody's got a story and the story's always \"it's them, see,\""
+   }
+  ],
+  "sung": "everybody's got a story and the story's always \"it's them, see,\""
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the guy in the corner blames his ex, the girl beside him blames the town,"
+   }
+  ],
+  "sung": "the guy in the corner blames his ex, the girl beside him blames the town,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I've been here so long there's a cushion with my shape pressed down,"
+   }
+  ],
+  "sung": "and I've been here so long there's a cushion with my shape pressed down,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I got a list in my pocket, laminated, colour-coded,"
+   }
+  ],
+  "sung": "I got a list in my pocket, laminated, colour-coded,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "every wrong that's ever done me, every door the world has closed, it's"
+   }
+  ],
+  "sung": "every wrong that's ever done me, every door the world has closed, it's"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "heavier than it looks, but I carry it with pride,"
+   }
+  ],
+  "sung": "heavier than it looks, but I carry it with pride,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "'cause as long as I'm the injured one, I never have to try,"
+   }
+  ],
+  "sung": "'cause as long as I'm the injured one, I never have to try,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and yeah, it's warm in here, the heater runs on resentment,"
+   }
+  ],
+  "sung": "and yeah, it's warm in here, the heater runs on resentment,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "the coffee's brewed from \"if only,\" every cup of it is endless,"
+   }
+  ],
+  "sung": "the coffee's brewed from \"if only,\" every cup of it is endless,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and nobody's gonna make you leave, nobody's gonna ask"
+   }
+  ],
+  "sung": "and nobody's gonna make you leave, nobody's gonna ask"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "why you never walked out of the door. We're all wearing the same mask."
+   }
+  ],
+  "sung": "why you never walked out of the door. We're all wearing the same mask."
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It doesn't hurt in here..."
+   }
+  ],
+  "sung": "It doesn't hurt in here..."
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it doesn't hurt in here..."
+   }
+  ],
+  "sung": "it doesn't hurt in here..."
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "that's how you know it's killing you..."
+   }
+  ],
+  "sung": "that's how you know it's killing you..."
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It's so warm in the arms of my excuses,"
+   }
+  ],
+  "sung": "It's so warm in the arms of my excuses,"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "so safe when nothing is my fault,"
+   }
+  ],
+  "sung": "so safe when nothing is my fault,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I keep the wound wide open so they'll never ask me"
+   }
+  ],
+  "sung": "I keep the wound wide open so they'll never ask me"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "to stand up and walk."
+   }
+  ],
+  "sung": "to stand up and walk."
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Oh, the comfort of the victim,"
+   }
+  ],
+  "sung": "Oh, the comfort of the victim,"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's a blanket and a grave,"
+   }
+  ],
+  "sung": "it's a blanket and a grave,"
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'd rather be broken than be responsible"
+   }
+  ],
+  "sung": "I'd rather be broken than be responsible"
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "for being saved."
+   }
+  ],
+  "sung": "for being saved."
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Let me tell you 'bout the payoff, 'cause it never comes for free:"
+   }
+  ],
+  "sung": "Let me tell you 'bout the payoff, 'cause it never comes for free:"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "when it's everybody's fault, then it's nobody's on me,"
+   }
+  ],
+  "sung": "when it's everybody's fault, then it's nobody's on me,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I get the sympathy, the \"poor thing,\" the pass for every miss,"
+   }
+  ],
+  "sung": "I get the sympathy, the \"poor thing,\" the pass for every miss,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I get to hate the world and never change a single bit,"
+   }
+  ],
+  "sung": "I get to hate the world and never change a single bit,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I get to watch the winners and say \"they had it easy,\""
+   }
+  ],
+  "sung": "I get to watch the winners and say \"they had it easy,\""
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I get to sit and call it justice when the losers come and see me,"
+   }
+  ],
+  "sung": "I get to sit and call it justice when the losers come and see me,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I get to star in my own tragedy and never write a scene,"
+   }
+  ],
+  "sung": "I get to star in my own tragedy and never write a scene,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I get to keep my hands clean, 'cause my hands don't touch a thing,"
+   }
+  ],
+  "sung": "I get to keep my hands clean, 'cause my hands don't touch a thing,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but the rent is getting higher in this beautiful hotel,"
+   }
+  ],
+  "sung": "but the rent is getting higher in this beautiful hotel,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it costs another year for every story that I tell,"
+   }
+  ],
+  "sung": "it costs another year for every story that I tell,"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it cost the friend who stopped calling, and the job I never chased,"
+   }
+  ],
+  "sung": "it cost the friend who stopped calling, and the job I never chased,"
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it cost the man I could have been, and I'm watching him get erased."
+   }
+  ],
+  "sung": "it cost the man I could have been, and I'm watching him get erased."
+ },
+ {
+  "id": 39,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It doesn't hurt in here..."
+   }
+  ],
+  "sung": "It doesn't hurt in here..."
+ },
+ {
+  "id": 40,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it doesn't hurt in here..."
+   }
+  ],
+  "sung": "it doesn't hurt in here..."
+ },
+ {
+  "id": 41,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "that's how you know it's killing you..."
+   }
+  ],
+  "sung": "that's how you know it's killing you..."
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It's so warm in the arms of my excuses,"
+   }
+  ],
+  "sung": "It's so warm in the arms of my excuses,"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "so safe when nothing is my fault,"
+   }
+  ],
+  "sung": "so safe when nothing is my fault,"
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I keep the wound wide open so they'll never ask me"
+   }
+  ],
+  "sung": "I keep the wound wide open so they'll never ask me"
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "to stand up and walk."
+   }
+  ],
+  "sung": "to stand up and walk."
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Oh, the comfort of the victim,"
+   }
+  ],
+  "sung": "Oh, the comfort of the victim,"
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's a blanket and a grave,"
+   }
+  ],
+  "sung": "it's a blanket and a grave,"
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'd rather be broken than be responsible"
+   }
+  ],
+  "sung": "I'd rather be broken than be responsible"
+ },
+ {
+  "id": 49,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "for being saved."
+   }
+  ],
+  "sung": "for being saved."
+ },
+ {
+  "id": 50,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It was real."
+   }
+  ],
+  "sung": "It was real."
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "What they did to me was real."
+   }
+  ],
+  "sung": "What they did to me was real."
+ },
+ {
+  "id": 52,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "BUT WHAT I DO WITH IT IS MINE!"
+   }
+  ],
+  "sung": "BUT WHAT I DO WITH IT IS MINE!"
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "So I'm reading my own list now, one line at a time,"
+   }
+  ],
+  "sung": "So I'm reading my own list now, one line at a time,"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and I'm splitting it in columns: what was theirs, and what is mine,"
+   }
+  ],
+  "sung": "and I'm splitting it in columns: what was theirs, and what is mine,"
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "what they broke, I didn't ask for, I won't pretend I did,"
+   }
+  ],
+  "sung": "what they broke, I didn't ask for, I won't pretend I did,"
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but every year I stayed in here, I signed for like a kid"
+   }
+  ],
+  "sung": "but every year I stayed in here, I signed for like a kid"
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "who keeps on picking at the scab to show the nurse it's bleeding,"
+   }
+  ],
+  "sung": "who keeps on picking at the scab to show the nurse it's bleeding,"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "'cause if it heals, I lose the reason that I give for never leaving,"
+   }
+  ],
+  "sung": "'cause if it heals, I lose the reason that I give for never leaving,"
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and it's cold outside the waiting room, I'm not gonna lie,"
+   }
+  ],
+  "sung": "and it's cold outside the waiting room, I'm not gonna lie,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "there's wind out there, and weather, and the chance that I could try"
+   }
+  ],
+  "sung": "there's wind out there, and weather, and the chance that I could try"
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "and fail, and fail in public, with nobody left to blame,"
+   }
+  ],
+  "sung": "and fail, and fail in public, with nobody left to blame,"
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "but I'd rather freeze out there than stay in here and stay the same."
+   }
+  ],
+  "sung": "but I'd rather freeze out there than stay in here and stay the same."
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "It was warm in the arms of my excuses,"
+   }
+  ],
+  "sung": "It was warm in the arms of my excuses,"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it was safe when nothing was my fault,"
+   }
+  ],
+  "sung": "it was safe when nothing was my fault,"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I kept the wound wide open so they'd never ask me"
+   }
+  ],
+  "sung": "I kept the wound wide open so they'd never ask me"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "to stand up and walk."
+   }
+  ],
+  "sung": "to stand up and walk."
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Oh, the comfort of the victim,"
+   }
+  ],
+  "sung": "Oh, the comfort of the victim,"
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "it's a blanket and a grave,"
+   }
+  ],
+  "sung": "it's a blanket and a grave,"
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'd rather be cold and responsible"
+   }
+  ],
+  "sung": "I'd rather be cold and responsible"
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "than warm and in a grave."
+   }
+  ],
+  "sung": "than warm and in a grave."
+ },
+ {
+  "id": 71,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "Keep the chair."
+   }
+  ],
+  "sung": "Keep the chair."
+ },
+ {
+  "id": 72,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "lead",
+    "text": "I'm not coming back."
+   }
+  ],
+  "sung": "I'm not coming back."
+ }
+]

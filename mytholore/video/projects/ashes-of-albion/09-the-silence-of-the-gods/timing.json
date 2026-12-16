@@ -1,0 +1,1218 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The temples stand, but none are answered"
+   }
+  ],
+  "sung": "The temples stand, but none are answered",
+  "start": 26.35,
+  "end": 31.19,
+  "words": [
+   26.35,
+   26.4,
+   27.0,
+   29.14,
+   29.36,
+   29.78,
+   30.12
+  ]
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The prayers still rise, then disappear"
+   }
+  ],
+  "sung": "The prayers still rise, then disappear",
+  "start": 32.16,
+  "end": 36.88,
+  "words": [
+   32.16,
+   32.34,
+   32.78,
+   33.16,
+   34.32,
+   34.84
+  ]
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice descends from distant heavens"
+   }
+  ],
+  "sung": "No voice descends from distant heavens",
+  "start": 38.02,
+  "end": 43.38,
+  "words": [
+   38.02,
+   38.38,
+   38.88,
+   39.76,
+   41.4,
+   42.22
+  ]
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No presence felt, no reason near"
+   }
+  ],
+  "sung": "No presence felt, no reason near",
+  "start": 44.0,
+  "end": 48.82,
+  "words": [
+   44.0,
+   44.36,
+   44.98,
+   46.04,
+   46.52,
+   47.68
+  ]
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The bells still ring across the valleys"
+   }
+  ],
+  "sung": "The bells still ring across the valleys",
+  "start": 50.06,
+  "end": 55.22,
+  "words": [
+   50.06,
+   50.36,
+   50.74,
+   51.18,
+   51.84,
+   53.72,
+   54.18
+  ]
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But no one listens from above"
+   }
+  ],
+  "sung": "But no one listens from above",
+  "start": 56.12,
+  "end": 61.19,
+  "words": [
+   56.12,
+   56.34,
+   56.76,
+   57.14,
+   58.16,
+   59.4
+  ]
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The rituals repeat in silence"
+   }
+  ],
+  "sung": "The rituals repeat in silence",
+  "start": 63.13,
+  "end": 67.21,
+  "words": [
+   63.13,
+   63.18,
+   64.06,
+   65.2,
+   65.8
+  ]
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Without a trace of what they were of"
+   }
+  ],
+  "sung": "Without a trace of what they were of",
+  "start": 68.06,
+  "end": 72.99,
+  "words": [
+   68.06,
+   68.64,
+   69.1,
+   69.58,
+   70.0,
+   70.36,
+   70.92,
+   71.78
+  ]
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They call…"
+   }
+  ],
+  "sung": "They call…",
+  "start": 74.58,
+  "end": 76.1,
+  "words": [
+   74.58,
+   74.9
+  ],
+  "check": "her or him"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They wait…"
+   }
+  ],
+  "sung": "They wait…",
+  "start": 77.54,
+  "end": 78.84,
+  "words": [
+   77.54,
+   77.96
+  ]
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods remains"
+   }
+  ],
+  "sung": "The silence of the gods remains",
+  "start": 80.94,
+  "end": 85.69,
+  "words": [
+   80.94,
+   81.12,
+   81.78,
+   82.44,
+   82.78,
+   83.42
+  ]
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice to answer, no one claims"
+   }
+  ],
+  "sung": "No voice to answer, no one claims",
+  "start": 86.04,
+  "end": 92.5,
+  "words": [
+   86.04,
+   86.4,
+   86.84,
+   87.2,
+   88.84,
+   89.32,
+   90.0
+  ]
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods is clear"
+   }
+  ],
+  "sung": "The silence of the gods is clear",
+  "start": 92.94,
+  "end": 97.81,
+  "words": [
+   92.94,
+   93.14,
+   93.8,
+   94.44,
+   94.7,
+   95.5,
+   96.08
+  ]
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There was no one to ever hear"
+   }
+  ],
+  "sung": "There was no one to ever hear",
+  "start": 98.02,
+  "end": 103.96,
+  "words": [
+   98.02,
+   98.44,
+   98.76,
+   99.24,
+   99.92,
+   100.82,
+   101.76
+  ]
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No light descends, no truth revealed"
+   }
+  ],
+  "sung": "No light descends, no truth revealed",
+  "start": 104.0,
+  "end": 107.2,
+  "words": [
+   104.0,
+   104.44,
+   104.88,
+   105.76,
+   105.94,
+   106.32
+  ]
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hidden hand, no fate concealed"
+   }
+  ],
+  "sung": "No hidden hand, no fate concealed",
+  "start": 107.24,
+  "end": 110.94,
+  "words": [
+   107.24,
+   107.42,
+   107.98,
+   108.74,
+   108.94,
+   109.7
+  ]
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods has grown…"
+   }
+  ],
+  "sung": "The silence of the gods has grown…",
+  "start": 110.96,
+  "end": 115.67,
+  "words": [
+   110.96,
+   111.16,
+   111.92,
+   112.46,
+   112.74,
+   113.5,
+   114.1
+  ]
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And leaves the world… to stand alone…"
+   }
+  ],
+  "sung": "And leaves the world… to stand alone…",
+  "start": 116.1,
+  "end": 120.9,
+  "words": [
+   116.1,
+   116.61,
+   117.49,
+   117.99,
+   118.88,
+   119.26,
+   120.02
+  ]
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They kneel before the empty altar"
+   }
+  ],
+  "sung": "They kneel before the empty altar",
+  "start": 132.13,
+  "end": 136.1,
+  "words": [
+   132.13,
+   132.18,
+   132.68,
+   133.26,
+   133.76,
+   135.08
+  ]
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "With words they’ve learned but do not feel"
+   }
+  ],
+  "sung": "With words they’ve learned but do not feel",
+  "start": 137.76,
+  "end": 142.18,
+  "words": [
+   137.76,
+   138.1,
+   138.56,
+   139.08,
+   139.6,
+   140.34,
+   140.74,
+   141.02
+  ]
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was once believed as sacred"
+   }
+  ],
+  "sung": "For what was once believed as sacred",
+  "start": 143.88,
+  "end": 148.75,
+  "words": [
+   143.88,
+   144.2,
+   144.56,
+   144.86,
+   145.32,
+   146.48,
+   146.94
+  ]
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now bears no weight, no truth, no seal"
+   }
+  ],
+  "sung": "Now bears no weight, no truth, no seal",
+  "start": 148.98,
+  "end": 154.26,
+  "words": [
+   148.98,
+   149.38,
+   149.82,
+   150.24,
+   151.44,
+   151.62,
+   152.6,
+   153.0
+  ]
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "King Arthur was once their living symbol"
+   }
+  ],
+  "sung": "King Arthur was once their living symbol",
+  "start": 155.84,
+  "end": 160.94,
+  "words": [
+   155.84,
+   156.3,
+   156.84,
+   157.62,
+   158.04,
+   158.46,
+   158.96
+  ]
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A bridge between the earth and sky"
+   }
+  ],
+  "sung": "A bridge between the earth and sky",
+  "start": 161.86,
+  "end": 166.56,
+  "words": [
+   161.86,
+   162.12,
+   162.56,
+   163.22,
+   163.78,
+   164.54,
+   165.12
+  ]
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But with his fall, the link was broken"
+   }
+  ],
+  "sung": "But with his fall, the link was broken",
+  "start": 167.76,
+  "end": 172.86,
+  "words": [
+   167.76,
+   168.16,
+   168.5,
+   168.78,
+   169.7,
+   169.7,
+   170.38,
+   170.82
+  ]
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And none remain to ask them why"
+   }
+  ],
+  "sung": "And none remain to ask them why",
+  "start": 173.12,
+  "end": 178.59,
+  "words": [
+   173.12,
+   173.46,
+   173.78,
+   174.66,
+   175.66,
+   176.44,
+   177.06
+  ]
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No faith…"
+   }
+  ],
+  "sung": "No faith…",
+  "start": 179.5,
+  "end": 180.84,
+  "words": [
+   179.5,
+   179.84
+  ]
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No sign…"
+   }
+  ],
+  "sung": "No sign…",
+  "start": 182.58,
+  "end": 184.23,
+  "words": [
+   182.58,
+   182.86
+  ],
+  "check": "her or him"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods remains"
+   }
+  ],
+  "sung": "The silence of the gods remains",
+  "start": 185.84,
+  "end": 191.04,
+  "words": [
+   185.84,
+   186.1,
+   186.9,
+   187.44,
+   187.76,
+   188.64
+  ]
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice to answer, no one claims"
+   }
+  ],
+  "sung": "No voice to answer, no one claims",
+  "start": 191.12,
+  "end": 197.28,
+  "words": [
+   191.12,
+   191.42,
+   191.84,
+   192.18,
+   193.78,
+   194.26,
+   195.06
+  ]
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods is clear"
+   }
+  ],
+  "sung": "The silence of the gods is clear",
+  "start": 197.88,
+  "end": 203.06,
+  "words": [
+   197.88,
+   198.18,
+   198.82,
+   199.46,
+   199.7,
+   200.46,
+   201.08
+  ]
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There was no one to ever hear"
+   }
+  ],
+  "sung": "There was no one to ever hear",
+  "start": 203.06,
+  "end": 208.98,
+  "words": [
+   203.06,
+   203.46,
+   203.78,
+   204.2,
+   204.92,
+   205.76,
+   206.82
+  ]
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No light descends, no truth revealed"
+   }
+  ],
+  "sung": "No light descends, no truth revealed",
+  "start": 209.0,
+  "end": 212.16,
+  "words": [
+   209.0,
+   209.4,
+   209.84,
+   210.78,
+   210.94,
+   211.34
+  ]
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hidden hand, no fate concealed"
+   }
+  ],
+  "sung": "No hidden hand, no fate concealed",
+  "start": 212.18,
+  "end": 215.96,
+  "words": [
+   212.18,
+   212.48,
+   212.98,
+   213.72,
+   213.92,
+   214.62
+  ]
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods has grown…"
+   }
+  ],
+  "sung": "The silence of the gods has grown…",
+  "start": 215.98,
+  "end": 220.97,
+  "words": [
+   215.98,
+   216.12,
+   216.84,
+   217.46,
+   217.78,
+   218.46,
+   219.08
+  ]
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And leaves the world… to stand alone…"
+   }
+  ],
+  "sung": "And leaves the world… to stand alone…",
+  "start": 221.16,
+  "end": 226.24,
+  "words": [
+   221.16,
+   221.42,
+   221.86,
+   222.24,
+   224.26,
+   224.36,
+   224.92
+  ]
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Some still speak of distant watchers"
+   }
+  ],
+  "sung": "Some still speak of distant watchers",
+  "start": 231.41,
+  "end": 235.18,
+  "words": [
+   231.41,
+   231.46,
+   231.9,
+   232.38,
+   232.84,
+   233.76
+  ]
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Of hidden plans and unseen will"
+   }
+  ],
+  "sung": "Of hidden plans and unseen will",
+  "start": 236.88,
+  "end": 240.71,
+  "words": [
+   236.88,
+   237.18,
+   237.62,
+   238.4,
+   238.84,
+   239.74
+  ]
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But all that once gave shape to meaning"
+   }
+  ],
+  "sung": "But all that once gave shape to meaning",
+  "start": 242.06,
+  "end": 246.95,
+  "words": [
+   242.06,
+   242.4,
+   242.72,
+   243.26,
+   243.9,
+   244.48,
+   245.5,
+   245.82
+  ],
+  "check": "him or her"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now lies beyond… or never will"
+   }
+  ],
+  "sung": "Now lies beyond… or never will",
+  "start": 248.08,
+  "end": 253.03,
+  "words": [
+   248.08,
+   248.44,
+   248.88,
+   251.14,
+   251.4,
+   251.88
+  ]
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what they called divine or sacred"
+   }
+  ],
+  "sung": "For what they called divine or sacred",
+  "start": 254.18,
+  "end": 259.86,
+  "words": [
+   254.18,
+   254.52,
+   254.92,
+   255.22,
+   255.94,
+   257.36,
+   257.94
+  ]
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "May have been silence all along"
+   }
+  ],
+  "sung": "May have been silence all along",
+  "start": 260.43,
+  "end": 265.72,
+  "words": [
+   260.43,
+   260.48,
+   260.8,
+   261.28,
+   262.26,
+   263.52
+  ]
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And now that nothing stands to fill it"
+   }
+  ],
+  "sung": "And now that nothing stands to fill it",
+  "start": 266.26,
+  "end": 270.78,
+  "words": [
+   266.26,
+   266.44,
+   266.88,
+   267.26,
+   267.96,
+   268.92,
+   269.76,
+   270.16
+  ]
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They face the truth they feared was wrong"
+   }
+  ],
+  "sung": "They face the truth they feared was wrong",
+  "start": 272.14,
+  "end": 277.16,
+  "words": [
+   272.14,
+   272.44,
+   272.8,
+   273.12,
+   274.44,
+   274.64,
+   275.3,
+   276.12
+  ]
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No gods…"
+   }
+  ],
+  "sung": "No gods…",
+  "start": 278.93,
+  "end": 280.14,
+  "words": [
+   278.93,
+   278.98
+  ]
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice…"
+   }
+  ],
+  "sung": "No voice…",
+  "start": 280.14,
+  "end": 282.8,
+  "words": [
+   280.14,
+   280.52
+  ]
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No fate…"
+   }
+  ],
+  "sung": "No fate…",
+  "start": 283.1,
+  "end": 284.36,
+  "words": [
+   283.1,
+   283.5
+  ]
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No choice…"
+   }
+  ],
+  "sung": "No choice…",
+  "start": 284.66,
+  "end": 288.09,
+  "words": [
+   284.66,
+   284.98
+  ]
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods remains"
+   }
+  ],
+  "sung": "The silence of the gods remains",
+  "start": 288.11,
+  "end": 292.36,
+  "words": [
+   288.11,
+   288.16,
+   288.8,
+   289.48,
+   289.84,
+   290.72
+  ]
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth survives, no one sustains"
+   }
+  ],
+  "sung": "No truth survives, no one sustains",
+  "start": 292.54,
+  "end": 298.55,
+  "words": [
+   292.54,
+   292.66,
+   293.36,
+   295.58,
+   295.84,
+   296.4
+  ]
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods reveals"
+   }
+  ],
+  "sung": "The silence of the gods reveals",
+  "start": 299.84,
+  "end": 304.1,
+  "words": [
+   299.84,
+   300.18,
+   300.84,
+   301.5,
+   301.76,
+   302.42
+  ]
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There was no hand upon the wheel"
+   }
+  ],
+  "sung": "There was no hand upon the wheel",
+  "start": 304.48,
+  "end": 310.84,
+  "words": [
+   304.48,
+   304.8,
+   305.38,
+   305.98,
+   307.14,
+   308.32,
+   309.14
+  ]
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No path was drawn, no end designed"
+   }
+  ],
+  "sung": "No path was drawn, no end designed",
+  "start": 311.04,
+  "end": 314.2,
+  "words": [
+   311.04,
+   311.56,
+   311.92,
+   312.14,
+   312.84,
+   313.12,
+   313.44
+  ]
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No higher truth behind the mind"
+   }
+  ],
+  "sung": "No higher truth behind the mind",
+  "start": 314.24,
+  "end": 317.9,
+  "words": [
+   314.24,
+   314.54,
+   315.0,
+   315.6,
+   316.4,
+   317.24
+  ]
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The silence of the gods stays still…"
+   }
+  ],
+  "sung": "The silence of the gods stays still…",
+  "start": 317.92,
+  "end": 321.95,
+  "words": [
+   317.92,
+   318.16,
+   318.96,
+   319.48,
+   319.78,
+   320.22,
+   321.04
+  ]
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And always has… and always will…"
+   }
+  ],
+  "sung": "And always has… and always will…",
+  "start": 323.55,
+  "end": 327.99,
+  "words": [
+   323.55,
+   323.6,
+   324.2,
+   326.34,
+   326.66,
+   327.28
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "We called…"
+   }
+  ],
+  "sung": "We called…",
+  "start": 332.4,
+  "end": 334.2,
+  "words": [
+   332.4,
+   332.89
+  ]
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No one came…"
+   }
+  ],
+  "sung": "No one came…",
+  "start": 337.8,
+  "end": 340.2,
+  "words": [
+   337.8,
+   338.35,
+   339.09
+  ]
+ }
+]

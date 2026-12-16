@@ -1,0 +1,2119 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Tick."
+   }
+  ],
+  "sung": "Tick.",
+  "start": 8.56,
+  "end": 8.9,
+  "words": [
+   8.56
+  ],
+  "p": 0.09,
+  "check": "timing of the ticks"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Tick."
+   }
+  ],
+  "sung": "Tick.",
+  "start": 8.95,
+  "end": 9.18,
+  "words": [
+   8.95
+  ],
+  "p": 0.39
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Shh... listen."
+   }
+  ],
+  "sung": "Shh... listen.",
+  "start": 9.2,
+  "end": 10.3,
+  "words": [
+   9.2,
+   9.74
+  ],
+  "p": 0.27
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That's not the clock on the wall."
+   }
+  ],
+  "sung": "That's not the clock on the wall.",
+  "start": 14.04,
+  "end": 15.78,
+  "words": [
+   14.04,
+   14.22,
+   14.36,
+   14.58,
+   14.92,
+   15.12,
+   15.32
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 5,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That's the sound of me building it."
+   }
+  ],
+  "sung": "That's the sound of me building it.",
+  "start": 18.06,
+  "end": 19.74,
+  "words": [
+   18.06,
+   18.26,
+   18.4,
+   18.7,
+   18.86,
+   19.0,
+   19.42
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 6,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Brick by brick."
+   }
+  ],
+  "sung": "Brick by brick.",
+  "start": 22.26,
+  "end": 24.86,
+  "words": [
+   22.26,
+   22.4,
+   22.74
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 7,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every night."
+   }
+  ],
+  "sung": "Every night.",
+  "start": 24.86,
+  "end": 26.04,
+  "words": [
+   24.86,
+   25.26
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I woke up in a room with no windows, no handle, no light,"
+   }
+  ],
+  "sung": "I woke up in a room with no windows, no handle, no light,",
+  "start": 40.36,
+  "end": 43.92,
+  "words": [
+   40.36,
+   40.66,
+   41.16,
+   41.4,
+   41.54,
+   41.7,
+   41.82,
+   42.02,
+   42.24,
+   42.72,
+   42.8,
+   43.18,
+   43.26
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I swore that somebody locked me in here in the middle of the night,"
+   }
+  ],
+  "sung": "I swore that somebody locked me in here in the middle of the night,",
+  "start": 43.92,
+  "end": 46.46,
+  "words": [
+   43.92,
+   43.92,
+   44.1,
+   44.26,
+   44.56,
+   44.74,
+   44.92,
+   45.08,
+   45.24,
+   45.42,
+   45.54,
+   45.7,
+   45.84,
+   45.92
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "so I hammered on the walls till my knuckles were raw and I screamed at the sky,"
+   }
+  ],
+  "sung": "so I hammered on the walls till my knuckles were raw and I screamed at the sky,",
+  "start": 46.46,
+  "end": 49.04,
+  "words": [
+   46.46,
+   46.48,
+   46.58,
+   46.68,
+   46.8,
+   46.92,
+   47.0,
+   47.12,
+   47.24,
+   47.44,
+   47.66,
+   47.88,
+   48.02,
+   48.14,
+   48.32,
+   48.5,
+   48.64
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "\"Who did this to me?\" And the echo came back, and it answered me: \"I.\""
+   }
+  ],
+  "sung": "\"Who did this to me?\" And the echo came back, and it answered me: \"I.\"",
+  "start": 49.04,
+  "end": 52.22,
+  "words": [
+   49.04,
+   49.1,
+   49.28,
+   49.46,
+   49.66,
+   49.9,
+   50.06,
+   50.18,
+   50.32,
+   50.56,
+   50.88,
+   51.04,
+   51.14,
+   51.34,
+   51.82
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Wait, rewind it, I'm the one who designed it,"
+   }
+  ],
+  "sung": "Wait, rewind it, I'm the one who designed it,",
+  "start": 52.22,
+  "end": 54.4,
+  "words": [
+   52.22,
+   52.42,
+   52.82,
+   53.06,
+   53.22,
+   53.32,
+   53.5,
+   53.68,
+   54.04
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every corner was measured, every bolt is aligned with"
+   }
+  ],
+  "sung": "every corner was measured, every bolt is aligned with",
+  "start": 54.4,
+  "end": 57.2,
+  "words": [
+   54.4,
+   54.62,
+   54.88,
+   55.12,
+   55.52,
+   55.74,
+   56.04,
+   56.28,
+   56.68
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every \"later,\" every \"maybe,\" every \"not today,\""
+   }
+  ],
+  "sung": "every \"later,\" every \"maybe,\" every \"not today,\"",
+  "start": 57.2,
+  "end": 59.74,
+  "words": [
+   57.2,
+   57.2,
+   57.64,
+   57.82,
+   58.12,
+   58.5,
+   58.76
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every fear that I fed, every chance I gave away,"
+   }
+  ],
+  "sung": "every fear that I fed, every chance I gave away,",
+  "start": 59.74,
+  "end": 62.12,
+  "words": [
+   59.74,
+   59.78,
+   60.1,
+   60.36,
+   60.48,
+   60.7,
+   60.82,
+   60.96,
+   61.14,
+   61.42
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's blueprints on the table and they're signed in my name,"
+   }
+  ],
+  "sung": "there's blueprints on the table and they're signed in my name,",
+  "start": 62.12,
+  "end": 64.64,
+  "words": [
+   62.12,
+   62.16,
+   62.7,
+   62.94,
+   63.08,
+   63.34,
+   63.58,
+   63.76,
+   63.9,
+   64.06,
+   64.18
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 17,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I drew a door on the plans, then I painted it the same"
+   }
+  ],
+  "sung": "I drew a door on the plans, then I painted it the same",
+  "start": 64.64,
+  "end": 67.72,
+  "words": [
+   64.64,
+   64.72,
+   64.86,
+   65.04,
+   65.32,
+   65.5,
+   65.64,
+   66.06,
+   66.18,
+   66.3,
+   66.6,
+   66.82,
+   66.92
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 18,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "colour as the wall so I'd never have to see it,"
+   }
+  ],
+  "sung": "colour as the wall so I'd never have to see it,",
+  "start": 67.76,
+  "end": 69.98,
+  "words": [
+   67.76,
+   67.88,
+   68.1,
+   68.24,
+   68.52,
+   68.74,
+   69.0,
+   69.14,
+   69.38,
+   69.52,
+   69.74
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 19,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "built a prison out of habits and I learned to call it freedom,"
+   }
+  ],
+  "sung": "built a prison out of habits and I learned to call it freedom,",
+  "start": 69.98,
+  "end": 72.6,
+  "words": [
+   69.98,
+   70.04,
+   70.22,
+   70.5,
+   70.74,
+   70.88,
+   71.18,
+   71.38,
+   71.52,
+   71.68,
+   71.86,
+   72.0,
+   72.16
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 20,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm the mason, I'm the mortar, I'm the bricks and the bars,"
+   }
+  ],
+  "sung": "I'm the mason, I'm the mortar, I'm the bricks and the bars,",
+  "start": 72.6,
+  "end": 75.26,
+  "words": [
+   72.6,
+   72.66,
+   72.8,
+   73.24,
+   73.34,
+   73.44,
+   73.9,
+   73.98,
+   74.08,
+   74.28,
+   74.48,
+   74.58
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 21,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm the guard up on the tower, I'm the one counting the scars,"
+   }
+  ],
+  "sung": "I'm the guard up on the tower, I'm the one counting the scars,",
+  "start": 75.26,
+  "end": 77.64,
+  "words": [
+   75.26,
+   75.28,
+   75.4,
+   75.6,
+   75.78,
+   75.92,
+   76.06,
+   76.44,
+   76.6,
+   76.68,
+   76.94,
+   76.96,
+   77.16
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 22,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I told myself it's fate, it's the way that I was made,"
+   }
+  ],
+  "sung": "and I told myself it's fate, it's the way that I was made,",
+  "start": 77.64,
+  "end": 80.34,
+  "words": [
+   77.64,
+   77.7,
+   77.88,
+   78.14,
+   78.48,
+   78.76,
+   79.06,
+   79.16,
+   79.26,
+   79.46,
+   79.66,
+   79.8,
+   79.92
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 23,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but fate don't carry cement. I'm the one who laid it."
+   }
+  ],
+  "sung": "but fate don't carry cement. I'm the one who laid it.",
+  "start": 80.34,
+  "end": 83.36,
+  "words": [
+   80.34,
+   80.4,
+   80.62,
+   80.82,
+   81.02,
+   81.7,
+   81.78,
+   81.88,
+   82.1,
+   82.28,
+   82.44
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 24,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Tick... every second that I spend in here's a stone,"
+   }
+  ],
+  "sung": "Tick... every second that I spend in here's a stone,",
+  "start": 83.36,
+  "end": 85.54,
+  "words": [
+   83.36,
+   83.54,
+   83.78,
+   84.12,
+   84.36,
+   84.44,
+   84.68,
+   84.84,
+   85.04,
+   85.12
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 25,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "tick... and every stone has got my fingerprints alone,"
+   }
+  ],
+  "sung": "tick... and every stone has got my fingerprints alone,",
+  "start": 85.54,
+  "end": 88.1,
+  "words": [
+   85.54,
+   85.98,
+   86.16,
+   86.38,
+   86.64,
+   86.76,
+   86.92,
+   87.12,
+   87.54
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 26,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "tick... I'm not the victim of the walls, I'm their creator,"
+   }
+  ],
+  "sung": "tick... I'm not the victim of the walls, I'm their creator,",
+  "start": 88.1,
+  "end": 90.86,
+  "words": [
+   88.1,
+   88.56,
+   88.8,
+   88.9,
+   89.06,
+   89.32,
+   89.56,
+   89.68,
+   90.0,
+   90.08,
+   90.18
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the only one who's keeping me inside is the architect..."
+   }
+  ],
+  "sung": "and the only one who's keeping me inside is the architect...",
+  "start": 90.86,
+  "end": 94.1,
+  "words": [
+   90.86,
+   90.88,
+   91.04,
+   91.26,
+   91.52,
+   91.7,
+   91.9,
+   92.16,
+   92.58,
+   92.82,
+   93.02
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!",
+  "start": 94.12,
+  "end": 97.0,
+  "words": [
+   94.12,
+   94.16,
+   94.68,
+   95.04,
+   95.7,
+   95.9,
+   96.26
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every bar I bent, every lock I made!"
+   }
+  ],
+  "sung": "Every bar I bent, every lock I made!",
+  "start": 97.0,
+  "end": 99.26,
+  "words": [
+   97.0,
+   97.14,
+   97.38,
+   97.52,
+   98.0,
+   98.12,
+   98.32,
+   98.54
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nobody threw away the key,"
+   }
+  ],
+  "sung": "Nobody threw away the key,",
+  "start": 99.26,
+  "end": 102.22,
+  "words": [
+   99.26,
+   99.86,
+   100.4,
+   100.96,
+   101.26
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's been rusting in the hand of me!"
+   }
+  ],
+  "sung": "it's been rusting in the hand of me!",
+  "start": 102.22,
+  "end": 104.04,
+  "words": [
+   102.22,
+   102.36,
+   102.54,
+   103.06,
+   103.22,
+   103.38,
+   103.52,
+   103.7
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!",
+  "start": 104.04,
+  "end": 107.44,
+  "words": [
+   104.04,
+   104.6,
+   105.12,
+   105.36,
+   106.1,
+   106.28,
+   106.64
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)",
+  "start": 107.44,
+  "end": 108.68,
+  "words": [
+   107.44,
+   107.44,
+   107.58,
+   107.72,
+   107.88
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)",
+  "start": 108.68,
+  "end": 109.58,
+  "words": [
+   108.68,
+   108.68,
+   108.86,
+   109.0,
+   109.18
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the door was never locked,"
+   }
+  ],
+  "sung": "And the door was never locked,",
+  "start": 109.58,
+  "end": 112.1,
+  "words": [
+   109.58,
+   109.7,
+   109.9,
+   110.12,
+   110.48,
+   110.78
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I just never pushed it!"
+   }
+  ],
+  "sung": "I just never pushed it!",
+  "start": 112.82,
+  "end": 114.6,
+  "words": [
+   112.82,
+   113.2,
+   113.36,
+   113.7,
+   114.0
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 86,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I just never pushed it!"
+   }
+  ],
+  "sung": "I just never pushed it!",
+  "start": 118.3,
+  "end": 119.8,
+  "words": [
+   118.3,
+   118.55,
+   118.75,
+   119.0,
+   119.35
+  ],
+  "p": 0.74,
+  "check": "sung a second time"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Second floor of the building, here's the hall of excuses,"
+   }
+  ],
+  "sung": "Second floor of the building, here's the hall of excuses,",
+  "start": 124.74,
+  "end": 127.1,
+  "words": [
+   124.74,
+   124.74,
+   125.1,
+   125.28,
+   125.46,
+   125.9,
+   125.98,
+   126.12,
+   126.28,
+   126.48
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the wallpaper says \"they did it,\" the carpet says \"what's the use,\" it's"
+   }
+  ],
+  "sung": "the wallpaper says \"they did it,\" the carpet says \"what's the use,\" it's",
+  "start": 127.1,
+  "end": 129.68,
+  "words": [
+   127.1,
+   127.1,
+   127.42,
+   127.72,
+   127.92,
+   128.06,
+   128.24,
+   128.4,
+   128.64,
+   128.86,
+   129.1,
+   129.22,
+   129.4
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "a museum of the moments that I never took a swing,"
+   }
+  ],
+  "sung": "a museum of the moments that I never took a swing,",
+  "start": 129.68,
+  "end": 132.38,
+  "words": [
+   129.68,
+   129.74,
+   130.08,
+   130.36,
+   130.54,
+   130.92,
+   131.18,
+   131.34,
+   131.54,
+   131.8,
+   131.96
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "with a plaque on every one: \"it wasn't really anything,\""
+   }
+  ],
+  "sung": "with a plaque on every one: \"it wasn't really anything,\"",
+  "start": 132.38,
+  "end": 134.96,
+  "words": [
+   132.38,
+   132.48,
+   132.64,
+   132.78,
+   133.0,
+   133.24,
+   133.64,
+   133.64,
+   133.96,
+   134.26
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 41,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's a window that I bricked up 'cause the view was too bright,"
+   }
+  ],
+  "sung": "there's a window that I bricked up 'cause the view was too bright,",
+  "start": 134.96,
+  "end": 137.56,
+  "words": [
+   134.96,
+   135.12,
+   135.26,
+   135.48,
+   135.78,
+   135.94,
+   136.06,
+   136.24,
+   136.34,
+   136.54,
+   136.68,
+   136.88,
+   137.06
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 42,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's a mirror that I covered 'cause it looked at me right,"
+   }
+  ],
+  "sung": "there's a mirror that I covered 'cause it looked at me right,",
+  "start": 137.56,
+  "end": 140.0,
+  "words": [
+   137.56,
+   137.74,
+   137.86,
+   138.08,
+   138.44,
+   138.54,
+   138.7,
+   138.96,
+   139.22,
+   139.32,
+   139.5,
+   139.62
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 43,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's a clock that I unplugged 'cause it was counting too loud,"
+   }
+  ],
+  "sung": "there's a clock that I unplugged 'cause it was counting too loud,",
+  "start": 140.0,
+  "end": 142.7,
+  "words": [
+   140.0,
+   140.2,
+   140.3,
+   140.5,
+   140.8,
+   140.96,
+   141.36,
+   141.44,
+   141.6,
+   141.76,
+   142.02,
+   142.22
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 44,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and a staircase to the roof that I pretend I never found,"
+   }
+  ],
+  "sung": "and a staircase to the roof that I pretend I never found,",
+  "start": 142.7,
+  "end": 145.36,
+  "words": [
+   142.7,
+   142.72,
+   142.78,
+   143.26,
+   143.56,
+   143.74,
+   143.9,
+   144.0,
+   144.16,
+   144.5,
+   144.72,
+   144.92
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 45,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I called it my depression, I called it my dad,"
+   }
+  ],
+  "sung": "I called it my depression, I called it my dad,",
+  "start": 145.36,
+  "end": 148.2,
+  "words": [
+   145.36,
+   145.4,
+   145.56,
+   145.7,
+   145.92,
+   146.8,
+   146.82,
+   147.14,
+   147.34,
+   147.54
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 46,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I called it the city, the cards that I had,"
+   }
+  ],
+  "sung": "I called it the city, the cards that I had,",
+  "start": 148.2,
+  "end": 150.86,
+  "words": [
+   148.2,
+   148.2,
+   148.68,
+   148.78,
+   148.94,
+   149.36,
+   149.48,
+   149.76,
+   149.98,
+   150.14
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 47,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and some of that's real, yeah, I won't call it fake,"
+   }
+  ],
+  "sung": "and some of that's real, yeah, I won't call it fake,",
+  "start": 150.86,
+  "end": 153.28,
+  "words": [
+   150.86,
+   150.86,
+   151.1,
+   151.26,
+   151.66,
+   152.1,
+   152.28,
+   152.32,
+   152.48,
+   152.8,
+   152.9
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 48,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the walls that I'm in are the walls that I make."
+   }
+  ],
+  "sung": "but the walls that I'm in are the walls that I make.",
+  "start": 153.28,
+  "end": 156.04,
+  "words": [
+   153.28,
+   153.34,
+   153.54,
+   153.84,
+   154.04,
+   154.26,
+   154.46,
+   154.68,
+   154.8,
+   155.14,
+   155.34,
+   155.5
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 49,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Tick... every second that I spend in here's a stone,"
+   }
+  ],
+  "sung": "Tick... every second that I spend in here's a stone,",
+  "start": 156.04,
+  "end": 158.54,
+  "words": [
+   156.04,
+   156.44,
+   156.72,
+   157.06,
+   157.3,
+   157.38,
+   157.62,
+   157.78,
+   158.0,
+   158.06
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 50,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "tick... and every stone has got my fingerprints alone,"
+   }
+  ],
+  "sung": "tick... and every stone has got my fingerprints alone,",
+  "start": 158.54,
+  "end": 161.18,
+  "words": [
+   158.54,
+   158.94,
+   159.1,
+   159.34,
+   159.6,
+   159.72,
+   159.98,
+   160.08,
+   160.52
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 51,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "tick... I'm not the victim of the walls, I'm their creator,"
+   }
+  ],
+  "sung": "tick... I'm not the victim of the walls, I'm their creator,",
+  "start": 161.2,
+  "end": 163.6,
+  "words": [
+   161.2,
+   161.56,
+   161.74,
+   161.86,
+   162.04,
+   162.28,
+   162.52,
+   162.68,
+   162.96,
+   163.04,
+   163.14
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 52,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the only one who's keeping me inside is the architect..."
+   }
+  ],
+  "sung": "and the only one who's keeping me inside is the architect...",
+  "start": 163.6,
+  "end": 167.18,
+  "words": [
+   163.6,
+   163.86,
+   164.04,
+   164.26,
+   164.54,
+   164.68,
+   164.9,
+   165.14,
+   165.58,
+   165.8,
+   165.96
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 53,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!",
+  "start": 167.18,
+  "end": 170.08,
+  "words": [
+   167.18,
+   167.18,
+   167.62,
+   168.02,
+   168.72,
+   168.9,
+   169.28
+  ],
+  "p": 0.57
+ },
+ {
+  "id": 54,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every bar I bent, every lock I made!"
+   }
+  ],
+  "sung": "Every bar I bent, every lock I made!",
+  "start": 170.08,
+  "end": 172.28,
+  "words": [
+   170.08,
+   170.16,
+   170.38,
+   170.58,
+   171.0,
+   171.16,
+   171.34,
+   171.52
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 55,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nobody threw away the key,"
+   }
+  ],
+  "sung": "Nobody threw away the key,",
+  "start": 172.28,
+  "end": 175.22,
+  "words": [
+   172.28,
+   172.88,
+   173.4,
+   173.94,
+   174.3
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 56,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's been rusting in the hand of me!"
+   }
+  ],
+  "sung": "it's been rusting in the hand of me!",
+  "start": 175.22,
+  "end": 177.18,
+  "words": [
+   175.22,
+   175.38,
+   175.56,
+   176.12,
+   176.28,
+   176.4,
+   176.58,
+   176.8
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 57,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!",
+  "start": 177.18,
+  "end": 180.46,
+  "words": [
+   177.18,
+   177.66,
+   178.18,
+   178.44,
+   179.18,
+   179.36,
+   179.68
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 58,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)",
+  "start": 180.46,
+  "end": 181.74,
+  "words": [
+   180.46,
+   180.48,
+   180.66,
+   180.78,
+   180.94
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 59,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)",
+  "start": 181.74,
+  "end": 182.64,
+  "words": [
+   181.74,
+   181.74,
+   181.96,
+   182.08,
+   182.28
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 60,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the door was never locked,"
+   }
+  ],
+  "sung": "And the door was never locked,",
+  "start": 182.64,
+  "end": 184.98,
+  "words": [
+   182.64,
+   182.76,
+   182.98,
+   183.24,
+   183.58,
+   183.86
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 61,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I just never pushed it!"
+   }
+  ],
+  "sung": "I just never pushed it!",
+  "start": 186.2,
+  "end": 187.46,
+  "words": [
+   186.2,
+   186.36,
+   186.52,
+   186.78,
+   187.18
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 62,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "If I built it..."
+   }
+  ],
+  "sung": "If I built it...",
+  "start": 189.12,
+  "end": 190.02,
+  "words": [
+   189.12,
+   189.32,
+   189.48,
+   189.74
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 63,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "If I built it, I can break it."
+   }
+  ],
+  "sung": "If I built it, I can break it.",
+  "start": 191.84,
+  "end": 196.62,
+  "words": [
+   191.84,
+   191.94,
+   192.12,
+   192.36,
+   194.06,
+   194.48,
+   194.66,
+   194.96
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 64,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "IF I BUILT IT, I CAN BREAK IT!"
+   }
+  ],
+  "sung": "IF I BUILT IT, I CAN BREAK IT!",
+  "start": 197.02,
+  "end": 200.92,
+  "words": [
+   197.02,
+   197.16,
+   197.38,
+   197.7,
+   199.6,
+   199.76,
+   199.96,
+   200.28
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I'm pulling out the blueprints and I'm reading every line,"
+   }
+  ],
+  "sung": "So I'm pulling out the blueprints and I'm reading every line,",
+  "start": 210.62,
+  "end": 213.54,
+  "words": [
+   210.62,
+   210.86,
+   211.12,
+   211.3,
+   211.58,
+   211.76,
+   212.08,
+   212.26,
+   212.44,
+   212.64,
+   212.98
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 66,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every \"I can't\" is a beam that holds the roof up on my mind,"
+   }
+  ],
+  "sung": "every \"I can't\" is a beam that holds the roof up on my mind,",
+  "start": 213.54,
+  "end": 216.06,
+  "words": [
+   213.54,
+   213.56,
+   213.66,
+   214.12,
+   214.2,
+   214.4,
+   214.54,
+   214.7,
+   214.84,
+   215.04,
+   215.18,
+   215.36,
+   215.5,
+   215.64
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 67,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "take a hammer to the first one and the ceiling starts to shake,"
+   }
+  ],
+  "sung": "take a hammer to the first one and the ceiling starts to shake,",
+  "start": 216.06,
+  "end": 218.72,
+  "words": [
+   216.06,
+   216.18,
+   216.32,
+   216.58,
+   216.8,
+   216.92,
+   217.12,
+   217.32,
+   217.46,
+   217.6,
+   217.84,
+   218.08,
+   218.24
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 68,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "dust is filling up my lungs and I'm laughing, I'm awake,"
+   }
+  ],
+  "sung": "dust is filling up my lungs and I'm laughing, I'm awake,",
+  "start": 218.72,
+  "end": 221.32,
+  "words": [
+   218.72,
+   218.78,
+   218.9,
+   219.2,
+   219.42,
+   219.58,
+   219.88,
+   220.1,
+   220.28,
+   220.68,
+   220.82
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 69,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it's terrifying, nobody to blame and nobody to save me,"
+   }
+  ],
+  "sung": "and it's terrifying, nobody to blame and nobody to save me,",
+  "start": 221.32,
+  "end": 224.26,
+  "words": [
+   221.32,
+   221.42,
+   221.62,
+   222.26,
+   222.46,
+   222.64,
+   222.88,
+   223.04,
+   223.32,
+   223.5,
+   223.78
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 70,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "nobody to hate but the face in the glass, and he made me,"
+   }
+  ],
+  "sung": "nobody to hate but the face in the glass, and he made me,",
+  "start": 224.26,
+  "end": 226.74,
+  "words": [
+   224.26,
+   224.32,
+   224.5,
+   224.76,
+   224.94,
+   225.16,
+   225.3,
+   225.44,
+   225.5,
+   225.76,
+   226.0,
+   226.14,
+   226.38
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 71,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but if he made the bars, then he can make a door,"
+   }
+  ],
+  "sung": "but if he made the bars, then he can make a door,",
+  "start": 226.74,
+  "end": 229.26,
+  "words": [
+   226.74,
+   226.8,
+   226.96,
+   227.1,
+   227.26,
+   227.4,
+   228.0,
+   228.08,
+   228.24,
+   228.5,
+   228.6,
+   228.72
+  ],
+  "p": 0.49
+ },
+ {
+  "id": 72,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm done waiting on a hand to pull me off the floor."
+   }
+  ],
+  "sung": "and I'm done waiting on a hand to pull me off the floor.",
+  "start": 229.26,
+  "end": 232.32,
+  "words": [
+   229.26,
+   229.26,
+   229.46,
+   229.6,
+   229.98,
+   230.26,
+   230.4,
+   230.58,
+   230.74,
+   230.9,
+   231.08,
+   231.24,
+   231.38
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 73,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!",
+  "start": 232.62,
+  "end": 235.52,
+  "words": [
+   232.62,
+   232.62,
+   233.08,
+   233.46,
+   234.14,
+   234.32,
+   234.7
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 74,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every bar I bent, every lock I made!"
+   }
+  ],
+  "sung": "Every bar I bent, every lock I made!",
+  "start": 235.52,
+  "end": 237.68,
+  "words": [
+   235.52,
+   235.58,
+   235.8,
+   235.96,
+   236.44,
+   236.58,
+   236.78,
+   236.98
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 75,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nobody threw away the key,"
+   }
+  ],
+  "sung": "Nobody threw away the key,",
+  "start": 237.68,
+  "end": 240.66,
+  "words": [
+   237.68,
+   238.32,
+   238.86,
+   239.38,
+   239.72
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 76,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's been rusting in the hand of me!"
+   }
+  ],
+  "sung": "it's been rusting in the hand of me!",
+  "start": 240.66,
+  "end": 242.62,
+  "words": [
+   240.66,
+   240.84,
+   241.02,
+   241.54,
+   241.76,
+   241.86,
+   242.02,
+   242.24
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 77,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I AM THE ARCHITECT OF THE CAGE!"
+   }
+  ],
+  "sung": "I AM THE ARCHITECT OF THE CAGE!",
+  "start": 242.62,
+  "end": 245.92,
+  "words": [
+   242.62,
+   243.08,
+   243.6,
+   243.88,
+   244.6,
+   244.8,
+   245.12
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 78,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)",
+  "start": 245.92,
+  "end": 247.22,
+  "words": [
+   245.92,
+   245.92,
+   246.1,
+   246.24,
+   246.44
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 79,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "crowd",
+    "text": "(Built it with my fear!)"
+   }
+  ],
+  "sung": "(Built it with my fear!)",
+  "start": 247.22,
+  "end": 248.24,
+  "words": [
+   247.22,
+   247.22,
+   247.42,
+   247.56,
+   247.72
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 80,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the door was never locked,"
+   }
+  ],
+  "sung": "And the door was never locked,",
+  "start": 248.24,
+  "end": 250.36,
+  "words": [
+   248.24,
+   248.26,
+   248.44,
+   248.68,
+   248.98,
+   249.32
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 81,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I just never pushed it!"
+   }
+  ],
+  "sung": "I just never pushed it!",
+  "start": 251.68,
+  "end": 252.91,
+  "words": [
+   251.68,
+   251.82,
+   251.98,
+   252.24,
+   252.66
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 82,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Tick."
+   }
+  ],
+  "sung": "Tick.",
+  "start": 254.3,
+  "end": 255.2,
+  "words": [
+   254.3
+  ],
+  "p": 0.17,
+  "check": "timing of the ticks"
+ },
+ {
+  "id": 83,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Tick."
+   }
+  ],
+  "sung": "Tick.",
+  "start": 255.5,
+  "end": 256.5,
+  "words": [
+   255.5
+  ],
+  "p": 0.41,
+  "check": "timing of the ticks"
+ },
+ {
+  "id": 84,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The walls are still standing."
+   }
+  ],
+  "sung": "The walls are still standing.",
+  "start": 256.9,
+  "end": 258.2,
+  "words": [
+   256.9,
+   256.9,
+   257.22,
+   257.4,
+   257.58
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 85,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But now I know whose they are."
+   }
+  ],
+  "sung": "But now I know whose they are.",
+  "start": 261.4,
+  "end": 264.22,
+  "words": [
+   261.4,
+   261.5,
+   261.74,
+   261.9,
+   262.84,
+   263.06,
+   263.36
+  ],
+  "p": 0.86
+ }
+]

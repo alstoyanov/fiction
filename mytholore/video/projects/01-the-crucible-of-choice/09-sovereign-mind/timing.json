@@ -1,0 +1,1619 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The door..."
+   }
+  ],
+  "sung": "The door...",
+  "start": 7.92,
+  "end": 8.9,
+  "words": [
+   7.92,
+   8.15
+  ],
+  "p": 0.02
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it was never locked."
+   }
+  ],
+  "sung": "it was never locked.",
+  "start": 12.83,
+  "end": 13.85,
+  "words": [
+   12.83,
+   12.87,
+   12.99,
+   13.25
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Walked out of the cage, and the sky was too wide,"
+   }
+  ],
+  "sung": "Walked out of the cage, and the sky was too wide,",
+  "start": 26.48,
+  "end": 29.2,
+  "words": [
+   26.48,
+   26.78,
+   26.92,
+   27.06,
+   27.22,
+   27.82,
+   27.88,
+   28.04,
+   28.22,
+   28.36,
+   28.58
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I was squinting at the sun like I'd never been outside,"
+   }
+  ],
+  "sung": "I was squinting at the sun like I'd never been outside,",
+  "start": 29.2,
+  "end": 31.72,
+  "words": [
+   29.2,
+   29.2,
+   29.34,
+   29.72,
+   29.94,
+   30.04,
+   30.18,
+   30.32,
+   30.42,
+   30.62,
+   30.9
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no guard on the tower, 'cause the guard was me,"
+   }
+  ],
+  "sung": "no guard on the tower, 'cause the guard was me,",
+  "start": 31.72,
+  "end": 34.4,
+  "words": [
+   31.72,
+   31.9,
+   32.34,
+   32.54,
+   32.7,
+   32.96,
+   33.18,
+   33.34,
+   33.64,
+   33.84
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I fired him this morning, told him \"hand me the key,\""
+   }
+  ],
+  "sung": "and I fired him this morning, told him \"hand me the key,\"",
+  "start": 34.4,
+  "end": 37.1,
+  "words": [
+   34.4,
+   34.6,
+   34.7,
+   34.98,
+   35.2,
+   35.34,
+   35.72,
+   35.86,
+   36.04,
+   36.2,
+   36.38,
+   36.52
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then I found it in my pocket where it always was,"
+   }
+  ],
+  "sung": "then I found it in my pocket where it always was,",
+  "start": 37.1,
+  "end": 39.76,
+  "words": [
+   37.1,
+   37.2,
+   37.34,
+   37.54,
+   37.72,
+   37.86,
+   38.04,
+   38.26,
+   38.54,
+   38.74,
+   38.98
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "under lint and under fear and under \"just because,\""
+   }
+  ],
+  "sung": "under lint and under fear and under \"just because,\"",
+  "start": 39.76,
+  "end": 42.36,
+  "words": [
+   39.76,
+   39.98,
+   40.2,
+   40.4,
+   40.64,
+   40.86,
+   41.08,
+   41.32,
+   41.5
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I laughed till I cried, 'cause it was there the whole time,"
+   }
+  ],
+  "sung": "and I laughed till I cried, 'cause it was there the whole time,",
+  "start": 42.36,
+  "end": 45.2,
+  "words": [
+   42.36,
+   42.52,
+   42.72,
+   42.96,
+   43.18,
+   43.32,
+   43.56,
+   43.7,
+   43.84,
+   44.06,
+   44.18,
+   44.36,
+   44.56
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the scariest thing I know is: all of this is mine,"
+   }
+  ],
+  "sung": "and the scariest thing I know is: all of this is mine,",
+  "start": 45.2,
+  "end": 48.2,
+  "words": [
+   45.2,
+   45.2,
+   45.4,
+   45.82,
+   46.0,
+   46.2,
+   46.38,
+   46.7,
+   46.86,
+   47.02,
+   47.16,
+   47.4
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "mine, the mornings and the mistakes and the weight,"
+   }
+  ],
+  "sung": "mine, the mornings and the mistakes and the weight,",
+  "start": 48.2,
+  "end": 50.5,
+  "words": [
+   48.2,
+   48.34,
+   48.64,
+   48.96,
+   49.18,
+   49.32,
+   49.64,
+   49.86,
+   50.0
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "mine, the wins I'll never blame on luck or on fate,"
+   }
+  ],
+  "sung": "mine, the wins I'll never blame on luck or on fate,",
+  "start": 50.5,
+  "end": 52.96,
+  "words": [
+   50.5,
+   50.66,
+   50.66,
+   50.82,
+   51.04,
+   51.22,
+   51.6,
+   51.84,
+   52.16,
+   52.38,
+   52.58
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "mine, the losses that I own and never pass around,"
+   }
+  ],
+  "sung": "mine, the losses that I own and never pass around,",
+  "start": 52.96,
+  "end": 55.78,
+  "words": [
+   52.96,
+   53.2,
+   53.3,
+   53.56,
+   53.86,
+   54.02,
+   54.2,
+   54.38,
+   54.6,
+   54.98
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm the king of a kingdom where I'm the only one crowned."
+   }
+  ],
+  "sung": "I'm the king of a kingdom where I'm the only one crowned.",
+  "start": 55.78,
+  "end": 59.14,
+  "words": [
+   55.78,
+   55.86,
+   56.0,
+   56.16,
+   56.34,
+   56.5,
+   56.76,
+   56.96,
+   57.2,
+   57.34,
+   57.62,
+   57.88
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And it's heavy, oh, it's heavy, I can feel it in my spine,"
+   }
+  ],
+  "sung": "And it's heavy, oh, it's heavy, I can feel it in my spine,",
+  "start": 59.14,
+  "end": 61.6,
+  "words": [
+   59.14,
+   59.14,
+   59.38,
+   59.8,
+   59.88,
+   60.04,
+   60.42,
+   60.46,
+   60.64,
+   60.82,
+   61.0,
+   61.12,
+   61.24
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but it's the good kind of heavy, like a hand that's holding mine..."
+   }
+  ],
+  "sung": "but it's the good kind of heavy, like a hand that's holding mine...",
+  "start": 61.6,
+  "end": 65.72,
+  "words": [
+   61.6,
+   61.66,
+   61.84,
+   61.96,
+   62.2,
+   62.5,
+   62.66,
+   63.0,
+   63.14,
+   63.32,
+   63.5,
+   63.7,
+   63.88
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!",
+  "start": 66.56,
+  "end": 69.14,
+  "words": [
+   66.56,
+   66.56,
+   66.92,
+   67.18,
+   67.44
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I write the story, every line!"
+   }
+  ],
+  "sung": "I write the story, every line!",
+  "start": 69.14,
+  "end": 71.78,
+  "words": [
+   69.14,
+   69.22,
+   69.56,
+   69.72,
+   70.72,
+   71.06
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No more excuses, no more chains,"
+   }
+  ],
+  "sung": "No more excuses, no more chains,",
+  "start": 71.78,
+  "end": 74.48,
+  "words": [
+   71.78,
+   71.84,
+   72.26,
+   73.32,
+   73.48,
+   73.74
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!",
+  "start": 74.48,
+  "end": 76.92,
+  "words": [
+   74.48,
+   74.56,
+   74.92,
+   75.2,
+   76.06
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!",
+  "start": 76.92,
+  "end": 79.78,
+  "words": [
+   76.92,
+   77.24,
+   77.58,
+   77.8,
+   78.16
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And if I fall, the fall is mine!"
+   }
+  ],
+  "sung": "And if I fall, the fall is mine!",
+  "start": 79.78,
+  "end": 82.5,
+  "words": [
+   79.78,
+   79.94,
+   80.18,
+   80.38,
+   81.12,
+   81.12,
+   81.54,
+   81.78
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The page is open, the ink is fire,"
+   }
+  ],
+  "sung": "The page is open, the ink is fire,",
+  "start": 82.5,
+  "end": 85.02,
+  "words": [
+   82.5,
+   82.5,
+   82.96,
+   83.2,
+   83.86,
+   83.96,
+   84.16,
+   84.34
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!",
+  "start": 85.02,
+  "end": 89.4,
+  "words": [
+   85.02,
+   85.24,
+   85.56,
+   86.44,
+   88.12
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To the boy in the room with his head in his hands,"
+   }
+  ],
+  "sung": "To the boy in the room with his head in his hands,",
+  "start": 92.8,
+  "end": 96.24,
+  "words": [
+   92.8,
+   93.34,
+   93.86,
+   94.2,
+   94.44,
+   94.56,
+   94.86,
+   95.08,
+   95.28,
+   95.42,
+   95.6,
+   95.82
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I see you. I was you. And I finally understand:"
+   }
+  ],
+  "sung": "I see you. I was you. And I finally understand:",
+  "start": 96.24,
+  "end": 99.22,
+  "words": [
+   96.24,
+   96.24,
+   96.38,
+   97.02,
+   97.06,
+   97.22,
+   97.5,
+   97.58,
+   97.74,
+   98.12
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "nobody was coming. And that's the best news yet,"
+   }
+  ],
+  "sung": "nobody was coming. And that's the best news yet,",
+  "start": 99.22,
+  "end": 101.62,
+  "words": [
+   99.22,
+   99.24,
+   99.74,
+   100.16,
+   100.22,
+   100.4,
+   100.56,
+   100.8,
+   101.2
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause if nobody was coming, then there's nobody to wait for,"
+   }
+  ],
+  "sung": "'cause if nobody was coming, then there's nobody to wait for,",
+  "start": 101.62,
+  "end": 104.6,
+  "words": [
+   101.62,
+   101.72,
+   101.92,
+   102.24,
+   102.54,
+   102.86,
+   103.06,
+   103.24,
+   103.6,
+   103.9,
+   104.12
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no permission that I need, no approval that I ache for,"
+   }
+  ],
+  "sung": "no permission that I need, no approval that I ache for,",
+  "start": 104.6,
+  "end": 107.24,
+  "words": [
+   104.6,
+   104.74,
+   105.14,
+   105.4,
+   105.56,
+   105.9,
+   106.04,
+   106.46,
+   106.74,
+   106.92,
+   107.02
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I got the clay and the tools, I got the map that I drew,"
+   }
+  ],
+  "sung": "I got the clay and the tools, I got the map that I drew,",
+  "start": 107.24,
+  "end": 109.7,
+  "words": [
+   107.24,
+   107.44,
+   107.54,
+   107.68,
+   107.88,
+   108.06,
+   108.2,
+   108.38,
+   108.54,
+   108.68,
+   108.9,
+   109.06,
+   109.42,
+   109.56
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I got the fire that I stood in, and I came out of it new,"
+   }
+  ],
+  "sung": "I got the fire that I stood in, and I came out of it new,",
+  "start": 109.7,
+  "end": 112.52,
+  "words": [
+   109.7,
+   109.92,
+   110.02,
+   110.2,
+   110.44,
+   110.72,
+   110.84,
+   111.04,
+   111.28,
+   111.38,
+   111.52,
+   111.68,
+   111.92,
+   112.06,
+   112.2
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I took the fork in the ash and I never looked back,"
+   }
+  ],
+  "sung": "I took the fork in the ash and I never looked back,",
+  "start": 112.52,
+  "end": 114.92,
+  "words": [
+   112.52,
+   112.52,
+   112.66,
+   112.82,
+   113.02,
+   113.14,
+   113.28,
+   113.54,
+   113.72,
+   113.84,
+   114.1,
+   114.42
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I walked out of the cage, and I walked off the track,"
+   }
+  ],
+  "sung": "I walked out of the cage, and I walked off the track,",
+  "start": 115.08,
+  "end": 117.44,
+  "words": [
+   115.08,
+   115.08,
+   115.36,
+   115.52,
+   115.66,
+   115.82,
+   116.34,
+   116.36,
+   116.52,
+   116.76,
+   117.04,
+   117.14
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I faced the judge in the mirror and I asked him for time,"
+   }
+  ],
+  "sung": "I faced the judge in the mirror and I asked him for time,",
+  "start": 117.44,
+  "end": 120.12,
+  "words": [
+   117.44,
+   117.52,
+   117.68,
+   117.84,
+   118.14,
+   118.38,
+   118.52,
+   118.76,
+   119.02,
+   119.2,
+   119.36,
+   119.48,
+   119.62
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and he said \"Go.\" So I'm going. Now watch me climb."
+   }
+  ],
+  "sung": "and he said \"Go.\" So I'm going. Now watch me climb.",
+  "start": 120.12,
+  "end": 122.96,
+  "words": [
+   120.12,
+   120.18,
+   120.3,
+   120.48,
+   120.84,
+   121.0,
+   121.22,
+   121.72,
+   121.82,
+   122.08,
+   122.26
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 36,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And it's heavy, oh, it's heavy, I can feel it in my spine,"
+   }
+  ],
+  "sung": "And it's heavy, oh, it's heavy, I can feel it in my spine,",
+  "start": 122.96,
+  "end": 125.44,
+  "words": [
+   122.96,
+   122.98,
+   123.24,
+   123.6,
+   123.74,
+   123.9,
+   124.26,
+   124.32,
+   124.46,
+   124.68,
+   124.86,
+   125.0,
+   125.12
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 37,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but it's the good kind of heavy, like a hand that's holding mine..."
+   }
+  ],
+  "sung": "but it's the good kind of heavy, like a hand that's holding mine...",
+  "start": 125.44,
+  "end": 129.08,
+  "words": [
+   125.44,
+   125.52,
+   125.7,
+   125.82,
+   126.04,
+   126.36,
+   126.5,
+   126.82,
+   127.0,
+   127.18,
+   127.36,
+   127.56,
+   127.74
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!",
+  "start": 131.76,
+  "end": 134.38,
+  "words": [
+   131.76,
+   131.76,
+   132.1,
+   132.38,
+   132.64
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I write the story, every line!"
+   }
+  ],
+  "sung": "I write the story, every line!",
+  "start": 134.38,
+  "end": 136.94,
+  "words": [
+   134.38,
+   134.38,
+   134.7,
+   134.92,
+   135.9,
+   136.24
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No more excuses, no more chains,"
+   }
+  ],
+  "sung": "No more excuses, no more chains,",
+  "start": 136.94,
+  "end": 139.64,
+  "words": [
+   136.94,
+   137.04,
+   137.42,
+   138.5,
+   138.64,
+   138.9
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!",
+  "start": 139.64,
+  "end": 142.2,
+  "words": [
+   139.64,
+   139.76,
+   140.12,
+   140.38,
+   141.26
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!",
+  "start": 142.2,
+  "end": 144.92,
+  "words": [
+   142.2,
+   142.44,
+   142.76,
+   143.04,
+   143.28
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And if I fall, the fall is mine!"
+   }
+  ],
+  "sung": "And if I fall, the fall is mine!",
+  "start": 144.92,
+  "end": 147.6,
+  "words": [
+   144.92,
+   145.12,
+   145.34,
+   145.52,
+   146.14,
+   146.28,
+   146.7,
+   146.92
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The page is open, the ink is fire,"
+   }
+  ],
+  "sung": "The page is open, the ink is fire,",
+  "start": 147.6,
+  "end": 150.16,
+  "words": [
+   147.6,
+   147.66,
+   148.12,
+   148.36,
+   148.96,
+   149.12,
+   149.3,
+   149.52
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!",
+  "start": 150.16,
+  "end": 155.68,
+  "words": [
+   150.16,
+   150.44,
+   150.82,
+   151.7,
+   154.22
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sovereign doesn't mean I'm never gonna break."
+   }
+  ],
+  "sung": "Sovereign doesn't mean I'm never gonna break.",
+  "start": 164.86,
+  "end": 167.0,
+  "words": [
+   164.86,
+   164.86,
+   165.4,
+   165.56,
+   165.74,
+   166.0,
+   166.34
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sovereign means the pieces are mine to remake."
+   }
+  ],
+  "sung": "Sovereign means the pieces are mine to remake.",
+  "start": 170.0,
+  "end": 172.38,
+  "words": [
+   170.0,
+   170.0,
+   170.2,
+   170.36,
+   170.62,
+   170.88,
+   171.16,
+   171.42
+  ],
+  "p": 0.52
+ },
+ {
+  "id": 48,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I'm running, I'm running, I can feel my lungs burn,"
+   }
+  ],
+  "sung": "So I'm running, I'm running, I can feel my lungs burn,",
+  "start": 174.12,
+  "end": 176.74,
+  "words": [
+   174.12,
+   174.14,
+   174.4,
+   174.8,
+   174.88,
+   175.36,
+   175.52,
+   175.62,
+   175.82,
+   176.02,
+   176.26
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every lesson in my bones and every page that I turn,"
+   }
+  ],
+  "sung": "every lesson in my bones and every page that I turn,",
+  "start": 176.74,
+  "end": 179.28,
+  "words": [
+   176.74,
+   176.98,
+   177.32,
+   177.5,
+   177.62,
+   177.88,
+   178.04,
+   178.26,
+   178.58,
+   178.72,
+   178.82
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'll still be scared, I'll still be wrong, I'll still get hurt,"
+   }
+  ],
+  "sung": "I'll still be scared, I'll still be wrong, I'll still get hurt,",
+  "start": 179.28,
+  "end": 182.06,
+  "words": [
+   179.28,
+   179.38,
+   179.48,
+   179.62,
+   179.92,
+   180.02,
+   180.16,
+   180.32,
+   180.94,
+   181.04,
+   181.2,
+   181.44
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but I'll be the one who's choosing, and that's what makes it worth,"
+   }
+  ],
+  "sung": "but I'll be the one who's choosing, and that's what makes it worth,",
+  "start": 182.06,
+  "end": 184.72,
+  "words": [
+   182.06,
+   182.2,
+   182.42,
+   182.5,
+   182.64,
+   182.86,
+   183.06,
+   183.44,
+   183.52,
+   183.92,
+   183.98,
+   184.18,
+   184.32
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's not freedom from the weight, it's the strength to hold the weight,"
+   }
+  ],
+  "sung": "it's not freedom from the weight, it's the strength to hold the weight,",
+  "start": 184.72,
+  "end": 187.38,
+  "words": [
+   184.72,
+   184.9,
+   184.96,
+   185.24,
+   185.5,
+   185.62,
+   186.04,
+   186.22,
+   186.26,
+   186.48,
+   186.66,
+   186.8,
+   186.96
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's not living without fear, it's refusing fear the gate,"
+   }
+  ],
+  "sung": "it's not living without fear, it's refusing fear the gate,",
+  "start": 187.38,
+  "end": 189.98,
+  "words": [
+   187.38,
+   187.54,
+   187.66,
+   187.9,
+   188.24,
+   188.74,
+   188.86,
+   189.2,
+   189.46,
+   189.6
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's not \"the world owes me,\" it's \"I owe the world my best,\""
+   }
+  ],
+  "sung": "it's not \"the world owes me,\" it's \"I owe the world my best,\"",
+  "start": 189.98,
+  "end": 192.76,
+  "words": [
+   189.98,
+   190.02,
+   190.16,
+   190.32,
+   190.62,
+   190.88,
+   191.3,
+   191.54,
+   191.68,
+   191.8,
+   191.94,
+   192.12,
+   192.28
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's a sovereign mind and a heart that's beating in my chest."
+   }
+  ],
+  "sung": "it's a sovereign mind and a heart that's beating in my chest.",
+  "start": 192.76,
+  "end": 195.64,
+  "words": [
+   192.76,
+   192.88,
+   192.98,
+   193.3,
+   193.66,
+   193.82,
+   193.98,
+   194.26,
+   194.36,
+   194.56,
+   194.78,
+   194.94
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!",
+  "start": 195.64,
+  "end": 198.12,
+  "words": [
+   195.64,
+   195.64,
+   195.92,
+   196.22,
+   196.4
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I write the story, every line!"
+   }
+  ],
+  "sung": "I write the story, every line!",
+  "start": 198.12,
+  "end": 200.66,
+  "words": [
+   198.12,
+   198.22,
+   198.54,
+   198.74,
+   199.68,
+   200.04
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No more excuses, no more chains,"
+   }
+  ],
+  "sung": "No more excuses, no more chains,",
+  "start": 200.66,
+  "end": 203.44,
+  "words": [
+   200.66,
+   200.86,
+   201.24,
+   202.32,
+   202.46,
+   202.74
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!",
+  "start": 203.44,
+  "end": 205.9,
+  "words": [
+   203.44,
+   203.56,
+   203.92,
+   204.2,
+   205.1
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I hold the pen now!"
+   }
+  ],
+  "sung": "I hold the pen now!",
+  "start": 205.9,
+  "end": 208.76,
+  "words": [
+   205.9,
+   206.26,
+   206.56,
+   206.78,
+   207.08
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And if I fall, the fall is mine!"
+   }
+  ],
+  "sung": "And if I fall, the fall is mine!",
+  "start": 208.76,
+  "end": 211.3,
+  "words": [
+   208.76,
+   208.94,
+   209.16,
+   209.34,
+   209.94,
+   210.04,
+   210.54,
+   210.78
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The page is open, the ink is fire,"
+   }
+  ],
+  "sung": "The page is open, the ink is fire,",
+  "start": 211.3,
+  "end": 213.98,
+  "words": [
+   211.3,
+   211.48,
+   211.94,
+   212.16,
+   212.84,
+   212.94,
+   213.16,
+   213.36
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "this is my sovereign mind!"
+   }
+  ],
+  "sung": "this is my sovereign mind!",
+  "start": 213.98,
+  "end": 221.72,
+  "words": [
+   213.98,
+   214.22,
+   214.6,
+   217.78,
+   219.88
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 64,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Okay."
+   }
+  ],
+  "sung": "Okay.",
+  "start": 228.14,
+  "end": 228.6,
+  "words": [
+   228.14
+  ],
+  "p": 0.15,
+  "check": "timing"
+ },
+ {
+  "id": 65,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now what?"
+   }
+  ],
+  "sung": "Now what?",
+  "start": 229.12,
+  "end": 229.53,
+  "words": [
+   229.12,
+   229.28
+  ],
+  "p": 0.92
+ }
+]

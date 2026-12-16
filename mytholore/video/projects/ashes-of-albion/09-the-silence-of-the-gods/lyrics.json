@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The temples stand, but none are answered"
+   }
+  ],
+  "sung": "The temples stand, but none are answered"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The prayers still rise, then disappear"
+   }
+  ],
+  "sung": "The prayers still rise, then disappear"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice descends from distant heavens"
+   }
+  ],
+  "sung": "No voice descends from distant heavens"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No presence felt, no reason near"
+   }
+  ],
+  "sung": "No presence felt, no reason near"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The bells still ring across the valleys"
+   }
+  ],
+  "sung": "The bells still ring across the valleys"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But no one listens from above"
+   }
+  ],
+  "sung": "But no one listens from above"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The rituals repeat in silence"
+   }
+  ],
+  "sung": "The rituals repeat in silence"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Without a trace of what they were of"
+   }
+  ],
+  "sung": "Without a trace of what they were of"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They call…"
+   }
+  ],
+  "sung": "They call…"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They wait…"
+   }
+  ],
+  "sung": "They wait…"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods remains"
+   }
+  ],
+  "sung": "The silence of the gods remains"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice to answer, no one claims"
+   }
+  ],
+  "sung": "No voice to answer, no one claims"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods is clear"
+   }
+  ],
+  "sung": "The silence of the gods is clear"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "There was no one to ever hear"
+   }
+  ],
+  "sung": "There was no one to ever hear"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No light descends, no truth revealed"
+   }
+  ],
+  "sung": "No light descends, no truth revealed"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No hidden hand, no fate concealed"
+   }
+  ],
+  "sung": "No hidden hand, no fate concealed"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods has grown…"
+   }
+  ],
+  "sung": "The silence of the gods has grown…"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And leaves the world… to stand alone…"
+   }
+  ],
+  "sung": "And leaves the world… to stand alone…"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They kneel before the empty altar"
+   }
+  ],
+  "sung": "They kneel before the empty altar"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "With words they’ve learned but do not feel"
+   }
+  ],
+  "sung": "With words they’ve learned but do not feel"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was once believed as sacred"
+   }
+  ],
+  "sung": "For what was once believed as sacred"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now bears no weight, no truth, no seal"
+   }
+  ],
+  "sung": "Now bears no weight, no truth, no seal"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "King Arthur was once their living symbol"
+   }
+  ],
+  "sung": "King Arthur was once their living symbol"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A bridge between the earth and sky"
+   }
+  ],
+  "sung": "A bridge between the earth and sky"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But with his fall, the link was broken"
+   }
+  ],
+  "sung": "But with his fall, the link was broken"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And none remain to ask them why"
+   }
+  ],
+  "sung": "And none remain to ask them why"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No faith…"
+   }
+  ],
+  "sung": "No faith…"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No sign…"
+   }
+  ],
+  "sung": "No sign…"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods remains"
+   }
+  ],
+  "sung": "The silence of the gods remains"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice to answer, no one claims"
+   }
+  ],
+  "sung": "No voice to answer, no one claims"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods is clear"
+   }
+  ],
+  "sung": "The silence of the gods is clear"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "There was no one to ever hear"
+   }
+  ],
+  "sung": "There was no one to ever hear"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No light descends, no truth revealed"
+   }
+  ],
+  "sung": "No light descends, no truth revealed"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No hidden hand, no fate concealed"
+   }
+  ],
+  "sung": "No hidden hand, no fate concealed"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods has grown…"
+   }
+  ],
+  "sung": "The silence of the gods has grown…"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And leaves the world… to stand alone…"
+   }
+  ],
+  "sung": "And leaves the world… to stand alone…"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Some still speak of distant watchers"
+   }
+  ],
+  "sung": "Some still speak of distant watchers"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Of hidden plans and unseen will"
+   }
+  ],
+  "sung": "Of hidden plans and unseen will"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But all that once gave shape to meaning"
+   }
+  ],
+  "sung": "But all that once gave shape to meaning"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now lies beyond… or never will"
+   }
+  ],
+  "sung": "Now lies beyond… or never will"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what they called divine or sacred"
+   }
+  ],
+  "sung": "For what they called divine or sacred"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "May have been silence all along"
+   }
+  ],
+  "sung": "May have been silence all along"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And now that nothing stands to fill it"
+   }
+  ],
+  "sung": "And now that nothing stands to fill it"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They face the truth they feared was wrong"
+   }
+  ],
+  "sung": "They face the truth they feared was wrong"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No gods…"
+   }
+  ],
+  "sung": "No gods…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice…"
+   }
+  ],
+  "sung": "No voice…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No fate…"
+   }
+  ],
+  "sung": "No fate…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No choice…"
+   }
+  ],
+  "sung": "No choice…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods remains"
+   }
+  ],
+  "sung": "The silence of the gods remains"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth survives, no one sustains"
+   }
+  ],
+  "sung": "No truth survives, no one sustains"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods reveals"
+   }
+  ],
+  "sung": "The silence of the gods reveals"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "There was no hand upon the wheel"
+   }
+  ],
+  "sung": "There was no hand upon the wheel"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No path was drawn, no end designed"
+   }
+  ],
+  "sung": "No path was drawn, no end designed"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No higher truth behind the mind"
+   }
+  ],
+  "sung": "No higher truth behind the mind"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The silence of the gods stays still…"
+   }
+  ],
+  "sung": "The silence of the gods stays still…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And always has… and always will…"
+   }
+  ],
+  "sung": "And always has… and always will…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "We called…"
+   }
+  ],
+  "sung": "We called…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No one came…"
+   }
+  ],
+  "sung": "No one came…"
+ }
+]

@@ -1,0 +1,1219 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The lines are drawn across the valley"
+   }
+  ],
+  "sung": "The lines are drawn across the valley",
+  "start": 41.05,
+  "end": 45.1,
+  "words": [
+   41.05,
+   41.1,
+   41.46,
+   41.66,
+   42.34,
+   43.44,
+   44.2
+  ]
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "As they have been so many times"
+   }
+  ],
+  "sung": "As they have been so many times",
+  "start": 45.64,
+  "end": 50.0,
+  "words": [
+   45.64,
+   45.86,
+   46.22,
+   46.5,
+   46.88,
+   47.56,
+   48.28
+  ]
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none can say what cause divides them"
+   }
+  ],
+  "sung": "But none can say what cause divides them",
+  "start": 50.46,
+  "end": 55.12,
+  "words": [
+   50.46,
+   50.62,
+   50.94,
+   51.26,
+   51.78,
+   52.28,
+   53.28,
+   54.04
+  ]
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No greater truth, no sacred lines"
+   }
+  ],
+  "sung": "No greater truth, no sacred lines",
+  "start": 55.14,
+  "end": 59.43,
+  "words": [
+   55.14,
+   55.42,
+   55.88,
+   56.78,
+   57.04,
+   57.82
+  ]
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The armor worn is cracked and faded"
+   }
+  ],
+  "sung": "The armor worn is cracked and faded",
+  "start": 59.96,
+  "end": 64.68,
+  "words": [
+   59.96,
+   60.46,
+   60.74,
+   61.5,
+   61.88,
+   62.52,
+   63.06
+  ]
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The blades still cut, the bodies fall"
+   }
+  ],
+  "sung": "The blades still cut, the bodies fall",
+  "start": 64.74,
+  "end": 68.96,
+  "words": [
+   64.74,
+   64.98,
+   65.28,
+   65.58,
+   66.3,
+   66.76,
+   67.58
+  ]
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet nothing rises from the conflict"
+   }
+  ],
+  "sung": "Yet nothing rises from the conflict",
+  "start": 68.98,
+  "end": 73.91,
+  "words": [
+   68.98,
+   69.12,
+   69.92,
+   71.14,
+   72.02,
+   72.58
+  ]
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No meaning left within it all"
+   }
+  ],
+  "sung": "No meaning left within it all",
+  "start": 73.93,
+  "end": 78.4,
+  "words": [
+   73.93,
+   73.98,
+   74.48,
+   75.54,
+   76.64,
+   77.36
+  ]
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They fight…"
+   }
+  ],
+  "sung": "They fight…",
+  "start": 78.42,
+  "end": 79.37,
+  "words": [
+   78.42,
+   78.5
+  ]
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They fall…"
+   }
+  ],
+  "sung": "They fall…",
+  "start": 80.68,
+  "end": 82.69,
+  "words": [
+   80.68,
+   80.86
+  ]
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Fields without honor, blood in the ground"
+   }
+  ],
+  "sung": "Fields without honor, blood in the ground",
+  "start": 82.71,
+  "end": 86.62,
+  "words": [
+   82.71,
+   82.76,
+   83.44,
+   84.42,
+   84.96,
+   85.46,
+   85.8
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice remains to name what’s found"
+   }
+  ],
+  "sung": "No voice remains to name what’s found",
+  "start": 86.64,
+  "end": 91.8,
+  "words": [
+   86.64,
+   86.94,
+   87.68,
+   88.6,
+   88.94,
+   89.64,
+   90.6
+  ]
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Fields without honor, war without name"
+   }
+  ],
+  "sung": "Fields without honor, war without name",
+  "start": 91.82,
+  "end": 96.02,
+  "words": [
+   91.82,
+   92.2,
+   92.86,
+   93.94,
+   94.26,
+   94.88
+  ]
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No one remembers why it came"
+   }
+  ],
+  "sung": "No one remembers why it came",
+  "start": 96.04,
+  "end": 100.4,
+  "words": [
+   96.04,
+   96.36,
+   96.86,
+   98.06,
+   99.22,
+   99.8
+  ]
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No glory won, no story told"
+   }
+  ],
+  "sung": "No glory won, no story told",
+  "start": 100.41,
+  "end": 104.13,
+  "words": [
+   100.41,
+   100.46,
+   100.96,
+   102.3,
+   102.7,
+   103.3
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth remains for them to hold"
+   }
+  ],
+  "sung": "No truth remains for them to hold",
+  "start": 104.8,
+  "end": 110.46,
+  "words": [
+   104.8,
+   105.06,
+   105.42,
+   107.1,
+   108.02,
+   108.52,
+   109.22
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, endlessly"
+   }
+  ],
+  "sung": "Fields without honor, endlessly",
+  "start": 110.48,
+  "end": 114.18,
+  "words": [
+   110.48,
+   110.88,
+   111.5,
+   112.88
+  ]
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Repeat the same futility"
+   }
+  ],
+  "sung": "Repeat the same futility",
+  "start": 114.2,
+  "end": 120.64,
+  "words": [
+   114.2,
+   114.64,
+   115.0,
+   116.54
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They raise their banners out of habit"
+   }
+  ],
+  "sung": "They raise their banners out of habit",
+  "start": 128.25,
+  "end": 132.32,
+  "words": [
+   128.25,
+   128.3,
+   128.66,
+   128.98,
+   129.58,
+   130.4,
+   131.1
+  ]
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not out of pride, nor out of right"
+   }
+  ],
+  "sung": "Not out of pride, nor out of right",
+  "start": 132.32,
+  "end": 136.74,
+  "words": [
+   132.32,
+   132.44,
+   132.8,
+   133.2,
+   134.18,
+   134.64,
+   135.14,
+   135.74
+  ]
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what they serve has long been hollow"
+   }
+  ],
+  "sung": "For what they serve has long been hollow",
+  "start": 136.84,
+  "end": 141.42,
+  "words": [
+   136.84,
+   137.12,
+   137.34,
+   137.8,
+   138.48,
+   138.96,
+   139.54,
+   140.2
+  ]
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet still they march, yet still they fight"
+   }
+  ],
+  "sung": "Yet still they march, yet still they fight",
+  "start": 141.44,
+  "end": 146.44,
+  "words": [
+   141.44,
+   141.64,
+   142.02,
+   142.44,
+   143.54,
+   143.78,
+   144.36,
+   144.78
+  ]
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Mordred is not there to lead them"
+   }
+  ],
+  "sung": "Mordred is not there to lead them",
+  "start": 146.46,
+  "end": 150.86,
+  "words": [
+   146.46,
+   147.0,
+   147.26,
+   147.72,
+   148.8,
+   149.52,
+   150.12
+  ]
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nor any king to draw the line"
+   }
+  ],
+  "sung": "Nor any king to draw the line",
+  "start": 150.88,
+  "end": 155.34,
+  "words": [
+   150.88,
+   151.1,
+   151.76,
+   152.34,
+   153.22,
+   153.92,
+   154.36
+  ]
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet still they kill, and still they follow"
+   }
+  ],
+  "sung": "Yet still they kill, and still they follow",
+  "start": 155.36,
+  "end": 160.2,
+  "words": [
+   155.36,
+   155.58,
+   156.0,
+   156.48,
+   157.38,
+   157.6,
+   158.12,
+   158.78
+  ]
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A pattern etched beyond design"
+   }
+  ],
+  "sung": "A pattern etched beyond design",
+  "start": 160.22,
+  "end": 164.71,
+  "words": [
+   160.22,
+   160.42,
+   161.2,
+   161.98,
+   163.02
+  ]
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No cause…"
+   }
+  ],
+  "sung": "No cause…",
+  "start": 164.73,
+  "end": 166.33,
+  "words": [
+   164.73,
+   164.78
+  ]
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…",
+  "start": 166.86,
+  "end": 168.91,
+  "words": [
+   166.86,
+   167.22
+  ]
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Fields without honor, blood in the ground"
+   }
+  ],
+  "sung": "Fields without honor, blood in the ground",
+  "start": 168.93,
+  "end": 172.84,
+  "words": [
+   168.93,
+   168.98,
+   169.66,
+   170.64,
+   171.04,
+   171.74,
+   172.1
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice remains to name what’s found"
+   }
+  ],
+  "sung": "No voice remains to name what’s found",
+  "start": 172.86,
+  "end": 177.84,
+  "words": [
+   172.86,
+   173.12,
+   173.92,
+   174.8,
+   175.18,
+   175.86,
+   176.74
+  ]
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Fields without honor, war without name"
+   }
+  ],
+  "sung": "Fields without honor, war without name",
+  "start": 177.9,
+  "end": 182.1,
+  "words": [
+   177.9,
+   178.3,
+   178.92,
+   180.06,
+   180.34,
+   180.92
+  ]
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No one remembers why it came"
+   }
+  ],
+  "sung": "No one remembers why it came",
+  "start": 182.12,
+  "end": 186.2,
+  "words": [
+   182.12,
+   182.44,
+   182.94,
+   184.16,
+   185.38,
+   185.82
+  ]
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No glory won, no story told"
+   }
+  ],
+  "sung": "No glory won, no story told",
+  "start": 186.22,
+  "end": 190.09,
+  "words": [
+   186.22,
+   186.48,
+   186.94,
+   188.54,
+   188.72,
+   189.26
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth remains for them to hold"
+   }
+  ],
+  "sung": "No truth remains for them to hold",
+  "start": 190.88,
+  "end": 196.36,
+  "words": [
+   190.88,
+   191.04,
+   191.4,
+   192.7,
+   193.96,
+   194.46,
+   195.06
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor, endlessly"
+   }
+  ],
+  "sung": "Fields without honor, endlessly",
+  "start": 196.42,
+  "end": 200.12,
+  "words": [
+   196.42,
+   196.84,
+   197.46,
+   199.66
+  ]
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Repeat the same futility"
+   }
+  ],
+  "sung": "Repeat the same futility",
+  "start": 200.14,
+  "end": 206.34,
+  "words": [
+   200.14,
+   200.58,
+   200.92,
+   202.32
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The young still fall as those before them"
+   }
+  ],
+  "sung": "The young still fall as those before them",
+  "start": 214.85,
+  "end": 218.18,
+  "words": [
+   214.85,
+   214.9,
+   215.1,
+   215.46,
+   215.84,
+   216.08,
+   216.52,
+   217.3
+  ]
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The old still send them to their end"
+   }
+  ],
+  "sung": "The old still send them to their end",
+  "start": 219.2,
+  "end": 222.5,
+  "words": [
+   219.2,
+   219.6,
+   219.82,
+   220.1,
+   220.5,
+   220.74,
+   221.08,
+   221.62
+  ]
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And none can break the silent motion"
+   }
+  ],
+  "sung": "And none can break the silent motion",
+  "start": 223.98,
+  "end": 227.54,
+  "words": [
+   223.98,
+   224.32,
+   224.54,
+   224.86,
+   225.14,
+   225.42,
+   226.24
+  ]
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That turns the foe into a friend"
+   }
+  ],
+  "sung": "That turns the foe into a friend",
+  "start": 227.56,
+  "end": 231.9,
+  "words": [
+   227.56,
+   227.78,
+   228.38,
+   228.66,
+   229.2,
+   230.4,
+   230.94
+  ]
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For when the cause is long forgotten"
+   }
+  ],
+  "sung": "For when the cause is long forgotten",
+  "start": 232.8,
+  "end": 237.08,
+  "words": [
+   232.8,
+   233.12,
+   233.42,
+   233.76,
+   234.28,
+   234.76,
+   235.34
+  ]
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And only violence fills the space"
+   }
+  ],
+  "sung": "And only violence fills the space",
+  "start": 237.48,
+  "end": 241.47,
+  "words": [
+   237.48,
+   237.92,
+   238.36,
+   239.26,
+   240.06,
+   240.4
+  ]
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The war becomes its own existence"
+   }
+  ],
+  "sung": "The war becomes its own existence",
+  "start": 242.16,
+  "end": 246.61,
+  "words": [
+   242.16,
+   242.52,
+   242.86,
+   243.78,
+   244.2,
+   244.96
+  ]
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A hollow cycle none can face"
+   }
+  ],
+  "sung": "A hollow cycle none can face",
+  "start": 246.63,
+  "end": 250.58,
+  "words": [
+   246.63,
+   246.68,
+   247.26,
+   248.48,
+   249.36,
+   249.84
+  ]
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No right…"
+   }
+  ],
+  "sung": "No right…",
+  "start": 250.6,
+  "end": 251.9,
+  "words": [
+   250.6,
+   250.99
+  ]
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No wrong…"
+   }
+  ],
+  "sung": "No wrong…",
+  "start": 252.1,
+  "end": 253.0,
+  "words": [
+   252.1,
+   252.37
+  ]
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…",
+  "start": 253.3,
+  "end": 254.9,
+  "words": [
+   253.3,
+   253.9
+  ]
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Prolonged…"
+   }
+  ],
+  "sung": "Prolonged…",
+  "start": 255.6,
+  "end": 259.9,
+  "words": [
+   255.6
+  ]
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Fields without honor, dust and bone"
+   }
+  ],
+  "sung": "Fields without honor, dust and bone",
+  "start": 279.0,
+  "end": 283.08,
+  "words": [
+   279.0,
+   279.08,
+   279.74,
+   280.96,
+   281.06,
+   281.78
+  ]
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No one remains to call it home"
+   }
+  ],
+  "sung": "No one remains to call it home",
+  "start": 283.1,
+  "end": 288.02,
+  "words": [
+   283.1,
+   283.3,
+   283.8,
+   284.92,
+   285.34,
+   286.24,
+   286.84
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Fields without honor, ever the same"
+   }
+  ],
+  "sung": "Fields without honor, ever the same",
+  "start": 288.06,
+  "end": 292.12,
+  "words": [
+   288.06,
+   288.48,
+   289.16,
+   290.14,
+   290.74,
+   291.12
+  ]
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth survives to give it name"
+   }
+  ],
+  "sung": "No truth survives to give it name",
+  "start": 292.14,
+  "end": 296.48,
+  "words": [
+   292.14,
+   292.46,
+   293.12,
+   294.3,
+   294.76,
+   295.44,
+   295.96
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No victory, no loss to claim"
+   }
+  ],
+  "sung": "No victory, no loss to claim",
+  "start": 296.48,
+  "end": 300.4,
+  "words": [
+   296.48,
+   296.8,
+   298.76,
+   299.1,
+   299.52,
+   299.62
+  ]
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No difference left in war or blame"
+   }
+  ],
+  "sung": "No difference left in war or blame",
+  "start": 301.14,
+  "end": 306.58,
+  "words": [
+   301.14,
+   301.42,
+   301.96,
+   303.52,
+   304.18,
+   304.84,
+   305.52
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Fields without honor slowly fade…"
+   }
+  ],
+  "sung": "Fields without honor slowly fade…",
+  "start": 306.8,
+  "end": 310.96,
+  "words": [
+   306.8,
+   307.24,
+   307.84,
+   308.7,
+   309.64
+  ]
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet still… the same… is always made…"
+   }
+  ],
+  "sung": "Yet still… the same… is always made…",
+  "start": 310.98,
+  "end": 319.24,
+  "words": [
+   310.98,
+   311.08,
+   313.06,
+   313.6,
+   314.9,
+   315.14,
+   316.3
+  ]
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And still they march…"
+   }
+  ],
+  "sung": "And still they march…",
+  "start": 319.79,
+  "end": 322.11,
+  "words": [
+   319.79,
+   319.84,
+   320.3,
+   321.06
+  ]
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And still they fall…"
+   }
+  ],
+  "sung": "And still they fall…",
+  "start": 324.2,
+  "end": 327.18,
+  "words": [
+   324.2,
+   324.48,
+   325.18,
+   325.94
+  ],
+  "check": "her or him"
+ }
+]

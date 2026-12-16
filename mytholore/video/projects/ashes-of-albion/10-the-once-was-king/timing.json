@@ -1,0 +1,1233 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They gather close in fading firelight"
+   }
+  ],
+  "sung": "They gather close in fading firelight",
+  "start": 50.87,
+  "end": 54.44,
+  "words": [
+   50.87,
+   50.92,
+   51.42,
+   52.1,
+   52.44,
+   53.12
+  ]
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To tell the tales of what once stood"
+   }
+  ],
+  "sung": "To tell the tales of what once stood",
+  "start": 54.46,
+  "end": 57.18,
+  "words": [
+   54.46,
+   54.56,
+   54.74,
+   54.9,
+   55.34,
+   55.6,
+   55.84,
+   56.3
+  ]
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A king who ruled with hand of justice"
+   }
+  ],
+  "sung": "A king who ruled with hand of justice",
+  "start": 57.18,
+  "end": 60.3,
+  "words": [
+   57.18,
+   57.4,
+   57.68,
+   58.02,
+   58.5,
+   58.84,
+   59.36,
+   59.58
+  ]
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Who shaped the world for greater good"
+   }
+  ],
+  "sung": "Who shaped the world for greater good",
+  "start": 60.32,
+  "end": 63.56,
+  "words": [
+   60.32,
+   60.48,
+   60.86,
+   61.22,
+   61.62,
+   62.0,
+   62.5
+  ]
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But every voice that tells the story"
+   }
+  ],
+  "sung": "But every voice that tells the story",
+  "start": 63.58,
+  "end": 66.96,
+  "words": [
+   63.58,
+   63.82,
+   64.28,
+   64.84,
+   65.2,
+   65.66,
+   65.86
+  ]
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Speaks a version of their own"
+   }
+  ],
+  "sung": "Speaks a version of their own",
+  "start": 66.98,
+  "end": 69.96,
+  "words": [
+   66.98,
+   67.34,
+   67.64,
+   68.26,
+   68.76,
+   69.12
+  ]
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And what was once a living presence"
+   }
+  ],
+  "sung": "And what was once a living presence",
+  "start": 69.98,
+  "end": 73.0,
+  "words": [
+   69.98,
+   70.16,
+   70.4,
+   70.7,
+   71.22,
+   71.78,
+   72.2
+  ]
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now shifts in ways that can’t be known"
+   }
+  ],
+  "sung": "Now shifts in ways that can’t be known",
+  "start": 73.02,
+  "end": 76.34,
+  "words": [
+   73.02,
+   73.2,
+   73.7,
+   73.96,
+   74.64,
+   74.74,
+   75.34,
+   75.58
+  ]
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A name remains…"
+   }
+  ],
+  "sung": "A name remains…",
+  "start": 76.36,
+  "end": 78.47,
+  "words": [
+   76.36,
+   76.54,
+   77.06
+  ]
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But not the man…"
+   }
+  ],
+  "sung": "But not the man…",
+  "start": 79.42,
+  "end": 81.16,
+  "words": [
+   79.42,
+   79.6,
+   80.18,
+   80.36
+  ]
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king is all they know"
+   }
+  ],
+  "sung": "The once was king is all they know",
+  "start": 82.91,
+  "end": 86.06,
+  "words": [
+   82.91,
+   82.96,
+   83.26,
+   83.58,
+   84.12,
+   84.6,
+   84.94,
+   85.16
+  ]
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A distant tale from long ago"
+   }
+  ],
+  "sung": "A distant tale from long ago",
+  "start": 86.06,
+  "end": 89.14,
+  "words": [
+   86.06,
+   86.22,
+   86.62,
+   87.2,
+   87.6,
+   88.12
+  ]
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king, no longer real"
+   }
+  ],
+  "sung": "The once was king, no longer real",
+  "start": 89.16,
+  "end": 92.34,
+  "words": [
+   89.16,
+   89.36,
+   89.64,
+   90.02,
+   90.7,
+   90.8,
+   91.42
+  ]
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A fading truth they try to feel"
+   }
+  ],
+  "sung": "A fading truth they try to feel",
+  "start": 92.36,
+  "end": 95.28,
+  "words": [
+   92.36,
+   92.62,
+   92.98,
+   93.54,
+   93.94,
+   94.42,
+   94.72
+  ]
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice remains, no hand to guide"
+   }
+  ],
+  "sung": "No voice remains, no hand to guide",
+  "start": 95.32,
+  "end": 98.46,
+  "words": [
+   95.32,
+   95.62,
+   96.04,
+   96.96,
+   97.28,
+   97.64,
+   97.9
+  ]
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No proof of all they hold inside"
+   }
+  ],
+  "sung": "No proof of all they hold inside",
+  "start": 98.48,
+  "end": 101.88,
+  "words": [
+   98.48,
+   98.78,
+   99.26,
+   99.58,
+   100.04,
+   100.42,
+   100.8
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king becomes a sound…"
+   }
+  ],
+  "sung": "The once was king becomes a sound…",
+  "start": 101.9,
+  "end": 105.07,
+  "words": [
+   101.9,
+   102.12,
+   102.38,
+   102.72,
+   103.18,
+   103.92,
+   104.3
+  ]
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "That slowly breaks… and drifts unbound…"
+   }
+  ],
+  "sung": "That slowly breaks… and drifts unbound…",
+  "start": 105.09,
+  "end": 110.33,
+  "words": [
+   105.09,
+   105.14,
+   105.72,
+   108.0,
+   108.46,
+   108.8
+  ]
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "King Arthur is shaped by every telling"
+   }
+  ],
+  "sung": "King Arthur is shaped by every telling",
+  "start": 121.83,
+  "end": 125.06,
+  "words": [
+   121.83,
+   121.88,
+   122.5,
+   122.84,
+   123.08,
+   123.52,
+   123.96
+  ]
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A hero here, a myth elsewhere"
+   }
+  ],
+  "sung": "A hero here, a myth elsewhere",
+  "start": 125.08,
+  "end": 128.16,
+  "words": [
+   125.08,
+   125.16,
+   125.52,
+   126.42,
+   126.56,
+   126.86
+  ]
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A man, a god, a fleeting symbol"
+   }
+  ],
+  "sung": "A man, a god, a fleeting symbol",
+  "start": 128.18,
+  "end": 131.12,
+  "words": [
+   128.18,
+   128.32,
+   128.88,
+   128.92,
+   129.78,
+   129.78,
+   130.28
+  ]
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth remains beneath the air"
+   }
+  ],
+  "sung": "No truth remains beneath the air",
+  "start": 131.14,
+  "end": 134.38,
+  "words": [
+   131.14,
+   131.36,
+   131.82,
+   132.56,
+   133.24,
+   133.82
+  ]
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Some say he waits beyond the waters"
+   }
+  ],
+  "sung": "Some say he waits beyond the waters",
+  "start": 134.4,
+  "end": 137.56,
+  "words": [
+   134.4,
+   134.56,
+   135.06,
+   135.38,
+   135.82,
+   136.42,
+   136.94
+  ]
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To rise again when time demands"
+   }
+  ],
+  "sung": "To rise again when time demands",
+  "start": 137.58,
+  "end": 140.84,
+  "words": [
+   137.58,
+   138.0,
+   138.26,
+   138.84,
+   139.32,
+   139.78
+  ]
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none can say what that would mean now"
+   }
+  ],
+  "sung": "But none can say what that would mean now",
+  "start": 140.86,
+  "end": 143.86,
+  "words": [
+   140.86,
+   141.04,
+   141.32,
+   141.74,
+   142.14,
+   142.44,
+   142.76,
+   143.0,
+   143.34
+  ]
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Or who would follow such commands"
+   }
+  ],
+  "sung": "Or who would follow such commands",
+  "start": 143.88,
+  "end": 146.59,
+  "words": [
+   143.88,
+   144.24,
+   144.56,
+   144.98,
+   145.44,
+   146.24
+  ]
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A hope remains…"
+   }
+  ],
+  "sung": "A hope remains…",
+  "start": 148.23,
+  "end": 149.87,
+  "words": [
+   148.23,
+   148.28,
+   148.64
+  ]
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Without a form…"
+   }
+  ],
+  "sung": "Without a form…",
+  "start": 151.61,
+  "end": 152.87,
+  "words": [
+   151.61,
+   151.66,
+   152.08
+  ]
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king is all they know"
+   }
+  ],
+  "sung": "The once was king is all they know",
+  "start": 152.89,
+  "end": 156.08,
+  "words": [
+   152.89,
+   152.94,
+   153.24,
+   153.64,
+   154.14,
+   154.7,
+   154.94,
+   155.16
+  ]
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A distant tale from long ago"
+   }
+  ],
+  "sung": "A distant tale from long ago",
+  "start": 156.1,
+  "end": 159.12,
+  "words": [
+   156.1,
+   156.18,
+   156.7,
+   157.26,
+   157.62,
+   158.1
+  ]
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king, no longer real"
+   }
+  ],
+  "sung": "The once was king, no longer real",
+  "start": 159.14,
+  "end": 162.3,
+  "words": [
+   159.14,
+   159.28,
+   159.58,
+   159.96,
+   160.58,
+   160.78,
+   161.4
+  ]
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A fading truth they try to feel"
+   }
+  ],
+  "sung": "A fading truth they try to feel",
+  "start": 162.32,
+  "end": 165.22,
+  "words": [
+   162.32,
+   162.56,
+   163.0,
+   163.54,
+   163.9,
+   164.54,
+   164.64
+  ]
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice remains, no hand to guide"
+   }
+  ],
+  "sung": "No voice remains, no hand to guide",
+  "start": 165.24,
+  "end": 168.4,
+  "words": [
+   165.24,
+   165.52,
+   165.96,
+   166.76,
+   167.16,
+   167.54,
+   167.82
+  ]
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No proof of all they hold inside"
+   }
+  ],
+  "sung": "No proof of all they hold inside",
+  "start": 168.42,
+  "end": 171.74,
+  "words": [
+   168.42,
+   168.7,
+   169.16,
+   169.46,
+   169.96,
+   170.3,
+   170.66
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king becomes a sound…"
+   }
+  ],
+  "sung": "The once was king becomes a sound…",
+  "start": 171.76,
+  "end": 174.97,
+  "words": [
+   171.76,
+   171.98,
+   172.26,
+   172.62,
+   173.06,
+   173.72,
+   174.2
+  ]
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "That slowly breaks… and drifts unbound…"
+   }
+  ],
+  "sung": "That slowly breaks… and drifts unbound…",
+  "start": 174.99,
+  "end": 180.05,
+  "words": [
+   174.99,
+   175.04,
+   177.8,
+   177.9,
+   178.3,
+   178.66
+  ]
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The truth is lost between the retelling"
+   }
+  ],
+  "sung": "The truth is lost between the retelling",
+  "start": 191.67,
+  "end": 194.8,
+  "words": [
+   191.67,
+   191.72,
+   192.04,
+   192.44,
+   192.84,
+   193.4,
+   193.78
+  ]
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No single voice can claim it whole"
+   }
+  ],
+  "sung": "No single voice can claim it whole",
+  "start": 194.82,
+  "end": 197.74,
+  "words": [
+   194.82,
+   194.96,
+   195.44,
+   195.98,
+   196.36,
+   196.74,
+   197.04
+  ]
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was lived cannot be captured"
+   }
+  ],
+  "sung": "For what was lived cannot be captured",
+  "start": 197.78,
+  "end": 200.7,
+  "words": [
+   197.78,
+   198.04,
+   198.36,
+   198.64,
+   199.14,
+   199.6,
+   200.12
+  ]
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In borrowed words or second soul"
+   }
+  ],
+  "sung": "In borrowed words or second soul",
+  "start": 200.72,
+  "end": 204.02,
+  "words": [
+   200.72,
+   201.16,
+   201.64,
+   202.38,
+   202.7,
+   203.16
+  ]
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And as the years begin to bury"
+   }
+  ],
+  "sung": "And as the years begin to bury",
+  "start": 204.04,
+  "end": 207.18,
+  "words": [
+   204.04,
+   204.32,
+   204.72,
+   204.98,
+   205.5,
+   206.02,
+   206.56
+  ]
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What once was known beneath the earth"
+   }
+  ],
+  "sung": "What once was known beneath the earth",
+  "start": 207.2,
+  "end": 210.48,
+  "words": [
+   207.2,
+   207.38,
+   207.82,
+   208.1,
+   208.6,
+   209.1,
+   209.82
+  ]
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The king becomes not what he once was"
+   }
+  ],
+  "sung": "The king becomes not what he once was",
+  "start": 210.5,
+  "end": 213.48,
+  "words": [
+   210.5,
+   210.7,
+   210.96,
+   211.68,
+   212.08,
+   212.5,
+   212.68,
+   212.96
+  ]
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But what the living give him worth"
+   }
+  ],
+  "sung": "But what the living give him worth",
+  "start": 213.5,
+  "end": 217.88,
+  "words": [
+   213.5,
+   213.74,
+   214.22,
+   214.54,
+   215.08,
+   216.14,
+   216.74
+  ]
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No man…"
+   }
+  ],
+  "sung": "No man…",
+  "start": 218.35,
+  "end": 219.41,
+  "words": [
+   218.35,
+   218.4
+  ]
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No throne…"
+   }
+  ],
+  "sung": "No throne…",
+  "start": 221.26,
+  "end": 222.55,
+  "words": [
+   221.26,
+   221.5
+  ]
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only story…"
+   }
+  ],
+  "sung": "Only story…",
+  "start": 224.0,
+  "end": 227.6,
+  "words": [
+   224.0,
+   225.5
+  ],
+  "check": "her or him"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Overgrown…"
+   }
+  ],
+  "sung": "Overgrown…",
+  "start": 228.7,
+  "end": 230.1,
+  "words": [
+   228.7
+  ]
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king is all that stays"
+   }
+  ],
+  "sung": "The once was king is all that stays",
+  "start": 254.05,
+  "end": 257.07,
+  "words": [
+   254.05,
+   254.1,
+   254.42,
+   254.78,
+   255.2,
+   255.72,
+   256.1,
+   256.28
+  ]
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A shifting echo through the days"
+   }
+  ],
+  "sung": "A shifting echo through the days",
+  "start": 257.09,
+  "end": 260.26,
+  "words": [
+   257.09,
+   257.14,
+   257.96,
+   258.5,
+   259.16,
+   259.52
+  ]
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king cannot return"
+   }
+  ],
+  "sung": "The once was king cannot return",
+  "start": 260.28,
+  "end": 263.1,
+  "words": [
+   260.28,
+   260.48,
+   260.76,
+   261.12,
+   261.48,
+   262.18
+  ]
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For none remain who truly learn"
+   }
+  ],
+  "sung": "For none remain who truly learn",
+  "start": 263.12,
+  "end": 266.34,
+  "words": [
+   263.12,
+   263.54,
+   263.88,
+   264.58,
+   265.0,
+   265.54
+  ]
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth remains to make it whole"
+   }
+  ],
+  "sung": "No truth remains to make it whole",
+  "start": 266.36,
+  "end": 269.5,
+  "words": [
+   266.36,
+   266.66,
+   267.06,
+   267.8,
+   268.28,
+   268.76,
+   269.0
+  ]
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No living voice, no binding role"
+   }
+  ],
+  "sung": "No living voice, no binding role",
+  "start": 269.52,
+  "end": 272.9,
+  "words": [
+   269.52,
+   269.86,
+   270.44,
+   271.26,
+   271.46,
+   272.14
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once was king fades into song…"
+   }
+  ],
+  "sung": "The once was king fades into song…",
+  "start": 272.92,
+  "end": 276.02,
+  "words": [
+   272.92,
+   273.14,
+   273.44,
+   273.8,
+   274.14,
+   274.62,
+   275.22
+  ]
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where he has lived… all along…"
+   }
+  ],
+  "sung": "Where he has lived… all along…",
+  "start": 276.04,
+  "end": 281.04,
+  "words": [
+   276.04,
+   276.22,
+   276.6,
+   277.06,
+   279.66,
+   279.82
+  ]
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And in the end…"
+   }
+  ],
+  "sung": "And in the end…",
+  "start": 283.06,
+  "end": 288.38,
+  "words": [
+   283.06,
+   283.5,
+   285.22,
+   286.56
+  ]
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He is a story…"
+   }
+  ],
+  "sung": "He is a story…",
+  "start": 288.78,
+  "end": 294.54,
+  "words": [
+   288.78,
+   289.06,
+   289.48,
+   290.74
+  ]
+ }
+]

@@ -1,0 +1,1244 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The land remains beneath the sky"
+   }
+  ],
+  "sung": "The land remains beneath the sky",
+  "start": 32.63,
+  "end": 35.38,
+  "words": [
+   32.63,
+   32.68,
+   33.06,
+   33.74,
+   34.4,
+   34.78
+  ]
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unchanged in form, untouched by loss"
+   }
+  ],
+  "sung": "Unchanged in form, untouched by loss",
+  "start": 35.4,
+  "end": 38.62,
+  "words": [
+   35.4,
+   36.14,
+   36.36,
+   37.08,
+   37.46,
+   37.88
+  ]
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The rivers flow, the seasons turn"
+   }
+  ],
+  "sung": "The rivers flow, the seasons turn",
+  "start": 38.64,
+  "end": 41.48,
+  "words": [
+   38.64,
+   38.82,
+   39.16,
+   40.02,
+   40.14,
+   40.68
+  ]
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unmoved by what was gained or lost"
+   }
+  ],
+  "sung": "Unmoved by what was gained or lost",
+  "start": 41.5,
+  "end": 44.5,
+  "words": [
+   41.5,
+   42.14,
+   42.46,
+   42.78,
+   43.18,
+   43.66,
+   44.0
+  ]
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No trace is left of what once stood"
+   }
+  ],
+  "sung": "No trace is left of what once stood",
+  "start": 44.5,
+  "end": 47.54,
+  "words": [
+   44.5,
+   44.66,
+   45.16,
+   45.44,
+   45.96,
+   46.26,
+   46.5,
+   46.78
+  ]
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No sign of kingdoms, crowns, or flame"
+   }
+  ],
+  "sung": "No sign of kingdoms, crowns, or flame",
+  "start": 47.54,
+  "end": 50.72,
+  "words": [
+   47.54,
+   47.7,
+   48.26,
+   48.5,
+   49.26,
+   49.94,
+   49.94
+  ]
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The earth has taken all that mattered"
+   }
+  ],
+  "sung": "The earth has taken all that mattered",
+  "start": 50.74,
+  "end": 53.74,
+  "words": [
+   50.74,
+   51.02,
+   51.26,
+   51.62,
+   52.16,
+   52.62,
+   52.92
+  ]
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And left no echo, left no name"
+   }
+  ],
+  "sung": "And left no echo, left no name",
+  "start": 53.76,
+  "end": 57.06,
+  "words": [
+   53.76,
+   54.0,
+   54.16,
+   54.64,
+   55.5,
+   55.66,
+   56.0
+  ]
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It ends…"
+   }
+  ],
+  "sung": "It ends…",
+  "start": 57.44,
+  "end": 58.57,
+  "words": [
+   57.44,
+   57.56
+  ]
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Without…"
+   }
+  ],
+  "sung": "Without…",
+  "start": 60.94,
+  "end": 61.54,
+  "words": [
+   60.94
+  ]
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Ashes of Albion, nothing remains"
+   }
+  ],
+  "sung": "Ashes of Albion, nothing remains",
+  "start": 63.35,
+  "end": 68.04,
+  "words": [
+   63.35,
+   63.4,
+   63.78,
+   65.74,
+   66.3
+  ]
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No memory lives, no trace, no name"
+   }
+  ],
+  "sung": "No memory lives, no trace, no name",
+  "start": 68.88,
+  "end": 73.94,
+  "words": [
+   68.88,
+   69.06,
+   69.56,
+   71.8,
+   72.02,
+   72.64,
+   72.8
+  ]
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, silent and still"
+   }
+  ],
+  "sung": "Ashes of Albion, silent and still",
+  "start": 75.3,
+  "end": 80.07,
+  "words": [
+   75.3,
+   75.56,
+   75.92,
+   77.5,
+   78.22,
+   78.88
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond all loss, beyond all will"
+   }
+  ],
+  "sung": "Beyond all loss, beyond all will",
+  "start": 80.22,
+  "end": 86.18,
+  "words": [
+   80.22,
+   80.8,
+   81.92,
+   83.26,
+   83.84,
+   84.96
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No past to hold, no truth to claim"
+   }
+  ],
+  "sung": "No past to hold, no truth to claim",
+  "start": 86.2,
+  "end": 91.98,
+  "words": [
+   86.2,
+   86.52,
+   87.22,
+   88.0,
+   89.22,
+   89.46,
+   90.18,
+   90.58
+  ]
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No rising left, no final flame"
+   }
+  ],
+  "sung": "No rising left, no final flame",
+  "start": 92.3,
+  "end": 98.32,
+  "words": [
+   92.3,
+   92.48,
+   93.48,
+   94.84,
+   95.32,
+   96.52
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion… complete… undone…"
+   }
+  ],
+  "sung": "Ashes of Albion… complete… undone…",
+  "start": 98.76,
+  "end": 104.46,
+  "words": [
+   98.76,
+   99.4,
+   100.16,
+   102.08,
+   102.54
+  ]
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "As if there never…"
+   }
+  ],
+  "sung": "As if there never…",
+  "start": 104.48,
+  "end": 107.6,
+  "words": [
+   104.48,
+   104.64,
+   105.08,
+   105.76
+  ]
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "had been one…"
+   }
+  ],
+  "sung": "had been one…",
+  "start": 107.6,
+  "end": 109.35,
+  "words": [
+   107.6,
+   108.38,
+   108.72
+  ],
+  "check": "him or her"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No story waits beneath the surface"
+   }
+  ],
+  "sung": "No story waits beneath the surface",
+  "start": 115.54,
+  "end": 118.75,
+  "words": [
+   115.54,
+   115.6,
+   116.22,
+   116.8,
+   117.5,
+   117.92
+  ]
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hidden truth to be revealed"
+   }
+  ],
+  "sung": "No hidden truth to be revealed",
+  "start": 118.77,
+  "end": 121.7,
+  "words": [
+   118.77,
+   118.82,
+   119.16,
+   119.74,
+   120.18,
+   120.68
+  ]
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was lost was never written"
+   }
+  ],
+  "sung": "For what was lost was never written",
+  "start": 121.74,
+  "end": 124.64,
+  "words": [
+   121.74,
+   121.88,
+   122.1,
+   122.38,
+   122.9,
+   123.26,
+   123.72
+  ]
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In anything the world could yield"
+   }
+  ],
+  "sung": "In anything the world could yield",
+  "start": 124.66,
+  "end": 127.58,
+  "words": [
+   124.66,
+   124.96,
+   125.6,
+   126.24,
+   126.56,
+   126.88
+  ]
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No gods look down, no kings return"
+   }
+  ],
+  "sung": "No gods look down, no kings return",
+  "start": 127.58,
+  "end": 130.6,
+  "words": [
+   127.58,
+   127.84,
+   128.26,
+   128.46,
+   129.14,
+   129.34,
+   129.76
+  ]
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voices call from distant shore"
+   }
+  ],
+  "sung": "No voices call from distant shore",
+  "start": 130.62,
+  "end": 133.82,
+  "words": [
+   130.62,
+   130.9,
+   131.44,
+   131.92,
+   132.4,
+   132.82
+  ]
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And none who walk this quiet landscape"
+   }
+  ],
+  "sung": "And none who walk this quiet landscape",
+  "start": 133.84,
+  "end": 136.8,
+  "words": [
+   133.84,
+   134.02,
+   134.2,
+   134.46,
+   134.88,
+   135.22,
+   135.86
+  ]
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Have any sense of what came before"
+   }
+  ],
+  "sung": "Have any sense of what came before",
+  "start": 136.82,
+  "end": 139.88,
+  "words": [
+   136.82,
+   137.06,
+   137.44,
+   137.88,
+   138.18,
+   138.4,
+   138.84
+  ]
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No meaning…"
+   }
+  ],
+  "sung": "No meaning…",
+  "start": 140.52,
+  "end": 142.07,
+  "words": [
+   140.52,
+   140.66
+  ]
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…",
+  "start": 143.5,
+  "end": 144.84,
+  "words": [
+   143.5,
+   143.82
+  ]
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Ashes of Albion, nothing remains"
+   }
+  ],
+  "sung": "Ashes of Albion, nothing remains",
+  "start": 144.86,
+  "end": 149.54,
+  "words": [
+   144.86,
+   144.96,
+   145.38,
+   146.92,
+   147.66
+  ]
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No memory lives, no trace, no name"
+   }
+  ],
+  "sung": "No memory lives, no trace, no name",
+  "start": 149.56,
+  "end": 156.32,
+  "words": [
+   149.56,
+   149.82,
+   150.96,
+   152.4,
+   152.78,
+   153.8,
+   154.24
+  ]
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, silent and still"
+   }
+  ],
+  "sung": "Ashes of Albion, silent and still",
+  "start": 156.7,
+  "end": 161.66,
+  "words": [
+   156.7,
+   157.04,
+   157.42,
+   159.02,
+   159.72,
+   160.3
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond all loss, beyond all will"
+   }
+  ],
+  "sung": "Beyond all loss, beyond all will",
+  "start": 161.68,
+  "end": 167.35,
+  "words": [
+   161.68,
+   162.56,
+   163.46,
+   164.64,
+   165.54,
+   166.36
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No past to hold, no truth to claim"
+   }
+  ],
+  "sung": "No past to hold, no truth to claim",
+  "start": 167.66,
+  "end": 173.4,
+  "words": [
+   167.66,
+   167.86,
+   168.62,
+   169.32,
+   170.56,
+   170.86,
+   171.46,
+   171.94
+  ]
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No rising left, no final flame"
+   }
+  ],
+  "sung": "No rising left, no final flame",
+  "start": 173.46,
+  "end": 180.42,
+  "words": [
+   173.46,
+   174.54,
+   174.92,
+   175.98,
+   176.72,
+   177.9
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion… complete… undone…"
+   }
+  ],
+  "sung": "Ashes of Albion… complete… undone…",
+  "start": 180.44,
+  "end": 185.4,
+  "words": [
+   180.44,
+   180.76,
+   181.46,
+   182.68,
+   183.92
+  ]
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "As if there never…"
+   }
+  ],
+  "sung": "As if there never…",
+  "start": 185.6,
+  "end": 189.0,
+  "words": [
+   185.6,
+   186.0,
+   186.44,
+   187.04
+  ]
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "had been one…"
+   }
+  ],
+  "sung": "had been one…",
+  "start": 189.0,
+  "end": 190.41,
+  "words": [
+   189.0,
+   189.76,
+   190.06
+  ],
+  "check": "him or her"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The wind moves softly through the valleys"
+   }
+  ],
+  "sung": "The wind moves softly through the valleys",
+  "start": 197.17,
+  "end": 199.84,
+  "words": [
+   197.17,
+   197.22,
+   197.54,
+   197.94,
+   198.48,
+   199.04,
+   199.42
+  ]
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The same as it has always done"
+   }
+  ],
+  "sung": "The same as it has always done",
+  "start": 199.9,
+  "end": 203.2,
+  "words": [
+   199.9,
+   200.2,
+   200.62,
+   200.88,
+   201.18,
+   201.6,
+   202.32
+  ]
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unaware of fallen kingdoms"
+   }
+  ],
+  "sung": "Unaware of fallen kingdoms",
+  "start": 203.66,
+  "end": 206.58,
+  "words": [
+   203.66,
+   204.26,
+   204.8,
+   205.3
+  ]
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unaware of anyone"
+   }
+  ],
+  "sung": "Unaware of anyone",
+  "start": 206.6,
+  "end": 209.02,
+  "words": [
+   206.6,
+   207.2,
+   207.84
+  ]
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And in that quiet lies the ending"
+   }
+  ],
+  "sung": "And in that quiet lies the ending",
+  "start": 209.04,
+  "end": 212.06,
+  "words": [
+   209.04,
+   209.3,
+   209.52,
+   209.74,
+   210.34,
+   211.08,
+   211.4
+  ]
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not marked by fire, nor by decay"
+   }
+  ],
+  "sung": "Not marked by fire, nor by decay",
+  "start": 212.08,
+  "end": 215.04,
+  "words": [
+   212.08,
+   212.3,
+   212.6,
+   212.9,
+   213.36,
+   213.74,
+   214.12
+  ]
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But by the simple truth of absence—"
+   }
+  ],
+  "sung": "But by the simple truth of absence—",
+  "start": 215.06,
+  "end": 218.48,
+  "words": [
+   215.06,
+   215.32,
+   215.64,
+   215.9,
+   216.46,
+   217.08,
+   217.54
+  ]
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That all things pass… and fade away"
+   }
+  ],
+  "sung": "That all things pass… and fade away",
+  "start": 219.46,
+  "end": 224.22,
+  "words": [
+   219.46,
+   219.7,
+   219.94,
+   220.48,
+   222.56,
+   222.74,
+   223.24
+  ]
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No beginning…"
+   }
+  ],
+  "sung": "No beginning…",
+  "start": 227.3,
+  "end": 228.8,
+  "words": [
+   227.3,
+   227.62
+  ]
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…",
+  "start": 228.9,
+  "end": 230.7,
+  "words": [
+   228.9,
+   229.58
+  ],
+  "check": "him or her"
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only…"
+   }
+  ],
+  "sung": "Only…",
+  "start": 231.2,
+  "end": 232.6,
+  "words": [
+   231.2
+  ]
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What is…"
+   }
+  ],
+  "sung": "What is…",
+  "start": 233.8,
+  "end": 235.2,
+  "words": [
+   233.8,
+   234.58
+  ]
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, none remain"
+   }
+  ],
+  "sung": "Ashes of Albion, none remain",
+  "start": 237.4,
+  "end": 243.04,
+  "words": [
+   237.4,
+   238.34,
+   238.86,
+   240.34,
+   240.74
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No loss is felt, no memory, no pain"
+   }
+  ],
+  "sung": "No loss is felt, no memory, no pain",
+  "start": 243.06,
+  "end": 249.48,
+  "words": [
+   243.06,
+   243.24,
+   244.0,
+   244.7,
+   245.96,
+   246.22,
+   247.28,
+   247.7
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Ashes of Albion, final and clear"
+   }
+  ],
+  "sung": "Ashes of Albion, final and clear",
+  "start": 249.5,
+  "end": 254.9,
+  "words": [
+   249.5,
+   250.24,
+   250.74,
+   252.3,
+   252.98,
+   253.7
+  ]
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Nothing was ever truly here"
+   }
+  ],
+  "sung": "Nothing was ever truly here",
+  "start": 254.9,
+  "end": 260.74,
+  "words": [
+   254.9,
+   255.7,
+   256.68,
+   257.64,
+   259.2
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No past, no self, no truth, no flame"
+   }
+  ],
+  "sung": "No past, no self, no truth, no flame",
+  "start": 260.76,
+  "end": 266.5,
+  "words": [
+   260.76,
+   261.14,
+   262.42,
+   262.6,
+   263.88,
+   264.08,
+   265.2,
+   265.62
+  ]
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains to speak a name"
+   }
+  ],
+  "sung": "No voice remains to speak a name",
+  "start": 266.74,
+  "end": 273.82,
+  "words": [
+   266.74,
+   267.12,
+   267.84,
+   269.3,
+   270.06,
+   271.0,
+   271.72
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Ashes of Albion fade into none…"
+   }
+  ],
+  "sung": "Ashes of Albion fade into none…",
+  "start": 273.84,
+  "end": 278.58,
+  "words": [
+   273.84,
+   274.22,
+   274.74,
+   275.38,
+   276.72,
+   277.56
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And all is as it had begun…"
+   }
+  ],
+  "sung": "And all is as it had begun…",
+  "start": 279.58,
+  "end": 284.43,
+  "words": [
+   279.58,
+   280.0,
+   280.36,
+   280.72,
+   281.04,
+   284.06,
+   284.06
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the world…"
+   }
+  ],
+  "sung": "And the world…",
+  "start": 288.8,
+  "end": 290.7,
+  "words": [
+   288.8,
+   289.31,
+   289.81
+  ]
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Goes on…"
+   }
+  ],
+  "sung": "Goes on…",
+  "start": 291.9,
+  "end": 293.6,
+  "words": [
+   291.9,
+   292.84
+  ],
+  "check": "her or both"
+ }
+]

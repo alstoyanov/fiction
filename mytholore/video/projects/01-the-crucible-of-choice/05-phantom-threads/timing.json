@@ -1,0 +1,623 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sometimes, at night, I can feel them."
+   }
+  ],
+  "sung": "Sometimes, at night, I can feel them.",
+  "start": 15.94,
+  "end": 18.7,
+  "words": [
+   15.94,
+   16.12,
+   16.34,
+   17.8,
+   17.92,
+   18.08,
+   18.42
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Threads."
+   }
+  ],
+  "sung": "Threads.",
+  "start": 19.8,
+  "end": 20.8,
+  "words": [
+   19.8
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "One at the wrist. One at the throat. One behind the eyes."
+   }
+  ],
+  "sung": "One at the wrist. One at the throat. One behind the eyes.",
+  "start": 24.48,
+  "end": 28.8,
+  "words": [
+   24.48,
+   24.66,
+   24.8,
+   25.0,
+   26.44,
+   26.6,
+   26.74,
+   26.92,
+   27.44,
+   27.62,
+   27.98,
+   28.28
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Running up into a dark I can't see the top of."
+   }
+  ],
+  "sung": "Running up into a dark I can't see the top of.",
+  "start": 30.98,
+  "end": 33.74,
+  "words": [
+   30.98,
+   31.16,
+   31.36,
+   31.62,
+   31.86,
+   32.18,
+   32.42,
+   32.78,
+   32.94,
+   33.22,
+   33.42
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Genes. Grief. Chemistry. The town I was born in."
+   }
+  ],
+  "sung": "Genes. Grief. Chemistry. The town I was born in.",
+  "start": 35.22,
+  "end": 39.76,
+  "words": [
+   35.22,
+   35.7,
+   36.06,
+   37.58,
+   37.72,
+   38.0,
+   38.18,
+   38.36,
+   38.62
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The first time someone told me I was nothing."
+   }
+  ],
+  "sung": "The first time someone told me I was nothing.",
+  "start": 41.0,
+  "end": 43.34,
+  "words": [
+   41.0,
+   41.18,
+   41.4,
+   41.78,
+   42.12,
+   42.4,
+   42.6,
+   42.72,
+   42.9
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And when I lift my hand,"
+   }
+  ],
+  "sung": "And when I lift my hand,",
+  "start": 45.42,
+  "end": 46.8,
+  "words": [
+   45.42,
+   45.6,
+   45.72,
+   45.84,
+   46.06,
+   46.3
+  ],
+  "p": 0.2
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I don't know if I lifted it..."
+   }
+  ],
+  "sung": "I don't know if I lifted it...",
+  "start": 47.9,
+  "end": 49.13,
+  "words": [
+   47.9,
+   48.0,
+   48.14,
+   48.3,
+   48.42,
+   48.56,
+   48.88
+  ],
+  "p": 0.23
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "or if something, somewhere... pulled."
+   }
+  ],
+  "sung": "or if something, somewhere... pulled.",
+  "start": 50.94,
+  "end": 55.0,
+  "words": [
+   50.94,
+   51.12,
+   51.32,
+   53.4,
+   54.2
+  ],
+  "p": 0.32
+ },
+ {
+  "id": 10,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The philosophers argue about it in rooms with good lighting."
+   }
+  ],
+  "sung": "The philosophers argue about it in rooms with good lighting.",
+  "start": 74.64,
+  "end": 78.96,
+  "words": [
+   74.64,
+   74.76,
+   75.36,
+   75.84,
+   76.26,
+   76.4,
+   76.6,
+   76.92,
+   77.16,
+   77.32
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 11,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Chains of cause, going all the way back to the first star."
+   }
+  ],
+  "sung": "Chains of cause, going all the way back to the first star.",
+  "start": 78.96,
+  "end": 82.3,
+  "words": [
+   78.96,
+   79.22,
+   79.46,
+   80.14,
+   80.32,
+   80.54,
+   80.68,
+   80.84,
+   81.12,
+   81.28,
+   81.46,
+   81.68
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 12,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And maybe they're right."
+   }
+  ],
+  "sung": "And maybe they're right.",
+  "start": 83.44,
+  "end": 84.34,
+  "words": [
+   83.44,
+   83.56,
+   83.76,
+   84.06
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 13,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Maybe every choice I'll ever make was written in the dust"
+   }
+  ],
+  "sung": "Maybe every choice I'll ever make was written in the dust",
+  "start": 85.48,
+  "end": 88.34,
+  "words": [
+   85.48,
+   85.64,
+   85.92,
+   86.32,
+   86.54,
+   86.72,
+   86.98,
+   87.18,
+   87.46,
+   87.64,
+   87.94
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 14,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "before there was anyone to read it."
+   }
+  ],
+  "sung": "before there was anyone to read it.",
+  "start": 89.1,
+  "end": 90.61,
+  "words": [
+   89.1,
+   89.36,
+   89.52,
+   89.66,
+   89.96,
+   90.18,
+   90.36
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 15,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Maybe free will is just a story the puppet tells"
+   }
+  ],
+  "sung": "Maybe free will is just a story the puppet tells",
+  "start": 92.08,
+  "end": 95.92,
+  "words": [
+   92.08,
+   92.3,
+   92.64,
+   93.0,
+   93.8,
+   94.0,
+   94.2,
+   94.62,
+   95.0,
+   95.24
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 16,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "so the strings don't hurt so much."
+   }
+  ],
+  "sung": "so the strings don't hurt so much.",
+  "start": 97.44,
+  "end": 100.2,
+  "words": [
+   97.44,
+   97.62,
+   97.8,
+   98.3,
+   98.68,
+   98.9,
+   99.24
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 17,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But here is what I know."
+   }
+  ],
+  "sung": "But here is what I know.",
+  "start": 117.54,
+  "end": 119.32,
+  "words": [
+   117.54,
+   117.58,
+   117.9,
+   118.74,
+   118.9,
+   119.06
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 18,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Even if the threads are real..."
+   }
+  ],
+  "sung": "Even if the threads are real...",
+  "start": 122.06,
+  "end": 123.56,
+  "words": [
+   122.06,
+   122.3,
+   122.52,
+   122.68,
+   122.92,
+   123.22
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 19,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "nobody else can feel them pulling but me."
+   }
+  ],
+  "sung": "nobody else can feel them pulling but me.",
+  "start": 125.02,
+  "end": 127.04,
+  "words": [
+   125.02,
+   125.26,
+   125.54,
+   125.74,
+   126.02,
+   126.24,
+   126.58,
+   126.78
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 20,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nobody else can choose to lean against them."
+   }
+  ],
+  "sung": "Nobody else can choose to lean against them.",
+  "start": 128.38,
+  "end": 130.57,
+  "words": [
+   128.38,
+   128.64,
+   128.94,
+   129.14,
+   129.46,
+   129.76,
+   129.92,
+   130.32
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 21,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So maybe freedom isn't the absence of strings."
+   }
+  ],
+  "sung": "So maybe freedom isn't the absence of strings.",
+  "start": 131.38,
+  "end": 134.72,
+  "words": [
+   131.38,
+   131.56,
+   131.86,
+   132.44,
+   133.24,
+   133.5,
+   133.8,
+   134.14
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 22,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Maybe it's the weight of knowing"
+   }
+  ],
+  "sung": "Maybe it's the weight of knowing",
+  "start": 135.72,
+  "end": 136.98,
+  "words": [
+   135.72,
+   135.9,
+   136.12,
+   136.24,
+   136.44,
+   136.68
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 23,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm the only one who'll ever answer"
+   }
+  ],
+  "sung": "I'm the only one who'll ever answer",
+  "start": 139.5,
+  "end": 141.28,
+  "words": [
+   139.5,
+   139.68,
+   139.84,
+   140.06,
+   140.32,
+   140.54,
+   140.74
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 24,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "for the dance."
+   }
+  ],
+  "sung": "for the dance.",
+  "start": 144.1,
+  "end": 144.84,
+  "words": [
+   144.1,
+   144.2,
+   144.38
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 25,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Illusion... or burden."
+   }
+  ],
+  "sung": "Illusion... or burden.",
+  "start": 178.64,
+  "end": 182.29,
+  "words": [
+   178.64,
+   181.54,
+   181.7
+  ],
+  "p": 0.33
+ },
+ {
+  "id": 26,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Either way..."
+   }
+  ],
+  "sung": "Either way...",
+  "start": 184.55,
+  "end": 185.07,
+  "words": [
+   184.55,
+   184.59
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 27,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's mine to carry."
+   }
+  ],
+  "sung": "it's mine to carry.",
+  "start": 187.15,
+  "end": 188.69,
+  "words": [
+   187.15,
+   187.37,
+   187.71,
+   188.25
+  ],
+  "p": 0.87
+ }
+]

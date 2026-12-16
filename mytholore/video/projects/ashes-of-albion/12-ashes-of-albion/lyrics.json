@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The land remains beneath the sky"
+   }
+  ],
+  "sung": "The land remains beneath the sky"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unchanged in form, untouched by loss"
+   }
+  ],
+  "sung": "Unchanged in form, untouched by loss"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The rivers flow, the seasons turn"
+   }
+  ],
+  "sung": "The rivers flow, the seasons turn"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unmoved by what was gained or lost"
+   }
+  ],
+  "sung": "Unmoved by what was gained or lost"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No trace is left of what once stood"
+   }
+  ],
+  "sung": "No trace is left of what once stood"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No sign of kingdoms, crowns, or flame"
+   }
+  ],
+  "sung": "No sign of kingdoms, crowns, or flame"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The earth has taken all that mattered"
+   }
+  ],
+  "sung": "The earth has taken all that mattered"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And left no echo, left no name"
+   }
+  ],
+  "sung": "And left no echo, left no name"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It ends…"
+   }
+  ],
+  "sung": "It ends…"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Without…"
+   }
+  ],
+  "sung": "Without…"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, nothing remains"
+   }
+  ],
+  "sung": "Ashes of Albion, nothing remains"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No memory lives, no trace, no name"
+   }
+  ],
+  "sung": "No memory lives, no trace, no name"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, silent and still"
+   }
+  ],
+  "sung": "Ashes of Albion, silent and still"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond all loss, beyond all will"
+   }
+  ],
+  "sung": "Beyond all loss, beyond all will"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No past to hold, no truth to claim"
+   }
+  ],
+  "sung": "No past to hold, no truth to claim"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No rising left, no final flame"
+   }
+  ],
+  "sung": "No rising left, no final flame"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion… complete… undone…"
+   }
+  ],
+  "sung": "Ashes of Albion… complete… undone…"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "As if there never… had been one…"
+   }
+  ],
+  "sung": "As if there never… had been one…"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No story waits beneath the surface"
+   }
+  ],
+  "sung": "No story waits beneath the surface"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hidden truth to be revealed"
+   }
+  ],
+  "sung": "No hidden truth to be revealed"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was lost was never written"
+   }
+  ],
+  "sung": "For what was lost was never written"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In anything the world could yield"
+   }
+  ],
+  "sung": "In anything the world could yield"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No gods look down, no kings return"
+   }
+  ],
+  "sung": "No gods look down, no kings return"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voices call from distant shore"
+   }
+  ],
+  "sung": "No voices call from distant shore"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And none who walk this quiet landscape"
+   }
+  ],
+  "sung": "And none who walk this quiet landscape"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Have any sense of what came before"
+   }
+  ],
+  "sung": "Have any sense of what came before"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No meaning…"
+   }
+  ],
+  "sung": "No meaning…"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, nothing remains"
+   }
+  ],
+  "sung": "Ashes of Albion, nothing remains"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No memory lives, no trace, no name"
+   }
+  ],
+  "sung": "No memory lives, no trace, no name"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, silent and still"
+   }
+  ],
+  "sung": "Ashes of Albion, silent and still"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond all loss, beyond all will"
+   }
+  ],
+  "sung": "Beyond all loss, beyond all will"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No past to hold, no truth to claim"
+   }
+  ],
+  "sung": "No past to hold, no truth to claim"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No rising left, no final flame"
+   }
+  ],
+  "sung": "No rising left, no final flame"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion… complete… undone…"
+   }
+  ],
+  "sung": "Ashes of Albion… complete… undone…"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "As if there never… had been one…"
+   }
+  ],
+  "sung": "As if there never… had been one…"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The wind moves softly through the valleys"
+   }
+  ],
+  "sung": "The wind moves softly through the valleys"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The same as it has always done"
+   }
+  ],
+  "sung": "The same as it has always done"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unaware of fallen kingdoms"
+   }
+  ],
+  "sung": "Unaware of fallen kingdoms"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unaware of anyone"
+   }
+  ],
+  "sung": "Unaware of anyone"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And in that quiet lies the ending"
+   }
+  ],
+  "sung": "And in that quiet lies the ending"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not marked by fire, nor by decay"
+   }
+  ],
+  "sung": "Not marked by fire, nor by decay"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But by the simple truth of absence—"
+   }
+  ],
+  "sung": "But by the simple truth of absence—"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That all things pass… and fade away"
+   }
+  ],
+  "sung": "That all things pass… and fade away"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No beginning…"
+   }
+  ],
+  "sung": "No beginning…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only…"
+   }
+  ],
+  "sung": "Only…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What is…"
+   }
+  ],
+  "sung": "What is…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, none remain"
+   }
+  ],
+  "sung": "Ashes of Albion, none remain"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No loss is felt, no memory, no pain"
+   }
+  ],
+  "sung": "No loss is felt, no memory, no pain"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion, final and clear"
+   }
+  ],
+  "sung": "Ashes of Albion, final and clear"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Nothing was ever truly here"
+   }
+  ],
+  "sung": "Nothing was ever truly here"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No past, no self, no truth, no flame"
+   }
+  ],
+  "sung": "No past, no self, no truth, no flame"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains to speak a name"
+   }
+  ],
+  "sung": "No voice remains to speak a name"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Albion fade into none…"
+   }
+  ],
+  "sung": "Ashes of Albion fade into none…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And all is as it had begun…"
+   }
+  ],
+  "sung": "And all is as it had begun…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the world…"
+   }
+  ],
+  "sung": "And the world…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Goes on…"
+   }
+  ],
+  "sung": "Goes on…"
+ }
+]

@@ -1,0 +1,1224 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The crown lies split upon the stone"
+   }
+  ],
+  "sung": "The crown lies split upon the stone",
+  "start": 28.29,
+  "end": 31.61,
+  "words": [
+   28.29,
+   28.34,
+   28.9,
+   29.24,
+   29.76,
+   30.26,
+   30.78
+  ]
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hand remains to claim its weight"
+   }
+  ],
+  "sung": "No hand remains to claim its weight",
+  "start": 31.63,
+  "end": 34.56,
+  "words": [
+   31.63,
+   31.68,
+   32.28,
+   32.88,
+   33.14,
+   33.6,
+   34.08
+  ]
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What once was bound by oath and order"
+   }
+  ],
+  "sung": "What once was bound by oath and order",
+  "start": 34.88,
+  "end": 37.88,
+  "words": [
+   34.88,
+   34.98,
+   35.3,
+   35.68,
+   36.12,
+   36.9,
+   37.0,
+   37.5
+  ]
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now drifts undone by silent fate"
+   }
+  ],
+  "sung": "Now drifts undone by silent fate",
+  "start": 37.9,
+  "end": 41.28,
+  "words": [
+   37.9,
+   38.18,
+   38.66,
+   39.22,
+   39.66,
+   40.38
+  ]
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The throne still stands within the hall"
+   }
+  ],
+  "sung": "The throne still stands within the hall",
+  "start": 41.28,
+  "end": 44.24,
+  "words": [
+   41.28,
+   41.48,
+   41.72,
+   42.06,
+   42.66,
+   43.12,
+   43.7
+  ]
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none remain who dare to sit"
+   }
+  ],
+  "sung": "But none remain who dare to sit",
+  "start": 44.26,
+  "end": 47.4,
+  "words": [
+   44.26,
+   44.52,
+   44.94,
+   45.72,
+   46.12,
+   46.54,
+   46.94
+  ]
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was built on name and power"
+   }
+  ],
+  "sung": "For what was built on name and power",
+  "start": 47.76,
+  "end": 50.82,
+  "words": [
+   47.76,
+   47.92,
+   48.32,
+   48.56,
+   49.06,
+   49.36,
+   49.84,
+   50.26
+  ]
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Has lost the will that once held it"
+   }
+  ],
+  "sung": "Has lost the will that once held it",
+  "start": 50.84,
+  "end": 54.68,
+  "words": [
+   50.84,
+   51.08,
+   51.46,
+   51.78,
+   52.04,
+   52.6,
+   53.2,
+   54.4
+  ]
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice commands"
+   }
+  ],
+  "sung": "No voice commands",
+  "start": 54.7,
+  "end": 57.2,
+  "words": [
+   54.7,
+   55.0,
+   55.62
+  ]
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No law remains"
+   }
+  ],
+  "sung": "No law remains",
+  "start": 57.88,
+  "end": 60.56,
+  "words": [
+   57.88,
+   58.22,
+   58.84
+  ]
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The broken crown holds nothing now"
+   }
+  ],
+  "sung": "The broken crown holds nothing now",
+  "start": 61.28,
+  "end": 64.54,
+  "words": [
+   61.28,
+   61.4,
+   62.12,
+   62.66,
+   63.1,
+   63.74
+  ]
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No sacred right, no binding vow"
+   }
+  ],
+  "sung": "No sacred right, no binding vow",
+  "start": 64.56,
+  "end": 67.72,
+  "words": [
+   64.56,
+   64.66,
+   65.4,
+   66.12,
+   66.34,
+   67.0
+  ]
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The broken crown cannot restore"
+   }
+  ],
+  "sung": "The broken crown cannot restore",
+  "start": 67.74,
+  "end": 70.86,
+  "words": [
+   67.74,
+   67.92,
+   68.66,
+   69.16,
+   69.76
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What time has taken evermore"
+   }
+  ],
+  "sung": "What time has taken evermore",
+  "start": 70.88,
+  "end": 74.06,
+  "words": [
+   70.88,
+   71.12,
+   71.64,
+   71.96,
+   72.64
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No king returns, no call is made"
+   }
+  ],
+  "sung": "No king returns, no call is made",
+  "start": 74.12,
+  "end": 77.24,
+  "words": [
+   74.12,
+   74.38,
+   74.78,
+   75.74,
+   76.08,
+   76.48,
+   76.68
+  ]
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No light descends to guide the blade"
+   }
+  ],
+  "sung": "No light descends to guide the blade",
+  "start": 77.3,
+  "end": 80.54,
+  "words": [
+   77.3,
+   77.98,
+   78.08,
+   78.68,
+   79.2,
+   79.7,
+   79.94
+  ]
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The broken crown lies cold and still"
+   }
+  ],
+  "sung": "The broken crown lies cold and still",
+  "start": 80.56,
+  "end": 83.98,
+  "words": [
+   80.56,
+   80.76,
+   81.48,
+   82.08,
+   82.4,
+   82.92,
+   83.3
+  ]
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond all right, beyond all will"
+   }
+  ],
+  "sung": "Beyond all right, beyond all will",
+  "start": 84.0,
+  "end": 87.36,
+  "words": [
+   84.0,
+   84.56,
+   84.94,
+   85.68,
+   86.1,
+   86.58
+  ]
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "King Arthur is spoken only in fragments"
+   }
+  ],
+  "sung": "King Arthur is spoken only in fragments",
+  "start": 98.98,
+  "end": 102.6,
+  "words": [
+   98.98,
+   99.36,
+   99.94,
+   100.22,
+   100.74,
+   101.4,
+   101.78
+  ]
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A fading name in whispered breath"
+   }
+  ],
+  "sung": "A fading name in whispered breath",
+  "start": 102.62,
+  "end": 105.6,
+  "words": [
+   102.62,
+   102.68,
+   103.24,
+   103.88,
+   104.18,
+   104.78
+  ]
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth remains in how they tell it"
+   }
+  ],
+  "sung": "No truth remains in how they tell it",
+  "start": 105.62,
+  "end": 108.98,
+  "words": [
+   105.62,
+   105.72,
+   106.18,
+   106.88,
+   107.44,
+   107.84,
+   108.24,
+   108.58
+  ]
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No certainty in life or death"
+   }
+  ],
+  "sung": "No certainty in life or death",
+  "start": 109.0,
+  "end": 112.0,
+  "words": [
+   109.0,
+   109.12,
+   109.88,
+   110.6,
+   111.16,
+   111.54
+  ]
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Some say he waits beyond the waters"
+   }
+  ],
+  "sung": "Some say he waits beyond the waters",
+  "start": 112.02,
+  "end": 115.04,
+  "words": [
+   112.02,
+   112.2,
+   112.7,
+   113.14,
+   113.5,
+   114.16,
+   114.68
+  ]
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Some say he fell like any man"
+   }
+  ],
+  "sung": "Some say he fell like any man",
+  "start": 115.06,
+  "end": 118.54,
+  "words": [
+   115.06,
+   115.44,
+   116.0,
+   116.42,
+   116.7,
+   117.2,
+   117.66
+  ]
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none can bring him back to answer"
+   }
+  ],
+  "sung": "But none can bring him back to answer",
+  "start": 118.56,
+  "end": 121.6,
+  "words": [
+   118.56,
+   118.8,
+   119.1,
+   119.52,
+   119.94,
+   120.26,
+   120.82,
+   121.08
+  ]
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Or shape again what once began"
+   }
+  ],
+  "sung": "Or shape again what once began",
+  "start": 121.62,
+  "end": 125.72,
+  "words": [
+   121.62,
+   121.94,
+   122.36,
+   124.0,
+   124.3,
+   124.74
+  ]
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A name remains"
+   }
+  ],
+  "sung": "A name remains",
+  "start": 125.74,
+  "end": 127.72,
+  "words": [
+   125.74,
+   125.86,
+   126.66
+  ]
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But nothing more"
+   }
+  ],
+  "sung": "But nothing more",
+  "start": 128.92,
+  "end": 132.1,
+  "words": [
+   128.92,
+   129.2,
+   129.86
+  ]
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The broken crown holds nothing now"
+   }
+  ],
+  "sung": "The broken crown holds nothing now",
+  "start": 132.12,
+  "end": 135.51,
+  "words": [
+   132.12,
+   132.34,
+   133.06,
+   133.6,
+   134.04,
+   134.74
+  ]
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No sacred right, no binding vow"
+   }
+  ],
+  "sung": "No sacred right, no binding vow",
+  "start": 135.53,
+  "end": 138.6,
+  "words": [
+   135.53,
+   135.58,
+   136.34,
+   137.02,
+   137.28,
+   137.96
+  ]
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The broken crown cannot restore"
+   }
+  ],
+  "sung": "The broken crown cannot restore",
+  "start": 138.6,
+  "end": 141.78,
+  "words": [
+   138.6,
+   138.82,
+   139.54,
+   140.1,
+   140.72
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What time has taken evermore"
+   }
+  ],
+  "sung": "What time has taken evermore",
+  "start": 141.78,
+  "end": 145.02,
+  "words": [
+   141.78,
+   142.12,
+   142.56,
+   142.92,
+   143.62
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No king returns, no call is made"
+   }
+  ],
+  "sung": "No king returns, no call is made",
+  "start": 145.04,
+  "end": 148.18,
+  "words": [
+   145.04,
+   145.44,
+   145.68,
+   146.68,
+   147.0,
+   147.42,
+   147.64
+  ]
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No light descends to guide the blade"
+   }
+  ],
+  "sung": "No light descends to guide the blade",
+  "start": 148.2,
+  "end": 151.46,
+  "words": [
+   148.2,
+   148.54,
+   149.0,
+   149.58,
+   150.16,
+   150.62,
+   150.88
+  ]
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The broken crown lies cold and still"
+   }
+  ],
+  "sung": "The broken crown lies cold and still",
+  "start": 151.48,
+  "end": 154.94,
+  "words": [
+   151.48,
+   151.74,
+   152.4,
+   153.0,
+   153.42,
+   153.86,
+   154.26
+  ]
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond all right, beyond all will"
+   }
+  ],
+  "sung": "Beyond all right, beyond all will",
+  "start": 154.98,
+  "end": 158.3,
+  "words": [
+   154.98,
+   155.48,
+   155.84,
+   156.58,
+   157.08,
+   157.66
+  ]
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Men gather still to claim the silence"
+   }
+  ],
+  "sung": "Men gather still to claim the silence",
+  "start": 183.11,
+  "end": 186.14,
+  "words": [
+   183.11,
+   183.16,
+   183.82,
+   184.38,
+   184.7,
+   185.16,
+   185.54
+  ]
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To shape a rule from fractured ground"
+   }
+  ],
+  "sung": "To shape a rule from fractured ground",
+  "start": 186.44,
+  "end": 189.58,
+  "words": [
+   186.44,
+   186.86,
+   186.96,
+   187.38,
+   187.62,
+   188.0,
+   188.64
+  ]
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But every voice that seeks to lead"
+   }
+  ],
+  "sung": "But every voice that seeks to lead",
+  "start": 189.6,
+  "end": 192.68,
+  "words": [
+   189.6,
+   189.82,
+   190.38,
+   190.9,
+   191.26,
+   191.62,
+   192.0
+  ]
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Finds nothing left beneath the crown"
+   }
+  ],
+  "sung": "Finds nothing left beneath the crown",
+  "start": 192.7,
+  "end": 196.06,
+  "words": [
+   192.7,
+   193.52,
+   193.52,
+   194.22,
+   194.72,
+   195.22
+  ]
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what once lived in unity"
+   }
+  ],
+  "sung": "For what once lived in unity",
+  "start": 196.06,
+  "end": 198.96,
+  "words": [
+   196.06,
+   196.28,
+   196.5,
+   196.9,
+   197.5,
+   197.9
+  ]
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Was never held by gold or stone"
+   }
+  ],
+  "sung": "Was never held by gold or stone",
+  "start": 198.98,
+  "end": 202.52,
+  "words": [
+   198.98,
+   199.34,
+   199.82,
+   200.58,
+   201.0,
+   201.5,
+   201.76
+  ]
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And now that heart has long been taken"
+   }
+  ],
+  "sung": "And now that heart has long been taken",
+  "start": 202.54,
+  "end": 205.88,
+  "words": [
+   202.54,
+   202.78,
+   203.06,
+   203.4,
+   203.9,
+   204.14,
+   204.5,
+   205.02
+  ]
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hand can make it live alone"
+   }
+  ],
+  "sung": "No hand can make it live alone",
+  "start": 205.9,
+  "end": 209.5,
+  "words": [
+   205.9,
+   205.96,
+   207.78,
+   207.9,
+   208.18,
+   208.32,
+   208.78
+  ]
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No throne…"
+   }
+  ],
+  "sung": "No throne…",
+  "start": 209.52,
+  "end": 210.5,
+  "words": [
+   209.52,
+   209.76
+  ]
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No right…"
+   }
+  ],
+  "sung": "No right…",
+  "start": 211.24,
+  "end": 212.05,
+  "words": [
+   211.24,
+   211.44
+  ]
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No king…"
+   }
+  ],
+  "sung": "No king…",
+  "start": 212.84,
+  "end": 213.84,
+  "words": [
+   212.84,
+   213.0
+  ]
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No light…"
+   }
+  ],
+  "sung": "No light…",
+  "start": 214.42,
+  "end": 215.42,
+  "words": [
+   214.42,
+   214.66
+  ],
+  "check": "him or her"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The broken crown is all that stays"
+   }
+  ],
+  "sung": "The broken crown is all that stays",
+  "start": 217.77,
+  "end": 221.19,
+  "words": [
+   217.77,
+   217.82,
+   218.54,
+   219.14,
+   219.62,
+   220.04,
+   220.32
+  ],
+  "check": "him or both"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A hollow relic of past days"
+   }
+  ],
+  "sung": "A hollow relic of past days",
+  "start": 221.21,
+  "end": 224.28,
+  "words": [
+   221.21,
+   221.26,
+   221.84,
+   222.52,
+   223.24,
+   223.66
+  ],
+  "check": "both or him"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The broken crown cannot command"
+   }
+  ],
+  "sung": "The broken crown cannot command",
+  "start": 224.29,
+  "end": 227.38,
+  "words": [
+   224.29,
+   224.34,
+   225.08,
+   225.58,
+   226.22
+  ]
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A kingdom lost to empty land"
+   }
+  ],
+  "sung": "A kingdom lost to empty land",
+  "start": 227.38,
+  "end": 230.52,
+  "words": [
+   227.38,
+   227.76,
+   228.24,
+   228.78,
+   229.24,
+   229.96
+  ]
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth remains, no voice is known"
+   }
+  ],
+  "sung": "No truth remains, no voice is known",
+  "start": 230.52,
+  "end": 233.76,
+  "words": [
+   230.52,
+   230.8,
+   231.2,
+   232.14,
+   232.58,
+   232.92,
+   233.22
+  ]
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No one can claim what’s overthrown"
+   }
+  ],
+  "sung": "No one can claim what’s overthrown",
+  "start": 233.78,
+  "end": 236.96,
+  "words": [
+   233.78,
+   234.12,
+   234.46,
+   234.84,
+   235.32,
+   235.9
+  ]
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The broken crown lies where it fell…"
+   }
+  ],
+  "sung": "The broken crown lies where it fell…",
+  "start": 236.98,
+  "end": 240.71,
+  "words": [
+   236.98,
+   237.24,
+   237.9,
+   238.58,
+   238.92,
+   239.28,
+   239.74
+  ],
+  "check": "both or her"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And none remain…\nto lift it well…"
+   }
+  ],
+  "sung": "And none remain… to lift it well…",
+  "start": 242.1,
+  "end": 246.86,
+  "words": [
+   242.1,
+   242.26,
+   242.56,
+   245.24,
+   245.44,
+   246.12,
+   246.22
+  ]
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Let it rest…"
+   }
+  ],
+  "sung": "Let it rest…",
+  "start": 251.8,
+  "end": 254.1,
+  "words": [
+   251.8,
+   252.51,
+   253.04
+  ],
+  "check": "her or him"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Let it end…"
+   }
+  ],
+  "sung": "Let it end…",
+  "start": 258.4,
+  "end": 260.2,
+  "words": [
+   258.4,
+   259.0,
+   259.45
+  ]
+ }
+]

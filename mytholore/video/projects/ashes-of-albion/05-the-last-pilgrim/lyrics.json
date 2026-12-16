@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The roads are known, yet feel forgotten"
+   }
+  ],
+  "sung": "The roads are known, yet feel forgotten"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Each step recalls what once was sought"
+   }
+  ],
+  "sung": "Each step recalls what once was sought"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But what was found beyond all knowing"
+   }
+  ],
+  "sung": "But what was found beyond all knowing"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Cannot be held, cannot be taught"
+   }
+  ],
+  "sung": "Cannot be held, cannot be taught"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The fields remain, the rivers flowing"
+   }
+  ],
+  "sung": "The fields remain, the rivers flowing"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The world unchanged in form and sight"
+   }
+  ],
+  "sung": "The world unchanged in form and sight"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet something in the space between them"
+   }
+  ],
+  "sung": "Yet something in the space between them"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Has lost its meaning, lost its light"
+   }
+  ],
+  "sung": "Has lost its meaning, lost its light"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "You have seen…"
+   }
+  ],
+  "sung": "You have seen…"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And cannot speak…"
+   }
+  ],
+  "sung": "And cannot speak…"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim walks alone"
+   }
+  ],
+  "sung": "The last pilgrim walks alone"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth to give, no path to show"
+   }
+  ],
+  "sung": "No truth to give, no path to show"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim cannot remain"
+   }
+  ],
+  "sung": "The last pilgrim cannot remain"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What he once was before the pain"
+   }
+  ],
+  "sung": "What he once was before the pain"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail in hand, no voice to guide"
+   }
+  ],
+  "sung": "No Grail in hand, no voice to guide"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Only silence carried inside"
+   }
+  ],
+  "sung": "Only silence carried inside"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim has returned…"
+   }
+  ],
+  "sung": "The last pilgrim has returned…"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "But not to live… as he once learned…"
+   }
+  ],
+  "sung": "But not to live… as he once learned…"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Percival walks among the living"
+   }
+  ],
+  "sung": "Percival walks among the living"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet stands apart in all he sees"
+   }
+  ],
+  "sung": "Yet stands apart in all he sees"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what once drove his endless seeking"
+   }
+  ],
+  "sung": "For what once drove his endless seeking"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now drifts away like autumn leaves"
+   }
+  ],
+  "sung": "Now drifts away like autumn leaves"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No question burns within his spirit"
+   }
+  ],
+  "sung": "No question burns within his spirit"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No restless need to understand"
+   }
+  ],
+  "sung": "No restless need to understand"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what he touched beyond the veil"
+   }
+  ],
+  "sung": "For what he touched beyond the veil"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Has slipped beyond the grasp of man"
+   }
+  ],
+  "sung": "Has slipped beyond the grasp of man"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No need remains"
+   }
+  ],
+  "sung": "No need remains"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No self to seek"
+   }
+  ],
+  "sung": "No self to seek"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim walks alone"
+   }
+  ],
+  "sung": "The last pilgrim walks alone"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No truth to give, no path to show"
+   }
+  ],
+  "sung": "No truth to give, no path to show"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim cannot remain"
+   }
+  ],
+  "sung": "The last pilgrim cannot remain"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What he once was before the pain"
+   }
+  ],
+  "sung": "What he once was before the pain"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No Grail in hand, no voice to guide"
+   }
+  ],
+  "sung": "No Grail in hand, no voice to guide"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Only silence carried inside"
+   }
+  ],
+  "sung": "Only silence carried inside"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim has returned…"
+   }
+  ],
+  "sung": "The last pilgrim has returned…"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "But not to live… as he once learned…"
+   }
+  ],
+  "sung": "But not to live… as he once learned…"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They ask him what he found beyond them"
+   }
+  ],
+  "sung": "They ask him what he found beyond them"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They ask him what the Grail became"
+   }
+  ],
+  "sung": "They ask him what the Grail became"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But every word dissolves before him"
+   }
+  ],
+  "sung": "But every word dissolves before him"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For none can hold what has no name"
+   }
+  ],
+  "sung": "For none can hold what has no name"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And so he walks without an answer"
+   }
+  ],
+  "sung": "And so he walks without an answer"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not from refusal, nor from fear"
+   }
+  ],
+  "sung": "Not from refusal, nor from fear"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But from the knowing that no language"
+   }
+  ],
+  "sung": "But from the knowing that no language"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Can bring that distant silence here"
+   }
+  ],
+  "sung": "Can bring that distant silence here"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No truth…"
+   }
+  ],
+  "sung": "No truth…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No lie…"
+   }
+  ],
+  "sung": "No lie…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No reason…"
+   }
+  ],
+  "sung": "No reason…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No why…"
+   }
+  ],
+  "sung": "No why…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim walks alone"
+   }
+  ],
+  "sung": "The last pilgrim walks alone"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A silent echo carved in stone"
+   }
+  ],
+  "sung": "A silent echo carved in stone"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim cannot return"
+   }
+  ],
+  "sung": "The last pilgrim cannot return"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "To all the things he once could learn"
+   }
+  ],
+  "sung": "To all the things he once could learn"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains, no path is clear"
+   }
+  ],
+  "sung": "No voice remains, no path is clear"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No meaning left to hold him here"
+   }
+  ],
+  "sung": "No meaning left to hold him here"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The last pilgrim fades from sight…"
+   }
+  ],
+  "sung": "The last pilgrim fades from sight…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Still walking… still walking… into night…"
+   }
+  ],
+  "sung": "Still walking… still walking… into night…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I came back…"
+   }
+  ],
+  "sung": "I came back…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But nothing did…"
+   }
+  ],
+  "sung": "But nothing did…"
+ }
+]

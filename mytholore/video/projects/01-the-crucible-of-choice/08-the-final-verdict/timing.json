@@ -1,0 +1,1786 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Court is in session."
+   }
+  ],
+  "sung": "Court is in session.",
+  "start": 4.14,
+  "end": 6.11,
+  "words": [
+   4.14,
+   4.18,
+   4.4,
+   5.86
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "The defendant will rise."
+   }
+  ],
+  "sung": "The defendant will rise.",
+  "start": 8.48,
+  "end": 10.22,
+  "words": [
+   8.48,
+   8.6,
+   9.1,
+   9.4
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Who's the judge?"
+   }
+  ],
+  "sung": "Who's the judge?",
+  "start": 11.12,
+  "end": 12.42,
+  "words": [
+   11.12,
+   11.36,
+   11.56
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 4,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Look up."
+   }
+  ],
+  "sung": "Look up.",
+  "start": 12.42,
+  "end": 12.77,
+  "words": [
+   12.42,
+   12.52
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 5,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That's... me."
+   }
+  ],
+  "sung": "That's... me.",
+  "start": 13.36,
+  "end": 13.97,
+  "words": [
+   13.36,
+   13.72
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 6,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "That's you. Thirty years from now."
+   }
+  ],
+  "sung": "That's you. Thirty years from now.",
+  "start": 15.94,
+  "end": 17.46,
+  "words": [
+   15.94,
+   16.08,
+   16.28,
+   16.52,
+   16.82,
+   17.08
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 7,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "And I remember everything."
+   }
+  ],
+  "sung": "And I remember everything.",
+  "start": 18.72,
+  "end": 19.98,
+  "words": [
+   18.72,
+   18.8,
+   18.92,
+   19.28
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "State your name. State the year. State the thing you swore you'd do."
+   }
+  ],
+  "sung": "State your name. State the year. State the thing you swore you'd do.",
+  "start": 30.46,
+  "end": 33.38,
+  "words": [
+   30.46,
+   30.46,
+   30.64,
+   31.1,
+   31.12,
+   31.28,
+   31.66,
+   31.76,
+   31.92,
+   32.08,
+   32.18,
+   32.46,
+   32.98
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I was gonna, I was gonna, I was waiting till I knew,"
+   }
+  ],
+  "sung": "I was gonna, I was gonna, I was waiting till I knew,",
+  "start": 33.38,
+  "end": 35.58,
+  "words": [
+   33.38,
+   33.38,
+   33.52,
+   33.86,
+   34.0,
+   34.14,
+   34.52,
+   34.66,
+   34.8,
+   35.02,
+   35.28,
+   35.44
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Waiting for what?"
+   }
+  ],
+  "sung": "Waiting for what?",
+  "start": 35.58,
+  "end": 36.38,
+  "words": [
+   35.58,
+   35.82,
+   36.04
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For the money, for the timing, for the world to calm down,"
+   }
+  ],
+  "sung": "For the money, for the timing, for the world to calm down,",
+  "start": 36.38,
+  "end": 39.3,
+  "words": [
+   36.38,
+   36.54,
+   36.7,
+   37.04,
+   37.16,
+   37.36,
+   37.68,
+   37.82,
+   37.98,
+   38.18,
+   38.36,
+   38.58
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "for my father to say sorry, for the stars to come around,"
+   }
+  ],
+  "sung": "for my father to say sorry, for the stars to come around,",
+  "start": 39.3,
+  "end": 44.56,
+  "words": [
+   39.3,
+   39.46,
+   40.0,
+   41.42,
+   41.62,
+   41.82,
+   42.14,
+   42.28,
+   42.44,
+   42.72,
+   42.94,
+   43.34
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "And did they?"
+   }
+  ],
+  "sung": "And did they?",
+  "start": 44.56,
+  "end": 45.38,
+  "words": [
+   44.56,
+   44.74,
+   44.86
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...No."
+   }
+  ],
+  "sung": "...No.",
+  "start": 45.38,
+  "end": 46.08,
+  "words": [
+   45.38
+  ],
+  "p": 0.29
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Exhibit A: a notebook full of songs you never sang."
+   }
+  ],
+  "sung": "Exhibit A: a notebook full of songs you never sang.",
+  "start": 46.08,
+  "end": 48.72,
+  "words": [
+   46.08,
+   46.22,
+   46.66,
+   46.72,
+   47.02,
+   47.4,
+   47.56,
+   47.74,
+   47.9,
+   48.14
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 16,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Exhibit B: a ticket that you bought, and never ran."
+   }
+  ],
+  "sung": "Exhibit B: a ticket that you bought, and never ran.",
+  "start": 48.72,
+  "end": 51.26,
+  "words": [
+   48.72,
+   48.72,
+   49.04,
+   49.2,
+   49.42,
+   49.66,
+   49.78,
+   50.34,
+   50.48,
+   50.7
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 17,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Exhibit C: a phone call to your mother you didn't make,"
+   }
+  ],
+  "sung": "Exhibit C: a phone call to your mother you didn't make,",
+  "start": 51.26,
+  "end": 53.6,
+  "words": [
+   51.26,
+   51.26,
+   51.72,
+   51.72,
+   51.86,
+   52.02,
+   52.18,
+   52.36,
+   52.58,
+   52.84,
+   53.22
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 18,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "'cause you were \"busy,\" and then busy turned to \"late.\""
+   }
+  ],
+  "sung": "'cause you were \"busy,\" and then busy turned to \"late.\"",
+  "start": 53.6,
+  "end": 55.8,
+  "words": [
+   53.6,
+   53.62,
+   53.8,
+   53.94,
+   54.42,
+   54.48,
+   54.6,
+   54.86,
+   55.08,
+   55.3
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 19,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Objection! It was hard! You don't know what I went through!"
+   }
+  ],
+  "sung": "Objection! It was hard! You don't know what I went through!",
+  "start": 55.8,
+  "end": 60.08,
+  "words": [
+   55.8,
+   56.36,
+   56.38,
+   56.52,
+   57.5,
+   57.62,
+   57.84,
+   58.08,
+   58.28,
+   58.48,
+   58.68
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 20,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Overruled. I'm the only one who does."
+   }
+  ],
+  "sung": "Overruled. I'm the only one who does.",
+  "start": 60.08,
+  "end": 62.9,
+  "words": [
+   60.08,
+   60.82,
+   60.88,
+   60.98,
+   61.36,
+   62.1,
+   62.26
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 21,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "I went through it with you."
+   }
+  ],
+  "sung": "I went through it with you.",
+  "start": 62.9,
+  "end": 65.98,
+  "words": [
+   62.9,
+   62.9,
+   63.16,
+   63.6,
+   63.7,
+   64.02
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 22,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "How do you plead?"
+   }
+  ],
+  "sung": "How do you plead?",
+  "start": 66.52,
+  "end": 69.86,
+  "words": [
+   66.52,
+   66.58,
+   67.52,
+   67.84
+  ],
+  "p": 0.47
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "This is the final verdict,"
+   }
+  ],
+  "sung": "This is the final verdict,",
+  "start": 69.86,
+  "end": 71.86,
+  "words": [
+   69.86,
+   69.86,
+   70.18,
+   70.42,
+   71.0
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the jury's in my head,"
+   }
+  ],
+  "sung": "the jury's in my head,",
+  "start": 71.86,
+  "end": 74.88,
+  "words": [
+   71.86,
+   72.5,
+   73.2,
+   73.36,
+   73.72
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every hour that I wasted"
+   }
+  ],
+  "sung": "every hour that I wasted",
+  "start": 74.88,
+  "end": 77.18,
+  "words": [
+   74.88,
+   75.04,
+   75.44,
+   76.0,
+   76.26
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "is a witness from the dead,"
+   }
+  ],
+  "sung": "is a witness from the dead,",
+  "start": 77.26,
+  "end": 79.82,
+  "words": [
+   77.26,
+   77.26,
+   77.64,
+   78.04,
+   78.48,
+   78.88
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I blamed the world for the sentence,"
+   }
+  ],
+  "sung": "I blamed the world for the sentence,",
+  "start": 79.82,
+  "end": 82.28,
+  "words": [
+   79.82,
+   79.82,
+   79.98,
+   80.2,
+   80.6,
+   81.1,
+   81.42
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 28,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but I'm the one who wrote it down,"
+   }
+  ],
+  "sung": "but I'm the one who wrote it down,",
+  "start": 82.28,
+  "end": 85.04,
+  "words": [
+   82.28,
+   82.38,
+   82.56,
+   82.68,
+   82.94,
+   83.28,
+   83.64,
+   84.04
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "guilty, guilty,"
+   }
+  ],
+  "sung": "guilty, guilty,",
+  "start": 85.08,
+  "end": 86.84,
+  "words": [
+   85.08,
+   85.58
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and my future wears the crown."
+   }
+  ],
+  "sung": "and my future wears the crown.",
+  "start": 86.84,
+  "end": 90.16,
+  "words": [
+   86.84,
+   86.86,
+   87.16,
+   87.84,
+   89.02,
+   89.34
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Okay, okay, let me call a witness, call the city that I grew in,"
+   }
+  ],
+  "sung": "Okay, okay, let me call a witness, call the city that I grew in,",
+  "start": 90.16,
+  "end": 93.32,
+  "words": [
+   90.16,
+   90.24,
+   90.7,
+   90.78,
+   90.96,
+   91.12,
+   91.3,
+   92.0,
+   92.06,
+   92.24,
+   92.48,
+   92.74,
+   92.9,
+   93.04
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "call the teacher who said \"never,\" call the money I was losing,"
+   }
+  ],
+  "sung": "call the teacher who said \"never,\" call the money I was losing,",
+  "start": 93.32,
+  "end": 95.86,
+  "words": [
+   93.32,
+   93.34,
+   93.54,
+   93.78,
+   93.96,
+   94.14,
+   94.58,
+   94.6,
+   94.78,
+   95.08,
+   95.28,
+   95.44
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "call the girl who broke my heart, call the boss who held me back,"
+   }
+  ],
+  "sung": "call the girl who broke my heart, call the boss who held me back,",
+  "start": 95.86,
+  "end": 98.36,
+  "words": [
+   95.86,
+   95.9,
+   96.06,
+   96.22,
+   96.38,
+   96.52,
+   96.7,
+   97.1,
+   97.18,
+   97.32,
+   97.54,
+   97.7,
+   97.8,
+   97.96
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "call the doctor, call the system, call the bottle, call the trap,"
+   }
+  ],
+  "sung": "call the doctor, call the system, call the bottle, call the trap,",
+  "start": 98.36,
+  "end": 100.96,
+  "words": [
+   98.36,
+   98.46,
+   98.6,
+   99.04,
+   99.08,
+   99.24,
+   99.64,
+   99.74,
+   99.86,
+   100.3,
+   100.36,
+   100.48
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "They've been called. They testified. They admitted what they did."
+   }
+  ],
+  "sung": "They've been called. They testified. They admitted what they did.",
+  "start": 100.96,
+  "end": 103.56,
+  "words": [
+   100.96,
+   101.1,
+   101.16,
+   101.42,
+   101.5,
+   102.18,
+   102.3,
+   102.66,
+   102.9,
+   103.06
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "And then every single witness said the same thing at the end:"
+   }
+  ],
+  "sung": "And then every single witness said the same thing at the end:",
+  "start": 103.56,
+  "end": 106.1,
+  "words": [
+   103.56,
+   103.58,
+   103.72,
+   103.98,
+   104.28,
+   104.6,
+   104.8,
+   104.94,
+   105.14,
+   105.32,
+   105.5,
+   105.68
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "\"After that... it was him.\""
+   }
+  ],
+  "sung": "\"After that... it was him.\"",
+  "start": 106.1,
+  "end": 107.64,
+  "words": [
+   106.1,
+   106.18,
+   106.68,
+   106.72,
+   106.94
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Objection!"
+   }
+  ],
+  "sung": "Objection!",
+  "start": 107.64,
+  "end": 108.46,
+  "words": [
+   107.64
+  ],
+  "p": 0.6
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "On what grounds?"
+   }
+  ],
+  "sung": "On what grounds?",
+  "start": 108.46,
+  "end": 109.26,
+  "words": [
+   108.46,
+   108.52,
+   108.7
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 40,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "On the grounds... that it hurts."
+   }
+  ],
+  "sung": "On the grounds... that it hurts.",
+  "start": 109.26,
+  "end": 110.74,
+  "words": [
+   109.26,
+   109.34,
+   109.42,
+   109.92,
+   109.94,
+   110.12
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 41,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Sustained. It's supposed to."
+   }
+  ],
+  "sung": "Sustained. It's supposed to.",
+  "start": 110.74,
+  "end": 112.44,
+  "words": [
+   110.74,
+   111.3,
+   111.4,
+   111.5
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 42,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "But hurt is not a defence. Hurt is just the first verse."
+   }
+  ],
+  "sung": "But hurt is not a defence. Hurt is just the first verse.",
+  "start": 112.44,
+  "end": 115.86,
+  "words": [
+   112.44,
+   112.54,
+   112.88,
+   113.26,
+   113.48,
+   113.64,
+   114.32,
+   114.34,
+   114.56,
+   114.72,
+   114.88,
+   115.1
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 43,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "How do you plead?"
+   }
+  ],
+  "sung": "How do you plead?",
+  "start": 115.86,
+  "end": 119.04,
+  "words": [
+   115.86,
+   116.14,
+   117.28,
+   117.54
+  ],
+  "p": 0.54
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "This is the final verdict,"
+   }
+  ],
+  "sung": "This is the final verdict,",
+  "start": 119.56,
+  "end": 121.6,
+  "words": [
+   119.56,
+   119.56,
+   119.9,
+   120.16,
+   120.74
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the jury's in my head,"
+   }
+  ],
+  "sung": "the jury's in my head,",
+  "start": 122.08,
+  "end": 124.48,
+  "words": [
+   122.08,
+   122.5,
+   122.9,
+   123.12,
+   123.48
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every hour that I wasted"
+   }
+  ],
+  "sung": "every hour that I wasted",
+  "start": 124.48,
+  "end": 126.88,
+  "words": [
+   124.48,
+   124.78,
+   125.18,
+   125.7,
+   125.98
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "is a witness from the dead,"
+   }
+  ],
+  "sung": "is a witness from the dead,",
+  "start": 126.92,
+  "end": 129.46,
+  "words": [
+   126.92,
+   126.98,
+   127.3,
+   127.74,
+   128.24,
+   128.58
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I blamed the world for the sentence,"
+   }
+  ],
+  "sung": "I blamed the world for the sentence,",
+  "start": 129.46,
+  "end": 131.98,
+  "words": [
+   129.46,
+   129.54,
+   129.68,
+   129.9,
+   130.24,
+   130.78,
+   131.12
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 49,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but I'm the one who wrote it down,"
+   }
+  ],
+  "sung": "but I'm the one who wrote it down,",
+  "start": 131.98,
+  "end": 134.4,
+  "words": [
+   131.98,
+   132.08,
+   132.28,
+   132.4,
+   132.68,
+   132.98,
+   133.38,
+   133.72
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 50,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "guilty, guilty,"
+   }
+  ],
+  "sung": "guilty, guilty,",
+  "start": 134.4,
+  "end": 136.24,
+  "words": [
+   134.4,
+   135.3
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 51,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and my future wears the crown."
+   }
+  ],
+  "sung": "and my future wears the crown.",
+  "start": 136.24,
+  "end": 140.1,
+  "words": [
+   136.24,
+   136.5,
+   136.82,
+   137.56,
+   138.68,
+   139.02
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then just sentence me. Get it over with."
+   }
+  ],
+  "sung": "Then just sentence me. Get it over with.",
+  "start": 141.48,
+  "end": 143.76,
+  "words": [
+   141.48,
+   141.66,
+   141.88,
+   142.2,
+   142.98,
+   143.1,
+   143.24,
+   143.44
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 53,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "I can't."
+   }
+  ],
+  "sung": "I can't.",
+  "start": 144.32,
+  "end": 144.98,
+  "words": [
+   144.32,
+   144.4
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 54,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Why not?"
+   }
+  ],
+  "sung": "Why not?",
+  "start": 144.98,
+  "end": 145.33,
+  "words": [
+   144.98,
+   145.08
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 55,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Because I'm not here yet."
+   }
+  ],
+  "sung": "Because I'm not here yet.",
+  "start": 145.8,
+  "end": 146.82,
+  "words": [
+   145.8,
+   145.98,
+   146.16,
+   146.32,
+   146.56
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 56,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "You're the one who decides which version of me"
+   }
+  ],
+  "sung": "You're the one who decides which version of me",
+  "start": 148.24,
+  "end": 150.45,
+  "words": [
+   148.24,
+   148.42,
+   148.52,
+   148.66,
+   148.8,
+   149.28,
+   149.58,
+   150.0,
+   150.2
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 57,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "walks into this room."
+   }
+  ],
+  "sung": "walks into this room.",
+  "start": 151.36,
+  "end": 152.28,
+  "words": [
+   151.36,
+   151.44,
+   151.72,
+   151.92
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 58,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "This trial..."
+   }
+  ],
+  "sung": "This trial...",
+  "start": 153.74,
+  "end": 154.62,
+  "words": [
+   153.74,
+   153.92
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 59,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "is a warning."
+   }
+  ],
+  "sung": "is a warning.",
+  "start": 156.36,
+  "end": 157.24,
+  "words": [
+   156.36,
+   156.48,
+   156.76
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So adjourn it, postpone it, give me thirty years of time,"
+   }
+  ],
+  "sung": "So adjourn it, postpone it, give me thirty years of time,",
+  "start": 177.54,
+  "end": 180.08,
+  "words": [
+   177.54,
+   177.54,
+   177.88,
+   178.16,
+   178.42,
+   178.78,
+   178.82,
+   179.02,
+   179.22,
+   179.48,
+   179.62
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "let me go back to the evidence and change it, line by line,"
+   }
+  ],
+  "sung": "let me go back to the evidence and change it, line by line,",
+  "start": 180.08,
+  "end": 182.44,
+  "words": [
+   180.08,
+   180.1,
+   180.22,
+   180.4,
+   180.56,
+   180.74,
+   180.94,
+   181.3,
+   181.56,
+   181.74,
+   181.96,
+   182.0,
+   182.14
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'll make the call to my mother, I'll get the notebook out,"
+   }
+  ],
+  "sung": "I'll make the call to my mother, I'll get the notebook out,",
+  "start": 182.44,
+  "end": 185.0,
+  "words": [
+   182.44,
+   182.56,
+   182.64,
+   182.86,
+   183.12,
+   183.26,
+   183.42,
+   183.7,
+   184.06,
+   184.1,
+   184.42,
+   184.64
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'll sing the songs I never sang until my voice gives out,"
+   }
+  ],
+  "sung": "I'll sing the songs I never sang until my voice gives out,",
+  "start": 185.0,
+  "end": 187.58,
+  "words": [
+   185.0,
+   185.1,
+   185.18,
+   185.32,
+   185.54,
+   185.7,
+   185.9,
+   186.18,
+   186.42,
+   186.64,
+   186.88,
+   187.12
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'll take the ticket, take the risk, I'll take the fall, I'll take the blame,"
+   }
+  ],
+  "sung": "I'll take the ticket, take the risk, I'll take the fall, I'll take the blame,",
+  "start": 187.58,
+  "end": 190.1,
+  "words": [
+   187.58,
+   187.62,
+   187.8,
+   187.9,
+   188.28,
+   188.4,
+   188.56,
+   188.84,
+   188.88,
+   189.02,
+   189.16,
+   189.46,
+   189.58,
+   189.66,
+   189.78
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'll stop subpoenaing the world, 'cause the world don't know my name,"
+   }
+  ],
+  "sung": "I'll stop subpoenaing the world, 'cause the world don't know my name,",
+  "start": 190.1,
+  "end": 192.78,
+  "words": [
+   190.1,
+   190.32,
+   190.32,
+   190.94,
+   191.1,
+   191.48,
+   191.54,
+   191.74,
+   192.0,
+   192.08,
+   192.2,
+   192.36
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 66,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and when I'm old and in that chair and the kid is where I stand,"
+   }
+  ],
+  "sung": "and when I'm old and in that chair and the kid is where I stand,",
+  "start": 192.78,
+  "end": 195.26,
+  "words": [
+   192.78,
+   192.78,
+   192.82,
+   193.08,
+   193.24,
+   193.38,
+   193.5,
+   193.62,
+   193.94,
+   194.16,
+   194.28,
+   194.48,
+   194.66,
+   194.76,
+   194.88
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 67,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I want to look down at him and say: \"You did it. Take my hand.\""
+   }
+  ],
+  "sung": "I want to look down at him and say: \"You did it. Take my hand.\"",
+  "start": 195.26,
+  "end": 199.98,
+  "words": [
+   195.26,
+   195.26,
+   195.42,
+   195.58,
+   195.88,
+   196.06,
+   196.24,
+   196.38,
+   196.52,
+   196.78,
+   196.86,
+   197.02,
+   197.52,
+   197.62,
+   197.88
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "This is the final verdict,"
+   }
+  ],
+  "sung": "This is the final verdict,",
+  "start": 199.98,
+  "end": 202.1,
+  "words": [
+   199.98,
+   199.98,
+   200.3,
+   200.54,
+   201.12
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the ink is still wet,"
+   }
+  ],
+  "sung": "but the ink is still wet,",
+  "start": 202.1,
+  "end": 204.32,
+  "words": [
+   202.1,
+   202.4,
+   202.62,
+   202.92,
+   203.52,
+   203.74
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every hour that I've got left"
+   }
+  ],
+  "sung": "every hour that I've got left",
+  "start": 204.84,
+  "end": 206.74,
+  "words": [
+   204.84,
+   205.12,
+   205.52,
+   205.82,
+   206.12,
+   206.32
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 71,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "is a witness I can call yet,"
+   }
+  ],
+  "sung": "is a witness I can call yet,",
+  "start": 206.74,
+  "end": 209.8,
+  "words": [
+   206.74,
+   206.88,
+   207.1,
+   207.46,
+   208.0,
+   208.22,
+   208.74
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I blamed the world for the sentence,"
+   }
+  ],
+  "sung": "I blamed the world for the sentence,",
+  "start": 209.8,
+  "end": 212.48,
+  "words": [
+   209.8,
+   209.94,
+   210.08,
+   210.32,
+   210.68,
+   211.2,
+   211.52
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 73,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "now I'm writing it again,"
+   }
+  ],
+  "sung": "now I'm writing it again,",
+  "start": 212.48,
+  "end": 214.62,
+  "words": [
+   212.48,
+   212.62,
+   212.82,
+   213.3,
+   213.8
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 74,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "not guilty..."
+   }
+  ],
+  "sung": "not guilty...",
+  "start": 214.62,
+  "end": 215.7,
+  "words": [
+   214.62,
+   214.62
+  ],
+  "p": 0.47
+ },
+ {
+  "id": 75,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "not yet..."
+   }
+  ],
+  "sung": "not yet...",
+  "start": 215.7,
+  "end": 217.0,
+  "words": [
+   215.7,
+   215.86
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 76,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "not yet."
+   }
+  ],
+  "sung": "not yet.",
+  "start": 217.5,
+  "end": 221.5,
+  "words": [
+   217.5,
+   219.0
+  ],
+  "p": 0.33
+ },
+ {
+  "id": 77,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Court will reconvene."
+   }
+  ],
+  "sung": "Court will reconvene.",
+  "start": 224.6,
+  "end": 227.9,
+  "words": [
+   224.6,
+   226.56,
+   226.8
+  ],
+  "p": 0.17,
+  "check": "where the first word starts"
+ },
+ {
+  "id": 78,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "judge",
+    "text": "Make it count."
+   }
+  ],
+  "sung": "Make it count.",
+  "start": 230.86,
+  "end": 231.64,
+  "words": [
+   230.86,
+   231.02,
+   231.24
+  ],
+  "p": 0.68
+ }
+]

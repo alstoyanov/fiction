@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The gates stand open, left unguarded"
+   }
+  ],
+  "sung": "The gates stand open, left unguarded"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No watch remains upon the wall"
+   }
+  ],
+  "sung": "No watch remains upon the wall"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The halls once filled with voice and laughter"
+   }
+  ],
+  "sung": "The halls once filled with voice and laughter"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now answer nothing when they call"
+   }
+  ],
+  "sung": "Now answer nothing when they call"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The fire that warmed the heart of kings"
+   }
+  ],
+  "sung": "The fire that warmed the heart of kings"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Has long since turned to blackened stone"
+   }
+  ],
+  "sung": "Has long since turned to blackened stone"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And every step through shattered corridors"
+   }
+  ],
+  "sung": "And every step through shattered corridors"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Reminds the living—they’re alone"
+   }
+  ],
+  "sung": "Reminds the living—they’re alone"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It fades…"
+   }
+  ],
+  "sung": "It fades…"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It falls…"
+   }
+  ],
+  "sung": "It falls…"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Camelot remain"
+   }
+  ],
+  "sung": "Ashes of Camelot remain"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No glory lives within the flame"
+   }
+  ],
+  "sung": "No glory lives within the flame"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of all that once was known"
+   }
+  ],
+  "sung": "Ashes of all that once was known"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Now drift across a silent throne"
+   }
+  ],
+  "sung": "Now drift across a silent throne"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No song survives, no banners rise"
+   }
+  ],
+  "sung": "No song survives, no banners rise"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Only ruin meets the eyes"
+   }
+  ],
+  "sung": "Only ruin meets the eyes"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Camelot still fall"
+   }
+  ],
+  "sung": "Ashes of Camelot still fall"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Where once there stood… the heart of all"
+   }
+  ],
+  "sung": "Where once there stood… the heart of all"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Guinevere walks through empty chambers"
+   }
+  ],
+  "sung": "Guinevere walks through empty chambers"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where shadows stretch and memories cling"
+   }
+  ],
+  "sung": "Where shadows stretch and memories cling"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Each step a ghost of what was spoken"
+   }
+  ],
+  "sung": "Each step a ghost of what was spoken"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Each breath a wound that time can’t bring"
+   }
+  ],
+  "sung": "Each breath a wound that time can’t bring"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No court remains to judge or gather"
+   }
+  ],
+  "sung": "No court remains to judge or gather"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice to speak of right or wrong"
+   }
+  ],
+  "sung": "No voice to speak of right or wrong"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For all that bound them into meaning"
+   }
+  ],
+  "sung": "For all that bound them into meaning"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Was never meant to last this long"
+   }
+  ],
+  "sung": "Was never meant to last this long"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No warmth…"
+   }
+  ],
+  "sung": "No warmth…"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No home…"
+   }
+  ],
+  "sung": "No home…"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Camelot remain"
+   }
+  ],
+  "sung": "Ashes of Camelot remain"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No glory lives within the flame"
+   }
+  ],
+  "sung": "No glory lives within the flame"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of all that once was known"
+   }
+  ],
+  "sung": "Ashes of all that once was known"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Now drift across a silent throne"
+   }
+  ],
+  "sung": "Now drift across a silent throne"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No song survives, no banners rise"
+   }
+  ],
+  "sung": "No song survives, no banners rise"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Only ruin meets the eyes"
+   }
+  ],
+  "sung": "Only ruin meets the eyes"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Camelot still fall"
+   }
+  ],
+  "sung": "Ashes of Camelot still fall"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Where once there stood… the heart of all"
+   }
+  ],
+  "sung": "Where once there stood… the heart of all"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The stones will crack, the walls will crumble"
+   }
+  ],
+  "sung": "The stones will crack, the walls will crumble"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The name itself will fade away"
+   }
+  ],
+  "sung": "The name itself will fade away"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was built in mortal longing"
+   }
+  ],
+  "sung": "For what was built in mortal longing"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Was never meant for endless days"
+   }
+  ],
+  "sung": "Was never meant for endless days"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And those who live among the ruins"
+   }
+  ],
+  "sung": "And those who live among the ruins"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Will speak of it as distant lore"
+   }
+  ],
+  "sung": "Will speak of it as distant lore"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But none will feel what once was living"
+   }
+  ],
+  "sung": "But none will feel what once was living"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Or know what Camelot stood for"
+   }
+  ],
+  "sung": "Or know what Camelot stood for"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No flame…"
+   }
+  ],
+  "sung": "No flame…"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No light…"
+   }
+  ],
+  "sung": "No light…"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No past…"
+   }
+  ],
+  "sung": "No past…"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No right…"
+   }
+  ],
+  "sung": "No right…"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Camelot remain"
+   }
+  ],
+  "sung": "Ashes of Camelot remain"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A fleeting trace of fleeting reign"
+   }
+  ],
+  "sung": "A fleeting trace of fleeting reign"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of all that once was true"
+   }
+  ],
+  "sung": "Ashes of all that once was true"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Now lost to time, erased from view"
+   }
+  ],
+  "sung": "Now lost to time, erased from view"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No voice remains, no call to hear"
+   }
+  ],
+  "sung": "No voice remains, no call to hear"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No reason left to hold it near"
+   }
+  ],
+  "sung": "No reason left to hold it near"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ashes of Camelot descend…"
+   }
+  ],
+  "sung": "Ashes of Camelot descend…"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And with them… all things end…"
+   }
+  ],
+  "sung": "And with them… all things end…"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Let it fall…"
+   }
+  ],
+  "sung": "Let it fall…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Let it fade…"
+   }
+  ],
+  "sung": "Let it fade…"
+ }
+]
