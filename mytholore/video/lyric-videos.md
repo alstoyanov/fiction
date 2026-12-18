@@ -261,8 +261,15 @@ The name says which lines it's for: a singer, a singer in one section, or one li
 | `frost`: the letters freeze into shape, ice crystals first | `burn`: burns away from below, and the ash falls |
 | | `snow`: breaks into snow that the wind carries off |
 | | `leaves`: breaks into autumn leaves |
+| | `wash`: runs down like paint in the rain |
+| | `rust`: rust spreads over the letters and they flake away |
+| | `slash`: a blade cuts through the line, and the halves slide off |
+| | `echo`: repeats fainter and further away, like a call nobody answers |
+| | `embers`: breaks into sparks that rise as from a campfire |
+| | `worn`: wears off like an old inscription |
+| | `seeds`: drifts off like dandelion seeds |
 
-`out_s` is how long leaving takes, `speed` slows the arrival (0.6) or hurries it (1.5), and `sway` keeps the letters gently moving. Leaving is cut short when the next line comes quickly, so two lines never overlap. To keep a very short line on screen longer, add `"hold": 0.7` (seconds) to it in `timing.json`. Time the transitions between the lines as well: full mist or a dark cloth under a pale line makes it unreadable.
+`out_s` is how long leaving takes, `speed` slows the arrival (0.6) or hurries it (1.5), and `sway` keeps the letters gently moving. Leaving is cut short when the next line comes quickly, so two lines never overlap. The build also raises `speed` by itself on such lines, so the last word can still be read. Words sung too close to the end of a line come a little early, together, so that the finished line stands still for a second before it goes. Change that time with `read` in `project.json`, for example `"read": 1.4`. To keep a very short line on screen longer, add `"hold": 0.7` (seconds) to it in `timing.json`. Time the transitions between the lines as well: full mist or a dark cloth under a pale line makes it unreadable.
 
 These settings in `style`, or under one singer, belong to it: `hot` (the colour of a hot letter), `heat` (how strongly it glows), `glint` (the light that travels across), `lean` and `turn` (degrees the line tilts back and turns, so its depth shows). For a stronger 3D look, raise `extrude` to about 0.18. Two more go next to `backgrounds`: `row` is the most characters on one row (normally 36; 22 gives larger text in two rows), and `vignette` is how dark the corners are (`"PI/5"` normally, `"PI/7"` is lighter).
 
@@ -308,6 +315,14 @@ Add `"transition": "burn", "fade": 1.8` to a background to choose how it arrives
 | `frost` | Ice grows over the lens, then melts off the next place | Winter, loneliness. At least 1.4 seconds |
 | `whiteout` | A gust of snow swallows everything | Winter, a hard turn in the story |
 | `leaves` | A gust of autumn leaves blows across | Autumn, walking, time passing |
+| `wash` | Rain runs down the lens and washes the next picture in | Rain, mud, giving up. At least 0.9 seconds |
+| `gate` | An iron gate slams down, and lifts on the next place | Prisons, tyrants, into a chorus. At least 1.3 seconds |
+| `charge` | A wall of dust and flung earth rolls past | Battle, into a chorus. At least 1 second |
+| `wheel` | The picture breaks into rings that turn against each other and lock into the next place | Time, fate, anything that repeats. At least 1.1 seconds |
+| `snuff` | The light goes out like a candle, with a thread of smoke, and the next place lights up | Churches, silence, loss. At least 1.5 seconds. The middle is dark, so put it between lines |
+| `flames` | Fire climbs up past the lens | Campfires, war, into a chorus. At least 1 second |
+| `strings` | The picture trembles like the strings of a harp, and the next one opens between them | Music, memory. At least 1 second |
+| `shade` | The shadow of a cloud passes over | Open land, calm songs. At least 0.9 seconds |
 
 For the best result, give every background except the first a transition and a `move` or `fx`.
 
@@ -492,11 +507,27 @@ def wrap(parts):                                      # balanced rows, breaking 
             if best is None or cost < best[0]: best = (cost, lines)
         out += [{"voice": p["voice"], "text": l} for l in best[1]]
     return out
+COMES = {"breath": (1.15, .56), "veil": (.85, .42), "forge": (.4, .2), "meet": (.35, .2), "frost": (1.2, .42), "gather": (1.2, .35)}   # seconds until a letter can be read, and how far the letters of the last word are spread out
+def in_time(fx, last, leaves, out_s):                 # a short line comes in faster, so that its last word can be read before the first one goes
+    if fx["in"] not in COMES: return fx
+    k = fx.get("speed", 1); arrive, spread = COMES[fx["in"]]; need = (arrive * .75 + spread * .9) / max(leaves + out_s * .2 - .15 - last, .01)
+    return {**fx, "speed": round(min(max(need, k), 3), 2)} if need > k else fx
+READ = conf.get("read", 1.0)                          # seconds the finished line stands still before it leaves
+def lands(fx): a, b = COMES.get(fx["in"], (.2, .2)); k = fx.get("speed", 1); return a * .75 / k + b * .9 / max(k, 1)   # from the start of the last word until it can be read
+def together(at, leaves, fx):                         # words sung too close to the end come a little early, as one phrase, instead of flashing up and going
+    if fx["in"] in COMES and at[-1] + lands(fx) + READ > leaves: fx = {**fx, "speed": max(fx.get("speed", 1), 1.7)}
+    by = max(leaves - READ - lands(fx), at[0] + .05); late = [i for i, x in enumerate(at) if x > by]; step = .06
+    for j, i in enumerate(late): at = at[:i] + [min(at[i], max(by - step * (len(late) - 1 - j), (at[i - 1] + step) if i else at[0]))] + at[i + 1:]
+    if fx["in"] in COMES and leaves - at[-1] - lands(fx) < .8: fx = {**fx, "speed": max(fx["speed"], 2.6)}      # a very short line: be quick about it
+    return at, fx
 fx_for = conf.get("effects", {})                      # how lines come and go: by singer, "singer/section", or line number (the last one wins)
 def effect(c):
     v = "title" if c["section"] == "title" else c["parts"][0]["voice"]; e = {}
     for k in (v, f"{v}/{c['section'].split()[0]}", f"{v}/{c['section']}", str(c.get("id"))): e |= fx_for.get(k, {})
     return e if e.get("in") else None
+for i, c in enumerate(cards):                         # two or three words with the next line right behind them: start a little early, if it's quiet before them
+    n = len(c.get("words") or []); room = c["start"] - (cards[i - 1]["end"] if i else 0) - .8; until = (cards[i + 1]["start"] if i + 1 < len(cards) else dur) - c["start"]
+    if 0 < n < 4 and effect(c) and until < 1.9 and room > 0: d = min(room, 1.9 - until, .4); cards[i] = {**c, "start": c["start"] - d, "words": [x - d for x in c["words"]]}
 jobs, place = [], []
 for i, c in enumerate(cards):
     nxt = cards[i + 1]["start"] if i + 1 < len(cards) else dur
@@ -504,7 +535,7 @@ for i, c in enumerate(cards):
     f1 = min(round((c["end"] + c.get("hold", TAIL)) * FPS), round((nxt - LEAD) * FPS), total)
     fx = effect(c)
     if fx:                                            # letters come and go one by one: leave time for it, but clear the screen before the next line
-        gap = nxt - c["end"]; out_s = min(fx.get("out_s", 1.0), max(gap + .30, .45)); out_s = min(out_s, max(nxt - .12 - (c.get("words") or [0])[-1] - .55, .35)) if c.get("words") else out_s; f1 = min(round((min(c["end"] + c.get("hold", .35), nxt - .12 - out_s) + out_s) * FPS), round((nxt - .06) * FPS), total)
+        gap = nxt - c["end"]; out_s = min(fx.get("out_s", 1.0), max(gap + .30, .45)); out_s = min(out_s, max(nxt - .12 - (c.get("words") or [0])[-1] - .55, .35)) if c.get("words") else out_s; rest = max(.35, min((c.get("words") or [0])[-1] + lands(fx) + READ - c["end"], 1.5)); f1 = min(round((min(c["end"] + c.get("hold", rest), nxt - .12 - out_s) + out_s) * FPS), round((nxt - .06) * FPS), total)
         f1 = max(f1, min(round((c["end"] + .1) * FPS), round((nxt - .04) * FPS)))
     if f1 - f0 < 2: print(f"skipped (no time on screen): {c['parts']}"); continue
     if args.preview and not (f1 / FPS > args.preview[0] and f0 / FPS < args.preview[1]): continue
@@ -520,6 +551,7 @@ for i, c in enumerate(cards):
         card |= {"look": look, "motion": own.get("motion", card["motion"]), "scale": own.get("scale", card["scale"])}
     if fx:
         n = len(" ".join(p["text"] for p in c["parts"]).split()); at = c.get("words") or [c["start"] + (c["end"] - c["start"]) * .8 * k / n for k in range(n)]
+        at, fx = together(list(at), f1 / FPS - out_s, fx); fx = in_time(fx, at[-1], f1 / FPS - out_s, out_s)
         card |= {"letters": {**fx, "out_s": round(out_s, 3)}, "words": [round(max(x - f0 / FPS - .06, 0), 3) for x in at]}
         if "scale" in fx: card["scale"] = fx["scale"]
     key = hashlib.sha1(json.dumps([card, style, FPS, W]).encode()).hexdigest()[:16]
@@ -765,7 +797,7 @@ def timing(card):
         if ch.isspace(): inside = False; continue
         if not inside: inside = True; w += 1; first = i
         j = min(w, len(words) - 1); word[i] = j; length = next((k for k in range(i, len(body)) if body[k].isspace()), len(body)) - first
-        gap = (words[j + 1] if j + 1 < len(words) else words[j] + .7) - words[j]; spread = {"breath": .8, "veil": .6, "gather": .5, "frost": .6}.get(card["letters"]["in"], .28)
+        gap = (words[j + 1] if j + 1 < len(words) else words[j] + .7 / max(card["letters"].get("speed", 1), 1)) - words[j]; spread = {"breath": .8, "veil": .6, "gather": .5, "frost": .6}.get(card["letters"]["in"], .28)
         at[i] = words[j] + (i - first) / length * min(gap * spread, .9)
     return at, word
 
@@ -848,7 +880,7 @@ print(f"RENDERED {count} frames in {time.time() - t0:.0f}s ({(time.time() - t0) 
 in   forge, strike (sparks)   meet (warm and cold sparks)   breath, veil (drifting motes)   gather (ash blows in and settles into the letters)
      frost (the letters freeze into shape)
 out  ash (crumbles in the wind), burn (burns away from below, and the ash falls), snow (falls apart into snowflakes),
-     leaves (blows away as autumn leaves), topple (dust), mist (dissolves upwards), ripple (like water), sink (dust), split (dust)"""
+     leaves (blows away as autumn leaves), wash (the rain washes the paint down), rust (rusts through and falls in flakes), slash (a blade cuts through the line and the halves slide off), embers (glows and rises as sparks from a campfire), echo (repeats fainter and further away), worn (worn off like an old inscription), seeds (drifts off like dandelion seeds), topple (dust), mist (dissolves upwards), ripple (like water), sink (dust), split (dust)"""
 import json, math, pathlib
 import cv2, numpy as np
 
@@ -928,22 +960,58 @@ def process(card, fps, W, H, seed):
         for a, b in rows: off = np.abs(yy - (a + b) / 2); m = off < best; best[m] = off[m]; gy[m] = np.clip((b - yy[m]) / max(b - a, 1), 0, 1)
         gy = gy[:, None]; when = (.62 * gy + .26 * N + .12 * noise(H, W, seed + 6, 9)) * .82       # from the bottom up
     if L["out"] == "snow": when = (.25 * gx + .40 * N + .35 * noise(H, W, seed + 6, 9)) * .82
+    if L["out"] in ("wash", "rust", "slash", "embers", "echo", "worn", "seeds"):                                    # in reading order: the word sung last is the last to go
+        tops = []
+        for a, b in sorted((b[1], b[3]) for b in boxes):
+            if tops and a < sum(tops[-1]) / 2: tops[-1] = (tops[-1][0], max(tops[-1][1], b))
+            else: tops.append((a, b))
+        line = np.abs(np.arange(H)[:, None] - np.array([[(a + b) / 2 for a, b in tops]])).argmin(1) / max(len(tops) - 1, 1); read_at = (.42 * line[:, None] + (.58 if len(tops) > 1 else 1) * gx).astype(np.float32)
+    if L["out"] == "slash":                                                # one stroke through every row, from its first word to its last
+        cuts = [((a + b) / 2, (b - a) * .30 * (-1 if i % 2 else 1), .22 * i / max(len(tops) - 1, 1)) for i, (a, b) in enumerate(tops)]; STROKE = .34
+        for yc, rise, start in cuts:
+            for _ in range(130):
+                f = rng.random(); x = X0 + f * (X1 - X0); y = yc + rise * (.5 - f) * 2; a = rng.uniform(-2.4, .5); v0 = rng.uniform(80, 620); dots.add(t=o0 + (start + STROKE * f) * L["out_s"] + rng.uniform(0, .03), life=rng.uniform(.15, .6), x=x, y=y, vx=math.cos(a) * v0 + 160, vy=math.sin(a) * v0, drag=2.2, g=520, wx=0, w=0, f=1, ph=0, r=rng.uniform(.8, 2.6), v=rng.uniform(.7, 1), c=warm[rng.integers(3)], cool=True, soft=rng.random() < .1)
+    if L["out"] == "wash":
+        c = np.random.default_rng(seed + 9); col = [cv2.resize(c.random((1, n), np.float32), (W, 1), interpolation=cv2.INTER_CUBIC)[0] for n in (14, 80, 320)]; col = .4 * col[0] + .35 * col[1] + .25 * col[2]; col = np.clip((col - col.min()) / (col.max() - col.min()), 0, 1)[None]
+        when = (.72 * read_at + .28 * col) * .62; heads = sorted({round(b[1]) for b in boxes}); rowtop = np.zeros(H, np.float32); rowend = np.zeros(H, np.float32); rows = []
+        for a, b in sorted((b[1], b[3]) for b in boxes):
+            if rows and a < (rows[-1][0] + rows[-1][1]) / 2: rows[-1] = [min(rows[-1][0], a), max(rows[-1][1], b)]
+            else: rows.append([a, b])
+    if L["out"] == "rust": when = (.60 * read_at + .22 * N + .18 * noise(H, W, seed + 6, 14)) * .82; spot = noise(H, W, seed + 8, 34)
+    if L["out"] in ("embers", "seeds"): when = (.52 * read_at + .30 * N + .18 * noise(H, W, seed + 6, 9)) * .82
+    if L["out"] == "worn": when = (.46 * read_at + .26 * N + .28 * noise(H, W, seed + 6, 12)) * .72
     if L["out"] in ("ash", "leaves"): when = (.5 * gx + .5 * N) * .82                  # the wind takes it from left to right
     elif L["out"] == "mist": when = (.35 * (1 - gx) + .65 * N) * .6
-    if len(xs) and L["out"] in ("ash", "burn", "snow", "leaves", "topple", "sink", "split", "mist"):
-        many = {"ash": 900, "burn": 800, "snow": 900, "leaves": 300, "topple": 260, "sink": 320, "split": 300, "mist": 240}[L["out"]]; pick = rng.integers(0, len(xs), int(min(many, len(xs)) * min(1, .35 + wide_of(X0, X1, s))))
+    if len(xs) and L["out"] in ("ash", "burn", "snow", "leaves", "wash", "rust", "topple", "sink", "split", "mist", "embers", "worn", "seeds"):
+        many = {"embers": 1100, "worn": 200, "seeds": 420, "wash": 420, "rust": 620, "ash": 900, "burn": 800, "snow": 900, "leaves": 300, "topple": 260, "sink": 320, "split": 300, "mist": 240}[L["out"]]; pick = rng.integers(0, len(xs), int(min(many, len(xs)) * min(1, .35 + wide_of(X0, X1, s))))
         for i in pick:
             x, y = float(xs[i]), float(ys[i])
             if L["out"] == "ash":
                 hot = rng.random() < .22
                 dots.add(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(0, .08), life=rng.uniform(.6, 1.7), x=x, y=y, vx=rng.uniform(0, 60), vy=rng.uniform(-50, 20), drag=1.5, g=rng.uniform(-30, 45), wx=rng.uniform(60, 230), w=rng.uniform(3, 14), f=rng.uniform(2, 5), ph=rng.uniform(0, 6),
                          r=rng.uniform(1.0, 3.4) * (.7 if hot else 1), flat=rng.uniform(.3, .9), v=rng.uniform(.5, .95), c=warm[rng.integers(3)] if hot else tuple(rng.uniform(.25, .5) * np.array([.92, .97, 1.05])), cool=hot, soft=rng.random() < .12)
+            elif L["out"] == "embers":
+                dots.add(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(0, .10), life=rng.uniform(.7, 2.3), x=x, y=y, vx=rng.uniform(-30, 30), vy=rng.uniform(-90, -10), drag=1.0, g=rng.uniform(-150, -20), wx=rng.uniform(-12, 34), w=rng.uniform(4, 22), f=rng.uniform(1.5, 4.5), ph=rng.uniform(0, 6),
+                         r=rng.uniform(1.0, 3.2), v=rng.uniform(.6, 1), c=warm[rng.integers(3)], soft=rng.random() < .16)
+            elif L["out"] == "seeds":
+                g = rng.uniform(.7, 1); big = rng.random() < .55; k = dict(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(0, .10), life=rng.uniform(1.2, 2.8), x=x, y=y, vx=rng.uniform(0, 50), vy=rng.uniform(-50, 0), drag=1.0, g=rng.uniform(-34, 14), wx=rng.uniform(40, 190), w=rng.uniform(8, 26), f=rng.uniform(.8, 2.4), ph=rng.uniform(0, 6))
+                if big: dots.add(**k, r=rng.uniform(3.5, 7.5), v=.42, c=(g, g, g * .96), soft=True)
+                dots.add(**k, r=rng.uniform(1.0, 2.2), v=.9, c=(g, g, g * .97))
+            elif L["out"] == "worn":
+                g = rng.uniform(.45, .85); dots.add(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(0, .10), life=rng.uniform(.7, 1.7), x=x, y=y, vx=rng.uniform(-8, 8), vy=rng.uniform(0, 14), drag=.6, g=rng.uniform(16, 60), wx=rng.uniform(-4, 8), w=rng.uniform(2, 6), f=rng.uniform(1, 2.5), ph=rng.uniform(0, 6),
+                         r=rng.uniform(.8, 2.0), v=rng.uniform(.3, .7), c=(g, g * .99, g * .97), soft=rng.random() < .35)
             elif L["out"] == "snow":
                 g = rng.uniform(.6, 1); dots.add(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(0, .08), life=rng.uniform(1.0, 2.6), x=x, y=y, vx=rng.uniform(-20, 30), vy=rng.uniform(-30, 20), drag=1.0, g=rng.uniform(8, 46), wx=rng.uniform(4, 46), w=rng.uniform(6, 20), f=rng.uniform(1, 2.6), ph=rng.uniform(0, 6),
                          r=rng.uniform(1.0, 3.6), v=rng.uniform(.55, 1), c=(g, g * .96, g * .90), soft=rng.random() < .25)
             elif L["out"] == "leaves":
                 k = rng.uniform(.5, 1.15); dots.add(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(0, .08), life=rng.uniform(.9, 2.2), x=x, y=y, vx=rng.uniform(0, 80), vy=rng.uniform(-70, 10), drag=1.2, g=rng.uniform(-20, 50), wx=rng.uniform(110, 330), w=rng.uniform(8, 26), f=rng.uniform(1.5, 4), ph=rng.uniform(0, 6),
                          r=rng.uniform(3, 9.5), flat=rng.uniform(.25, .6), v=rng.uniform(.75, 1), fade=.5, c=tuple(k * v for v in [(.05, .24, .56), (.06, .34, .66), (.05, .14, .44), (.08, .22, .36)][rng.integers(4)]), soft=rng.random() < .08)
+            elif L["out"] == "wash":
+                g = rng.uniform(.5, .95); dots.add(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(.0, .45), life=rng.uniform(.5, 1.2), x=x, y=y + rng.uniform(0, 40) * s, vx=0, vy=rng.uniform(20, 120), drag=.4, g=rng.uniform(260, 620), wx=0, w=0, f=1, ph=0,
+                         r=rng.uniform(.9, 2.4), v=rng.uniform(.3, .8), c=(g, g * .95, g * .88), streak=True, soft=rng.random() < .15)
+            elif L["out"] == "rust":
+                g = rng.uniform(.5, 1.1); dots.add(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(0, .1), life=rng.uniform(.6, 1.5), x=x, y=y, vx=rng.uniform(-40, 40), vy=rng.uniform(-40, 30), drag=.7, g=rng.uniform(240, 620), wx=rng.uniform(-8, 14), w=rng.uniform(1, 7), f=rng.uniform(2, 6), ph=rng.uniform(0, 6),
+                         r=rng.uniform(1.2, 5.2), flat=rng.uniform(.3, .8), v=rng.uniform(.7, 1), fade=.5, c=tuple(g * v for v in [(.06, .17, .42), (.05, .13, .30), (.08, .24, .56), (.10, .11, .13)][rng.integers(4)]), soft=rng.random() < .06)
             elif L["out"] == "burn":
                 hot = rng.random() < .30; up = hot and rng.random() < .6
                 dots.add(t=o0 + float(when[ys[i], xs[i]]) * L["out_s"] + rng.uniform(0, .08), life=rng.uniform(.7, 1.9), x=x, y=y, vx=rng.uniform(-30, 30), vy=rng.uniform(-70, -20) if up else rng.uniform(-10, 30), drag=1.2, g=-20 if up else rng.uniform(40, 130), wx=rng.uniform(-10, 34), w=rng.uniform(4, 16), f=rng.uniform(1.5, 4), ph=rng.uniform(0, 6),
@@ -963,9 +1031,37 @@ def process(card, fps, W, H, seed):
             im = read(path)
             if come is not None and t <= settled:
                 k = t - come; edge = np.exp(-np.abs(k - .02) / .05) * (im[..., 3] > .05); im[..., :3] += (np.array([.95, .66, .38], np.float32) if pale else np.array([.06, .32, .95], np.float32)) * edge[..., None] * .7; im[..., 3] *= np.clip(k / .05 + .5, 0, 1)
-            if p > 0 and L["out"] in ("ash", "burn", "snow", "leaves"):
-                k = when - p * .9; edge = np.clip(1 - np.abs(k - .02) / .05, 0, 1) * (im[..., 3] > .05); im[..., :3] = im[..., :3] * (1 - edge[..., None] * .85) + np.array({"snow": [1.0, .95, .88], "leaves": [.05, .24, .50]}.get(L["out"], [.08, .38, 1.0]), np.float32) * edge[..., None] * .85
+            if p > 0 and L["out"] in ("ash", "burn", "snow", "leaves", "embers", "seeds"):
+                k = when - p * .9; edge = np.clip(1 - np.abs(k - .02) / .05, 0, 1) * (im[..., 3] > .05); im[..., :3] = im[..., :3] * (1 - edge[..., None] * .85) + np.array({"snow": [1.0, .95, .88], "seeds": [.96, 1.0, 1.0], "leaves": [.05, .24, .50]}.get(L["out"], [.08, .38, 1.0]), np.float32) * edge[..., None] * .85
                 im[..., 3] *= np.clip(k / .035 + .5, 0, 1)
+            elif p > 0 and L["out"] == "worn":                              # first the colour, then the letters themselves
+                k = when - p * .94 + .10; old = np.clip((p * 2.2 - read_at * .9) / .5, 0, 1); lum = (im[..., :3].mean(2) * .62 + .16)[..., None]; im[..., :3] += (lum * np.array([.98, 1.0, 1.0], np.float32) - im[..., :3]) * (old * .85)[..., None]; im[..., 3] *= smooth(k / .16 + .35)
+            elif p > 0 and L["out"] == "echo":                              # the same line again and again, each time further away
+                P = pre(im); cx, cy = (X0 + X1) / 2, (Y0 + Y1) / 2; out = P * (1 - smooth((p - .34 * read_at) / .42))[..., None]
+                for j in (1, 2, 3):
+                    q = float(np.clip((p - .13 * (j - 1)) / (1 - .13 * (j - 1)), 0, 1)); a = min(q * 5, 1) * (1 - q) ** 1.3 * .62 ** j
+                    if a > .004: z = 1 - (.06 + .05 * j) * q; M = np.float32([[z, 0, cx * (1 - z)], [0, z, cy * (1 - z) - (16 + 26 * j) * s * q]]); g = cv2.GaussianBlur(cv2.warpAffine(P, M, (W, H)), (0, 0), .4 + (1.2 + 1.6 * j) * q * s * 2) * a; out = out + g * (1 - out[..., 3:])
+                im = unpre(out)
+            elif p > 0 and L["out"] == "wash":                              # every row runs down from its own head
+                out = np.zeros_like(im); P = pre(im)
+                for m, (a, b) in enumerate(rows):
+                    late = (.72 * (.42 * m / max(len(rows) - 1, 1) + (.58 if len(rows) > 1 else 1) * gx) + .28 * col) * .62; q = np.clip((p * 1.05 - late) / .43, 0, 1).astype(np.float32); sway = 5 * s * q * np.sin(ii / (21 * s) + t * 3)
+                    part = np.zeros_like(P); u, v = max(int(a - 14 * s), 0), min(int(b + 14 * s), H); part[u:v] = P[u:v]; k = 1 + q * (1.1 + 1.5 * col)
+                    gone = cv2.remap(part, jj + sway, (a - 14 * s + (ii - a + 14 * s - q * q * 60 * s) / k).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT) * (1 - smooth((q - .25) / .75))[..., None]; out = gone + out * (1 - gone[..., 3:])
+                im = unpre(out)
+            elif p > 0 and L["out"] == "slash":
+                P = pre(im); out = np.zeros_like(P); light = np.zeros((H, W), np.float32)
+                for (yc, rise, start), (a, b) in zip(cuts, tops):
+                    u, v = max(int(a - 16 * s), 0), min(int(b + 16 * s), H); row = np.zeros_like(P); row[u:v] = P[u:v]; head = (p - start) / STROKE; q = np.clip((p - start - STROKE * gx) / max(1 - start - STROKE, .1), 0, 1); e = q * q * (2.2 - 1.2 * q); line = lambda x: yc + rise * (.5 - (x - X0) / max(X1 - X0, 1)) * 2
+                    for way in (-1, 1):                                    # the upper half slides back, the lower half falls
+                        mx, my = jj - way * e * (46 if way < 0 else 30) * s, ii - (e * (-16 if way < 0 else 92)) * s - way * np.minimum(q * 30, 1) * 1.5 * s; half = cv2.remap(row, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT); keep = np.clip((my - line(mx)) * way / 1.2 + .5, 0, 1); keep = np.where(q > 0, keep, .5 * (1 + way * np.sign(my - line(mx) + 1e-3)))
+                        out = np.maximum(out, half * (keep * (1 - smooth((q - .30) / .70)))[..., None]); rim = np.exp(-np.abs(my - line(mx)) / (2.6 * s)) * half[..., 3] * np.exp(-q * 5) * (q > 0); light = np.maximum(light, rim * .8)
+                    if 0 < head < 1.5:                                     # the blade itself: a thin flash with a long tail
+                        hx = X0 - 60 * s + min(head, 1.12) * (X1 - X0 + 120 * s); tail = np.clip(1 - (hx - jj) / (.42 * (X1 - X0)), 0, 1) ** 1.6 * (jj <= hx); thin = np.abs(ii - line(jj)); glow = (np.exp(-thin / (2.2 * s)) + .38 * np.exp(-thin / (9 * s))) * tail * float(np.clip((1.5 - head) / .45, 0, 1)); light = np.maximum(light, glow)
+                im = out; add = light[..., None] * np.array([.86, .95, 1.0], np.float32); im = np.dstack([np.minimum(im[..., :3] + add, 1.0), np.maximum(im[..., 3], np.clip(light, 0, 1))]); im = unpre(im)
+            elif p > 0 and L["out"] == "rust":
+                k = when - p * .9; grown = np.clip((p * 2.6 + .25 - when * 1.1 - spot * .9) / .30, 0, 1) * (im[..., 3] > .02); lum = im[..., :3].mean(2); rough = .55 + .9 * noise(H, W, seed + 11, 8)
+                im[..., :3] = im[..., :3] * (1 - grown[..., None] * .92) + ((.10 + .62 * lum) * rough * grown)[..., None] * np.array([.14, .40, .95], np.float32); im[..., :3] *= (1 - .7 * np.clip(1 - np.abs(k - .02) / .05, 0, 1))[..., None]; im[..., 3] *= np.clip(k / .02 + .5, 0, 1)
             elif p > 0 and L["out"] == "mist":
                 q = smooth((p - when) / .4).astype(np.float32); up = q * 46 * s; sw = (N - .5) * 90 * s * q
                 im = cv2.remap(im, jj + sw + 6 * s * q * np.sin(ii / (17 * s) + t * 5), ii + up, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT); im[..., 3] *= 1 - q
@@ -1212,7 +1308,10 @@ fade, mist (fog rolls through), burn (an ember edge eats the picture), depth (th
 past the lens), crows (a flock hides the cut), lightning, ripple (like water), rack (out of focus and back), zoom (a rush forward), crack (the picture breaks
 in two and falls apart), shaft (a beam of light sweeps across), shroud (a dark cloth is drawn over), ashes (the picture turns to ash and the wind takes it),
 sketch (the new place is drawn in chalk on black, then fills in), frost (ice grows over the lens and melts), whiteout (a gust of snow),
-leaves (a gust of autumn leaves)"""
+leaves (a gust of autumn leaves), wash (rain runs down the lens and washes the picture away),
+gate (an iron portcullis slams down, and lifts on the next place), charge (a wall of dust and flung earth rolls past),
+wheel (the picture breaks into rings that turn against each other and lock into the next one), snuff (the light goes out like a candle, and a new one is lit),
+flames (fire climbs up past the lens), strings (the picture trembles like the strings of a harp), shade (the shadow of a cloud passes)"""
 import math
 import cv2, numpy as np
 from animate import cloud
@@ -1367,5 +1466,127 @@ def leaves(A, B, p, t, seed=1, **k):
     for L, b in ((far, .8), (near, 5)): L = cv2.GaussianBlur(np.dstack([L[..., :3] * L[..., 3:], L[..., 3]]), (0, 0), max(b * s, .4)); im = im * (1 - L[..., 3:]) + L[..., :3]
     return im
 
-ALL = {f.__name__: f for f in (fade, mist, burn, depth, banner, crows, lightning, ripple, rack, zoom, crack, shaft, shroud, ashes, sketch, frost, whiteout, leaves)}
+def wash(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; x, y = _grid(W, H); s = W / 1920; r = np.random.default_rng(seed); line = lambda n, sd: cv2.resize(np.random.default_rng(sd).random((1, n), np.float32), (W, 1), interpolation=cv2.INTER_CUBIC)[0]
+    lag = .62 * line(6, seed) + .38 * line(19, seed + 1); lag = (lag - lag.min()) / (lag.max() - lag.min()); sheet = lambda q, sx, sy, v: cv2.remap(_n(W, H, q, 1.0), (np.abs((x * sx) % (2 * W) - W)).astype(np.float32), np.abs((y * sy - v * t * H) % (2 * H) - H).astype(np.float32), cv2.INTER_LINEAR)
+    run = sheet(seed + 4, 2.1, .16, .30) * .6 + sheet(seed + 5, 4.3, .30, .55) * .4; run = cv2.GaussianBlur(run, (0, 0), 3 * s + .3); gx = cv2.Sobel(run, cv2.CV_32F, 1, 0, ksize=5) * (W / 960); gy = cv2.Sobel(run, cv2.CV_32F, 0, 1, ksize=5) * (W / 960); n = max(float(np.abs(gx).std()) * 2.5, 1e-4); gx, gy = np.clip(gx / n, -1.5, 1.5), np.clip(gy / n, -1.5, 1.5)
+    d = (p * 1.9 - .28 - .42 * lag)[None] - y / H * .92 + .16 * (run - .5); c = float(np.clip(min(p, 1 - p) * 7, 0, 1)); film = np.exp(-np.abs(np.where(d > 0, d / .42, d / .20))) * c         # the sheet of water: thin ahead of the front, long behind it
+    def through(I, pull): return cv2.remap(I.astype(np.float32), (x + gx * film * 34 * s).astype(np.float32), (y + gy * film * 22 * s - pull).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    sag = np.clip((d + .34) / .34, 0, 1.4) ** 2 * H * .085 * (.5 + run); a, b = through(A, sag), through(B, film * 26 * s); m = smooth(d / .20 + .5); im = _mix(a, b, m); soft = cv2.GaussianBlur(cv2.resize(im, (W // 4, H // 4), interpolation=cv2.INTER_AREA), (0, 0), 3 * s + .5)
+    im = _mix(im, cv2.resize(soft, (W, H), interpolation=cv2.INTER_LINEAR), np.clip(film * .75, 0, .75).astype(np.float32)); tone = float(np.clip(im.mean() * 1.1 + .08, .10, .42)); im = im * (1 + .16 * film * np.clip(-gx, -1, 1))[..., None] + (film * np.clip(gx - .35, 0, 1) ** 1.5 * tone * .62)[..., None] * np.array([1.06, 1, .95], np.float32); drops = np.zeros((H, W), np.float32)
+    for i in range(170):
+        X0, v, q = r.random() * W, r.uniform(1.6, 3.0), r.random(); Y0 = ((q + t * v) % 1.25 - .1) * H; L = r.uniform(30, 110) * s; cv2.line(drops, (int(X0 * 16), int(Y0 * 16)), (int((X0 - .06 * L) * 16), int((Y0 - L) * 16)), r.uniform(.15, .5), max(int(r.uniform(1, 2.6) * s + .5), 1), cv2.LINE_AA, 4)
+    return im + (cv2.GaussianBlur(drops, (0, 0), .9 * s + .2) * tone * .8 * c)[..., None]
+
+def _iron(W, H, seed):
+    if ("iron", W, H, seed) in _c: return _c["iron", W, H, seed]
+    S = W / 1920; h = int(H * 1.16); col = np.zeros((h, W, 3), np.float32); al = np.zeros((h, W), np.float32); yy, xx = np.mgrid[0:h, 0:W].astype(np.float32); rust = cv2.resize(_n(W, H, seed, .8), (W, h)); grain = cv2.resize(_n(W, H, seed + 1, 7), (W, h)); foot = h - 96 * S
+    def bar(c, w, m, along):                                # a round iron bar: lit from the upper left
+        u = c / w; a = np.clip((w - np.abs(c)) / (1.2 * S), 0, 1) * m; lum = .045 + .20 * np.clip(1 - ((u + .38) / .62) ** 2, 0, 1) ** 1.6 + .05 * np.clip((u - .7) / .3, 0, 1); lum = lum * (.55 + .75 * grain); R = np.clip(rust * 2.4 - 1.25, 0, 1) * .5
+        k = (lum[..., None] * ((1 - R)[..., None] * np.array([1.12, 1.02, .95], np.float32) + R[..., None] * np.array([.35, .72, 1.55], np.float32))).astype(np.float32); col[:] = col * (1 - a[..., None]) + k * a[..., None]; al[:] = np.maximum(al, a)
+    for i in range(7): cy = (i + .35) * 190 * S; bar(yy - cy, 19 * S, (yy < foot).astype(np.float32), xx)
+    for i in range(10):
+        cx = (i + .5) * W / 10; tip = np.clip((h - yy) / (96 * S), 0, 1); w = np.where(yy < foot, 27 * S, 27 * S * tip * (1 + .5 * np.sin(np.clip(tip, 0, 1) * math.pi)) + .01); bar(xx - cx, w, 1.0, yy)
+        for j in range(7):
+            cy = (j + .35) * 190 * S; R = np.hypot(xx - cx, yy - cy); a = np.clip((15 * S - R) / (1.2 * S), 0, 1); l = np.clip(.10 + .24 * np.clip(1 - np.hypot(xx - cx + 5 * S, yy - cy + 6 * S) / (13 * S), 0, 1), 0, 1); col[:] = col * (1 - a[..., None]) + (l * a)[..., None] * np.array([1.1, 1, .92], np.float32)
+    _c["iron", W, H, seed] = np.dstack([col, al]); return _c["iron", W, H, seed]
+
+def gate(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; s = W / 1920; g = _iron(W, H, 1); h = g.shape[0]; hit, up = .30, .56; after = p - hit
+    low = (min(p / hit, 1) ** 2.3) if p < up else 1 - float(smooth((p - up) / (1 - up))) ** 1.15; bounce = .022 * abs(math.sin(after * 34)) * math.exp(-after * 22) if 0 < after < up - hit else 0
+    top = int(round((low - bounce) * h * 1.02 - h * 1.02 + (H - h) * 0)); jolt = math.exp(-after * 15) * math.sin(after * 120) * 11 * s if after > 0 else 0
+    im = _mix(A, B, float(smooth((p - hit - .03) / .22))); dim = 1 - .55 * float(smooth(1 - abs(p - .44) / .22)); im = im * dim; iron = np.zeros((H, W, 4), np.float32); y0, y1 = max(top, 0), min(top + h, H)
+    if y1 > y0: iron[y0:y1] = g[y0 - top:y1 - top]
+    v = abs(low - (min(max(p - .02, 0) / hit, 1) ** 2.3)) * h if p < hit else 0
+    if v > 2: iron = cv2.blur(iron, (1, max(int(v * .5), 1)))
+    sh = cv2.GaussianBlur(np.roll(iron[..., 3], (int(16 * s), int(22 * s)), (0, 1)), (0, 0), 16 * s); im = im * (1 - .6 * sh)[..., None]; im = im * (1 - iron[..., 3:]) + iron[..., :3] * (.75 + .6 * float(np.clip(im.mean() * 2, 0, 1)))
+    if jolt: im = cv2.warpAffine(im.astype(np.float32), np.float32([[1, 0, jolt * .4], [0, 1, jolt]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+    if 0 < after < .3:
+        r = np.random.default_rng(seed); L = np.zeros((H, W, 3), np.float32); a = after * 3.2; X, Y = _grid(W, H)
+        for i in range(260):
+            cx = (int(r.random() * 10) + .5) * W / 10; an = r.uniform(-math.pi, 0); sp = r.uniform(200, 1500) * s; life = r.uniform(.12, .7); q = a / life
+            if q > 1: continue
+            x0 = cx + math.cos(an) * sp * a; yy = H * .99 + math.sin(an) * sp * a + 900 * s * a * a; dx, dy = math.cos(an) * sp * .018, (math.sin(an) * sp + 1800 * s * a) * .018; cv2.line(L, (int(x0 * 16), int(yy * 16)), (int((x0 - dx) * 16), int((yy - dy) * 16)), tuple(float(c) * (1 - q) for c in (.25, .62, 1.0)), max(int(2.2 * s + .5), 1), cv2.LINE_AA, 4)
+        dust = np.clip(1 - (H - Y) / (H * (.10 + .45 * a)), 0, 1) ** 1.4 * _n(W, H, seed + 7, 1.2) * math.exp(-after * 9) * .42; im = im * (1 - dust[..., None]) + dust[..., None] * np.array([.34, .37, .40], np.float32) + L + cv2.GaussianBlur(L, (0, 0), 7 * s) * .8
+    return im
+
+def charge(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; w, h = W // 2, H // 2; s = W / 1920; x, y = _grid(w, h); u, v = x / w, y / h; way = 1 if seed % 2 else -1; run = p * 1.1
+    def n(i, k, sx, sy):                              # noise that repeats without a seam, so it can stream past
+        c = _c.setdefault(("t", seed + i), cloud(512, seed + i)); z = 512 / w * k; return cv2.remap(c, (((x - way * run * sx * w) * z) % 512).astype(np.float32), (((y + run * sy * h) * z) % 512).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+    big = n(1, .5, 1.5, .10); warp = (n(2, .5, 1.8, .2) - .5) * w * .09; puff = cv2.remap(.58 * n(3, .55, 1.9, .22) + .26 * n(4, .95, 2.3, .34) + .16 * n(5, .25, 2.8, .5), (x + warp).astype(np.float32), (y + warp * .7).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    puff = (puff - puff.mean()) / (puff.std() + 1e-4); big = (big - big.mean()) / (big.std() + 1e-4); q = u if way > 0 else 1 - u; mid = -.95 + p * 2.9                        # the wall of dust: higher at the ground, ragged in front, thin behind
+    side = q - mid; wall = np.minimum((.62 - side) / .30, (.80 + side) / .40) + .16 * puff + .20 * big + .35 * (v - .55); a = smooth(wall); a = a * float(np.clip(min(p, 1 - p) * 10, 0, 1))
+    z = cv2.GaussianBlur((puff * .6 + big * .5).astype(np.float32), (0, 0), 1.6 * s + .3); light = np.clip(.78 - cv2.Sobel(z, cv2.CV_32F, 0, 1, ksize=5) * -.030 * (w / 960) + .10 * puff - .42 * (v - .4), .22, 1.35)
+    tone = np.clip((A.mean((0, 1)) + B.mean((0, 1))) * .5, .12, .34); earth = (tone * .45 + np.array([.15, .205, .26], np.float32) * .62)[None, None] * light[..., None]
+    im = _mix(A, B, cv2.resize(smooth((-side + .04 * puff + .02) / .16 + .5).astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)); im = _mix(im, cv2.resize(earth.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC), cv2.resize(a.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC) * .985)
+    r = np.random.default_rng(seed); near, sharp = np.zeros((h, w), np.float32), np.zeros((H, W), np.float32)
+    for i in range(420):                              # clods and stones thrown up by the feet
+        at, life, z0 = r.uniform(-.05, .80), r.uniform(.16, .42), r.random(); e = (p - at) / life; x0 = -.95 + at * 2.9 + r.uniform(.1, .75); y0, vx, vy, size = r.uniform(.80, 1.15), r.uniform(.3, 1.5), r.uniform(-2.6, -.7), 1.2 + r.pareto(1.9) * 2.2
+        if not 0 < e < 1: continue
+        X, Y = x0 + vx * life * e, y0 + vy * life * e * 1.6 + 2.6 * (life * e * 1.6) ** 2; dx, dy = vx * .016, (vy + 5.2 * life * e * 1.6) * .026; X, dx = (X, dx) if way > 0 else (1 - X, -dx)
+        if z0 < .10: cv2.circle(near, (int(X * w * 16), int(Y * h * 16)), int(min(size * 3.4, 26) * s * 8), 1, -1, cv2.LINE_AA, 4)
+        else:
+            R = min(size, 12) * s; ang = r.uniform(0, 6.3) + e * r.uniform(-9, 9); c = np.linspace(0, 2 * math.pi, 7, endpoint=False); rough = r.uniform(.6, 1.15, 7); pts = np.stack([np.cos(c) * R * rough, np.sin(c) * R * rough * .75], 1); pts = pts @ np.array([[math.cos(ang), -math.sin(ang)], [math.sin(ang), math.cos(ang)]]); far = r.uniform(.6, 1)
+            at0 = np.array([X * W, Y * H]); hull = np.concatenate([pts + at0, pts * .55 + at0 - [dx * W * .5, dy * H * .5]]).astype(np.float32); cv2.fillConvexPoly(sharp, np.int32(cv2.convexHull(hull) * 16), far, cv2.LINE_AA, 4)
+    bits = np.maximum(cv2.GaussianBlur(sharp, (0, 0), 1.1 * s + .2), cv2.resize(cv2.GaussianBlur(near, (0, 0), 5 * s + .3), (W, H), interpolation=cv2.INTER_LINEAR) * .8); im = _mix(im, np.broadcast_to(np.array([.045, .062, .085], np.float32), A.shape), bits)
+    j = math.sin(math.pi * p) ** 2 * 7 * s; return cv2.warpAffine(im.astype(np.float32), np.float32([[1, 0, j * math.sin(t * 47)], [0, 1, j * math.sin(t * 61 + 1)]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+
+def wheel(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; x, y = _grid(W, H); s = W / 1920; cx, cy = W * .5, H * .56; dx, dy = x - cx, y - cy; far = np.hypot(dx, dy); edges = [0, 190, 370, 560, 770, 1000, 1500]; out = np.zeros_like(A, np.float32)
+    for i in range(6):
+        lag = .16 * i / 5; q = float(np.clip((p - lag) / (1 - .16), 0, 1)); e = lambda q: q * q * q * (q * (6 * q - 15) + 10); way = (1 if i % 2 else -1) * (150 - 11 * i); a0 = e(q) * way; speed = (e(min(q + .012, 1)) - e(max(q - .012, 0))) * way; n = int(np.clip(abs(speed) * 1.3, 1, 9)); b = float(smooth((q - .40) / .20)); R0, R1 = edges[i] * s, edges[i + 1] * s
+        ring = np.clip((far - R0) / 1.5 + .5, 0, 1) * np.clip((R1 - far) / 1.5 + .5, 0, 1) if i else np.clip((R1 - far) / 1.5 + .5, 0, 1); im = np.zeros_like(A, np.float32)
+        for j in range(n):
+            a = a0 + speed * ((j + .5) / n - .5)
+            for pic, weight, turn in ((A, 1 - b, a), (B, b, a - way)):
+                if weight > 0:
+                    M = cv2.getRotationMatrix2D((cx, cy), turn, 1 + .10 * math.sin(math.pi * q)); im += cv2.warpAffine(pic.astype(np.float32), M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT) * (weight / n)
+        c = float(smooth(min(q, 1 - q) * 6)); lip = np.exp(-np.abs(far - R1 + 9 * s) / (9 * s)) * .75 + np.exp(-np.abs(far - R0 - 3 * s) / (3 * s)) * (i > 0) * .5; shine = np.exp(-np.abs(far - R0 - 6 * s) / (2.2 * s)) * (i > 0) * np.clip(-dy / np.maximum(far, 1) * .8 + dx / np.maximum(far, 1) * .3, 0, 1)
+        out += (im * (1 - c * np.clip(lip, 0, .9))[..., None] + (shine * c * .30)[..., None] * np.array([.75, .85, .95], np.float32)) * ring[..., None]
+    return out
+
+def snuff(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; s = W / 1920; x, y = _grid(W, H); cx, cy = W * .5, H * .62; far = np.hypot(x - cx, (y - cy) * 1.25) / W; shake = 1 + .05 * math.sin(t * 23) + .04 * math.sin(t * 37 + 1)
+    def lit(pic, R, warm):                            # only what the candle still reaches
+        m = np.clip(1 - far / max(R * shake, 1e-3), 0, 1) ** 1.3 if R < 3 else np.ones((H, W), np.float32); m = m * min(R * 6, 1); tint = np.array([.62, .88, 1.10], np.float32) * warm + (1 - warm); return pic * m[..., None] * tint
+    def reach(q): return float(.07 + 2.4 * q ** 1.7 + (3 if q > .985 else 0))
+    if p < .48: q = 1 - p / .48; im = _mix(lit(A, reach(q), 1 - q), A, float(smooth((q - .72) / .28))) * min(q * 5, 1)
+    else: q = (p - .52) / .48; im = np.zeros_like(A) if q <= 0 else _mix(lit(B, reach(q), (1 - q) * .55), B, float(smooth((q - .60) / .40))) * min(q * 5, 1)
+    a = math.sin(math.pi * float(np.clip((p - .22) / .60, 0, 1))) ** 1.3                                                       # the thread of smoke it leaves
+    if a > .01:
+        L = np.zeros((H, W), np.float32); n = 90; up = np.linspace(0, 1, n) * min((p - .22) * 2.6, 1); sway = (np.sin(up * 9 - t * 3.2 + seed) * 26 + np.sin(up * 21 - t * 5.1) * 11) * up * s; pts = np.stack([cx + sway, cy - up * H * .66], 1)
+        for i in range(n - 1): cv2.line(L, tuple(int(v * 16) for v in pts[i]), tuple(int(v * 16) for v in pts[i + 1]), float((1 - up[i]) ** .8), max(int((2 + 16 * up[i]) * s), 1), cv2.LINE_AA, 4)
+        L = cv2.GaussianBlur(L, (0, 0), 3.5 * s + .3) * .55 + cv2.GaussianBlur(L, (0, 0), 14 * s) * .6; im = im + (np.minimum(L, 1) * a * .42)[..., None] * np.array([.95, .88, .84], np.float32)
+    glow = math.exp(-((p - .47) / .10) ** 2); im = im + (np.exp(-np.hypot(x - cx, y - cy) / (5 * s)) * glow * .9 + np.exp(-np.hypot(x - cx, y - cy) / (40 * s)) * glow * .18)[..., None] * np.array([.10, .42, 1.0], np.float32)
+    return im
+
+def flames(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; w, h = W // 2, H // 2; x, y = _grid(w, h); u, v = x / w, 1 - y / h; c = _c.setdefault(("f", seed), [cloud(512, seed * 7 + i) for i in range(4)])
+    def n(i, fx, fy, up, side=0): return cv2.remap(c[i], ((u * fx + side) * 512 % 512).astype(np.float32), (((-v * fy) + t * up) * 512 % 512).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+    warp = (n(0, .9, .45, .75) - .5) * .22; u = u + warp * np.clip(v + .3, 0, 1); z = .52 * n(1, 1.6, .42, 1.15) + .30 * n(2, 3.4, .95, 1.75, .3) + .18 * n(3, 6.5, 2.0, 2.4, .6); z = np.clip((z - z.mean()) / (z.std() + 1e-4), -2.4, 2.4)
+    top, foot = -.30 + 2.25 * p, -1.20 + 2.80 * p; f = np.minimum((top - v) / .50, (v - foot) / .42) + .21 * z; heat = np.clip(f, 0, 1.25); a = smooth(heat / .34); mid = (top + foot) / 2 + .12 * z
+    im = _mix(A, B, cv2.resize(smooth((mid - v) / .22 + .5).astype(np.float32), (W, H))); body = np.clip(heat / 1.25, 0, 1) * np.clip(.80 + .20 * z, .3, 1.2)
+    fire = np.dstack([.02 + .30 * body ** 3.2, .06 + .68 * body ** 1.5, .30 + .78 * body ** .62]); g = cv2.GaussianBlur((a * body).astype(np.float32), (0, 0), w * .03)
+    up = lambda q: cv2.resize(q.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC); im = _mix(im, up(fire), up(a) * .93); im = im + up(g)[..., None] * np.array([.02, .13, .34], np.float32) * (1 - up(a)[..., None] * .7)
+    r = np.random.default_rng(seed); L = np.zeros((H, W, 3), np.float32); s = W / 1920                                         # sparks ahead of the fire
+    for i in range(170):
+        at, life = r.uniform(0, .75), r.uniform(.18, .4); e = (p - at) / life; x0, y0 = r.random(), -.42 + 2.35 * at - .35; sw, ph, rise = r.uniform(.005, .03), r.uniform(0, 6), r.uniform(.7, 1.5)
+        if 0 < e < 1: X, Y = x0 + sw * math.sin(e * 7 + ph), 1 - (y0 + rise * e); q = (1 - e) * min(e * 8, 1); cv2.line(L, (int(X * W * 16), int(Y * H * 16)), (int((X - sw * .1) * W * 16), int((Y + .012 * rise) * H * 16)), (.14 * q, .52 * q, 1.0 * q), max(int(r.uniform(1.2, 3.6) * s + .5), 1), cv2.LINE_AA, 4)
+    return im + L + cv2.GaussianBlur(L, (0, 0), 6 * s) * .8
+
+def strings(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; s = W / 1920; x, y = _grid(W, H); N = 46; gap = W / N; way = 1 if seed % 2 else -1; bow = np.sin(math.pi * np.clip(y / H, 0, 1)).astype(np.float32); i = np.clip(np.floor(x / gap), 0, N - 1)
+    late = (i / (N - 1) if way > 0 else 1 - i / (N - 1)) * .46; q = np.clip((p - late) / .54, 0, 1); env = np.exp(-q * 4.2) * np.clip(q * 14, 0, 1) * np.clip((1 - p) * 6, 0, 1)
+    dx = (env * 15 * s * bow * np.sin(q * 40 + i * 1.9)).astype(np.float32); off = x - dx - i * gap - gap / 2; b = smooth((q * .78 - np.abs(off) / gap) / .10 + .5 * 0)                   # the new place opens along every string
+    P = cv2.remap(A.astype(np.float32), x - dx, y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); Q = cv2.remap(B.astype(np.float32), x - dx, y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); im = _mix(P, Q, b.astype(np.float32))
+    blur = 1 + env * 5; line = np.exp(-(off / (1.5 * s * blur)) ** 2) / blur ** .5; seen = np.clip(q * 12, 0, 1) * np.clip((1 - q) * 1.6, 0, 1); shine = .30 + .70 * np.exp(-((y / H - .5 - .35 * np.sin(i * 2.3)) / .22) ** 2)
+    return im * (1 - .45 * seen * np.exp(-((off - 3 * s) / (3 * s)) ** 2))[..., None] + (line * seen * shine * .85)[..., None] * np.array([.86, .93, 1.0], np.float32)
+
+def shade(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; x, y = _grid(W, H); way = 1 if seed % 2 else -1; u = x / W if way > 0 else 1 - x / W; n = _n(W, H, seed + 2, .7); side = u + .30 * (y / H - .5) + .42 * (n - .5); mid = -.75 + 2.5 * p
+    dark = smooth((.62 - np.abs(side - mid)) / .50).astype(np.float32) * .80; sun = np.exp(-((side - mid + .86) / .20) ** 2) * .16 * math.sin(math.pi * p); im = _mix(A, B, smooth((mid - side) / .42 + .5).astype(np.float32))
+    return im * (1 - dark[..., None] * np.array([.94, .98, 1.0], np.float32)) * (1 + sun[..., None])
+
+ALL = {f.__name__: f for f in (fade, mist, burn, depth, banner, crows, lightning, ripple, rack, zoom, crack, shaft, shroud, ashes, sketch, frost, whiteout, leaves, wash, gate, charge, wheel, snuff, flames, strings, shade)}
 ````

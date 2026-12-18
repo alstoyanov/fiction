@@ -40,11 +40,27 @@ def wrap(parts):                                      # balanced rows, breaking 
             if best is None or cost < best[0]: best = (cost, lines)
         out += [{"voice": p["voice"], "text": l} for l in best[1]]
     return out
+COMES = {"breath": (1.15, .56), "veil": (.85, .42), "forge": (.4, .2), "meet": (.35, .2), "frost": (1.2, .42), "gather": (1.2, .35)}   # seconds until a letter can be read, and how far the letters of the last word are spread out
+def in_time(fx, last, leaves, out_s):                 # a short line comes in faster, so that its last word can be read before the first one goes
+    if fx["in"] not in COMES: return fx
+    k = fx.get("speed", 1); arrive, spread = COMES[fx["in"]]; need = (arrive * .75 + spread * .9) / max(leaves + out_s * .2 - .15 - last, .01)
+    return {**fx, "speed": round(min(max(need, k), 3), 2)} if need > k else fx
+READ = conf.get("read", 1.0)                          # seconds the finished line stands still before it leaves
+def lands(fx): a, b = COMES.get(fx["in"], (.2, .2)); k = fx.get("speed", 1); return a * .75 / k + b * .9 / max(k, 1)   # from the start of the last word until it can be read
+def together(at, leaves, fx):                         # words sung too close to the end come a little early, as one phrase, instead of flashing up and going
+    if fx["in"] in COMES and at[-1] + lands(fx) + READ > leaves: fx = {**fx, "speed": max(fx.get("speed", 1), 1.7)}
+    by = max(leaves - READ - lands(fx), at[0] + .05); late = [i for i, x in enumerate(at) if x > by]; step = .06
+    for j, i in enumerate(late): at = at[:i] + [min(at[i], max(by - step * (len(late) - 1 - j), (at[i - 1] + step) if i else at[0]))] + at[i + 1:]
+    if fx["in"] in COMES and leaves - at[-1] - lands(fx) < .8: fx = {**fx, "speed": max(fx["speed"], 2.6)}      # a very short line: be quick about it
+    return at, fx
 fx_for = conf.get("effects", {})                      # how lines come and go: by singer, "singer/section", or line number (the last one wins)
 def effect(c):
     v = "title" if c["section"] == "title" else c["parts"][0]["voice"]; e = {}
     for k in (v, f"{v}/{c['section'].split()[0]}", f"{v}/{c['section']}", str(c.get("id"))): e |= fx_for.get(k, {})
     return e if e.get("in") else None
+for i, c in enumerate(cards):                         # two or three words with the next line right behind them: start a little early, if it's quiet before them
+    n = len(c.get("words") or []); room = c["start"] - (cards[i - 1]["end"] if i else 0) - .8; until = (cards[i + 1]["start"] if i + 1 < len(cards) else dur) - c["start"]
+    if 0 < n < 4 and effect(c) and until < 1.9 and room > 0: d = min(room, 1.9 - until, .4); cards[i] = {**c, "start": c["start"] - d, "words": [x - d for x in c["words"]]}
 jobs, place = [], []
 for i, c in enumerate(cards):
     nxt = cards[i + 1]["start"] if i + 1 < len(cards) else dur
@@ -52,7 +68,7 @@ for i, c in enumerate(cards):
     f1 = min(round((c["end"] + c.get("hold", TAIL)) * FPS), round((nxt - LEAD) * FPS), total)
     fx = effect(c)
     if fx:                                            # letters come and go one by one: leave time for it, but clear the screen before the next line
-        gap = nxt - c["end"]; out_s = min(fx.get("out_s", 1.0), max(gap + .30, .45)); out_s = min(out_s, max(nxt - .12 - (c.get("words") or [0])[-1] - .55, .35)) if c.get("words") else out_s; f1 = min(round((min(c["end"] + c.get("hold", .35), nxt - .12 - out_s) + out_s) * FPS), round((nxt - .06) * FPS), total)
+        gap = nxt - c["end"]; out_s = min(fx.get("out_s", 1.0), max(gap + .30, .45)); out_s = min(out_s, max(nxt - .12 - (c.get("words") or [0])[-1] - .55, .35)) if c.get("words") else out_s; rest = max(.35, min((c.get("words") or [0])[-1] + lands(fx) + READ - c["end"], 1.5)); f1 = min(round((min(c["end"] + c.get("hold", rest), nxt - .12 - out_s) + out_s) * FPS), round((nxt - .06) * FPS), total)
         f1 = max(f1, min(round((c["end"] + .1) * FPS), round((nxt - .04) * FPS)))
     if f1 - f0 < 2: print(f"skipped (no time on screen): {c['parts']}"); continue
     if args.preview and not (f1 / FPS > args.preview[0] and f0 / FPS < args.preview[1]): continue
@@ -68,6 +84,7 @@ for i, c in enumerate(cards):
         card |= {"look": look, "motion": own.get("motion", card["motion"]), "scale": own.get("scale", card["scale"])}
     if fx:
         n = len(" ".join(p["text"] for p in c["parts"]).split()); at = c.get("words") or [c["start"] + (c["end"] - c["start"]) * .8 * k / n for k in range(n)]
+        at, fx = together(list(at), f1 / FPS - out_s, fx); fx = in_time(fx, at[-1], f1 / FPS - out_s, out_s)
         card |= {"letters": {**fx, "out_s": round(out_s, 3)}, "words": [round(max(x - f0 / FPS - .06, 0), 3) for x in at]}
         if "scale" in fx: card["scale"] = fx["scale"]
     key = hashlib.sha1(json.dumps([card, style, FPS, W]).encode()).hexdigest()[:16]

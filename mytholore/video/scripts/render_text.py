@@ -123,7 +123,7 @@ def timing(card):
         if ch.isspace(): inside = False; continue
         if not inside: inside = True; w += 1; first = i
         j = min(w, len(words) - 1); word[i] = j; length = next((k for k in range(i, len(body)) if body[k].isspace()), len(body)) - first
-        gap = (words[j + 1] if j + 1 < len(words) else words[j] + .7) - words[j]; spread = {"breath": .8, "veil": .6, "gather": .5, "frost": .6}.get(card["letters"]["in"], .28)
+        gap = (words[j + 1] if j + 1 < len(words) else words[j] + .7 / max(card["letters"].get("speed", 1), 1)) - words[j]; spread = {"breath": .8, "veil": .6, "gather": .5, "frost": .6}.get(card["letters"]["in"], .28)
         at[i] = words[j] + (i - first) / length * min(gap * spread, .9)
     return at, word
 

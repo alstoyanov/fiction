@@ -4,7 +4,10 @@ fade, mist (fog rolls through), burn (an ember edge eats the picture), depth (th
 past the lens), crows (a flock hides the cut), lightning, ripple (like water), rack (out of focus and back), zoom (a rush forward), crack (the picture breaks
 in two and falls apart), shaft (a beam of light sweeps across), shroud (a dark cloth is drawn over), ashes (the picture turns to ash and the wind takes it),
 sketch (the new place is drawn in chalk on black, then fills in), frost (ice grows over the lens and melts), whiteout (a gust of snow),
-leaves (a gust of autumn leaves)"""
+leaves (a gust of autumn leaves), wash (rain runs down the lens and washes the picture away),
+gate (an iron portcullis slams down, and lifts on the next place), charge (a wall of dust and flung earth rolls past),
+wheel (the picture breaks into rings that turn against each other and lock into the next one), snuff (the light goes out like a candle, and a new one is lit),
+flames (fire climbs up past the lens), strings (the picture trembles like the strings of a harp), shade (the shadow of a cloud passes)"""
 import math
 import cv2, numpy as np
 from animate import cloud
@@ -159,4 +162,126 @@ def leaves(A, B, p, t, seed=1, **k):
     for L, b in ((far, .8), (near, 5)): L = cv2.GaussianBlur(np.dstack([L[..., :3] * L[..., 3:], L[..., 3]]), (0, 0), max(b * s, .4)); im = im * (1 - L[..., 3:]) + L[..., :3]
     return im
 
-ALL = {f.__name__: f for f in (fade, mist, burn, depth, banner, crows, lightning, ripple, rack, zoom, crack, shaft, shroud, ashes, sketch, frost, whiteout, leaves)}
+def wash(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; x, y = _grid(W, H); s = W / 1920; r = np.random.default_rng(seed); line = lambda n, sd: cv2.resize(np.random.default_rng(sd).random((1, n), np.float32), (W, 1), interpolation=cv2.INTER_CUBIC)[0]
+    lag = .62 * line(6, seed) + .38 * line(19, seed + 1); lag = (lag - lag.min()) / (lag.max() - lag.min()); sheet = lambda q, sx, sy, v: cv2.remap(_n(W, H, q, 1.0), (np.abs((x * sx) % (2 * W) - W)).astype(np.float32), np.abs((y * sy - v * t * H) % (2 * H) - H).astype(np.float32), cv2.INTER_LINEAR)
+    run = sheet(seed + 4, 2.1, .16, .30) * .6 + sheet(seed + 5, 4.3, .30, .55) * .4; run = cv2.GaussianBlur(run, (0, 0), 3 * s + .3); gx = cv2.Sobel(run, cv2.CV_32F, 1, 0, ksize=5) * (W / 960); gy = cv2.Sobel(run, cv2.CV_32F, 0, 1, ksize=5) * (W / 960); n = max(float(np.abs(gx).std()) * 2.5, 1e-4); gx, gy = np.clip(gx / n, -1.5, 1.5), np.clip(gy / n, -1.5, 1.5)
+    d = (p * 1.9 - .28 - .42 * lag)[None] - y / H * .92 + .16 * (run - .5); c = float(np.clip(min(p, 1 - p) * 7, 0, 1)); film = np.exp(-np.abs(np.where(d > 0, d / .42, d / .20))) * c         # the sheet of water: thin ahead of the front, long behind it
+    def through(I, pull): return cv2.remap(I.astype(np.float32), (x + gx * film * 34 * s).astype(np.float32), (y + gy * film * 22 * s - pull).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    sag = np.clip((d + .34) / .34, 0, 1.4) ** 2 * H * .085 * (.5 + run); a, b = through(A, sag), through(B, film * 26 * s); m = smooth(d / .20 + .5); im = _mix(a, b, m); soft = cv2.GaussianBlur(cv2.resize(im, (W // 4, H // 4), interpolation=cv2.INTER_AREA), (0, 0), 3 * s + .5)
+    im = _mix(im, cv2.resize(soft, (W, H), interpolation=cv2.INTER_LINEAR), np.clip(film * .75, 0, .75).astype(np.float32)); tone = float(np.clip(im.mean() * 1.1 + .08, .10, .42)); im = im * (1 + .16 * film * np.clip(-gx, -1, 1))[..., None] + (film * np.clip(gx - .35, 0, 1) ** 1.5 * tone * .62)[..., None] * np.array([1.06, 1, .95], np.float32); drops = np.zeros((H, W), np.float32)
+    for i in range(170):
+        X0, v, q = r.random() * W, r.uniform(1.6, 3.0), r.random(); Y0 = ((q + t * v) % 1.25 - .1) * H; L = r.uniform(30, 110) * s; cv2.line(drops, (int(X0 * 16), int(Y0 * 16)), (int((X0 - .06 * L) * 16), int((Y0 - L) * 16)), r.uniform(.15, .5), max(int(r.uniform(1, 2.6) * s + .5), 1), cv2.LINE_AA, 4)
+    return im + (cv2.GaussianBlur(drops, (0, 0), .9 * s + .2) * tone * .8 * c)[..., None]
+
+def _iron(W, H, seed):
+    if ("iron", W, H, seed) in _c: return _c["iron", W, H, seed]
+    S = W / 1920; h = int(H * 1.16); col = np.zeros((h, W, 3), np.float32); al = np.zeros((h, W), np.float32); yy, xx = np.mgrid[0:h, 0:W].astype(np.float32); rust = cv2.resize(_n(W, H, seed, .8), (W, h)); grain = cv2.resize(_n(W, H, seed + 1, 7), (W, h)); foot = h - 96 * S
+    def bar(c, w, m, along):                                # a round iron bar: lit from the upper left
+        u = c / w; a = np.clip((w - np.abs(c)) / (1.2 * S), 0, 1) * m; lum = .045 + .20 * np.clip(1 - ((u + .38) / .62) ** 2, 0, 1) ** 1.6 + .05 * np.clip((u - .7) / .3, 0, 1); lum = lum * (.55 + .75 * grain); R = np.clip(rust * 2.4 - 1.25, 0, 1) * .5
+        k = (lum[..., None] * ((1 - R)[..., None] * np.array([1.12, 1.02, .95], np.float32) + R[..., None] * np.array([.35, .72, 1.55], np.float32))).astype(np.float32); col[:] = col * (1 - a[..., None]) + k * a[..., None]; al[:] = np.maximum(al, a)
+    for i in range(7): cy = (i + .35) * 190 * S; bar(yy - cy, 19 * S, (yy < foot).astype(np.float32), xx)
+    for i in range(10):
+        cx = (i + .5) * W / 10; tip = np.clip((h - yy) / (96 * S), 0, 1); w = np.where(yy < foot, 27 * S, 27 * S * tip * (1 + .5 * np.sin(np.clip(tip, 0, 1) * math.pi)) + .01); bar(xx - cx, w, 1.0, yy)
+        for j in range(7):
+            cy = (j + .35) * 190 * S; R = np.hypot(xx - cx, yy - cy); a = np.clip((15 * S - R) / (1.2 * S), 0, 1); l = np.clip(.10 + .24 * np.clip(1 - np.hypot(xx - cx + 5 * S, yy - cy + 6 * S) / (13 * S), 0, 1), 0, 1); col[:] = col * (1 - a[..., None]) + (l * a)[..., None] * np.array([1.1, 1, .92], np.float32)
+    _c["iron", W, H, seed] = np.dstack([col, al]); return _c["iron", W, H, seed]
+
+def gate(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; s = W / 1920; g = _iron(W, H, 1); h = g.shape[0]; hit, up = .30, .56; after = p - hit
+    low = (min(p / hit, 1) ** 2.3) if p < up else 1 - float(smooth((p - up) / (1 - up))) ** 1.15; bounce = .022 * abs(math.sin(after * 34)) * math.exp(-after * 22) if 0 < after < up - hit else 0
+    top = int(round((low - bounce) * h * 1.02 - h * 1.02 + (H - h) * 0)); jolt = math.exp(-after * 15) * math.sin(after * 120) * 11 * s if after > 0 else 0
+    im = _mix(A, B, float(smooth((p - hit - .03) / .22))); dim = 1 - .55 * float(smooth(1 - abs(p - .44) / .22)); im = im * dim; iron = np.zeros((H, W, 4), np.float32); y0, y1 = max(top, 0), min(top + h, H)
+    if y1 > y0: iron[y0:y1] = g[y0 - top:y1 - top]
+    v = abs(low - (min(max(p - .02, 0) / hit, 1) ** 2.3)) * h if p < hit else 0
+    if v > 2: iron = cv2.blur(iron, (1, max(int(v * .5), 1)))
+    sh = cv2.GaussianBlur(np.roll(iron[..., 3], (int(16 * s), int(22 * s)), (0, 1)), (0, 0), 16 * s); im = im * (1 - .6 * sh)[..., None]; im = im * (1 - iron[..., 3:]) + iron[..., :3] * (.75 + .6 * float(np.clip(im.mean() * 2, 0, 1)))
+    if jolt: im = cv2.warpAffine(im.astype(np.float32), np.float32([[1, 0, jolt * .4], [0, 1, jolt]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+    if 0 < after < .3:
+        r = np.random.default_rng(seed); L = np.zeros((H, W, 3), np.float32); a = after * 3.2; X, Y = _grid(W, H)
+        for i in range(260):
+            cx = (int(r.random() * 10) + .5) * W / 10; an = r.uniform(-math.pi, 0); sp = r.uniform(200, 1500) * s; life = r.uniform(.12, .7); q = a / life
+            if q > 1: continue
+            x0 = cx + math.cos(an) * sp * a; yy = H * .99 + math.sin(an) * sp * a + 900 * s * a * a; dx, dy = math.cos(an) * sp * .018, (math.sin(an) * sp + 1800 * s * a) * .018; cv2.line(L, (int(x0 * 16), int(yy * 16)), (int((x0 - dx) * 16), int((yy - dy) * 16)), tuple(float(c) * (1 - q) for c in (.25, .62, 1.0)), max(int(2.2 * s + .5), 1), cv2.LINE_AA, 4)
+        dust = np.clip(1 - (H - Y) / (H * (.10 + .45 * a)), 0, 1) ** 1.4 * _n(W, H, seed + 7, 1.2) * math.exp(-after * 9) * .42; im = im * (1 - dust[..., None]) + dust[..., None] * np.array([.34, .37, .40], np.float32) + L + cv2.GaussianBlur(L, (0, 0), 7 * s) * .8
+    return im
+
+def charge(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; w, h = W // 2, H // 2; s = W / 1920; x, y = _grid(w, h); u, v = x / w, y / h; way = 1 if seed % 2 else -1; run = p * 1.1
+    def n(i, k, sx, sy):                              # noise that repeats without a seam, so it can stream past
+        c = _c.setdefault(("t", seed + i), cloud(512, seed + i)); z = 512 / w * k; return cv2.remap(c, (((x - way * run * sx * w) * z) % 512).astype(np.float32), (((y + run * sy * h) * z) % 512).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+    big = n(1, .5, 1.5, .10); warp = (n(2, .5, 1.8, .2) - .5) * w * .09; puff = cv2.remap(.58 * n(3, .55, 1.9, .22) + .26 * n(4, .95, 2.3, .34) + .16 * n(5, .25, 2.8, .5), (x + warp).astype(np.float32), (y + warp * .7).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    puff = (puff - puff.mean()) / (puff.std() + 1e-4); big = (big - big.mean()) / (big.std() + 1e-4); q = u if way > 0 else 1 - u; mid = -.95 + p * 2.9                        # the wall of dust: higher at the ground, ragged in front, thin behind
+    side = q - mid; wall = np.minimum((.62 - side) / .30, (.80 + side) / .40) + .16 * puff + .20 * big + .35 * (v - .55); a = smooth(wall); a = a * float(np.clip(min(p, 1 - p) * 10, 0, 1))
+    z = cv2.GaussianBlur((puff * .6 + big * .5).astype(np.float32), (0, 0), 1.6 * s + .3); light = np.clip(.78 - cv2.Sobel(z, cv2.CV_32F, 0, 1, ksize=5) * -.030 * (w / 960) + .10 * puff - .42 * (v - .4), .22, 1.35)
+    tone = np.clip((A.mean((0, 1)) + B.mean((0, 1))) * .5, .12, .34); earth = (tone * .45 + np.array([.15, .205, .26], np.float32) * .62)[None, None] * light[..., None]
+    im = _mix(A, B, cv2.resize(smooth((-side + .04 * puff + .02) / .16 + .5).astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)); im = _mix(im, cv2.resize(earth.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC), cv2.resize(a.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC) * .985)
+    r = np.random.default_rng(seed); near, sharp = np.zeros((h, w), np.float32), np.zeros((H, W), np.float32)
+    for i in range(420):                              # clods and stones thrown up by the feet
+        at, life, z0 = r.uniform(-.05, .80), r.uniform(.16, .42), r.random(); e = (p - at) / life; x0 = -.95 + at * 2.9 + r.uniform(.1, .75); y0, vx, vy, size = r.uniform(.80, 1.15), r.uniform(.3, 1.5), r.uniform(-2.6, -.7), 1.2 + r.pareto(1.9) * 2.2
+        if not 0 < e < 1: continue
+        X, Y = x0 + vx * life * e, y0 + vy * life * e * 1.6 + 2.6 * (life * e * 1.6) ** 2; dx, dy = vx * .016, (vy + 5.2 * life * e * 1.6) * .026; X, dx = (X, dx) if way > 0 else (1 - X, -dx)
+        if z0 < .10: cv2.circle(near, (int(X * w * 16), int(Y * h * 16)), int(min(size * 3.4, 26) * s * 8), 1, -1, cv2.LINE_AA, 4)
+        else:
+            R = min(size, 12) * s; ang = r.uniform(0, 6.3) + e * r.uniform(-9, 9); c = np.linspace(0, 2 * math.pi, 7, endpoint=False); rough = r.uniform(.6, 1.15, 7); pts = np.stack([np.cos(c) * R * rough, np.sin(c) * R * rough * .75], 1); pts = pts @ np.array([[math.cos(ang), -math.sin(ang)], [math.sin(ang), math.cos(ang)]]); far = r.uniform(.6, 1)
+            at0 = np.array([X * W, Y * H]); hull = np.concatenate([pts + at0, pts * .55 + at0 - [dx * W * .5, dy * H * .5]]).astype(np.float32); cv2.fillConvexPoly(sharp, np.int32(cv2.convexHull(hull) * 16), far, cv2.LINE_AA, 4)
+    bits = np.maximum(cv2.GaussianBlur(sharp, (0, 0), 1.1 * s + .2), cv2.resize(cv2.GaussianBlur(near, (0, 0), 5 * s + .3), (W, H), interpolation=cv2.INTER_LINEAR) * .8); im = _mix(im, np.broadcast_to(np.array([.045, .062, .085], np.float32), A.shape), bits)
+    j = math.sin(math.pi * p) ** 2 * 7 * s; return cv2.warpAffine(im.astype(np.float32), np.float32([[1, 0, j * math.sin(t * 47)], [0, 1, j * math.sin(t * 61 + 1)]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+
+def wheel(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; x, y = _grid(W, H); s = W / 1920; cx, cy = W * .5, H * .56; dx, dy = x - cx, y - cy; far = np.hypot(dx, dy); edges = [0, 190, 370, 560, 770, 1000, 1500]; out = np.zeros_like(A, np.float32)
+    for i in range(6):
+        lag = .16 * i / 5; q = float(np.clip((p - lag) / (1 - .16), 0, 1)); e = lambda q: q * q * q * (q * (6 * q - 15) + 10); way = (1 if i % 2 else -1) * (150 - 11 * i); a0 = e(q) * way; speed = (e(min(q + .012, 1)) - e(max(q - .012, 0))) * way; n = int(np.clip(abs(speed) * 1.3, 1, 9)); b = float(smooth((q - .40) / .20)); R0, R1 = edges[i] * s, edges[i + 1] * s
+        ring = np.clip((far - R0) / 1.5 + .5, 0, 1) * np.clip((R1 - far) / 1.5 + .5, 0, 1) if i else np.clip((R1 - far) / 1.5 + .5, 0, 1); im = np.zeros_like(A, np.float32)
+        for j in range(n):
+            a = a0 + speed * ((j + .5) / n - .5)
+            for pic, weight, turn in ((A, 1 - b, a), (B, b, a - way)):
+                if weight > 0:
+                    M = cv2.getRotationMatrix2D((cx, cy), turn, 1 + .10 * math.sin(math.pi * q)); im += cv2.warpAffine(pic.astype(np.float32), M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT) * (weight / n)
+        c = float(smooth(min(q, 1 - q) * 6)); lip = np.exp(-np.abs(far - R1 + 9 * s) / (9 * s)) * .75 + np.exp(-np.abs(far - R0 - 3 * s) / (3 * s)) * (i > 0) * .5; shine = np.exp(-np.abs(far - R0 - 6 * s) / (2.2 * s)) * (i > 0) * np.clip(-dy / np.maximum(far, 1) * .8 + dx / np.maximum(far, 1) * .3, 0, 1)
+        out += (im * (1 - c * np.clip(lip, 0, .9))[..., None] + (shine * c * .30)[..., None] * np.array([.75, .85, .95], np.float32)) * ring[..., None]
+    return out
+
+def snuff(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; s = W / 1920; x, y = _grid(W, H); cx, cy = W * .5, H * .62; far = np.hypot(x - cx, (y - cy) * 1.25) / W; shake = 1 + .05 * math.sin(t * 23) + .04 * math.sin(t * 37 + 1)
+    def lit(pic, R, warm):                            # only what the candle still reaches
+        m = np.clip(1 - far / max(R * shake, 1e-3), 0, 1) ** 1.3 if R < 3 else np.ones((H, W), np.float32); m = m * min(R * 6, 1); tint = np.array([.62, .88, 1.10], np.float32) * warm + (1 - warm); return pic * m[..., None] * tint
+    def reach(q): return float(.07 + 2.4 * q ** 1.7 + (3 if q > .985 else 0))
+    if p < .48: q = 1 - p / .48; im = _mix(lit(A, reach(q), 1 - q), A, float(smooth((q - .72) / .28))) * min(q * 5, 1)
+    else: q = (p - .52) / .48; im = np.zeros_like(A) if q <= 0 else _mix(lit(B, reach(q), (1 - q) * .55), B, float(smooth((q - .60) / .40))) * min(q * 5, 1)
+    a = math.sin(math.pi * float(np.clip((p - .22) / .60, 0, 1))) ** 1.3                                                       # the thread of smoke it leaves
+    if a > .01:
+        L = np.zeros((H, W), np.float32); n = 90; up = np.linspace(0, 1, n) * min((p - .22) * 2.6, 1); sway = (np.sin(up * 9 - t * 3.2 + seed) * 26 + np.sin(up * 21 - t * 5.1) * 11) * up * s; pts = np.stack([cx + sway, cy - up * H * .66], 1)
+        for i in range(n - 1): cv2.line(L, tuple(int(v * 16) for v in pts[i]), tuple(int(v * 16) for v in pts[i + 1]), float((1 - up[i]) ** .8), max(int((2 + 16 * up[i]) * s), 1), cv2.LINE_AA, 4)
+        L = cv2.GaussianBlur(L, (0, 0), 3.5 * s + .3) * .55 + cv2.GaussianBlur(L, (0, 0), 14 * s) * .6; im = im + (np.minimum(L, 1) * a * .42)[..., None] * np.array([.95, .88, .84], np.float32)
+    glow = math.exp(-((p - .47) / .10) ** 2); im = im + (np.exp(-np.hypot(x - cx, y - cy) / (5 * s)) * glow * .9 + np.exp(-np.hypot(x - cx, y - cy) / (40 * s)) * glow * .18)[..., None] * np.array([.10, .42, 1.0], np.float32)
+    return im
+
+def flames(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; w, h = W // 2, H // 2; x, y = _grid(w, h); u, v = x / w, 1 - y / h; c = _c.setdefault(("f", seed), [cloud(512, seed * 7 + i) for i in range(4)])
+    def n(i, fx, fy, up, side=0): return cv2.remap(c[i], ((u * fx + side) * 512 % 512).astype(np.float32), (((-v * fy) + t * up) * 512 % 512).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+    warp = (n(0, .9, .45, .75) - .5) * .22; u = u + warp * np.clip(v + .3, 0, 1); z = .52 * n(1, 1.6, .42, 1.15) + .30 * n(2, 3.4, .95, 1.75, .3) + .18 * n(3, 6.5, 2.0, 2.4, .6); z = np.clip((z - z.mean()) / (z.std() + 1e-4), -2.4, 2.4)
+    top, foot = -.30 + 2.25 * p, -1.20 + 2.80 * p; f = np.minimum((top - v) / .50, (v - foot) / .42) + .21 * z; heat = np.clip(f, 0, 1.25); a = smooth(heat / .34); mid = (top + foot) / 2 + .12 * z
+    im = _mix(A, B, cv2.resize(smooth((mid - v) / .22 + .5).astype(np.float32), (W, H))); body = np.clip(heat / 1.25, 0, 1) * np.clip(.80 + .20 * z, .3, 1.2)
+    fire = np.dstack([.02 + .30 * body ** 3.2, .06 + .68 * body ** 1.5, .30 + .78 * body ** .62]); g = cv2.GaussianBlur((a * body).astype(np.float32), (0, 0), w * .03)
+    up = lambda q: cv2.resize(q.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC); im = _mix(im, up(fire), up(a) * .93); im = im + up(g)[..., None] * np.array([.02, .13, .34], np.float32) * (1 - up(a)[..., None] * .7)
+    r = np.random.default_rng(seed); L = np.zeros((H, W, 3), np.float32); s = W / 1920                                         # sparks ahead of the fire
+    for i in range(170):
+        at, life = r.uniform(0, .75), r.uniform(.18, .4); e = (p - at) / life; x0, y0 = r.random(), -.42 + 2.35 * at - .35; sw, ph, rise = r.uniform(.005, .03), r.uniform(0, 6), r.uniform(.7, 1.5)
+        if 0 < e < 1: X, Y = x0 + sw * math.sin(e * 7 + ph), 1 - (y0 + rise * e); q = (1 - e) * min(e * 8, 1); cv2.line(L, (int(X * W * 16), int(Y * H * 16)), (int((X - sw * .1) * W * 16), int((Y + .012 * rise) * H * 16)), (.14 * q, .52 * q, 1.0 * q), max(int(r.uniform(1.2, 3.6) * s + .5), 1), cv2.LINE_AA, 4)
+    return im + L + cv2.GaussianBlur(L, (0, 0), 6 * s) * .8
+
+def strings(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; s = W / 1920; x, y = _grid(W, H); N = 46; gap = W / N; way = 1 if seed % 2 else -1; bow = np.sin(math.pi * np.clip(y / H, 0, 1)).astype(np.float32); i = np.clip(np.floor(x / gap), 0, N - 1)
+    late = (i / (N - 1) if way > 0 else 1 - i / (N - 1)) * .46; q = np.clip((p - late) / .54, 0, 1); env = np.exp(-q * 4.2) * np.clip(q * 14, 0, 1) * np.clip((1 - p) * 6, 0, 1)
+    dx = (env * 15 * s * bow * np.sin(q * 40 + i * 1.9)).astype(np.float32); off = x - dx - i * gap - gap / 2; b = smooth((q * .78 - np.abs(off) / gap) / .10 + .5 * 0)                   # the new place opens along every string
+    P = cv2.remap(A.astype(np.float32), x - dx, y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); Q = cv2.remap(B.astype(np.float32), x - dx, y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT); im = _mix(P, Q, b.astype(np.float32))
+    blur = 1 + env * 5; line = np.exp(-(off / (1.5 * s * blur)) ** 2) / blur ** .5; seen = np.clip(q * 12, 0, 1) * np.clip((1 - q) * 1.6, 0, 1); shine = .30 + .70 * np.exp(-((y / H - .5 - .35 * np.sin(i * 2.3)) / .22) ** 2)
+    return im * (1 - .45 * seen * np.exp(-((off - 3 * s) / (3 * s)) ** 2))[..., None] + (line * seen * shine * .85)[..., None] * np.array([.86, .93, 1.0], np.float32)
+
+def shade(A, B, p, t, seed=1, **k):
+    H, W = A.shape[:2]; x, y = _grid(W, H); way = 1 if seed % 2 else -1; u = x / W if way > 0 else 1 - x / W; n = _n(W, H, seed + 2, .7); side = u + .30 * (y / H - .5) + .42 * (n - .5); mid = -.75 + 2.5 * p
+    dark = smooth((.62 - np.abs(side - mid)) / .50).astype(np.float32) * .80; sun = np.exp(-((side - mid + .86) / .20) ** 2) * .16 * math.sin(math.pi * p); im = _mix(A, B, smooth((mid - side) / .42 + .5).astype(np.float32))
+    return im * (1 - dark[..., None] * np.array([.94, .98, 1.0], np.float32)) * (1 + sun[..., None])
+
+ALL = {f.__name__: f for f in (fade, mist, burn, depth, banner, crows, lightning, ripple, rack, zoom, crack, shaft, shroud, ashes, sketch, frost, whiteout, leaves, wash, gate, charge, wheel, snuff, flames, strings, shade)}

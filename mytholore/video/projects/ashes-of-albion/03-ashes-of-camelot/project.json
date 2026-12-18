@@ -130,6 +130,9 @@
    "out": "ash",
    "out_s": 2.2,
    "speed": 0.7
+  },
+  "48": {
+   "out_s": 0.35
   }
  },
  "backgrounds": [
