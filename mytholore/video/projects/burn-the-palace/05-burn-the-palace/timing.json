@@ -1,0 +1,1962 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Burn it down! Burn it down!"
+   }
+  ],
+  "sung": "Burn it down! Burn it down!",
+  "start": 8.8,
+  "end": 15.2,
+  "words": [
+   8.8,
+   9.14,
+   9.14,
+   11.21,
+   14.92,
+   14.92
+  ],
+  "p": 0.06
+ },
+ {
+  "id": 74,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Burn it down! Burn it down!"
+   }
+  ],
+  "sung": "Burn it down! Burn it down!",
+  "start": 17.6,
+  "end": 20.6,
+  "words": [
+   17.6,
+   17.76,
+   17.76,
+   18.73,
+   20.47,
+   20.47
+  ],
+  "p": 0.06
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It's open!"
+   }
+  ],
+  "sung": "It's open!",
+  "start": 23.7,
+  "end": 26.46,
+  "words": [
+   23.7,
+   24.08
+  ],
+  "p": 0.46
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Three nights on the barricades, then the fourth day the guard turns round,"
+   }
+  ],
+  "sung": "Three nights on the barricades, then the fourth day the guard turns round,",
+  "start": 56.22,
+  "end": 60.22,
+  "words": [
+   56.22,
+   56.22,
+   56.52,
+   56.76,
+   56.96,
+   57.58,
+   57.62,
+   57.76,
+   57.98,
+   58.2,
+   58.38,
+   58.54,
+   59.06
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the captain rips the crest off of his coat and drops it on the ground,"
+   }
+  ],
+  "sung": "the captain rips the crest off of his coat and drops it on the ground,",
+  "start": 60.22,
+  "end": 64.76,
+  "words": [
+   60.22,
+   60.3,
+   60.7,
+   61.18,
+   61.32,
+   61.56,
+   61.78,
+   61.94,
+   62.06,
+   62.32,
+   62.54,
+   62.88,
+   63.24,
+   63.5,
+   63.76
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the gate is iron, twelve feet high, and it's never once been crossed,"
+   }
+  ],
+  "sung": "and the gate is iron, twelve feet high, and it's never once been crossed,",
+  "start": 64.76,
+  "end": 68.48,
+  "words": [
+   64.76,
+   64.8,
+   64.96,
+   65.08,
+   65.3,
+   65.54,
+   65.74,
+   65.98,
+   66.32,
+   66.5,
+   66.68,
+   66.9,
+   67.42,
+   67.68
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "so the whole forge marches up the hill with every hammer that we've got,"
+   }
+  ],
+  "sung": "so the whole forge marches up the hill with every hammer that we've got,",
+  "start": 68.48,
+  "end": 73.24,
+  "words": [
+   68.48,
+   68.78,
+   68.94,
+   69.16,
+   69.44,
+   70.24,
+   70.34,
+   70.52,
+   70.72,
+   70.94,
+   71.22,
+   71.62,
+   72.02,
+   72.46
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the anvil rhythm's on the gate, a hundred hammers strong,"
+   }
+  ],
+  "sung": "and the anvil rhythm's on the gate, a hundred hammers strong,",
+  "start": 73.24,
+  "end": 76.68,
+  "words": [
+   73.24,
+   73.4,
+   73.66,
+   74.02,
+   74.44,
+   74.52,
+   74.66,
+   75.16,
+   75.26,
+   75.48,
+   75.78
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the hinges start to scream like they've been holding back too long,"
+   }
+  ],
+  "sung": "and the hinges start to scream like they've been holding back too long,",
+  "start": 76.68,
+  "end": 79.16,
+  "words": [
+   76.68,
+   76.82,
+   76.96,
+   77.16,
+   77.34,
+   77.52,
+   77.66,
+   77.82,
+   78.0,
+   78.08,
+   78.3,
+   78.52,
+   78.64
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it gives! It gives! And the courtyard's full of fountains, full of gold,"
+   }
+  ],
+  "sung": "and it gives! It gives! And the courtyard's full of fountains, full of gold,",
+  "start": 79.16,
+  "end": 81.9,
+  "words": [
+   79.16,
+   79.16,
+   79.24,
+   79.6,
+   79.68,
+   80.14,
+   80.26,
+   80.4,
+   80.72,
+   80.8,
+   80.98,
+   81.34,
+   81.38,
+   81.56
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "full of statues of the Old Man in a coat ten centuries old,"
+   }
+  ],
+  "sung": "full of statues of the Old Man in a coat ten centuries old,",
+  "start": 81.9,
+  "end": 84.82,
+  "words": [
+   81.9,
+   81.94,
+   82.1,
+   82.36,
+   82.56,
+   82.7,
+   82.84,
+   83.0,
+   83.14,
+   83.22,
+   83.46,
+   83.72,
+   84.32
+  ],
+  "p": 0.8,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm running up the marble stairs, a torch in either fist,"
+   }
+  ],
+  "sung": "and I'm running up the marble stairs, a torch in either fist,",
+  "start": 84.82,
+  "end": 87.18,
+  "words": [
+   84.82,
+   84.84,
+   85.24,
+   85.24,
+   85.4,
+   85.56,
+   85.74,
+   86.02,
+   86.1,
+   86.3,
+   86.42,
+   86.58
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and every stair's a Sunday and a name read off a list,"
+   }
+  ],
+  "sung": "and every stair's a Sunday and a name read off a list,",
+  "start": 87.18,
+  "end": 91.66,
+  "words": [
+   87.18,
+   87.28,
+   87.48,
+   87.78,
+   87.82,
+   88.12,
+   88.28,
+   88.4,
+   88.98,
+   89.62,
+   90.14,
+   90.64
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man's gone, he ran at midnight, down a tunnel, with his gold,"
+   }
+  ],
+  "sung": "and the Old Man's gone, he ran at midnight, down a tunnel, with his gold,",
+  "start": 91.66,
+  "end": 96.76,
+  "words": [
+   91.66,
+   91.72,
+   91.92,
+   92.3,
+   93.02,
+   93.36,
+   93.52,
+   93.82,
+   94.1,
+   94.64,
+   94.98,
+   95.2,
+   95.78,
+   96.02,
+   96.24
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "so I'll burn the house he left behind, and the night won't be cold."
+   }
+  ],
+  "sung": "so I'll burn the house he left behind, and the night won't be cold.",
+  "start": 96.76,
+  "end": 102.02,
+  "words": [
+   96.76,
+   96.84,
+   97.16,
+   97.24,
+   97.46,
+   97.78,
+   98.06,
+   98.36,
+   99.34,
+   99.72,
+   99.84,
+   100.28,
+   100.74,
+   100.96
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Light it up, light it up, every window, every floor,"
+   }
+  ],
+  "sung": "Light it up, light it up, every window, every floor,",
+  "start": 102.02,
+  "end": 104.18,
+  "words": [
+   102.02,
+   102.02,
+   102.18,
+   102.48,
+   102.6,
+   102.76,
+   103.04,
+   103.28,
+   103.7,
+   103.8
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "we don't kneel, we don't kneel, we don't kneel any more!"
+   }
+  ],
+  "sung": "we don't kneel, we don't kneel, we don't kneel any more!",
+  "start": 104.18,
+  "end": 107.1,
+  "words": [
+   104.18,
+   104.3,
+   104.58,
+   104.76,
+   104.86,
+   105.04,
+   105.32,
+   105.44,
+   105.66,
+   105.88,
+   106.1
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "Burn the palace! (Burn it down!)",
+  "start": 111.0,
+  "end": 113.38,
+  "words": [
+   111.0,
+   111.0,
+   111.32,
+   111.92,
+   112.12,
+   112.4
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Every brick and every crown!"
+   }
+  ],
+  "sung": "Every brick and every crown!",
+  "start": 113.44,
+  "end": 115.58,
+  "words": [
+   113.44,
+   113.44,
+   113.86,
+   114.2,
+   114.52
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Every portrait on the wall,"
+   }
+  ],
+  "sung": "Every portrait on the wall,",
+  "start": 115.58,
+  "end": 117.88,
+  "words": [
+   115.58,
+   115.74,
+   116.26,
+   116.72,
+   116.9
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every list and every hall,"
+   }
+  ],
+  "sung": "every list and every hall,",
+  "start": 117.88,
+  "end": 120.02,
+  "words": [
+   117.88,
+   118.08,
+   118.44,
+   118.76,
+   119.12
+  ],
+  "p": 0.51
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "burn the palace! (Burn it down!)",
+  "start": 120.02,
+  "end": 122.0,
+  "words": [
+   120.02,
+   120.16,
+   120.42,
+   121.04,
+   121.24,
+   121.5
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ten years kneeling on the ground,"
+   }
+  ],
+  "sung": "Ten years kneeling on the ground,",
+  "start": 122.18,
+  "end": 124.44,
+  "words": [
+   122.18,
+   122.34,
+   122.64,
+   123.12,
+   123.58,
+   123.8
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "tonight the whole town's standing..."
+   }
+  ],
+  "sung": "tonight the whole town's standing...",
+  "start": 124.44,
+  "end": 127.62,
+  "words": [
+   124.44,
+   124.62,
+   124.94,
+   125.42,
+   126.1
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!",
+  "start": 127.62,
+  "end": 129.9,
+  "words": [
+   127.62,
+   127.74,
+   128.4,
+   129.34
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I walk where I've never walked, on a carpet soft as bread,"
+   }
+  ],
+  "sung": "I walk where I've never walked, on a carpet soft as bread,",
+  "start": 129.9,
+  "end": 133.9,
+  "words": [
+   129.9,
+   129.9,
+   130.32,
+   130.54,
+   130.72,
+   130.92,
+   131.44,
+   131.68,
+   131.8,
+   132.22,
+   132.62,
+   132.88
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I think of every Sunday that the city wasn't fed,"
+   }
+  ],
+  "sung": "and I think of every Sunday that the city wasn't fed,",
+  "start": 133.92,
+  "end": 138.32,
+  "words": [
+   133.92,
+   133.94,
+   134.1,
+   134.34,
+   134.68,
+   135.08,
+   135.64,
+   136.04,
+   136.32,
+   136.66,
+   137.32
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "there's a table laid for forty with the silver all in rows,"
+   }
+  ],
+  "sung": "there's a table laid for forty with the silver all in rows,",
+  "start": 138.32,
+  "end": 142.9,
+  "words": [
+   138.32,
+   138.48,
+   138.66,
+   139.06,
+   139.42,
+   139.74,
+   140.14,
+   140.48,
+   140.74,
+   141.26,
+   141.74,
+   141.96
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a cellar full of wine that could have fed the town, God knows,"
+   }
+  ],
+  "sung": "and a cellar full of wine that could have fed the town, God knows,",
+  "start": 142.9,
+  "end": 147.44,
+  "words": [
+   142.9,
+   143.0,
+   143.24,
+   143.42,
+   143.86,
+   144.16,
+   144.54,
+   144.82,
+   145.0,
+   145.3,
+   145.6,
+   145.86,
+   146.4,
+   146.5
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "there are portraits of the Old Man as a shepherd and a saint,"
+   }
+  ],
+  "sung": "there are portraits of the Old Man as a shepherd and a saint,",
+  "start": 147.44,
+  "end": 149.66,
+  "words": [
+   147.44,
+   147.54,
+   147.72,
+   147.98,
+   148.16,
+   148.26,
+   148.42,
+   148.54,
+   148.7,
+   148.88,
+   149.04,
+   149.24,
+   149.4
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the eyes follow me down the hall, and I can smell the paint,"
+   }
+  ],
+  "sung": "and the eyes follow me down the hall, and I can smell the paint,",
+  "start": 149.66,
+  "end": 152.1,
+  "words": [
+   149.66,
+   149.82,
+   150.0,
+   150.16,
+   150.44,
+   150.64,
+   150.78,
+   150.96,
+   151.18,
+   151.38,
+   151.48,
+   151.6,
+   151.78,
+   151.94
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and at the end, an office, and a desk, and in a drawer,"
+   }
+  ],
+  "sung": "and at the end, an office, and a desk, and in a drawer,",
+  "start": 152.1,
+  "end": 154.24,
+  "words": [
+   152.1,
+   152.24,
+   152.38,
+   152.66,
+   152.72,
+   152.82,
+   153.18,
+   153.24,
+   153.34,
+   153.62,
+   153.66,
+   153.8,
+   153.9
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "a stack of lists. Ten years of lists. Names. Hundreds. Maybe more."
+   }
+  ],
+  "sung": "a stack of lists. Ten years of lists. Names. Hundreds. Maybe more.",
+  "start": 154.24,
+  "end": 156.64,
+  "words": [
+   154.24,
+   154.24,
+   154.36,
+   154.5,
+   154.8,
+   154.98,
+   155.2,
+   155.3,
+   155.56,
+   155.7,
+   155.98,
+   156.1
+  ],
+  "p": 0.51
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I find our father's name in the Old Man's hand, crossed out neat,"
+   }
+  ],
+  "sung": "And I find our father's name in the Old Man's hand, crossed out neat,",
+  "start": 156.64,
+  "end": 159.08,
+  "words": [
+   156.64,
+   156.64,
+   156.74,
+   156.88,
+   157.06,
+   157.36,
+   157.56,
+   157.74,
+   157.88,
+   158.04,
+   158.22,
+   158.46,
+   158.56,
+   158.7
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "like a sum that's been corrected, like a debt that's been complete,"
+   }
+  ],
+  "sung": "like a sum that's been corrected, like a debt that's been complete,",
+  "start": 159.08,
+  "end": 161.22,
+  "words": [
+   159.08,
+   159.14,
+   159.28,
+   159.4,
+   159.56,
+   159.66,
+   160.2,
+   160.26,
+   160.4,
+   160.54,
+   160.7,
+   160.82
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I don't cry. I thought I'd cry. I take the lamp down off the shelf,"
+   }
+  ],
+  "sung": "and I don't cry. I thought I'd cry. I take the lamp down off the shelf,",
+  "start": 161.22,
+  "end": 163.58,
+  "words": [
+   161.22,
+   161.26,
+   161.38,
+   161.54,
+   161.8,
+   161.84,
+   161.94,
+   162.14,
+   162.34,
+   162.4,
+   162.54,
+   162.68,
+   162.78,
+   162.94,
+   163.1,
+   163.2
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I pour it on the desk, and I hold the match myself,"
+   }
+  ],
+  "sung": "and I pour it on the desk, and I hold the match myself,",
+  "start": 163.58,
+  "end": 165.94,
+  "words": [
+   163.58,
+   163.66,
+   163.8,
+   163.94,
+   164.1,
+   164.22,
+   164.62,
+   164.78,
+   164.8,
+   164.92,
+   165.06,
+   165.18,
+   165.3
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I'm not a printer's daughter now, I'm not a girl who knelt,"
+   }
+  ],
+  "sung": "and I'm not a printer's daughter now, I'm not a girl who knelt,",
+  "start": 165.94,
+  "end": 168.26,
+  "words": [
+   165.94,
+   165.94,
+   166.1,
+   166.22,
+   166.32,
+   166.66,
+   166.82,
+   167.18,
+   167.22,
+   167.36,
+   167.52,
+   167.66,
+   167.78
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm the fire in the palace, and I want him to know how it felt."
+   }
+  ],
+  "sung": "I'm the fire in the palace, and I want him to know how it felt.",
+  "start": 168.26,
+  "end": 174.48,
+  "words": [
+   168.26,
+   168.46,
+   168.54,
+   168.84,
+   169.02,
+   169.18,
+   169.84,
+   170.0,
+   170.3,
+   170.72,
+   171.24,
+   171.74,
+   172.44,
+   172.98,
+   173.56
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "Burn the palace! (Burn it down!)",
+  "start": 174.48,
+  "end": 176.88,
+  "words": [
+   174.48,
+   174.5,
+   174.8,
+   175.22,
+   175.6,
+   175.86
+  ],
+  "p": 0.6
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Every brick and every crown!"
+   }
+  ],
+  "sung": "Every brick and every crown!",
+  "start": 176.92,
+  "end": 178.98,
+  "words": [
+   176.92,
+   176.92,
+   177.34,
+   177.64,
+   178.0
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Every portrait on the wall,"
+   }
+  ],
+  "sung": "Every portrait on the wall,",
+  "start": 178.98,
+  "end": 181.08,
+  "words": [
+   178.98,
+   179.2,
+   179.74,
+   180.2,
+   180.38
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every list and every hall,"
+   }
+  ],
+  "sung": "every list and every hall,",
+  "start": 181.08,
+  "end": 183.46,
+  "words": [
+   181.08,
+   181.5,
+   181.9,
+   182.18,
+   182.58
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "burn the palace! (Burn it down!)",
+  "start": 183.46,
+  "end": 185.6,
+  "words": [
+   183.46,
+   183.64,
+   183.9,
+   184.54,
+   184.68,
+   184.9
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ten years kneeling on the ground,"
+   }
+  ],
+  "sung": "Ten years kneeling on the ground,",
+  "start": 185.6,
+  "end": 187.94,
+  "words": [
+   185.6,
+   185.78,
+   186.06,
+   186.52,
+   186.98,
+   187.1
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "tonight the whole town's standing..."
+   }
+  ],
+  "sung": "tonight the whole town's standing...",
+  "start": 188.02,
+  "end": 190.82,
+  "words": [
+   188.02,
+   188.02,
+   188.32,
+   188.8,
+   189.48
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!",
+  "start": 196.2,
+  "end": 198.2,
+  "words": [
+   196.2,
+   196.28,
+   196.42,
+   197.83
+  ],
+  "p": 0.57
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sister. Come and see."
+   }
+  ],
+  "sung": "Sister. Come and see.",
+  "start": 214.22,
+  "end": 215.87,
+  "words": [
+   214.22,
+   214.78,
+   215.2,
+   215.5
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What is it?"
+   }
+  ],
+  "sung": "What is it?",
+  "start": 217.69,
+  "end": 218.73,
+  "words": [
+   217.69,
+   217.75,
+   217.99
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The throne room. Everything's burning. The curtains, the floor, the ceiling..."
+   }
+  ],
+  "sung": "The throne room. Everything's burning. The curtains, the floor, the ceiling...",
+  "start": 218.73,
+  "end": 227.23,
+  "words": [
+   218.73,
+   218.85,
+   219.21,
+   220.57,
+   221.29,
+   222.71,
+   222.81,
+   224.23,
+   224.33,
+   225.53,
+   225.65
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the chair's just sitting there."
+   }
+  ],
+  "sung": "And the chair's just sitting there.",
+  "start": 227.65,
+  "end": 230.91,
+  "words": [
+   227.65,
+   227.73,
+   227.95,
+   229.03,
+   229.39,
+   229.81
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It's stone."
+   }
+  ],
+  "sung": "It's stone.",
+  "start": 230.91,
+  "end": 232.29,
+  "words": [
+   230.91,
+   231.23
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It won't burn."
+   }
+  ],
+  "sung": "It won't burn.",
+  "start": 232.29,
+  "end": 233.58,
+  "words": [
+   232.29,
+   232.47,
+   233.03
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The roof is coming down in sheets of gold and falling glass,"
+   }
+  ],
+  "sung": "The roof is coming down in sheets of gold and falling glass,",
+  "start": 233.58,
+  "end": 235.72,
+  "words": [
+   233.58,
+   233.58,
+   233.74,
+   233.92,
+   234.1,
+   234.34,
+   234.44,
+   234.56,
+   234.74,
+   234.9,
+   235.04,
+   235.24
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the chair sits in the middle like it's waiting for the ash,"
+   }
+  ],
+  "sung": "and the chair sits in the middle like it's waiting for the ash,",
+  "start": 235.72,
+  "end": 237.84,
+  "words": [
+   235.72,
+   235.72,
+   235.86,
+   236.0,
+   236.12,
+   236.32,
+   236.4,
+   236.66,
+   236.84,
+   237.0,
+   237.2,
+   237.42,
+   237.7
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's a block of mountain granite, it's been sitting there for years,"
+   }
+  ],
+  "sung": "it's a block of mountain granite, it's been sitting there for years,",
+  "start": 237.84,
+  "end": 240.1,
+  "words": [
+   237.84,
+   238.0,
+   238.1,
+   238.26,
+   238.42,
+   238.6,
+   239.02,
+   239.12,
+   239.22,
+   239.46,
+   239.64,
+   239.86
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "it's been sitting there through every king, through every list, through all the tears,"
+   }
+  ],
+  "sung": "it's been sitting there through every king, through every list, through all the tears,",
+  "start": 240.1,
+  "end": 242.34,
+  "words": [
+   240.1,
+   240.34,
+   240.34,
+   240.58,
+   240.78,
+   240.94,
+   241.16,
+   241.32,
+   241.48,
+   241.72,
+   241.9,
+   242.06,
+   242.2,
+   242.32
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then we smash it!"
+   },
+   {
+    "voice": "female",
+    "text": "With what?"
+   },
+   {
+    "voice": "male",
+    "text": "Every hammer in the forge!"
+   }
+  ],
+  "sung": "then we smash it! With what? Every hammer in the forge!",
+  "start": 242.34,
+  "end": 244.58,
+  "words": [
+   242.34,
+   242.46,
+   242.58,
+   242.8,
+   243.1,
+   243.18,
+   243.48,
+   243.7,
+   243.92,
+   244.14,
+   244.26
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It's granite. It'd laugh at you."
+   },
+   {
+    "voice": "male",
+    "text": "Then we roll it in the gorge!"
+   }
+  ],
+  "sung": "It's granite. It'd laugh at you. Then we roll it in the gorge!",
+  "start": 244.58,
+  "end": 246.98,
+  "words": [
+   244.58,
+   244.86,
+   245.32,
+   245.5,
+   245.6,
+   245.7,
+   245.7,
+   245.84,
+   245.98,
+   246.14,
+   246.28,
+   246.42,
+   246.64
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Leave it. It's a chair. It's just a chair."
+   },
+   {
+    "voice": "male",
+    "text": "Dad said that."
+   },
+   {
+    "voice": "female",
+    "text": "I know."
+   }
+  ],
+  "sung": "Leave it. It's a chair. It's just a chair. Dad said that. I know.",
+  "start": 246.98,
+  "end": 249.14,
+  "words": [
+   246.98,
+   246.98,
+   247.22,
+   247.32,
+   247.38,
+   247.66,
+   247.72,
+   247.8,
+   247.94,
+   248.1,
+   248.28,
+   248.44,
+   248.64,
+   248.74
+  ],
+  "p": 0.54
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then why's it still sitting there?"
+   },
+   {
+    "voice": "female",
+    "text": "'Cause there's nobody in it. Let it go."
+   }
+  ],
+  "sung": "Then why's it still sitting there? 'Cause there's nobody in it. Let it go.",
+  "start": 249.14,
+  "end": 252.46,
+  "words": [
+   249.14,
+   249.2,
+   249.4,
+   249.48,
+   249.62,
+   249.88,
+   250.2,
+   250.32,
+   250.52,
+   250.92,
+   251.22,
+   251.28,
+   251.44,
+   251.56
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And we run out through the smoke into a city full of light,"
+   }
+  ],
+  "sung": "And we run out through the smoke into a city full of light,",
+  "start": 252.46,
+  "end": 256.64,
+  "words": [
+   252.46,
+   252.54,
+   252.66,
+   252.94,
+   253.24,
+   253.48,
+   253.72,
+   254.08,
+   254.54,
+   254.92,
+   255.38,
+   255.72,
+   255.98
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and behind us, in the fire, something waits... and waits all night."
+   }
+  ],
+  "sung": "and behind us, in the fire, something waits... and waits all night.",
+  "start": 256.64,
+  "end": 263.3,
+  "words": [
+   256.64,
+   257.02,
+   257.38,
+   257.92,
+   258.0,
+   258.2,
+   258.9,
+   259.28,
+   259.9,
+   259.92,
+   260.24,
+   260.48
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "Burn the palace! (Burn it down!)",
+  "start": 269.25,
+  "end": 271.51,
+  "words": [
+   269.25,
+   269.25,
+   269.53,
+   270.15,
+   270.31,
+   270.55
+  ],
+  "p": 0.58
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Every brick and every crown!"
+   }
+  ],
+  "sung": "Every brick and every crown!",
+  "start": 271.61,
+  "end": 273.53,
+  "words": [
+   271.61,
+   271.63,
+   271.99,
+   272.33,
+   272.67
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Every portrait on the wall,"
+   }
+  ],
+  "sung": "Every portrait on the wall,",
+  "start": 273.53,
+  "end": 275.91,
+  "words": [
+   273.53,
+   273.87,
+   274.37,
+   274.81,
+   275.05
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every list and every hall,"
+   }
+  ],
+  "sung": "every list and every hall,",
+  "start": 275.95,
+  "end": 278.05,
+  "words": [
+   275.95,
+   276.15,
+   276.53,
+   276.81,
+   277.21
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "burn the palace! (Burn it down!)",
+  "start": 278.05,
+  "end": 280.21,
+  "words": [
+   278.05,
+   278.23,
+   278.49,
+   279.11,
+   279.27,
+   279.55
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ten years kneeling on the ground,"
+   }
+  ],
+  "sung": "Ten years kneeling on the ground,",
+  "start": 280.21,
+  "end": 282.47,
+  "words": [
+   280.21,
+   280.39,
+   280.65,
+   281.11,
+   281.57,
+   281.71
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "tonight the whole town's standing..."
+   }
+  ],
+  "sung": "tonight the whole town's standing...",
+  "start": 282.59,
+  "end": 284.3,
+  "words": [
+   282.59,
+   282.59,
+   282.89,
+   283.37,
+   284.05
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!",
+  "start": 284.3,
+  "end": 288.0,
+  "words": [
+   284.3,
+   284.61,
+   285.14,
+   285.96
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 75,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!",
+  "start": 290.8,
+  "end": 292.6,
+  "words": [
+   290.8,
+   290.95,
+   291.21,
+   291.61
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 76,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!",
+  "start": 293.9,
+  "end": 297.0,
+  "words": [
+   293.9,
+   294.16,
+   294.6,
+   295.29
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 77,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!",
+  "start": 299.7,
+  "end": 301.6,
+  "words": [
+   299.7,
+   299.86,
+   300.13,
+   300.55
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 71,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "We did it."
+   }
+  ],
+  "sung": "We did it.",
+  "start": 306.5,
+  "end": 307.4,
+  "words": [
+   306.5,
+   306.9,
+   306.98
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 72,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "We did it!"
+   }
+  ],
+  "sung": "We did it!",
+  "start": 307.5,
+  "end": 308.3,
+  "words": [
+   307.5,
+   307.5,
+   307.5
+  ],
+  "p": 0.49,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 73,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Burn it down!"
+   }
+  ],
+  "sung": "Burn it down!",
+  "start": 308.4,
+  "end": 311.0,
+  "words": [
+   308.4,
+   308.53,
+   308.53
+  ],
+  "p": 0.18
+ },
+ {
+  "id": 78,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Burn it down!"
+   }
+  ],
+  "sung": "Burn it down!",
+  "start": 314.6,
+  "end": 318.0,
+  "words": [
+   314.6,
+   314.77,
+   314.77
+  ],
+  "p": 0.18
+ }
+]

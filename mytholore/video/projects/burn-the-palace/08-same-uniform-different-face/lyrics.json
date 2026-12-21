@@ -1,0 +1,746 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Kneel!"
+   }
+  ],
+  "sung": "Kneel!"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Kneel..."
+   }
+  ],
+  "sung": "Kneel..."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...That was my voice."
+   }
+  ],
+  "sung": "...That was my voice."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There's no money for new coats, so we wear the ones they left,"
+   }
+  ],
+  "sung": "There's no money for new coats, so we wear the ones they left,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "we unpicked the Old Man's crest and sewed a patch across the chest,"
+   }
+  ],
+  "sung": "we unpicked the Old Man's crest and sewed a patch across the chest,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's the chair, our chair, the empty one, the one my sister drew"
+   }
+  ],
+  "sung": "it's the chair, our chair, the empty one, the one my sister drew"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "on the bedsheets on the coffins when the city was brand new,"
+   }
+  ],
+  "sung": "on the bedsheets on the coffins when the city was brand new,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the coat's a bit tight in the shoulders, and the collar's stiff, but it's warm,"
+   }
+  ],
+  "sung": "and the coat's a bit tight in the shoulders, and the collar's stiff, but it's warm,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the boots were someone else's, and they've learned to hold their form,"
+   }
+  ],
+  "sung": "and the boots were someone else's, and they've learned to hold their form,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and on Sunday, when the bell rings, I stand at the edge of the square,"
+   }
+  ],
+  "sung": "and on Sunday, when the bell rings, I stand at the edge of the square,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and my men shout \"kneel!\" like the old men shouted, and the people kneel down there,"
+   }
+  ],
+  "sung": "and my men shout \"kneel!\" like the old men shouted, and the people kneel down there,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and nobody makes them. Nobody's dragged. Nobody's name gets read,"
+   }
+  ],
+  "sung": "and nobody makes them. Nobody's dragged. Nobody's name gets read,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "they just do it, like a habit, like a prayer inside their head,"
+   }
+  ],
+  "sung": "they just do it, like a habit, like a prayer inside their head,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and there's one kid, ten, eleven, with his forehead on the stone,"
+   }
+  ],
+  "sung": "and there's one kid, ten, eleven, with his forehead on the stone,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and his eyes come up, and find me... and his eyes are my own."
+   }
+  ],
+  "sung": "and his eyes come up, and find me... and his eyes are my own."
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It's only wool, it's only thread, it's only brass and dye,"
+   }
+  ],
+  "sung": "It's only wool, it's only thread, it's only brass and dye,"
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then why's that kid in the square got my old look in his eye?"
+   }
+  ],
+  "sung": "then why's that kid in the square got my old look in his eye?"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform, different face,"
+   }
+  ],
+  "sung": "Same uniform, different face,"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "same boots on the same old place,"
+   }
+  ],
+  "sung": "same boots on the same old place,"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "same coat, but a different heart,"
+   }
+  ],
+  "sung": "same coat, but a different heart,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then tell me why I can't tell us apart!"
+   }
+  ],
+  "sung": "then tell me why I can't tell us apart!"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Same uniform!)"
+   }
+  ],
+  "sung": "Same uniform... (Same uniform!)"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...different face."
+   }
+  ],
+  "sung": "...different face."
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "You're brooding again, I can see it, you've got Dad's line on your brow,"
+   }
+  ],
+  "sung": "You're brooding again, I can see it, you've got Dad's line on your brow,"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "come here, let me fix your collar. Listen. Listen to me now."
+   }
+  ],
+  "sung": "come here, let me fix your collar. Listen. Listen to me now."
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It's a coat. It's wool. It doesn't know who's wearing it, or why,"
+   }
+  ],
+  "sung": "It's a coat. It's wool. It doesn't know who's wearing it, or why,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "a coat can't choose a side, a coat can't tell the truth or lie,"
+   }
+  ],
+  "sung": "a coat can't choose a side, a coat can't tell the truth or lie,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "the difference isn't the stitching, it's the hand inside the sleeve,"
+   }
+  ],
+  "sung": "the difference isn't the stitching, it's the hand inside the sleeve,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "the difference is the reason, and the reason's what we believe,"
+   }
+  ],
+  "sung": "the difference is the reason, and the reason's what we believe,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "they took Dad for a pamphlet, and we take men who burn the grain,"
+   }
+  ],
+  "sung": "they took Dad for a pamphlet, and we take men who burn the grain,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "they knelt the town for glory, and we're keeping off the rain,"
+   }
+  ],
+  "sung": "they knelt the town for glory, and we're keeping off the rain,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the kid? The kid's just scared. Of course he's scared. He's seen a war."
+   }
+  ],
+  "sung": "and the kid? The kid's just scared. Of course he's scared. He's seen a war."
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In a year he'll understand what all the coats and lists were for."
+   }
+  ],
+  "sung": "In a year he'll understand what all the coats and lists were for."
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "So a chair's just a chair, love, Dad said it, and a coat is just a coat—"
+   }
+  ],
+  "sung": "So a chair's just a chair, love, Dad said it, and a coat is just a coat—"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Dad said it's the kneeling makes a throne."
+   }
+  ],
+  "sung": "Dad said it's the kneeling makes a throne."
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Do up your coat."
+   }
+  ],
+  "sung": "...Do up your coat."
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform, different face,"
+   }
+  ],
+  "sung": "Same uniform, different face,"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "same boots on the same old place,"
+   }
+  ],
+  "sung": "same boots on the same old place,"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "same coat, but a different heart,"
+   }
+  ],
+  "sung": "same coat, but a different heart,"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then tell me why I can't tell us apart!"
+   }
+  ],
+  "sung": "then tell me why I can't tell us apart!"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Same uniform!)"
+   }
+  ],
+  "sung": "Same uniform... (Same uniform!)"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...different face."
+   }
+  ],
+  "sung": "...different face."
+ },
+ {
+  "id": 43,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I picked at the patch tonight."
+   }
+  ],
+  "sung": "I picked at the patch tonight."
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Why?"
+   }
+  ],
+  "sung": "Why?"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It was coming loose. And underneath..."
+   }
+  ],
+  "sung": "It was coming loose. And underneath..."
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What?"
+   }
+  ],
+  "sung": "What?"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The old crest. They cut it off, but it's still there. In the stitch holes. Like a ghost."
+   }
+  ],
+  "sung": "The old crest. They cut it off, but it's still there. In the stitch holes. Like a ghost."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Sew it back down."
+   }
+  ],
+  "sung": "...Sew it back down."
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What's the difference, sis? Say it slowly. Say it plain."
+   }
+  ],
+  "sung": "What's the difference, sis? Say it slowly. Say it plain."
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "We're the good ones."
+   },
+   {
+    "voice": "male",
+    "text": "Did he know he wasn't? Did he ever feel the shame?"
+   }
+  ],
+  "sung": "We're the good ones. Did he know he wasn't? Did he ever feel the shame?"
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He was a monster."
+   },
+   {
+    "voice": "male",
+    "text": "Was he born one? Or did somebody fix his collar?"
+   }
+  ],
+  "sung": "He was a monster. Was he born one? Or did somebody fix his collar?"
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That's not fair."
+   },
+   {
+    "voice": "male",
+    "text": "Did somebody say \"it's only wool,\" and make him taller?"
+   }
+  ],
+  "sung": "That's not fair. Did somebody say \"it's only wool,\" and make him taller?"
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother—"
+   },
+   {
+    "voice": "male",
+    "text": "Every Sunday, sis, the bell, the square, the knees, the stone,"
+   }
+  ],
+  "sung": "Brother— Every Sunday, sis, the bell, the square, the knees, the stone,"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I didn't ask them to."
+   },
+   {
+    "voice": "male",
+    "text": "You never told them not to. Not one Sunday. Not one."
+   }
+  ],
+  "sung": "I didn't ask them to. You never told them not to. Not one Sunday. Not one."
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They're not ready."
+   },
+   {
+    "voice": "male",
+    "text": "Were we ready, the day you stood up in the square?"
+   }
+  ],
+  "sung": "They're not ready. Were we ready, the day you stood up in the square?"
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That was different."
+   },
+   {
+    "voice": "male",
+    "text": "Yeah. The difference is now you're up there."
+   }
+  ],
+  "sung": "That was different. Yeah. The difference is now you're up there."
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform, different face,"
+   }
+  ],
+  "sung": "Same uniform, different face,"
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "same boots on the same old place,"
+   }
+  ],
+  "sung": "same boots on the same old place,"
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "same coat, but a different heart,"
+   }
+  ],
+  "sung": "same coat, but a different heart,"
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then tell me why I can't tell us apart!"
+   }
+  ],
+  "sung": "then tell me why I can't tell us apart!"
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Same uniform!)"
+   }
+  ],
+  "sung": "Same uniform... (Same uniform!)"
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...same face."
+   }
+  ],
+  "sung": "...same face."
+ },
+ {
+  "id": 63,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Sew it down."
+   }
+  ],
+  "sung": "Sew it down."
+ },
+ {
+  "id": 64,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Yes, sister."
+   }
+  ],
+  "sung": "...Yes, sister."
+ }
+]

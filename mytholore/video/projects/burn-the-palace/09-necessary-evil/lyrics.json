@@ -1,0 +1,797 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "You want to know why?"
+   }
+  ],
+  "sung": "You want to know why?"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I want to know how many."
+   }
+  ],
+  "sung": "I want to know how many."
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The Old Man's army's in the valley, and they've bought a thousand more,"
+   }
+  ],
+  "sung": "The Old Man's army's in the valley, and they've bought a thousand more,"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "hired swords from over the mountains who have never lost a war,"
+   }
+  ],
+  "sung": "hired swords from over the mountains who have never lost a war,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and they're camped beneath the walls with a list, and I have read it through:"
+   }
+  ],
+  "sung": "and they're camped beneath the walls with a list, and I have read it through:"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "eleven thousand names on it, and at the top, it's me and you,"
+   }
+  ],
+  "sung": "eleven thousand names on it, and at the top, it's me and you,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the bakers and the dockers and the boy who rings the bell,"
+   }
+  ],
+  "sung": "and the bakers and the dockers and the boy who rings the bell,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and every face that stood that Sunday, every one of them as well,"
+   }
+  ],
+  "sung": "and every face that stood that Sunday, every one of them as well,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and if those gates come open there'll be nobody left to care,"
+   }
+  ],
+  "sung": "and if those gates come open there'll be nobody left to care,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "there'll be eleven thousand empty chairs, and the Old Man back up there,"
+   }
+  ],
+  "sung": "there'll be eleven thousand empty chairs, and the Old Man back up there,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so yes, I took the baker. Yes, I took his flour and his keys,"
+   }
+  ],
+  "sung": "so yes, I took the baker. Yes, I took his flour and his keys,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "yes, there are three hundred in the cells, and yes, they're on their knees,"
+   }
+  ],
+  "sung": "yes, there are three hundred in the cells, and yes, they're on their knees,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause three hundred is a number, and eleven thousand's a grave,"
+   }
+  ],
+  "sung": "'cause three hundred is a number, and eleven thousand's a grave,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I can do the arithmetic, brother. I know who I'm trying to save."
+   }
+  ],
+  "sung": "and I can do the arithmetic, brother. I know who I'm trying to save."
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "You want clean hands? Clean hands are easy, love, you just never touch a thing,"
+   }
+  ],
+  "sung": "You want clean hands? Clean hands are easy, love, you just never touch a thing,"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "clean hands are what you get from kneeling for a king..."
+   }
+  ],
+  "sung": "clean hands are what you get from kneeling for a king..."
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "So call me a monster, I'll answer to the name,"
+   }
+  ],
+  "sung": "So call me a monster, I'll answer to the name,"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'll carry every list, I'll carry every flame,"
+   }
+  ],
+  "sung": "I'll carry every list, I'll carry every flame,"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "somebody has to stand between the city and the dark,"
+   }
+  ],
+  "sung": "somebody has to stand between the city and the dark,"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "somebody has to strike the match and live with the mark,"
+   }
+  ],
+  "sung": "somebody has to strike the match and live with the mark,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Necessary evil! (Necessary!)"
+   }
+  ],
+  "sung": "Necessary evil! (Necessary!)"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'll be the evil so the children never see it,"
+   }
+  ],
+  "sung": "I'll be the evil so the children never see it,"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "necessary evil..."
+   }
+  ],
+  "sung": "necessary evil..."
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...and God knows I believe it."
+   }
+  ],
+  "sung": "...and God knows I believe it."
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I hear you, God, I hear you, and the numbers make me sick,"
+   }
+  ],
+  "sung": "And I hear you, God, I hear you, and the numbers make me sick,"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause the numbers make sense, sis, and that's exactly the trick,"
+   }
+  ],
+  "sung": "'cause the numbers make sense, sis, and that's exactly the trick,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause the Old Man had a number, and the Old Man had a reason,"
+   }
+  ],
+  "sung": "'cause the Old Man had a number, and the Old Man had a reason,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every list he ever printed had a war, a threat, a treason,"
+   }
+  ],
+  "sung": "every list he ever printed had a war, a threat, a treason,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and he stood up on that balcony, and I bet he believed"
+   }
+  ],
+  "sung": "and he stood up on that balcony, and I bet he believed"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "that he was holding back the dark, that he was the one who grieved,"
+   }
+  ],
+  "sung": "that he was holding back the dark, that he was the one who grieved,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and a necessary evil's still an evil, call it what you like,"
+   }
+  ],
+  "sung": "and a necessary evil's still an evil, call it what you like,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and who decides what's necessary? Who decides it's time to strike?"
+   }
+  ],
+  "sung": "and who decides what's necessary? Who decides it's time to strike?"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The one up in the stone chair. And the one up in the coat."
+   }
+  ],
+  "sung": "The one up in the stone chair. And the one up in the coat."
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I'm the coat, sis. I'm the coat. And you're the chair. And it's the same vote."
+   }
+  ],
+  "sung": "And I'm the coat, sis. I'm the coat. And you're the chair. And it's the same vote."
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It's the same thing with a different face, it's the same thing with a different name,"
+   }
+  ],
+  "sung": "It's the same thing with a different face, it's the same thing with a different name,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I've done it. Every door. So don't tell me I'm not to blame."
+   }
+  ],
+  "sung": "and I've done it. Every door. So don't tell me I'm not to blame."
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "So call me a monster, I'll answer to the name,"
+   }
+  ],
+  "sung": "So call me a monster, I'll answer to the name,"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'll carry every list, I'll carry every flame,"
+   }
+  ],
+  "sung": "I'll carry every list, I'll carry every flame,"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "somebody has to stand between the city and the dark,"
+   }
+  ],
+  "sung": "somebody has to stand between the city and the dark,"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "somebody has to strike the match and live with the mark,"
+   }
+  ],
+  "sung": "somebody has to strike the match and live with the mark,"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Necessary evil! (Necessary!)"
+   }
+  ],
+  "sung": "Necessary evil! (Necessary!)"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'll be the evil so the children never see it,"
+   }
+  ],
+  "sung": "I'll be the evil so the children never see it,"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "necessary evil..."
+   }
+  ],
+  "sung": "necessary evil..."
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...and God knows I believe it."
+   }
+  ],
+  "sung": "...and God knows I believe it."
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Then you sit in it."
+   }
+  ],
+  "sung": "Then you sit in it."
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What?"
+   }
+  ],
+  "sung": "What?"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chair. Go on. Sit in it. Here. Tonight."
+   }
+  ],
+  "sung": "The chair. Go on. Sit in it. Here. Tonight."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "You decide. Eleven thousand, or three hundred. You choose."
+   }
+  ],
+  "sung": "You decide. Eleven thousand, or three hundred. You choose."
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...No?"
+   }
+  ],
+  "sung": "...No?"
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Then don't tell me how heavy it is."
+   }
+  ],
+  "sung": "Then don't tell me how heavy it is."
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Every night I set the type, and every name is one I weigh,"
+   }
+  ],
+  "sung": "Every night I set the type, and every name is one I weigh,"
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and do you sleep?"
+   },
+   {
+    "voice": "female",
+    "text": "I haven't slept since the night the palace burned away,"
+   }
+  ],
+  "sung": "and do you sleep? I haven't slept since the night the palace burned away,"
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then stop."
+   },
+   {
+    "voice": "female",
+    "text": "And then what? Open the gates? Hand him back the keys?"
+   }
+  ],
+  "sung": "then stop. And then what? Open the gates? Hand him back the keys?"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I don't know."
+   },
+   {
+    "voice": "female",
+    "text": "You don't know. That's the luxury of the ones on their knees."
+   }
+  ],
+  "sung": "I don't know. You don't know. That's the luxury of the ones on their knees."
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That's not fair."
+   },
+   {
+    "voice": "female",
+    "text": "It's not fair. Nothing's fair. Fair burned down with the hall."
+   }
+  ],
+  "sung": "That's not fair. It's not fair. Nothing's fair. Fair burned down with the hall."
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Dad would hate this."
+   },
+   {
+    "voice": "female",
+    "text": "Dad is dead, because he stood up once, and that was all."
+   }
+  ],
+  "sung": "Dad would hate this. Dad is dead, because he stood up once, and that was all."
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He stood up once, alone, and they took him, and the square went home to eat,"
+   }
+  ],
+  "sung": "He stood up once, alone, and they took him, and the square went home to eat,"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...and you won't let that happen twice."
+   },
+   {
+    "voice": "female",
+    "text": "Not while I'm on my feet."
+   }
+  ],
+  "sung": "...and you won't let that happen twice. Not while I'm on my feet."
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "So call it what you want to..."
+   },
+   {
+    "voice": "female",
+    "text": "call it evil, call it me,"
+   }
+  ],
+  "sung": "So call it what you want to... call it evil, call it me,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'll call it what it is."
+   },
+   {
+    "voice": "female",
+    "text": "Then call it."
+   },
+   {
+    "voice": "male",
+    "text": "...Necessary. Maybe."
+   }
+  ],
+  "sung": "I'll call it what it is. Then call it. ...Necessary. Maybe."
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "So call me a monster, I'll answer to the name,"
+   }
+  ],
+  "sung": "So call me a monster, I'll answer to the name,"
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'll carry every list, I'll carry every flame,"
+   }
+  ],
+  "sung": "I'll carry every list, I'll carry every flame,"
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "somebody has to stand between the city and the dark,"
+   }
+  ],
+  "sung": "somebody has to stand between the city and the dark,"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "somebody has to strike the match and live with the mark,"
+   }
+  ],
+  "sung": "somebody has to strike the match and live with the mark,"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Necessary evil! (Necessary!)"
+   }
+  ],
+  "sung": "Necessary evil! (Necessary!)"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'll be the evil so the children never see it,"
+   }
+  ],
+  "sung": "I'll be the evil so the children never see it,"
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "necessary evil..."
+   }
+  ],
+  "sung": "necessary evil..."
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...and God, I need to believe it."
+   }
+  ],
+  "sung": "...and God, I need to believe it."
+ },
+ {
+  "id": 69,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Somebody has to."
+   }
+  ],
+  "sung": "Somebody has to."
+ }
+]

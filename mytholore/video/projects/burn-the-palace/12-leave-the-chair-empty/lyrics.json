@@ -1,0 +1,884 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "This is every list. Every name I ever set."
+   }
+  ],
+  "sung": "This is every list. Every name I ever set."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...There's one more at the bottom."
+   }
+  ],
+  "sung": "...There's one more at the bottom."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Mine."
+   }
+  ],
+  "sung": "Mine."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I came down from the balcony, and I didn't go back up,"
+   }
+  ],
+  "sung": "I came down from the balcony, and I didn't go back up,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I left the keys upon the rail, I left the seal, I left the cup,"
+   }
+  ],
+  "sung": "I left the keys upon the rail, I left the seal, I left the cup,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I went down to the cellar, and I fired up the press,"
+   }
+  ],
+  "sung": "and I went down to the cellar, and I fired up the press,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I printed every list we ever made. Not one name less."
+   }
+  ],
+  "sung": "and I printed every list we ever made. Not one name less."
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Three thousand names, I set them all, from dark to rising sun,"
+   }
+  ],
+  "sung": "Three thousand names, I set them all, from dark to rising sun,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I didn't read them backwards. I read every single one,"
+   }
+  ],
+  "sung": "and I didn't read them backwards. I read every single one,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I said each one out loud, and not a single one the same,"
+   }
+  ],
+  "sung": "and I said each one out loud, and not a single one the same,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "a father, a brother, a baker, every one of them a name,"
+   }
+  ],
+  "sung": "a father, a brother, a baker, every one of them a name,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and at the bottom of the last page, I set one more. Just one."
+   }
+  ],
+  "sung": "and at the bottom of the last page, I set one more. Just one."
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In my father's type, the way he taught me, slow, the way it's done:"
+   }
+  ],
+  "sung": "In my father's type, the way he taught me, slow, the way it's done:"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "my name. On my list. And I laid them on the stone,"
+   }
+  ],
+  "sung": "my name. On my list. And I laid them on the stone,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I stood there, like Dad stood there. And I didn't stand alone."
+   }
+  ],
+  "sung": "and I stood there, like Dad stood there. And I didn't stand alone."
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No more balcony, no more bell at noon,"
+   }
+  ],
+  "sung": "No more balcony, no more bell at noon,"
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no more knocking at three a.m., no more lamps across the room,"
+   }
+  ],
+  "sung": "no more knocking at three a.m., no more lamps across the room,"
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "no one up above us..."
+   },
+   {
+    "voice": "choir",
+    "text": "(No more!)"
+   }
+  ],
+  "sung": "no one up above us... (No more!)"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave it standing in the rain,"
+   }
+  ],
+  "sung": "Leave it standing in the rain,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the children climb up on it,"
+   }
+  ],
+  "sung": "let the children climb up on it,"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the stone forget its name,"
+   }
+  ],
+  "sung": "let the stone forget its name,"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "let it sit there in the square, where everybody's gotta see"
+   }
+  ],
+  "sung": "let it sit there in the square, where everybody's gotta see"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "what a chair looks like with nobody in it..."
+   }
+  ],
+  "sung": "what a chair looks like with nobody in it..."
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...free."
+   }
+  ],
+  "sung": "...free."
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)"
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and leave it be."
+   }
+  ],
+  "sung": "...and leave it be."
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then we went up to the balcony with every rope the dockers had,"
+   }
+  ],
+  "sung": "Then we went up to the balcony with every rope the dockers had,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and a hundred hands below us, every forge boy, every lad,"
+   }
+  ],
+  "sung": "and a hundred hands below us, every forge boy, every lad,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and we dragged it down the hill on logs, and the whole town pulled the line,"
+   }
+  ],
+  "sung": "and we dragged it down the hill on logs, and the whole town pulled the line,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and we set it in the middle of the square, where we knelt, where the cobbles shine,"
+   }
+  ],
+  "sung": "and we set it in the middle of the square, where we knelt, where the cobbles shine,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I picked my forge hammer up, the one from the door, the one from the war,"
+   }
+  ],
+  "sung": "and I picked my forge hammer up, the one from the door, the one from the war,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I swung it at the stone with everything I had, and then some more,"
+   }
+  ],
+  "sung": "and I swung it at the stone with everything I had, and then some more,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it rang out like a bell. And it didn't even chip. Not a crack. Not a seam."
+   }
+  ],
+  "sung": "and it rang out like a bell. And it didn't even chip. Not a crack. Not a seam."
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I laughed until I cried, 'cause I finally saw it clean:"
+   }
+  ],
+  "sung": "And I laughed until I cried, 'cause I finally saw it clean:"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you don't smash a throne. You leave it. Leave it empty in the rain,"
+   }
+  ],
+  "sung": "you don't smash a throne. You leave it. Leave it empty in the rain,"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "till it's only stone again, and the stone forgets its name."
+   }
+  ],
+  "sung": "till it's only stone again, and the stone forgets its name."
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I put the hammer down. The first time since I was ten."
+   }
+  ],
+  "sung": "So I put the hammer down. The first time since I was ten."
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I walked back to my sister. And I stood beside her again."
+   }
+  ],
+  "sung": "And I walked back to my sister. And I stood beside her again."
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave it standing in the rain,"
+   }
+  ],
+  "sung": "Leave it standing in the rain,"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the children climb up on it,"
+   }
+  ],
+  "sung": "let the children climb up on it,"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the stone forget its name,"
+   }
+  ],
+  "sung": "let the stone forget its name,"
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "let it sit there in the square, where everybody's gotta see"
+   }
+  ],
+  "sung": "let it sit there in the square, where everybody's gotta see"
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "what a chair looks like with nobody in it..."
+   }
+  ],
+  "sung": "what a chair looks like with nobody in it..."
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...free."
+   }
+  ],
+  "sung": "...free."
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)"
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and leave it be."
+   }
+  ],
+  "sung": "...and leave it be."
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Do you think they'll forgive you?"
+   }
+  ],
+  "sung": "Do you think they'll forgive you?"
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No."
+   }
+  ],
+  "sung": "No."
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Do you want them to?"
+   }
+  ],
+  "sung": "Do you want them to?"
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I want them to decide. Not me. That's the whole point."
+   }
+  ],
+  "sung": "I want them to decide. Not me. That's the whole point."
+ },
+ {
+  "id": 53,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...I don't forgive you either."
+   }
+  ],
+  "sung": "...I don't forgive you either."
+ },
+ {
+  "id": 54,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I know."
+   }
+  ],
+  "sung": "I know."
+ },
+ {
+  "id": 55,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm still standing here."
+   }
+  ],
+  "sung": "I'm still standing here."
+ },
+ {
+  "id": 56,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Two."
+   }
+  ],
+  "sung": "...Two."
+ },
+ {
+  "id": 57,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Two."
+   }
+  ],
+  "sung": "Two."
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And the council's a disaster, and a vote takes half a year,"
+   }
+  ],
+  "sung": "And the council's a disaster, and a vote takes half a year,"
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the dockers shout the merchants down, and nobody's in charge here,"
+   }
+  ],
+  "sung": "and the dockers shout the merchants down, and nobody's in charge here,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and it's slow, and it's loud, and it's ugly, and it's ours,"
+   }
+  ],
+  "sung": "and it's slow, and it's loud, and it's ugly, and it's ours,"
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the kids climb on the chair, and play at kings and queens for hours,"
+   }
+  ],
+  "sung": "and the kids climb on the chair, and play at kings and queens for hours,"
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "then they get bored, and they jump off."
+   },
+   {
+    "voice": "male",
+    "text": "And it's Sunday."
+   },
+   {
+    "voice": "female",
+    "text": "And it's noon."
+   }
+  ],
+  "sung": "then they get bored, and they jump off. And it's Sunday. And it's noon."
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the bell swings out of habit, the same rope, the same old tune,"
+   }
+  ],
+  "sung": "And the bell swings out of habit, the same rope, the same old tune,"
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the widow from the corner starts to bend..."
+   },
+   {
+    "voice": "male",
+    "text": "and then she stops,"
+   }
+  ],
+  "sung": "and the widow from the corner starts to bend... and then she stops,"
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and she looks around the square,"
+   },
+   {
+    "voice": "male",
+    "text": "and she laughs,"
+   },
+   {
+    "voice": "female",
+    "text": "and her shawl drops,"
+   }
+  ],
+  "sung": "and she looks around the square, and she laughs, and her shawl drops,"
+ },
+ {
+  "id": 66,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and she stands back up, and nobody's up there, nobody on the stair,"
+   }
+  ],
+  "sung": "and she stands back up, and nobody's up there, nobody on the stair,"
+ },
+ {
+  "id": 67,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "just the stone and the rain... and the empty chair."
+   }
+  ],
+  "sung": "just the stone and the rain... and the empty chair."
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)"
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave it standing in the rain,"
+   }
+  ],
+  "sung": "Leave it standing in the rain,"
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the children climb up on it,"
+   }
+  ],
+  "sung": "let the children climb up on it,"
+ },
+ {
+  "id": 71,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the stone forget its name,"
+   }
+  ],
+  "sung": "let the stone forget its name,"
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "let it sit there in the square, where everybody's gotta see"
+   }
+  ],
+  "sung": "let it sit there in the square, where everybody's gotta see"
+ },
+ {
+  "id": 73,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "what a chair looks like with nobody in it..."
+   }
+  ],
+  "sung": "what a chair looks like with nobody in it..."
+ },
+ {
+  "id": 74,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...free!"
+   }
+  ],
+  "sung": "...free!"
+ },
+ {
+  "id": 75,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)"
+ },
+ {
+  "id": 76,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and leave it be."
+   }
+  ],
+  "sung": "...and leave it be."
+ },
+ {
+  "id": 77,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A chair's just a chair."
+   }
+  ],
+  "sung": "A chair's just a chair."
+ },
+ {
+  "id": 78,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...when nobody kneels."
+   }
+  ],
+  "sung": "...when nobody kneels."
+ }
+]

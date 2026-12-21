@@ -25,6 +25,15 @@ def ts(t): ms = round(t * 1000); return f"{ms // 3600000:02d}:{ms // 60000 % 60:
     f"{i}\n{ts(c['start'])} --> {ts(c['end'])}\n{' '.join(p['text'] for p in c['parts']).replace(chr(10), ' ')}\n" for i, c in enumerate(cards, 1)), encoding="utf-8")
 
 # 2. Cards: when each one is on screen, and how it moves
+by_id = {c["id"]: c for c in cards}                   # "groups": lines shown together as one card, such as the two lines of a fast rap couplet
+for g in conf.get("groups", []):
+    cs = [by_id[i] for i in g]; parts, words = [], []
+    for c in cs:
+        if parts and [p["text"] for p in c["parts"]] == [p["text"] for p in cs[cs.index(c) - 1]["parts"]]: continue     # the same words again: show them once
+        parts += c["parts"]; words += c.get("words") or []
+    first = {**cs[0], "parts": parts, "end": cs[-1]["end"], "words": words}
+    for c in cs: cards.remove(c)
+    cards.append(first)
 if conf.get("title"): cards.append({"section": "title", "parts": [{"voice": "both", "text": conf["title"]["text"]}], **conf["title"]})
 cards.sort(key=lambda c: c["start"])
 WEAK = set("a an the and but or of in on at to for from with my your his her i i'm it's that who".split())     # bad words to end a row on
@@ -33,7 +42,7 @@ def wrap(parts):                                      # balanced rows, breaking 
     out = []
     for p in parts:
         if "\n" in p["text"]: out += [{"voice": p["voice"], "text": l.strip()} for l in p["text"].split("\n")]; continue     # broken by hand
-        words = p["text"].rstrip(",;").split(); n = len(p["text"]); rows = min(2 if ROW < n <= 76 else -(-n // 36), len(words)); best = None
+        words = p["text"].rstrip(",;").split(); n = len(p["text"]); rows = min(1 if n <= ROW else 2 if n <= max(76, 2 * ROW) else -(-n // max(36, ROW)), len(words)); best = None
         for cuts in itertools.combinations(range(1, len(words)), rows - 1):
             edges = [0, *cuts, len(words)]; lines = [" ".join(words[a:b]) for a, b in zip(edges, edges[1:])]
             cost = max(map(len, lines)) - sum(8 for l in lines[:-1] if l[-1] in ",.;:?!") + sum(8 for l in lines[:-1] if l.split()[-1].lower() in WEAK)
@@ -83,7 +92,7 @@ for i, c in enumerate(cards):
         dx, dy = own.get("shift", [0, 0]); card["area"]["x"] += dx; card["area"]["y"] += dy; fade = own.get("fade", fade)
         card |= {"look": look, "motion": own.get("motion", card["motion"]), "scale": own.get("scale", card["scale"])}
     if fx:
-        n = len(" ".join(p["text"] for p in c["parts"]).split()); at = c.get("words") or [c["start"] + (c["end"] - c["start"]) * .8 * k / n for k in range(n)]
+        n = len(" ".join(p["text"] for p in c["parts"]).split()); at = [c["start"]] * n if fx.get("whole") else c.get("words") or [c["start"] + (c["end"] - c["start"]) * .8 * k / n for k in range(n)]
         at, fx = together(list(at), f1 / FPS - out_s, fx); fx = in_time(fx, at[-1], f1 / FPS - out_s, out_s)
         card |= {"letters": {**fx, "out_s": round(out_s, 3)}, "words": [round(max(x - f0 / FPS - .06, 0), 3) for x in at]}
         if "scale" in fx: card["scale"] = fx["scale"]

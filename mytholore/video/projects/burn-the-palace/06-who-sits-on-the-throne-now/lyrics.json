@@ -1,0 +1,785 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So. We won."
+   }
+  ],
+  "sung": "So. We won."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Now what?"
+   }
+  ],
+  "sung": "...Now what?"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Day one, every street is singing, there's wine in every fountain,"
+   }
+  ],
+  "sung": "Day one, every street is singing, there's wine in every fountain,"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's a drunk band playing marches, and they're marching up the mountain,"
+   }
+  ],
+  "sung": "there's a drunk band playing marches, and they're marching up the mountain,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "day two, somebody's looted the mill, and there's flour in the drain,"
+   }
+  ],
+  "sung": "day two, somebody's looted the mill, and there's flour in the drain,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "day three, the dockers want a council, and the merchants want the same,"
+   }
+  ],
+  "sung": "day three, the dockers want a council, and the merchants want the same,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but a different council, with a different flag, and a different set of rules,"
+   }
+  ],
+  "sung": "but a different council, with a different flag, and a different set of rules,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the students want a manifesto, and the soldiers want their dues,"
+   }
+  ],
+  "sung": "and the students want a manifesto, and the soldiers want their dues,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man's officers are in the hills, and they've got guns, so people say,"
+   }
+  ],
+  "sung": "and the Old Man's officers are in the hills, and they've got guns, so people say,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the bakers are on strike, and nobody's been paid since yesterday,"
+   }
+  ],
+  "sung": "and the bakers are on strike, and nobody's been paid since yesterday,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm walking round with a hammer, and I'm everybody's friend,"
+   }
+  ],
+  "sung": "and I'm walking round with a hammer, and I'm everybody's friend,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and everybody stops me in the street to ask me \"where's the end?\""
+   }
+  ],
+  "sung": "and everybody stops me in the street to ask me \"where's the end?\""
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I don't know, I'm a blacksmith, I know fire and I know steel,"
+   }
+  ],
+  "sung": "and I don't know, I'm a blacksmith, I know fire and I know steel,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "we were good at tearing down. Nobody taught us how to build."
+   }
+  ],
+  "sung": "we were good at tearing down. Nobody taught us how to build."
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "We tore it down, we burned it bright,"
+   }
+  ],
+  "sung": "We tore it down, we burned it bright,"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "but nobody told us what comes after the night..."
+   }
+  ],
+  "sung": "but nobody told us what comes after the night..."
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "Who sits on the throne now? (Who? Who?)"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The king is gone, and the palace burned,"
+   }
+  ],
+  "sung": "The king is gone, and the palace burned,"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "who sits on the throne now? (Who? Who?)"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the whole square's looking where the Old Man turned,"
+   }
+  ],
+  "sung": "and the whole square's looking where the Old Man turned,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "somebody's gotta stand up there, somebody's gotta say \"I'm here,\""
+   }
+  ],
+  "sung": "somebody's gotta stand up there, somebody's gotta say \"I'm here,\""
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "who sits on the throne now?"
+   }
+  ],
+  "sung": "who sits on the throne now?"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Who?)"
+   }
+  ],
+  "sung": "(Who?)"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The council meets in the old exchange, and they shout from noon till dark,"
+   }
+  ],
+  "sung": "The council meets in the old exchange, and they shout from noon till dark,"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "there's a motion on the motion, and a fistfight in the park,"
+   }
+  ],
+  "sung": "there's a motion on the motion, and a fistfight in the park,"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the bread's run out on the east side, there's a riot at the mill,"
+   }
+  ],
+  "sung": "and the bread's run out on the east side, there's a riot at the mill,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a mother held her baby up to me and said \"who pays the bill?\""
+   }
+  ],
+  "sung": "and a mother held her baby up to me and said \"who pays the bill?\""
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and they come to me at midnight, every faction, hat in hand,"
+   }
+  ],
+  "sung": "and they come to me at midnight, every faction, hat in hand,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "\"you're the one they'll listen to, you're the one who made them stand,\""
+   }
+  ],
+  "sung": "\"you're the one they'll listen to, you're the one who made them stand,\""
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "\"just for now. Just till the spring. Just till the bread comes back, and calm,"
+   }
+  ],
+  "sung": "\"just for now. Just till the spring. Just till the bread comes back, and calm,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "then we'll vote. We'll write it down. We'll sign it, palm to palm.\""
+   }
+  ],
+  "sung": "then we'll vote. We'll write it down. We'll sign it, palm to palm.\""
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I know how it sounds. I know it. I'm a printer, I've read it all,"
+   }
+  ],
+  "sung": "And I know how it sounds. I know it. I'm a printer, I've read it all,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every tyrant in the books started out by answering a call,"
+   }
+  ],
+  "sung": "every tyrant in the books started out by answering a call,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "but the baby's still crying, and the mill's still black with smoke,"
+   }
+  ],
+  "sung": "but the baby's still crying, and the mill's still black with smoke,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so I say yes. Just for now. Until. And that's the joke."
+   }
+  ],
+  "sung": "so I say yes. Just for now. Until. And that's the joke."
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "Who sits on the throne now? (Who? Who?)"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The king is gone, and the palace burned,"
+   }
+  ],
+  "sung": "The king is gone, and the palace burned,"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "who sits on the throne now? (Who? Who?)"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the whole square's looking where the Old Man turned,"
+   }
+  ],
+  "sung": "and the whole square's looking where the Old Man turned,"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "somebody's gotta stand up there, somebody's gotta say \"I'm here,\""
+   }
+  ],
+  "sung": "somebody's gotta stand up there, somebody's gotta say \"I'm here,\""
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "who sits on the throne now?"
+   }
+  ],
+  "sung": "who sits on the throne now?"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Who?)"
+   }
+  ],
+  "sung": "(Who?)"
+ },
+ {
+  "id": 43,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Who put that there?"
+   }
+  ],
+  "sung": "Who put that there?"
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The dockers. They scrubbed off the soot. They said I need somewhere to sit."
+   }
+  ],
+  "sung": "The dockers. They scrubbed off the soot. They said I need somewhere to sit."
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There's a hundred chairs in the city."
+   }
+  ],
+  "sung": "There's a hundred chairs in the city."
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I've been standing for a year, brother. My feet hurt."
+   }
+  ],
+  "sung": "I've been standing for a year, brother. My feet hurt."
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...It's just a chair."
+   }
+  ],
+  "sung": "...It's just a chair."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It's just a chair."
+   }
+  ],
+  "sung": "It's just a chair."
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And she sits. And it's quiet. And the stone's still warm from the fire,"
+   }
+  ],
+  "sung": "And she sits. And it's quiet. And the stone's still warm from the fire,"
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and it's colder than I thought, and it's higher, so much higher,"
+   }
+  ],
+  "sung": "and it's colder than I thought, and it's higher, so much higher,"
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you can see the whole square from it."
+   },
+   {
+    "voice": "female",
+    "text": "Every street, every lane,"
+   }
+  ],
+  "sung": "you can see the whole square from it. Every street, every lane,"
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every roof."
+   },
+   {
+    "voice": "female",
+    "text": "Every window. Every door that's locked again,"
+   }
+  ],
+  "sung": "every roof. Every window. Every door that's locked again,"
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you can see who's in the market."
+   },
+   {
+    "voice": "female",
+    "text": "You can see who's out at night,"
+   }
+  ],
+  "sung": "you can see who's in the market. You can see who's out at night,"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "that's how he did it, isn't it? Sat up here and kept us all in sight."
+   }
+  ],
+  "sung": "that's how he did it, isn't it? Sat up here and kept us all in sight."
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No. He saw a number. I see faces. I see you."
+   }
+  ],
+  "sung": "No. He saw a number. I see faces. I see you."
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And then the bell."
+   },
+   {
+    "voice": "female",
+    "text": "It's Sunday."
+   },
+   {
+    "voice": "male",
+    "text": "It's noon."
+   },
+   {
+    "voice": "female",
+    "text": "I didn't ask them to—"
+   }
+  ],
+  "sung": "And then the bell. It's Sunday. It's noon. I didn't ask them to—"
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "but the square is full of people, and the bell's a beating drum,"
+   }
+  ],
+  "sung": "but the square is full of people, and the bell's a beating drum,"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and nobody called them here... and still, they come."
+   }
+  ],
+  "sung": "and nobody called them here... and still, they come."
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "Who sits on the throne now? (Who? Who?)"
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The king is gone, and the palace burned,"
+   }
+  ],
+  "sung": "The king is gone, and the palace burned,"
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "who sits on the throne now? (Who? Who?)"
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the whole square's looking where the Old Man turned,"
+   }
+  ],
+  "sung": "and the whole square's looking where the Old Man turned,"
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "somebody had to stand up there, somebody had to say \"I'm here,\""
+   }
+  ],
+  "sung": "somebody had to stand up there, somebody had to say \"I'm here,\""
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "who sits on the throne now?"
+   }
+  ],
+  "sung": "who sits on the throne now?"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Just for now."
+   }
+  ],
+  "sung": "...Just for now."
+ },
+ {
+  "id": 66,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...They're kneeling."
+   }
+  ],
+  "sung": "...They're kneeling."
+ },
+ {
+  "id": 67,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I didn't ask them to."
+   }
+  ],
+  "sung": "I didn't ask them to."
+ },
+ {
+  "id": 68,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then tell them to stand."
+   }
+  ],
+  "sung": "Then tell them to stand."
+ },
+ {
+  "id": 69,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Next week."
+   }
+  ],
+  "sung": "...Next week."
+ }
+]

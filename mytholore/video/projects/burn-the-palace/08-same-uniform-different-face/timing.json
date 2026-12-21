@@ -1,0 +1,1660 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Kneel!"
+   }
+  ],
+  "sung": "Kneel!",
+  "start": 10.72,
+  "end": 11.18,
+  "words": [
+   10.72
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Kneel..."
+   }
+  ],
+  "sung": "Kneel...",
+  "start": 11.18,
+  "end": 12.12,
+  "words": [
+   11.18
+  ],
+  "p": 0.51
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...That was my voice."
+   }
+  ],
+  "sung": "...That was my voice.",
+  "start": 19.36,
+  "end": 20.54,
+  "words": [
+   19.36,
+   19.52,
+   19.68,
+   19.92
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There's no money for new coats, so we wear the ones they left,"
+   }
+  ],
+  "sung": "There's no money for new coats, so we wear the ones they left,",
+  "start": 40.3,
+  "end": 43.36,
+  "words": [
+   40.3,
+   40.82,
+   40.98,
+   41.32,
+   41.52,
+   41.7,
+   42.12,
+   42.2,
+   42.36,
+   42.5,
+   42.66,
+   42.82,
+   42.98
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "we unpicked the Old Man's crest and sewed a patch across the chest,"
+   }
+  ],
+  "sung": "we unpicked the Old Man's crest and sewed a patch across the chest,",
+  "start": 43.36,
+  "end": 45.94,
+  "words": [
+   43.36,
+   43.58,
+   43.68,
+   43.84,
+   44.02,
+   44.34,
+   44.42,
+   44.64,
+   44.8,
+   44.92,
+   45.12,
+   45.38,
+   45.56
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's the chair, our chair, the empty one, the one my sister drew"
+   }
+  ],
+  "sung": "it's the chair, our chair, the empty one, the one my sister drew",
+  "start": 45.94,
+  "end": 48.28,
+  "words": [
+   45.94,
+   46.04,
+   46.18,
+   46.42,
+   46.56,
+   46.78,
+   46.86,
+   47.1,
+   47.38,
+   47.48,
+   47.6,
+   47.82,
+   47.92
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "on the bedsheets on the coffins when the city was brand new,"
+   }
+  ],
+  "sung": "on the bedsheets on the coffins when the city was brand new,",
+  "start": 48.28,
+  "end": 50.92,
+  "words": [
+   48.28,
+   48.44,
+   48.56,
+   49.0,
+   49.24,
+   49.42,
+   49.68,
+   49.86,
+   50.0,
+   50.26,
+   50.5,
+   50.68
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the coat's a bit tight in the shoulders, and the collar's stiff, but it's warm,"
+   }
+  ],
+  "sung": "and the coat's a bit tight in the shoulders, and the collar's stiff, but it's warm,",
+  "start": 50.92,
+  "end": 54.04,
+  "words": [
+   50.92,
+   51.02,
+   51.18,
+   51.48,
+   51.5,
+   51.64,
+   51.82,
+   51.98,
+   52.1,
+   52.52,
+   52.62,
+   52.8,
+   53.12,
+   53.4,
+   53.54,
+   53.72
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the boots were someone else's, and they've learned to hold their form,"
+   }
+  ],
+  "sung": "and the boots were someone else's, and they've learned to hold their form,",
+  "start": 54.04,
+  "end": 56.72,
+  "words": [
+   54.04,
+   54.14,
+   54.2,
+   54.34,
+   54.48,
+   54.86,
+   55.24,
+   55.3,
+   55.5,
+   55.62,
+   55.76,
+   55.92,
+   56.1
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and on Sunday, when the bell rings, I stand at the edge of the square,"
+   }
+  ],
+  "sung": "and on Sunday, when the bell rings, I stand at the edge of the square,",
+  "start": 56.72,
+  "end": 60.0,
+  "words": [
+   56.72,
+   56.72,
+   56.94,
+   57.2,
+   57.38,
+   57.54,
+   57.74,
+   58.14,
+   58.28,
+   58.5,
+   58.64,
+   58.8,
+   58.98,
+   59.14,
+   59.28
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and my men shout \"kneel!\" like the old men shouted, and the people kneel down there,"
+   }
+  ],
+  "sung": "and my men shout \"kneel!\" like the old men shouted, and the people kneel down there,",
+  "start": 60.0,
+  "end": 64.36,
+  "words": [
+   60.0,
+   60.06,
+   60.2,
+   60.44,
+   60.78,
+   61.18,
+   61.38,
+   61.52,
+   61.8,
+   62.02,
+   62.58,
+   62.64,
+   62.8,
+   63.06,
+   63.4,
+   63.68
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and nobody makes them. Nobody's dragged. Nobody's name gets read,"
+   }
+  ],
+  "sung": "and nobody makes them. Nobody's dragged. Nobody's name gets read,",
+  "start": 64.36,
+  "end": 68.54,
+  "words": [
+   64.36,
+   64.4,
+   64.86,
+   65.26,
+   66.0,
+   66.34,
+   66.86,
+   67.28,
+   67.5,
+   67.8
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "they just do it, like a habit, like a prayer inside their head,"
+   }
+  ],
+  "sung": "they just do it, like a habit, like a prayer inside their head,",
+  "start": 68.54,
+  "end": 73.74,
+  "words": [
+   68.54,
+   68.68,
+   68.94,
+   69.36,
+   69.76,
+   69.98,
+   70.28,
+   71.0,
+   71.24,
+   71.64,
+   72.04,
+   72.6,
+   73.02
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and there's one kid, ten, eleven, with his forehead on the stone,"
+   }
+  ],
+  "sung": "and there's one kid, ten, eleven, with his forehead on the stone,",
+  "start": 73.74,
+  "end": 78.94,
+  "words": [
+   73.74,
+   73.84,
+   74.02,
+   74.2,
+   75.0,
+   75.44,
+   76.08,
+   76.34,
+   76.6,
+   77.28,
+   77.66,
+   77.84
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and his eyes come up, and find me... and his eyes are my own."
+   }
+  ],
+  "sung": "and his eyes come up, and find me... and his eyes are my own.",
+  "start": 78.94,
+  "end": 83.1,
+  "words": [
+   78.94,
+   78.94,
+   79.1,
+   79.64,
+   79.94,
+   80.38,
+   80.58,
+   80.96,
+   81.52,
+   81.54,
+   81.78,
+   82.6,
+   82.8,
+   83.22
+  ],
+  "p": 0.66,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It's only wool, it's only thread, it's only brass and dye,"
+   }
+  ],
+  "sung": "It's only wool, it's only thread, it's only brass and dye,",
+  "start": 83.1,
+  "end": 86.64,
+  "words": [
+   83.1,
+   84.22,
+   84.4,
+   84.8,
+   84.9,
+   85.02,
+   85.44,
+   85.54,
+   85.68,
+   86.04,
+   86.3
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then why's that kid in the square got my old look in his eye?"
+   }
+  ],
+  "sung": "then why's that kid in the square got my old look in his eye?",
+  "start": 86.64,
+  "end": 89.6,
+  "words": [
+   86.64,
+   86.74,
+   86.94,
+   87.02,
+   87.22,
+   87.38,
+   87.48,
+   87.78,
+   87.98,
+   88.18,
+   88.34,
+   88.52,
+   88.68,
+   88.86
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform, different face,"
+   }
+  ],
+  "sung": "Same uniform, different face,",
+  "start": 89.6,
+  "end": 91.7,
+  "words": [
+   89.6,
+   89.6,
+   90.28,
+   90.58
+  ],
+  "p": 0.29
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "same boots on the same old place,"
+   }
+  ],
+  "sung": "same boots on the same old place,",
+  "start": 92.0,
+  "end": 94.46,
+  "words": [
+   92.0,
+   92.04,
+   92.42,
+   92.62,
+   92.72,
+   93.02,
+   93.2
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "same coat, but a different heart,"
+   }
+  ],
+  "sung": "same coat, but a different heart,",
+  "start": 94.46,
+  "end": 96.34,
+  "words": [
+   94.46,
+   94.64,
+   95.16,
+   95.24,
+   95.42,
+   95.7
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then tell me why I can't tell us apart!"
+   }
+  ],
+  "sung": "then tell me why I can't tell us apart!",
+  "start": 96.34,
+  "end": 99.78,
+  "words": [
+   96.34,
+   96.56,
+   96.8,
+   97.08,
+   97.5,
+   98.18,
+   98.52,
+   98.74,
+   98.88
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Same uniform!)"
+   }
+  ],
+  "sung": "Same uniform... (Same uniform!)",
+  "start": 99.78,
+  "end": 104.7,
+  "words": [
+   99.78,
+   99.8,
+   101.8,
+   102.34
+  ],
+  "p": 0.46
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...different face."
+   }
+  ],
+  "sung": "...different face.",
+  "start": 108.8,
+  "end": 109.86,
+  "words": [
+   108.8,
+   109.1
+  ],
+  "p": 0.48
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "You're brooding again, I can see it, you've got Dad's line on your brow,"
+   }
+  ],
+  "sung": "You're brooding again, I can see it, you've got Dad's line on your brow,",
+  "start": 109.86,
+  "end": 114.62,
+  "words": [
+   109.86,
+   110.0,
+   110.32,
+   111.04,
+   111.14,
+   111.26,
+   111.56,
+   111.96,
+   112.3,
+   112.5,
+   113.02,
+   113.18,
+   113.44,
+   113.64
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "come here, let me fix your collar. Listen. Listen to me now."
+   }
+  ],
+  "sung": "come here, let me fix your collar. Listen. Listen to me now.",
+  "start": 114.62,
+  "end": 119.4,
+  "words": [
+   114.62,
+   114.64,
+   115.22,
+   115.34,
+   115.6,
+   116.06,
+   116.28,
+   117.12,
+   117.74,
+   117.96,
+   118.44,
+   118.7
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It's a coat. It's wool. It doesn't know who's wearing it, or why,"
+   }
+  ],
+  "sung": "It's a coat. It's wool. It doesn't know who's wearing it, or why,",
+  "start": 119.4,
+  "end": 122.74,
+  "words": [
+   119.4,
+   119.48,
+   119.64,
+   120.04,
+   120.28,
+   120.7,
+   120.88,
+   121.18,
+   121.32,
+   121.54,
+   121.78,
+   122.0,
+   122.18
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "a coat can't choose a side, a coat can't tell the truth or lie,"
+   }
+  ],
+  "sung": "a coat can't choose a side, a coat can't tell the truth or lie,",
+  "start": 122.74,
+  "end": 124.98,
+  "words": [
+   122.74,
+   122.78,
+   122.92,
+   123.2,
+   123.28,
+   123.5,
+   123.74,
+   123.78,
+   123.88,
+   124.12,
+   124.22,
+   124.38,
+   124.54,
+   124.72
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "the difference isn't the stitching, it's the hand inside the sleeve,"
+   }
+  ],
+  "sung": "the difference isn't the stitching, it's the hand inside the sleeve,",
+  "start": 124.98,
+  "end": 127.42,
+  "words": [
+   124.98,
+   125.06,
+   125.3,
+   125.72,
+   125.82,
+   126.38,
+   126.48,
+   126.6,
+   126.78,
+   127.04,
+   127.24
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "the difference is the reason, and the reason's what we believe,"
+   }
+  ],
+  "sung": "the difference is the reason, and the reason's what we believe,",
+  "start": 127.42,
+  "end": 130.12,
+  "words": [
+   127.42,
+   127.58,
+   127.84,
+   128.06,
+   128.24,
+   128.62,
+   128.72,
+   128.88,
+   129.22,
+   129.32,
+   129.5
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "they took Dad for a pamphlet, and we take men who burn the grain,"
+   }
+  ],
+  "sung": "they took Dad for a pamphlet, and we take men who burn the grain,",
+  "start": 130.12,
+  "end": 132.98,
+  "words": [
+   130.12,
+   130.12,
+   130.32,
+   130.7,
+   130.94,
+   131.1,
+   131.52,
+   131.56,
+   131.68,
+   131.94,
+   132.2,
+   132.36,
+   132.52,
+   132.66
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "they knelt the town for glory, and we're keeping off the rain,"
+   }
+  ],
+  "sung": "they knelt the town for glory, and we're keeping off the rain,",
+  "start": 132.98,
+  "end": 135.2,
+  "words": [
+   132.98,
+   133.0,
+   133.16,
+   133.28,
+   133.46,
+   133.6,
+   134.06,
+   134.12,
+   134.5,
+   134.52,
+   134.78,
+   134.9
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the kid? The kid's just scared. Of course he's scared. He's seen a war."
+   }
+  ],
+  "sung": "and the kid? The kid's just scared. Of course he's scared. He's seen a war.",
+  "start": 135.2,
+  "end": 137.96,
+  "words": [
+   135.2,
+   135.28,
+   135.38,
+   135.78,
+   135.86,
+   136.12,
+   136.16,
+   136.52,
+   136.52,
+   136.68,
+   136.88,
+   137.1,
+   137.24,
+   137.34,
+   137.44
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In a year he'll understand what all the coats and lists were for."
+   }
+  ],
+  "sung": "In a year he'll understand what all the coats and lists were for.",
+  "start": 137.96,
+  "end": 140.42,
+  "words": [
+   137.96,
+   137.98,
+   138.1,
+   138.3,
+   138.48,
+   138.88,
+   139.08,
+   139.24,
+   139.36,
+   139.56,
+   139.72,
+   139.86,
+   140.02
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "So a chair's just a chair, love, Dad said it, and a coat is just a coat—"
+   }
+  ],
+  "sung": "So a chair's just a chair, love, Dad said it, and a coat is just a coat—",
+  "start": 140.42,
+  "end": 144.36,
+  "words": [
+   140.42,
+   140.48,
+   140.6,
+   141.0,
+   141.14,
+   141.34,
+   141.82,
+   142.32,
+   142.46,
+   142.72,
+   142.94,
+   143.04,
+   143.16,
+   143.38,
+   143.54,
+   143.7,
+   143.88
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Dad said it's the kneeling makes a throne."
+   }
+  ],
+  "sung": "Dad said it's the kneeling makes a throne.",
+  "start": 144.36,
+  "end": 146.16,
+  "words": [
+   144.36,
+   144.4,
+   144.64,
+   144.86,
+   144.94,
+   145.18,
+   145.46,
+   145.58
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Do up your coat."
+   }
+  ],
+  "sung": "...Do up your coat.",
+  "start": 146.42,
+  "end": 148.26,
+  "words": [
+   146.42,
+   146.52,
+   146.76,
+   146.92
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform, different face,"
+   }
+  ],
+  "sung": "Same uniform, different face,",
+  "start": 148.26,
+  "end": 150.2,
+  "words": [
+   148.26,
+   148.32,
+   149.16,
+   149.28
+  ],
+  "p": 0.33
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "same boots on the same old place,"
+   }
+  ],
+  "sung": "same boots on the same old place,",
+  "start": 150.74,
+  "end": 153.14,
+  "words": [
+   150.74,
+   150.74,
+   151.12,
+   151.34,
+   151.46,
+   151.74,
+   151.92
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "same coat, but a different heart,"
+   }
+  ],
+  "sung": "same coat, but a different heart,",
+  "start": 153.14,
+  "end": 155.08,
+  "words": [
+   153.14,
+   153.36,
+   153.88,
+   153.96,
+   154.14,
+   154.42
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then tell me why I can't tell us apart!"
+   }
+  ],
+  "sung": "then tell me why I can't tell us apart!",
+  "start": 155.08,
+  "end": 158.48,
+  "words": [
+   155.08,
+   155.26,
+   155.54,
+   155.82,
+   156.18,
+   156.88,
+   157.24,
+   157.48,
+   157.62
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Same uniform!)"
+   }
+  ],
+  "sung": "Same uniform... (Same uniform!)",
+  "start": 158.48,
+  "end": 163.42,
+  "words": [
+   158.48,
+   158.5,
+   160.5,
+   161.02
+  ],
+  "p": 0.44
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...different face."
+   }
+  ],
+  "sung": "...different face.",
+  "start": 167.48,
+  "end": 168.62,
+  "words": [
+   167.48,
+   167.78
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 43,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I picked at the patch tonight."
+   }
+  ],
+  "sung": "I picked at the patch tonight.",
+  "start": 179.78,
+  "end": 181.68,
+  "words": [
+   179.78,
+   179.88,
+   180.16,
+   180.34,
+   180.44,
+   180.7
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Why?"
+   }
+  ],
+  "sung": "Why?",
+  "start": 181.68,
+  "end": 181.98,
+  "words": [
+   181.68
+  ],
+  "p": 0.86,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It was coming loose. And underneath..."
+   }
+  ],
+  "sung": "It was coming loose. And underneath...",
+  "start": 182.24,
+  "end": 184.08,
+  "words": [
+   182.24,
+   182.34,
+   182.48,
+   182.74,
+   183.2,
+   183.28
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What?"
+   }
+  ],
+  "sung": "What?",
+  "start": 184.08,
+  "end": 184.42,
+  "words": [
+   184.08
+  ],
+  "p": 0.82,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The old crest. They cut it off, but it's still there. In the stitch holes. Like a ghost."
+   }
+  ],
+  "sung": "The old crest. They cut it off, but it's still there. In the stitch holes. Like a ghost.",
+  "start": 184.42,
+  "end": 189.0,
+  "words": [
+   184.42,
+   184.52,
+   184.76,
+   185.32,
+   185.42,
+   185.58,
+   185.74,
+   186.04,
+   186.2,
+   186.4,
+   186.6,
+   186.94,
+   186.98,
+   187.16,
+   187.44,
+   187.86,
+   188.26,
+   188.36
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Sew it back down."
+   }
+  ],
+  "sung": "...Sew it back down.",
+  "start": 189.0,
+  "end": 190.06,
+  "words": [
+   189.0,
+   189.3,
+   189.48,
+   189.66
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What's the difference, sis? Say it slowly. Say it plain."
+   }
+  ],
+  "sung": "What's the difference, sis? Say it slowly. Say it plain.",
+  "start": 191.48,
+  "end": 194.02,
+  "words": [
+   191.48,
+   191.6,
+   191.72,
+   192.28,
+   192.6,
+   192.84,
+   192.96,
+   193.44,
+   193.48,
+   193.7
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "We're the good ones."
+   },
+   {
+    "voice": "male",
+    "text": "Did he know he wasn't? Did he ever feel the shame?"
+   }
+  ],
+  "sung": "We're the good ones. Did he know he wasn't? Did he ever feel the shame?",
+  "start": 194.02,
+  "end": 197.02,
+  "words": [
+   194.02,
+   194.14,
+   194.26,
+   194.42,
+   194.64,
+   194.78,
+   194.92,
+   195.08,
+   195.26,
+   195.6,
+   195.74,
+   195.9,
+   196.1,
+   196.34,
+   196.5
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He was a monster."
+   },
+   {
+    "voice": "male",
+    "text": "Was he born one? Or did somebody fix his collar?"
+   }
+  ],
+  "sung": "He was a monster. Was he born one? Or did somebody fix his collar?",
+  "start": 197.02,
+  "end": 200.28,
+  "words": [
+   197.02,
+   197.14,
+   197.32,
+   197.5,
+   197.82,
+   197.96,
+   198.1,
+   198.4,
+   198.62,
+   198.8,
+   198.9,
+   199.26,
+   199.52,
+   199.74
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That's not fair."
+   },
+   {
+    "voice": "male",
+    "text": "Did somebody say \"it's only wool,\" and make him taller?"
+   }
+  ],
+  "sung": "That's not fair. Did somebody say \"it's only wool,\" and make him taller?",
+  "start": 200.28,
+  "end": 204.08,
+  "words": [
+   200.28,
+   200.4,
+   200.54,
+   201.16,
+   201.16,
+   201.5,
+   201.8,
+   202.0,
+   202.2,
+   202.54,
+   202.88,
+   203.04,
+   203.2
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother—"
+   },
+   {
+    "voice": "male",
+    "text": "Every Sunday, sis, the bell, the square, the knees, the stone,"
+   }
+  ],
+  "sung": "Brother— Every Sunday, sis, the bell, the square, the knees, the stone,",
+  "start": 204.08,
+  "end": 206.88,
+  "words": [
+   204.08,
+   204.26,
+   204.42,
+   204.76,
+   205.04,
+   205.12,
+   205.5,
+   205.56,
+   206.0,
+   206.1,
+   206.46,
+   206.56
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I didn't ask them to."
+   },
+   {
+    "voice": "male",
+    "text": "You never told them not to. Not one Sunday. Not one."
+   }
+  ],
+  "sung": "I didn't ask them to. You never told them not to. Not one Sunday. Not one.",
+  "start": 206.88,
+  "end": 211.94,
+  "words": [
+   206.88,
+   207.06,
+   207.42,
+   207.74,
+   207.9,
+   208.54,
+   208.58,
+   208.86,
+   209.1,
+   209.3,
+   209.46,
+   209.96,
+   210.12,
+   210.44,
+   211.26,
+   211.4
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They're not ready."
+   },
+   {
+    "voice": "male",
+    "text": "Were we ready, the day you stood up in the square?"
+   }
+  ],
+  "sung": "They're not ready. Were we ready, the day you stood up in the square?",
+  "start": 211.94,
+  "end": 214.96,
+  "words": [
+   211.94,
+   212.02,
+   212.16,
+   212.64,
+   212.64,
+   212.8,
+   213.32,
+   213.4,
+   213.56,
+   213.72,
+   213.92,
+   214.14,
+   214.26,
+   214.38
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That was different."
+   },
+   {
+    "voice": "male",
+    "text": "Yeah. The difference is now you're up there."
+   }
+  ],
+  "sung": "That was different. Yeah. The difference is now you're up there.",
+  "start": 214.96,
+  "end": 218.6,
+  "words": [
+   214.96,
+   215.12,
+   215.34,
+   215.98,
+   216.5,
+   216.66,
+   216.94,
+   217.22,
+   217.48,
+   217.78,
+   217.94
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform, different face,"
+   }
+  ],
+  "sung": "Same uniform, different face,",
+  "start": 219.78,
+  "end": 222.1,
+  "words": [
+   219.78,
+   219.78,
+   220.66,
+   220.76
+  ],
+  "p": 0.33
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "same boots on the same old place,"
+   }
+  ],
+  "sung": "same boots on the same old place,",
+  "start": 222.26,
+  "end": 224.6,
+  "words": [
+   222.26,
+   222.26,
+   222.64,
+   222.84,
+   222.98,
+   223.24,
+   223.42
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "same coat, but a different heart,"
+   }
+  ],
+  "sung": "same coat, but a different heart,",
+  "start": 224.6,
+  "end": 226.56,
+  "words": [
+   224.6,
+   224.84,
+   225.4,
+   225.44,
+   225.58,
+   225.84
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then tell me why I can't tell us apart!"
+   }
+  ],
+  "sung": "then tell me why I can't tell us apart!",
+  "start": 226.56,
+  "end": 230.0,
+  "words": [
+   226.56,
+   226.74,
+   227.04,
+   227.28,
+   227.72,
+   228.1,
+   228.76,
+   228.96,
+   229.08
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Same uniform..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Same uniform!)"
+   }
+  ],
+  "sung": "Same uniform... (Same uniform!)",
+  "start": 230.0,
+  "end": 232.38,
+  "words": [
+   230.0,
+   230.0,
+   231.06,
+   231.22
+  ],
+  "p": 0.51
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...same face."
+   }
+  ],
+  "sung": "...same face.",
+  "start": 238.6,
+  "end": 240.3,
+  "words": [
+   238.6,
+   238.6
+  ],
+  "p": 0.17
+ },
+ {
+  "id": 63,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Sew it down."
+   }
+  ],
+  "sung": "Sew it down.",
+  "start": 244.0,
+  "end": 245.2,
+  "words": [
+   244.0,
+   244.35,
+   244.72
+  ],
+  "p": 0.16
+ },
+ {
+  "id": 64,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Yes, sister."
+   }
+  ],
+  "sung": "...Yes, sister.",
+  "start": 249.3,
+  "end": 250.6,
+  "words": [
+   249.3,
+   249.83
+  ],
+  "p": 0.41
+ }
+]

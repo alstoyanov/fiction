@@ -1,0 +1,1876 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Look at the roofs."
+   }
+  ],
+  "sung": "Look at the roofs.",
+  "start": 5.78,
+  "end": 6.91,
+  "words": [
+   5.78,
+   5.79,
+   6.11,
+   6.29
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Is that paper?"
+   }
+  ],
+  "sung": "...Is that paper?",
+  "start": 8.33,
+  "end": 9.19,
+  "words": [
+   8.33,
+   8.47,
+   8.69
+  ],
+  "p": 0.69,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That's Dad."
+   }
+  ],
+  "sung": "That's Dad.",
+  "start": 10.77,
+  "end": 11.77,
+  "words": [
+   10.77,
+   11.25
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The bell swings once, the square goes down, the same old Sunday wave,"
+   }
+  ],
+  "sung": "The bell swings once, the square goes down, the same old Sunday wave,",
+  "start": 37.53,
+  "end": 41.99,
+  "words": [
+   37.53,
+   37.53,
+   37.77,
+   38.11,
+   38.69,
+   38.77,
+   39.03,
+   39.33,
+   39.85,
+   40.03,
+   40.29,
+   40.53,
+   41.07
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten thousand backs like a frozen sea, ten thousand heads that behave,"
+   }
+  ],
+  "sung": "ten thousand backs like a frozen sea, ten thousand heads that behave,",
+  "start": 41.99,
+  "end": 46.59,
+  "words": [
+   41.99,
+   42.05,
+   42.41,
+   42.69,
+   42.93,
+   43.13,
+   43.49,
+   44.07,
+   44.25,
+   44.77,
+   45.33,
+   45.69
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and my knees go too, from habit, 'cause the habit's in my bones,"
+   }
+  ],
+  "sung": "and my knees go too, from habit, 'cause the habit's in my bones,",
+  "start": 46.59,
+  "end": 49.67,
+  "words": [
+   46.59,
+   46.65,
+   46.79,
+   47.05,
+   47.33,
+   47.87,
+   48.01,
+   48.37,
+   48.45,
+   48.65,
+   48.99,
+   49.09,
+   49.23
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten years of Sunday noon have taught my body to be stone,"
+   }
+  ],
+  "sung": "ten years of Sunday noon have taught my body to be stone,",
+  "start": 49.67,
+  "end": 51.97,
+  "words": [
+   49.67,
+   49.75,
+   50.01,
+   50.17,
+   50.43,
+   50.59,
+   50.77,
+   50.89,
+   51.09,
+   51.31,
+   51.51,
+   51.67
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "but last night the rooftops snowed with paper, every gutter, every street,"
+   }
+  ],
+  "sung": "but last night the rooftops snowed with paper, every gutter, every street,",
+  "start": 51.97,
+  "end": 54.81,
+  "words": [
+   51.97,
+   52.05,
+   52.27,
+   52.45,
+   52.65,
+   52.91,
+   53.15,
+   53.23,
+   53.55,
+   53.81,
+   54.23,
+   54.39
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "a hundred thousand pages of our father, folded neat,"
+   }
+  ],
+  "sung": "a hundred thousand pages of our father, folded neat,",
+  "start": 54.81,
+  "end": 56.95,
+  "words": [
+   54.81,
+   54.83,
+   54.99,
+   55.31,
+   55.65,
+   55.85,
+   55.99,
+   56.25,
+   56.53
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the guards spent half the morning tearing pamphlets off the doors,"
+   }
+  ],
+  "sung": "and the guards spent half the morning tearing pamphlets off the doors,",
+  "start": 56.95,
+  "end": 59.55,
+  "words": [
+   56.95,
+   57.09,
+   57.23,
+   57.41,
+   57.57,
+   57.79,
+   57.89,
+   58.09,
+   58.41,
+   58.79,
+   58.93,
+   59.07
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the people kneeling round me have his words in all their drawers,"
+   }
+  ],
+  "sung": "and the people kneeling round me have his words in all their drawers,",
+  "start": 59.55,
+  "end": 61.97,
+  "words": [
+   59.55,
+   59.57,
+   59.71,
+   59.95,
+   60.23,
+   60.45,
+   60.63,
+   60.77,
+   60.91,
+   61.11,
+   61.29,
+   61.43,
+   61.55
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so I put one hand on the cobbles, and I push, and I'm aware"
+   }
+  ],
+  "sung": "so I put one hand on the cobbles, and I push, and I'm aware",
+  "start": 61.97,
+  "end": 64.69,
+  "words": [
+   61.97,
+   62.03,
+   62.21,
+   62.31,
+   62.49,
+   62.75,
+   62.97,
+   63.09,
+   63.49,
+   63.59,
+   63.69,
+   64.05,
+   64.05,
+   64.29
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "that every eye in the city's watching one girl leave the prayer,"
+   }
+  ],
+  "sung": "that every eye in the city's watching one girl leave the prayer,",
+  "start": 64.69,
+  "end": 66.95,
+  "words": [
+   64.69,
+   64.69,
+   64.93,
+   65.09,
+   65.21,
+   65.27,
+   65.61,
+   65.83,
+   66.03,
+   66.19,
+   66.35,
+   66.45
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the organ stops, mid-hymn, and the Old Man turns his head,"
+   }
+  ],
+  "sung": "and the organ stops, mid-hymn, and the Old Man turns his head,",
+  "start": 66.95,
+  "end": 69.39,
+  "words": [
+   66.95,
+   66.99,
+   67.11,
+   67.33,
+   67.79,
+   68.29,
+   68.29,
+   68.33,
+   68.49,
+   68.63,
+   68.81,
+   68.97
+  ],
+  "p": 0.72,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I hear my father: \"Well. Go on, then. Say it.\" So I said..."
+   }
+  ],
+  "sung": "and I hear my father: \"Well. Go on, then. Say it.\" So I said...",
+  "start": 69.39,
+  "end": 72.36,
+  "words": [
+   69.39,
+   69.41,
+   69.59,
+   69.71,
+   69.85,
+   70.31,
+   70.43,
+   70.49,
+   70.75,
+   71.05,
+   71.11,
+   72.35,
+   72.35,
+   72.37
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm not a soldier, I'm a printer's daughter,"
+   }
+  ],
+  "sung": "I'm not a soldier, I'm a printer's daughter,",
+  "start": 72.36,
+  "end": 77.46,
+  "words": [
+   72.36,
+   72.68,
+   73.0,
+   73.34,
+   74.6,
+   74.88,
+   75.08,
+   75.88
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "my father stood here, and you watched them take him,"
+   }
+  ],
+  "sung": "my father stood here, and you watched them take him,",
+  "start": 77.46,
+  "end": 81.96,
+  "words": [
+   77.46,
+   77.52,
+   78.04,
+   78.62,
+   79.44,
+   79.74,
+   80.06,
+   80.4,
+   80.68,
+   81.28
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm not a soldier, I don't have an army,"
+   }
+  ],
+  "sung": "I'm not a soldier, I don't have an army,",
+  "start": 82.34,
+  "end": 86.82,
+  "words": [
+   82.34,
+   82.58,
+   82.96,
+   83.34,
+   84.58,
+   84.78,
+   85.16,
+   85.5,
+   85.76
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I only have my legs... and I'm standing on them!"
+   }
+  ],
+  "sung": "I only have my legs... and I'm standing on them!",
+  "start": 86.82,
+  "end": 92.08,
+  "words": [
+   86.82,
+   86.96,
+   88.6,
+   88.7,
+   89.24,
+   90.22,
+   90.34,
+   90.66,
+   91.12,
+   91.54
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square! (One spark!)"
+   }
+  ],
+  "sung": "One spark in the square! (One spark!)",
+  "start": 92.51,
+  "end": 96.05,
+  "words": [
+   92.51,
+   92.79,
+   93.35,
+   93.69,
+   93.87,
+   94.53,
+   94.73
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square!"
+   }
+  ],
+  "sung": "One spark in the square!",
+  "start": 96.17,
+  "end": 100.21,
+  "words": [
+   96.17,
+   96.17,
+   98.11,
+   98.53,
+   98.71
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It only takes one to be standing there,"
+   }
+  ],
+  "sung": "It only takes one to be standing there,",
+  "start": 100.21,
+  "end": 102.45,
+  "words": [
+   100.21,
+   100.29,
+   100.51,
+   100.79,
+   101.09,
+   101.27,
+   101.43,
+   101.87
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the fire doesn't ask, and the fire doesn't care,"
+   }
+  ],
+  "sung": "and the fire doesn't ask, and the fire doesn't care,",
+  "start": 102.45,
+  "end": 105.01,
+  "words": [
+   102.45,
+   102.51,
+   102.71,
+   102.91,
+   103.27,
+   103.63,
+   103.73,
+   103.83,
+   104.13,
+   104.47
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it only takes one..."
+   },
+   {
+    "voice": "choir",
+    "text": "(One!)"
+   }
+  ],
+  "sung": "it only takes one... (One!)",
+  "start": 105.01,
+  "end": 107.01,
+  "words": [
+   105.01,
+   105.01,
+   105.53,
+   106.11,
+   106.73
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...one spark in the square!"
+   }
+  ],
+  "sung": "...one spark in the square!",
+  "start": 107.01,
+  "end": 108.54,
+  "words": [
+   107.01,
+   107.45,
+   107.71,
+   108.09,
+   108.31
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No, no, no, no, sister, get down, get down, get down,"
+   }
+  ],
+  "sung": "No, no, no, no, sister, get down, get down, get down,",
+  "start": 108.54,
+  "end": 113.0,
+  "words": [
+   108.54,
+   109.52,
+   110.02,
+   110.42,
+   111.22,
+   111.24,
+   111.5,
+   111.88,
+   111.96,
+   112.32,
+   112.44
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can hear the guards' boots turning, I can hear them coming round,"
+   }
+  ],
+  "sung": "I can hear the guards' boots turning, I can hear them coming round,",
+  "start": 113.0,
+  "end": 115.36,
+  "words": [
+   113.0,
+   113.02,
+   113.16,
+   113.32,
+   113.5,
+   113.78,
+   113.78,
+   114.2,
+   114.24,
+   114.38,
+   114.52,
+   114.68,
+   114.92
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it's ten years back, I'm ten years old, and the bell is in my teeth,"
+   }
+  ],
+  "sung": "and it's ten years back, I'm ten years old, and the bell is in my teeth,",
+  "start": 115.36,
+  "end": 117.96,
+  "words": [
+   115.36,
+   115.46,
+   115.64,
+   115.74,
+   115.88,
+   116.06,
+   116.22,
+   116.34,
+   116.52,
+   116.86,
+   116.98,
+   117.12,
+   117.28,
+   117.42,
+   117.56,
+   117.7
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and Dad's standing, and they've got him, and the world drops out beneath,"
+   }
+  ],
+  "sung": "and Dad's standing, and they've got him, and the world drops out beneath,",
+  "start": 117.96,
+  "end": 120.44,
+  "words": [
+   117.96,
+   118.04,
+   118.34,
+   118.7,
+   118.78,
+   119.04,
+   119.12,
+   119.34,
+   119.4,
+   119.54,
+   119.64,
+   119.84,
+   120.0
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and my hand goes out to grab her coat and drag her to the stone,"
+   }
+  ],
+  "sung": "and my hand goes out to grab her coat and drag her to the stone,",
+  "start": 120.44,
+  "end": 122.76,
+  "words": [
+   120.44,
+   120.58,
+   120.76,
+   120.88,
+   121.02,
+   121.18,
+   121.34,
+   121.5,
+   121.64,
+   121.78,
+   121.96,
+   122.1,
+   122.24,
+   122.38,
+   122.52
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the way she pulled me, the way she saved me, the only way I've known,"
+   }
+  ],
+  "sung": "the way she pulled me, the way she saved me, the only way I've known,",
+  "start": 122.76,
+  "end": 125.28,
+  "words": [
+   122.76,
+   122.88,
+   122.96,
+   123.12,
+   123.38,
+   123.64,
+   123.72,
+   123.86,
+   124.02,
+   124.22,
+   124.48,
+   124.5,
+   124.6,
+   124.82,
+   125.02
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I've got the hem, I've got it in my fist, I could pull her down to me,"
+   }
+  ],
+  "sung": "and I've got the hem, I've got it in my fist, I could pull her down to me,",
+  "start": 125.28,
+  "end": 127.74,
+  "words": [
+   125.28,
+   125.28,
+   125.32,
+   125.4,
+   125.54,
+   125.88,
+   125.96,
+   126.04,
+   126.2,
+   126.32,
+   126.46,
+   126.72,
+   126.72,
+   126.8,
+   126.94,
+   127.08,
+   127.22,
+   127.36
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and she'd hate me, but she'd live, and that's enough, that's all I need,"
+   }
+  ],
+  "sung": "and she'd hate me, but she'd live, and that's enough, that's all I need,",
+  "start": 127.74,
+  "end": 130.04,
+  "words": [
+   127.74,
+   127.8,
+   128.04,
+   128.12,
+   128.34,
+   128.4,
+   128.64,
+   128.88,
+   128.88,
+   129.12,
+   129.44,
+   129.56,
+   129.66,
+   129.82
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but she looks down, and she's not scared, or she's scared and doesn't care,"
+   }
+  ],
+  "sung": "but she looks down, and she's not scared, or she's scared and doesn't care,",
+  "start": 130.04,
+  "end": 132.52,
+  "words": [
+   130.04,
+   130.1,
+   130.24,
+   130.36,
+   130.68,
+   130.7,
+   130.9,
+   130.96,
+   131.4,
+   131.42,
+   131.66,
+   131.8,
+   131.94,
+   132.24
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and she's got Dad's face, she's got Dad's eyes, she's got Dad standing there,"
+   }
+  ],
+  "sung": "and she's got Dad's face, she's got Dad's eyes, she's got Dad standing there,",
+  "start": 132.52,
+  "end": 135.0,
+  "words": [
+   132.52,
+   132.54,
+   132.72,
+   132.82,
+   133.16,
+   133.4,
+   133.5,
+   133.58,
+   133.8,
+   133.8,
+   134.08,
+   134.2,
+   134.32,
+   134.6
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I let go of the coat. I let go of ten years. I let go of the floor."
+   }
+  ],
+  "sung": "and I let go of the coat. I let go of ten years. I let go of the floor.",
+  "start": 135.0,
+  "end": 137.34,
+  "words": [
+   135.0,
+   135.0,
+   135.14,
+   135.26,
+   135.4,
+   135.5,
+   135.58,
+   135.8,
+   135.8,
+   135.9,
+   136.06,
+   136.14,
+   136.32,
+   136.58,
+   136.64,
+   136.78,
+   136.94,
+   137.0,
+   137.08
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I stand up next to my sister, 'cause I'm not kneeling any more."
+   }
+  ],
+  "sung": "And I stand up next to my sister, 'cause I'm not kneeling any more.",
+  "start": 137.34,
+  "end": 139.88,
+  "words": [
+   137.34,
+   137.36,
+   137.38,
+   137.56,
+   137.7,
+   137.82,
+   137.98,
+   138.1,
+   138.44,
+   138.58,
+   138.76,
+   138.86,
+   139.18,
+   139.44
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 38,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "She's not a soldier, she doesn't have an army,"
+   }
+  ],
+  "sung": "She's not a soldier, she doesn't have an army,",
+  "start": 140.17,
+  "end": 142.51,
+  "words": [
+   140.17,
+   140.41,
+   140.55,
+   140.71,
+   141.21,
+   141.29,
+   141.65,
+   141.81,
+   142.01
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 39,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "we only have our legs... and we're standing on them!"
+   }
+  ],
+  "sung": "we only have our legs... and we're standing on them!",
+  "start": 142.51,
+  "end": 145.66,
+  "words": [
+   142.51,
+   142.53,
+   142.77,
+   142.99,
+   143.15,
+   143.53,
+   143.57,
+   143.83,
+   144.17,
+   144.63
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square! (One spark!)"
+   }
+  ],
+  "sung": "One spark in the square! (One spark!)",
+  "start": 145.66,
+  "end": 148.98,
+  "words": [
+   145.66,
+   145.88,
+   146.4,
+   146.8,
+   146.98,
+   147.62,
+   147.82
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square!"
+   }
+  ],
+  "sung": "One spark in the square!",
+  "start": 149.22,
+  "end": 153.24,
+  "words": [
+   149.22,
+   149.22,
+   151.22,
+   151.6,
+   151.84
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It only takes one to be standing there,"
+   }
+  ],
+  "sung": "It only takes one to be standing there,",
+  "start": 153.24,
+  "end": 155.58,
+  "words": [
+   153.24,
+   153.4,
+   153.68,
+   153.92,
+   154.2,
+   154.4,
+   154.58,
+   155.0
+  ],
+  "p": 0.92,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the fire doesn't ask, and the fire doesn't care,"
+   }
+  ],
+  "sung": "and the fire doesn't ask, and the fire doesn't care,",
+  "start": 155.58,
+  "end": 158.0,
+  "words": [
+   155.58,
+   155.66,
+   155.8,
+   156.06,
+   156.42,
+   156.76,
+   156.88,
+   157.0,
+   157.28,
+   157.64
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it only takes one..."
+   },
+   {
+    "voice": "choir",
+    "text": "(One!)"
+   }
+  ],
+  "sung": "it only takes one... (One!)",
+  "start": 158.0,
+  "end": 160.32,
+  "words": [
+   158.0,
+   158.12,
+   158.66,
+   159.3,
+   160.14
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...one spark in the square!"
+   }
+  ],
+  "sung": "...one spark in the square!",
+  "start": 160.32,
+  "end": 163.0,
+  "words": [
+   160.32,
+   160.58,
+   160.9,
+   161.28,
+   161.52
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Two."
+   }
+  ],
+  "sung": "Two.",
+  "start": 167.5,
+  "end": 168.6,
+  "words": [
+   167.5
+  ],
+  "p": 0.13
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Two."
+   }
+  ],
+  "sung": "...Two.",
+  "start": 177.1,
+  "end": 178.0,
+  "words": [
+   177.1
+  ],
+  "p": 0.29
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Look."
+   }
+  ],
+  "sung": "Look.",
+  "start": 179.0,
+  "end": 179.6,
+  "words": [
+   179.0
+  ],
+  "p": 0.51,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The baker."
+   }
+  ],
+  "sung": "The baker.",
+  "start": 179.8,
+  "end": 180.34,
+  "words": [
+   179.8,
+   179.86
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The widow from the corner."
+   }
+  ],
+  "sung": "The widow from the corner.",
+  "start": 180.96,
+  "end": 182.28,
+  "words": [
+   180.96,
+   181.08,
+   181.32,
+   181.56,
+   181.74
+  ],
+  "p": 0.97,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The old teacher. With his cane."
+   }
+  ],
+  "sung": "The old teacher. With his cane.",
+  "start": 182.28,
+  "end": 184.6,
+  "words": [
+   182.28,
+   182.36,
+   182.64,
+   183.06,
+   183.4,
+   183.6
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Stand up."
+   }
+  ],
+  "sung": "Stand up.",
+  "start": 184.6,
+  "end": 185.76,
+  "words": [
+   184.6,
+   184.62
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 53,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Stand up. Stand up. Stand up."
+   }
+  ],
+  "sung": "Stand up. Stand up. Stand up.",
+  "start": 185.76,
+  "end": 192.33,
+  "words": [
+   185.76,
+   185.78,
+   186.54,
+   187.02,
+   188.36,
+   189.76
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then four, then ten, then a whole row rising, like a wave that's turning back,"
+   }
+  ],
+  "sung": "Then four, then ten, then a whole row rising, like a wave that's turning back,",
+  "start": 192.33,
+  "end": 197.27,
+  "words": [
+   192.33,
+   193.07,
+   193.67,
+   193.77,
+   194.17,
+   194.27,
+   194.45,
+   194.69,
+   194.95,
+   195.43,
+   195.49,
+   195.69,
+   195.91,
+   196.25,
+   196.53
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "then the fountain steps, then the market stalls, then the whole east side has cracked,"
+   }
+  ],
+  "sung": "then the fountain steps, then the market stalls, then the whole east side has cracked,",
+  "start": 197.27,
+  "end": 201.99,
+  "words": [
+   197.27,
+   197.29,
+   197.45,
+   197.81,
+   198.41,
+   198.51,
+   198.73,
+   199.09,
+   199.95,
+   200.05,
+   200.21,
+   200.45,
+   200.77,
+   201.09,
+   201.41
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the guards have got their rifles up, but they don't know where to aim,"
+   }
+  ],
+  "sung": "and the guards have got their rifles up, but they don't know where to aim,",
+  "start": 201.99,
+  "end": 204.99,
+  "words": [
+   201.99,
+   202.15,
+   202.29,
+   202.47,
+   202.61,
+   202.75,
+   202.87,
+   203.13,
+   203.81,
+   203.93,
+   204.09,
+   204.27,
+   204.43,
+   204.57,
+   204.73
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause you can shoot a man for standing, but ten thousand? That's a different game,"
+   }
+  ],
+  "sung": "'cause you can shoot a man for standing, but ten thousand? That's a different game,",
+  "start": 204.99,
+  "end": 207.51,
+  "words": [
+   204.99,
+   205.05,
+   205.15,
+   205.31,
+   205.47,
+   205.65,
+   205.75,
+   205.91,
+   206.31,
+   206.37,
+   206.53,
+   206.95,
+   207.05,
+   207.17,
+   207.43
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the captain's shouting \"kneel!\" but his voice is cracking like a boy's,"
+   }
+  ],
+  "sung": "and the captain's shouting \"kneel!\" but his voice is cracking like a boy's,",
+  "start": 207.51,
+  "end": 210.21,
+  "words": [
+   207.51,
+   207.67,
+   207.79,
+   208.11,
+   208.27,
+   208.63,
+   208.79,
+   208.93,
+   209.11,
+   209.33,
+   209.47,
+   209.71,
+   209.95
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the square's not quiet any more, the square is full of noise,"
+   }
+  ],
+  "sung": "and the square's not quiet any more, the square is full of noise,",
+  "start": 210.21,
+  "end": 212.63,
+  "words": [
+   210.21,
+   210.21,
+   210.21,
+   210.51,
+   210.63,
+   211.05,
+   211.29,
+   211.63,
+   211.65,
+   211.85,
+   212.01,
+   212.15,
+   212.31
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man on the balcony, I see his fingers grip the rail,"
+   }
+  ],
+  "sung": "and the Old Man on the balcony, I see his fingers grip the rail,",
+  "start": 212.63,
+  "end": 215.05,
+  "words": [
+   212.63,
+   212.71,
+   212.71,
+   212.71,
+   212.89,
+   213.07,
+   213.21,
+   213.75,
+   213.77,
+   213.93,
+   214.09,
+   214.33,
+   214.57,
+   214.71
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "for the first time in his life he's looking down at something that could fail,"
+   }
+  ],
+  "sung": "for the first time in his life he's looking down at something that could fail,",
+  "start": 215.05,
+  "end": 217.43,
+  "words": [
+   215.05,
+   215.05,
+   215.21,
+   215.21,
+   215.37,
+   215.49,
+   215.65,
+   215.77,
+   215.95,
+   216.13,
+   216.37,
+   216.55,
+   216.77,
+   216.99,
+   217.09
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and it isn't me, and it isn't you, it's the whole square, it's the air,"
+   }
+  ],
+  "sung": "and it isn't me, and it isn't you, it's the whole square, it's the air,",
+  "start": 217.43,
+  "end": 219.89,
+  "words": [
+   217.43,
+   217.43,
+   217.53,
+   217.75,
+   217.97,
+   218.03,
+   218.07,
+   218.33,
+   218.59,
+   218.69,
+   218.77,
+   218.89,
+   219.33,
+   219.43,
+   219.63
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it only took one, and now there's ten thousand in the square!"
+   }
+  ],
+  "sung": "it only took one, and now there's ten thousand in the square!",
+  "start": 219.89,
+  "end": 222.69,
+  "words": [
+   219.89,
+   219.89,
+   220.09,
+   220.35,
+   220.65,
+   220.79,
+   220.93,
+   221.09,
+   221.31,
+   221.63,
+   221.95,
+   222.19
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square! (One spark!)"
+   }
+  ],
+  "sung": "One spark in the square! (One spark!)",
+  "start": 225.38,
+  "end": 228.7,
+  "words": [
+   225.38,
+   225.54,
+   226.1,
+   226.52,
+   226.7,
+   227.3,
+   227.56
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square!"
+   }
+  ],
+  "sung": "One spark in the square!",
+  "start": 229.04,
+  "end": 233.02,
+  "words": [
+   229.04,
+   229.04,
+   230.94,
+   231.34,
+   231.56
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It only takes one to be standing there,"
+   }
+  ],
+  "sung": "It only takes one to be standing there,",
+  "start": 233.02,
+  "end": 235.34,
+  "words": [
+   233.02,
+   233.16,
+   233.4,
+   233.66,
+   233.96,
+   234.16,
+   234.32,
+   234.76
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the fire doesn't ask, and the fire doesn't care,"
+   }
+  ],
+  "sung": "and the fire doesn't ask, and the fire doesn't care,",
+  "start": 235.34,
+  "end": 237.88,
+  "words": [
+   235.34,
+   235.42,
+   235.6,
+   235.8,
+   236.16,
+   236.52,
+   236.62,
+   236.76,
+   237.02,
+   237.4
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it only took one..."
+   },
+   {
+    "voice": "choir",
+    "text": "(One!)"
+   }
+  ],
+  "sung": "it only took one... (One!)",
+  "start": 237.88,
+  "end": 240.18,
+  "words": [
+   237.88,
+   237.88,
+   238.44,
+   238.76,
+   240.12
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and now the whole square!"
+   }
+  ],
+  "sung": "...and now the whole square!",
+  "start": 240.18,
+  "end": 242.46,
+  "words": [
+   240.18,
+   240.42,
+   240.64,
+   240.94,
+   241.32
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 70,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He went inside."
+   }
+  ],
+  "sung": "He went inside.",
+  "start": 246.76,
+  "end": 250.2,
+  "words": [
+   246.76,
+   247.9,
+   248.1
+  ],
+  "p": 0.6
+ },
+ {
+  "id": 71,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He went inside!"
+   }
+  ],
+  "sung": "He went inside!",
+  "start": 250.2,
+  "end": 251.36,
+  "words": [
+   250.2,
+   250.22,
+   250.48
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 72,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Now they'll come for us."
+   }
+  ],
+  "sung": "...Now they'll come for us.",
+  "start": 252.14,
+  "end": 253.74,
+  "words": [
+   252.14,
+   252.34,
+   252.66,
+   252.8,
+   253.06
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 73,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Let them come."
+   }
+  ],
+  "sung": "Let them come.",
+  "start": 254.5,
+  "end": 255.56,
+  "words": [
+   254.5,
+   254.62,
+   254.82
+  ],
+  "p": 0.94
+ }
+]

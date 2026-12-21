@@ -1,0 +1,829 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Burn it down! Burn it down!"
+   }
+  ],
+  "sung": "Burn it down! Burn it down!"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It's open!"
+   }
+  ],
+  "sung": "It's open!"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Three nights on the barricades, then the fourth day the guard turns round,"
+   }
+  ],
+  "sung": "Three nights on the barricades, then the fourth day the guard turns round,"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the captain rips the crest off of his coat and drops it on the ground,"
+   }
+  ],
+  "sung": "the captain rips the crest off of his coat and drops it on the ground,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the gate is iron, twelve feet high, and it's never once been crossed,"
+   }
+  ],
+  "sung": "and the gate is iron, twelve feet high, and it's never once been crossed,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "so the whole forge marches up the hill with every hammer that we've got,"
+   }
+  ],
+  "sung": "so the whole forge marches up the hill with every hammer that we've got,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the anvil rhythm's on the gate, a hundred hammers strong,"
+   }
+  ],
+  "sung": "and the anvil rhythm's on the gate, a hundred hammers strong,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the hinges start to scream like they've been holding back too long,"
+   }
+  ],
+  "sung": "and the hinges start to scream like they've been holding back too long,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it gives! It gives! And the courtyard's full of fountains, full of gold,"
+   }
+  ],
+  "sung": "and it gives! It gives! And the courtyard's full of fountains, full of gold,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "full of statues of the Old Man in a coat ten centuries old,"
+   }
+  ],
+  "sung": "full of statues of the Old Man in a coat ten centuries old,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm running up the marble stairs, a torch in either fist,"
+   }
+  ],
+  "sung": "and I'm running up the marble stairs, a torch in either fist,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and every stair's a Sunday and a name read off a list,"
+   }
+  ],
+  "sung": "and every stair's a Sunday and a name read off a list,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man's gone, he ran at midnight, down a tunnel, with his gold,"
+   }
+  ],
+  "sung": "and the Old Man's gone, he ran at midnight, down a tunnel, with his gold,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "so I'll burn the house he left behind, and the night won't be cold."
+   }
+  ],
+  "sung": "so I'll burn the house he left behind, and the night won't be cold."
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Light it up, light it up, every window, every floor,"
+   }
+  ],
+  "sung": "Light it up, light it up, every window, every floor,"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "we don't kneel, we don't kneel, we don't kneel any more!"
+   }
+  ],
+  "sung": "we don't kneel, we don't kneel, we don't kneel any more!"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "Burn the palace! (Burn it down!)"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Every brick and every crown!"
+   }
+  ],
+  "sung": "Every brick and every crown!"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Every portrait on the wall,"
+   }
+  ],
+  "sung": "Every portrait on the wall,"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every list and every hall,"
+   }
+  ],
+  "sung": "every list and every hall,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "burn the palace! (Burn it down!)"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ten years kneeling on the ground,"
+   }
+  ],
+  "sung": "Ten years kneeling on the ground,"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "tonight the whole town's standing..."
+   }
+  ],
+  "sung": "tonight the whole town's standing..."
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I walk where I've never walked, on a carpet soft as bread,"
+   }
+  ],
+  "sung": "I walk where I've never walked, on a carpet soft as bread,"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I think of every Sunday that the city wasn't fed,"
+   }
+  ],
+  "sung": "and I think of every Sunday that the city wasn't fed,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "there's a table laid for forty with the silver all in rows,"
+   }
+  ],
+  "sung": "there's a table laid for forty with the silver all in rows,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a cellar full of wine that could have fed the town, God knows,"
+   }
+  ],
+  "sung": "and a cellar full of wine that could have fed the town, God knows,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "there are portraits of the Old Man as a shepherd and a saint,"
+   }
+  ],
+  "sung": "there are portraits of the Old Man as a shepherd and a saint,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the eyes follow me down the hall, and I can smell the paint,"
+   }
+  ],
+  "sung": "and the eyes follow me down the hall, and I can smell the paint,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and at the end, an office, and a desk, and in a drawer,"
+   }
+  ],
+  "sung": "and at the end, an office, and a desk, and in a drawer,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "a stack of lists. Ten years of lists. Names. Hundreds. Maybe more."
+   }
+  ],
+  "sung": "a stack of lists. Ten years of lists. Names. Hundreds. Maybe more."
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I find our father's name in the Old Man's hand, crossed out neat,"
+   }
+  ],
+  "sung": "And I find our father's name in the Old Man's hand, crossed out neat,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "like a sum that's been corrected, like a debt that's been complete,"
+   }
+  ],
+  "sung": "like a sum that's been corrected, like a debt that's been complete,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I don't cry. I thought I'd cry. I take the lamp down off the shelf,"
+   }
+  ],
+  "sung": "and I don't cry. I thought I'd cry. I take the lamp down off the shelf,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I pour it on the desk, and I hold the match myself,"
+   }
+  ],
+  "sung": "and I pour it on the desk, and I hold the match myself,"
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I'm not a printer's daughter now, I'm not a girl who knelt,"
+   }
+  ],
+  "sung": "and I'm not a printer's daughter now, I'm not a girl who knelt,"
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm the fire in the palace, and I want him to know how it felt."
+   }
+  ],
+  "sung": "I'm the fire in the palace, and I want him to know how it felt."
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "Burn the palace! (Burn it down!)"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Every brick and every crown!"
+   }
+  ],
+  "sung": "Every brick and every crown!"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Every portrait on the wall,"
+   }
+  ],
+  "sung": "Every portrait on the wall,"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every list and every hall,"
+   }
+  ],
+  "sung": "every list and every hall,"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "burn the palace! (Burn it down!)"
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ten years kneeling on the ground,"
+   }
+  ],
+  "sung": "Ten years kneeling on the ground,"
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "tonight the whole town's standing..."
+   }
+  ],
+  "sung": "tonight the whole town's standing..."
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sister. Come and see."
+   }
+  ],
+  "sung": "Sister. Come and see."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What is it?"
+   }
+  ],
+  "sung": "What is it?"
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The throne room. Everything's burning. The curtains, the floor, the ceiling..."
+   }
+  ],
+  "sung": "The throne room. Everything's burning. The curtains, the floor, the ceiling..."
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the chair's just sitting there."
+   }
+  ],
+  "sung": "And the chair's just sitting there."
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It's stone."
+   }
+  ],
+  "sung": "It's stone."
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It won't burn."
+   }
+  ],
+  "sung": "It won't burn."
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The roof is coming down in sheets of gold and falling glass,"
+   }
+  ],
+  "sung": "The roof is coming down in sheets of gold and falling glass,"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the chair sits in the middle like it's waiting for the ash,"
+   }
+  ],
+  "sung": "and the chair sits in the middle like it's waiting for the ash,"
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's a block of mountain granite, it's been sitting there for years,"
+   }
+  ],
+  "sung": "it's a block of mountain granite, it's been sitting there for years,"
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "it's been sitting there through every king, through every list, through all the tears,"
+   }
+  ],
+  "sung": "it's been sitting there through every king, through every list, through all the tears,"
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then we smash it!"
+   },
+   {
+    "voice": "female",
+    "text": "With what?"
+   },
+   {
+    "voice": "male",
+    "text": "Every hammer in the forge!"
+   }
+  ],
+  "sung": "then we smash it! With what? Every hammer in the forge!"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It's granite. It'd laugh at you."
+   },
+   {
+    "voice": "male",
+    "text": "Then we roll it in the gorge!"
+   }
+  ],
+  "sung": "It's granite. It'd laugh at you. Then we roll it in the gorge!"
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Leave it. It's a chair. It's just a chair."
+   },
+   {
+    "voice": "male",
+    "text": "Dad said that."
+   },
+   {
+    "voice": "female",
+    "text": "I know."
+   }
+  ],
+  "sung": "Leave it. It's a chair. It's just a chair. Dad said that. I know."
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then why's it still sitting there?"
+   },
+   {
+    "voice": "female",
+    "text": "'Cause there's nobody in it. Let it go."
+   }
+  ],
+  "sung": "Then why's it still sitting there? 'Cause there's nobody in it. Let it go."
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And we run out through the smoke into a city full of light,"
+   }
+  ],
+  "sung": "And we run out through the smoke into a city full of light,"
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and behind us, in the fire, something waits... and waits all night."
+   }
+  ],
+  "sung": "and behind us, in the fire, something waits... and waits all night."
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "Burn the palace! (Burn it down!)"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Every brick and every crown!"
+   }
+  ],
+  "sung": "Every brick and every crown!"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Every portrait on the wall,"
+   }
+  ],
+  "sung": "Every portrait on the wall,"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every list and every hall,"
+   }
+  ],
+  "sung": "every list and every hall,"
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "burn the palace! (Burn it down!)"
+   }
+  ],
+  "sung": "burn the palace! (Burn it down!)"
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Ten years kneeling on the ground,"
+   }
+  ],
+  "sung": "Ten years kneeling on the ground,"
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "tonight the whole town's standing..."
+   }
+  ],
+  "sung": "tonight the whole town's standing..."
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "burn the palace down!"
+   }
+  ],
+  "sung": "burn the palace down!"
+ },
+ {
+  "id": 71,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "We did it."
+   }
+  ],
+  "sung": "We did it."
+ },
+ {
+  "id": 72,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "We did it!"
+   }
+  ],
+  "sung": "We did it!"
+ },
+ {
+  "id": 73,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Burn it down!"
+   }
+  ],
+  "sung": "Burn it down!"
+ }
+]

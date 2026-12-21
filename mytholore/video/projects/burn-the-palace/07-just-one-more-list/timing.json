@@ -1,0 +1,1957 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Twelve names."
+   }
+  ],
+  "sung": "Twelve names.",
+  "start": 6.58,
+  "end": 7.56,
+  "words": [
+   6.58,
+   6.86
+  ],
+  "p": 0.29
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Just twelve?"
+   }
+  ],
+  "sung": "Just twelve?",
+  "start": 11.22,
+  "end": 11.98,
+  "words": [
+   11.22,
+   11.42
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just twelve."
+   }
+  ],
+  "sung": "Just twelve.",
+  "start": 13.7,
+  "end": 14.44,
+  "words": [
+   13.7,
+   13.84
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The granary went up on Thursday, half the winter gone to smoke,"
+   }
+  ],
+  "sung": "The granary went up on Thursday, half the winter gone to smoke,",
+  "start": 33.36,
+  "end": 38.18,
+  "words": [
+   33.36,
+   33.66,
+   34.08,
+   34.28,
+   34.48,
+   34.78,
+   35.54,
+   35.74,
+   35.98,
+   36.36,
+   36.74,
+   37.02
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and on Friday at the council someone left a box, and it spoke,"
+   }
+  ],
+  "sung": "and on Friday at the council someone left a box, and it spoke,",
+  "start": 38.18,
+  "end": 42.76,
+  "words": [
+   38.18,
+   38.18,
+   38.36,
+   38.9,
+   39.44,
+   39.8,
+   39.9,
+   40.34,
+   40.68,
+   40.92,
+   41.58,
+   41.64,
+   41.8
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "four good men in the ground by Sunday, and a wife in black at my door,"
+   }
+  ],
+  "sung": "four good men in the ground by Sunday, and a wife in black at my door,",
+  "start": 42.76,
+  "end": 47.32,
+  "words": [
+   42.76,
+   42.88,
+   43.16,
+   43.42,
+   43.6,
+   43.72,
+   43.98,
+   44.22,
+   45.02,
+   45.38,
+   45.54,
+   45.8,
+   46.08,
+   46.34,
+   46.6,
+   46.82
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "saying \"Sister, you know who did it. So what are we waiting for?\""
+   }
+  ],
+  "sung": "saying \"Sister, you know who did it. So what are we waiting for?\"",
+  "start": 47.54,
+  "end": 51.84,
+  "words": [
+   47.54,
+   47.78,
+   48.62,
+   48.8,
+   48.94,
+   49.14,
+   49.42,
+   49.74,
+   50.0,
+   50.62,
+   50.78,
+   51.28,
+   51.38
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I did know. Twelve officers, the Old Man's, in the hills,"
+   }
+  ],
+  "sung": "And I did know. Twelve officers, the Old Man's, in the hills,",
+  "start": 52.1,
+  "end": 55.08,
+  "words": [
+   52.1,
+   52.14,
+   52.32,
+   52.5,
+   53.1,
+   53.16,
+   53.88,
+   54.02,
+   54.2,
+   54.48,
+   54.56,
+   54.7
+  ],
+  "p": 0.64,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "with his gold and with his rifles and a list of who to kill,"
+   }
+  ],
+  "sung": "with his gold and with his rifles and a list of who to kill,",
+  "start": 55.08,
+  "end": 57.52,
+  "words": [
+   55.08,
+   55.14,
+   55.3,
+   55.44,
+   55.62,
+   55.74,
+   55.9,
+   56.12,
+   56.36,
+   56.5,
+   56.64,
+   56.78,
+   56.98,
+   57.08
+  ],
+  "p": 0.67,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so I sat down at my father's press, and I set twelve names in lead,"
+   }
+  ],
+  "sung": "so I sat down at my father's press, and I set twelve names in lead,",
+  "start": 57.52,
+  "end": 60.02,
+  "words": [
+   57.52,
+   57.52,
+   57.64,
+   57.8,
+   57.98,
+   58.18,
+   58.28,
+   58.62,
+   58.84,
+   58.84,
+   58.9,
+   59.04,
+   59.3,
+   59.6,
+   59.78
+  ],
+  "p": 0.59,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "twelve names, that's all, twelve men who'd like to see this city dead,"
+   }
+  ],
+  "sung": "twelve names, that's all, twelve men who'd like to see this city dead,",
+  "start": 60.02,
+  "end": 62.38,
+  "words": [
+   60.02,
+   60.08,
+   60.34,
+   60.48,
+   60.68,
+   60.68,
+   60.86,
+   61.06,
+   61.14,
+   61.26,
+   61.4,
+   61.58,
+   61.84
+  ],
+  "p": 0.62,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I printed it on Saturday, and I pinned it to the wall,"
+   }
+  ],
+  "sung": "and I printed it on Saturday, and I pinned it to the wall,",
+  "start": 62.38,
+  "end": 64.74,
+  "words": [
+   62.38,
+   62.38,
+   62.48,
+   62.72,
+   62.94,
+   63.06,
+   63.58,
+   63.64,
+   63.7,
+   63.86,
+   64.0,
+   64.12,
+   64.26
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I told myself it's twelve men, and it's war, and that is all,"
+   }
+  ],
+  "sung": "and I told myself it's twelve men, and it's war, and that is all,",
+  "start": 64.74,
+  "end": 67.1,
+  "words": [
+   64.74,
+   64.76,
+   64.9,
+   65.0,
+   65.32,
+   65.54,
+   65.6,
+   65.88,
+   65.92,
+   66.14,
+   66.36,
+   66.42,
+   66.56,
+   66.7
+  ],
+  "p": 0.83,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the city cheered the poster, and the widow kissed my hand,"
+   }
+  ],
+  "sung": "and the city cheered the poster, and the widow kissed my hand,",
+  "start": 67.1,
+  "end": 69.5,
+  "words": [
+   67.1,
+   67.14,
+   67.28,
+   67.5,
+   67.76,
+   67.86,
+   68.28,
+   68.34,
+   68.46,
+   68.68,
+   68.9,
+   69.08
+  ],
+  "p": 0.88,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I slept that night like a child, 'cause it was only twelve. Understand?"
+   }
+  ],
+  "sung": "and I slept that night like a child, 'cause it was only twelve. Understand?",
+  "start": 69.5,
+  "end": 72.31,
+  "words": [
+   69.5,
+   69.52,
+   69.66,
+   69.82,
+   69.96,
+   70.1,
+   70.2,
+   70.28,
+   70.52,
+   70.6,
+   70.72,
+   70.9,
+   71.12,
+   72.06
+  ],
+  "p": 0.8,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Twelve names, forty names, a hundred and six,"
+   }
+  ],
+  "sung": "Twelve names, forty names, a hundred and six,",
+  "start": 72.54,
+  "end": 74.86,
+  "words": [
+   72.54,
+   72.54,
+   73.08,
+   73.2,
+   73.76,
+   73.76,
+   73.98,
+   74.22
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "ink on her fingers, and the press goes click..."
+   }
+  ],
+  "sung": "ink on her fingers, and the press goes click...",
+  "start": 74.86,
+  "end": 77.56,
+  "words": [
+   74.86,
+   75.08,
+   75.24,
+   75.34,
+   75.78,
+   75.84,
+   75.98,
+   76.2,
+   76.48
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more list, and then we're done,"
+   }
+  ],
+  "sung": "Just one more list, and then we're done,",
+  "start": 77.56,
+  "end": 82.16,
+  "words": [
+   77.56,
+   77.6,
+   78.44,
+   79.16,
+   79.76,
+   80.38,
+   80.9,
+   81.74
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "(Just one more!)",
+  "start": 82.16,
+  "end": 83.3,
+  "words": [
+   82.16,
+   82.2,
+   82.52
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "just one more night, and then the sun,"
+   }
+  ],
+  "sung": "just one more night, and then the sun,",
+  "start": 83.3,
+  "end": 86.76,
+  "words": [
+   83.3,
+   83.4,
+   83.78,
+   84.0,
+   85.06,
+   85.28,
+   85.88,
+   86.3
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just one more door, just one more name,"
+   }
+  ],
+  "sung": "just one more door, just one more name,",
+  "start": 86.76,
+  "end": 89.36,
+  "words": [
+   86.76,
+   87.06,
+   87.26,
+   87.4,
+   88.04,
+   88.2,
+   88.44,
+   88.56
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and nothing will ever be the same,"
+   }
+  ],
+  "sung": "and nothing will ever be the same,",
+  "start": 89.36,
+  "end": 91.8,
+  "words": [
+   89.36,
+   89.46,
+   89.76,
+   90.08,
+   90.46,
+   90.82,
+   90.96
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "just one more list..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "just one more list... (Just one more!)",
+  "start": 91.82,
+  "end": 93.9,
+  "words": [
+   91.82,
+   91.82,
+   92.06,
+   92.3,
+   92.82,
+   92.98,
+   93.3
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...and then I swear we've won."
+   }
+  ],
+  "sung": "...and then I swear we've won.",
+  "start": 93.9,
+  "end": 96.38,
+  "words": [
+   93.9,
+   94.28,
+   94.58,
+   94.78,
+   95.22,
+   96.02
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They give me the guard. They give me a coat, and twenty men,"
+   }
+  ],
+  "sung": "They give me the guard. They give me a coat, and twenty men,",
+  "start": 96.38,
+  "end": 98.5,
+  "words": [
+   96.38,
+   96.38,
+   96.48,
+   96.58,
+   96.68,
+   97.06,
+   97.16,
+   97.26,
+   97.42,
+   97.56,
+   97.86,
+   97.9,
+   98.1
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and they give me a list, and they give me a lamp, and they tell me when,"
+   }
+  ],
+  "sung": "and they give me a list, and they give me a lamp, and they tell me when,",
+  "start": 98.5,
+  "end": 100.86,
+  "words": [
+   98.5,
+   98.5,
+   98.64,
+   98.76,
+   98.94,
+   99.1,
+   99.3,
+   99.34,
+   99.44,
+   99.54,
+   99.66,
+   99.86,
+   100.1,
+   100.12,
+   100.26,
+   100.42,
+   100.58
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it's three a.m., 'cause that's when people are at home and slow,"
+   }
+  ],
+  "sung": "and it's three a.m., 'cause that's when people are at home and slow,",
+  "start": 100.86,
+  "end": 102.94,
+  "words": [
+   100.86,
+   100.86,
+   100.94,
+   101.08,
+   101.36,
+   101.48,
+   101.66,
+   101.76,
+   102.02,
+   102.24,
+   102.38,
+   102.52,
+   102.66
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I know that, 'cause I know that, 'cause I learned it long ago,"
+   }
+  ],
+  "sung": "and I know that, 'cause I know that, 'cause I learned it long ago,",
+  "start": 102.94,
+  "end": 105.46,
+  "words": [
+   102.94,
+   102.98,
+   103.1,
+   103.2,
+   103.58,
+   103.7,
+   103.88,
+   104.0,
+   104.22,
+   104.32,
+   104.52,
+   104.64,
+   104.82,
+   104.94
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I knock. And the knock's the knock. It's the same knock, it's the same,"
+   }
+  ],
+  "sung": "and I knock. And the knock's the knock. It's the same knock, it's the same,",
+  "start": 105.46,
+  "end": 107.96,
+  "words": [
+   105.46,
+   105.56,
+   105.7,
+   105.92,
+   105.96,
+   106.04,
+   106.22,
+   106.26,
+   106.48,
+   106.6,
+   106.72,
+   106.88,
+   107.26,
+   107.56,
+   107.56
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's the knock that shook our door the night they came with her name,"
+   }
+  ],
+  "sung": "it's the knock that shook our door the night they came with her name,",
+  "start": 107.96,
+  "end": 110.18,
+  "words": [
+   107.96,
+   107.96,
+   108.06,
+   108.22,
+   108.36,
+   108.56,
+   108.68,
+   108.82,
+   108.96,
+   109.1,
+   109.24,
+   109.54,
+   109.74,
+   109.88
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and a man comes down in his nightshirt, and he's begging, and he's grey,"
+   }
+  ],
+  "sung": "and a man comes down in his nightshirt, and he's begging, and he's grey,",
+  "start": 110.18,
+  "end": 112.58,
+  "words": [
+   110.18,
+   110.18,
+   110.2,
+   110.42,
+   110.62,
+   110.8,
+   110.94,
+   111.06,
+   111.44,
+   111.54,
+   111.74,
+   112.12,
+   112.22,
+   112.32
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and there's a kid up on the staircase with a lamp, who won't look away,"
+   }
+  ],
+  "sung": "and there's a kid up on the staircase with a lamp, who won't look away,",
+  "start": 112.58,
+  "end": 114.94,
+  "words": [
+   112.58,
+   112.64,
+   112.8,
+   112.88,
+   113.06,
+   113.22,
+   113.36,
+   113.44,
+   113.72,
+   113.94,
+   114.08,
+   114.36,
+   114.38,
+   114.48,
+   114.58
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and she's staring at me the way my sister stared from the stairs with a light,"
+   }
+  ],
+  "sung": "and she's staring at me the way my sister stared from the stairs with a light,",
+  "start": 114.94,
+  "end": 117.6,
+  "words": [
+   114.94,
+   115.06,
+   115.16,
+   115.38,
+   115.56,
+   115.72,
+   115.84,
+   116.0,
+   116.16,
+   116.34,
+   116.62,
+   116.76,
+   116.88,
+   117.08,
+   117.22,
+   117.38
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "at the three men at our door, the night I swung. The night I was right."
+   }
+  ],
+  "sung": "at the three men at our door, the night I swung. The night I was right.",
+  "start": 117.6,
+  "end": 120.28,
+  "words": [
+   117.6,
+   117.66,
+   117.7,
+   117.82,
+   118.02,
+   118.16,
+   118.32,
+   118.54,
+   118.58,
+   118.74,
+   118.86,
+   119.24,
+   119.32,
+   119.52,
+   119.64,
+   119.76
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the man is on the list, and the man is guilty, so I'm told,"
+   }
+  ],
+  "sung": "And the man is on the list, and the man is guilty, so I'm told,",
+  "start": 120.28,
+  "end": 122.36,
+  "words": [
+   120.28,
+   120.28,
+   120.28,
+   120.28,
+   120.4,
+   120.52,
+   120.68,
+   120.96,
+   121.0,
+   121.12,
+   121.14,
+   121.28,
+   121.66,
+   121.7,
+   121.94
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I take him, and the kid's still watching. And the stairs are cold."
+   }
+  ],
+  "sung": "and I take him, and the kid's still watching. And the stairs are cold.",
+  "start": 122.36,
+  "end": 125.02,
+  "words": [
+   122.36,
+   122.36,
+   122.48,
+   122.66,
+   122.88,
+   122.96,
+   123.18,
+   123.28,
+   123.38,
+   123.8,
+   123.84,
+   123.94,
+   124.14,
+   124.28
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more list, and then we're done,"
+   }
+  ],
+  "sung": "Just one more list, and then we're done,",
+  "start": 125.82,
+  "end": 130.22,
+  "words": [
+   125.82,
+   125.82,
+   126.42,
+   127.26,
+   127.94,
+   128.32,
+   128.94,
+   129.64
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "(Just one more!)",
+  "start": 130.22,
+  "end": 131.24,
+  "words": [
+   130.22,
+   130.22,
+   130.5
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "just one more night, and then the sun,"
+   }
+  ],
+  "sung": "just one more night, and then the sun,",
+  "start": 131.24,
+  "end": 134.78,
+  "words": [
+   131.24,
+   131.42,
+   131.72,
+   132.0,
+   132.94,
+   133.3,
+   133.88,
+   134.26
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just one more door, just one more name,"
+   }
+  ],
+  "sung": "just one more door, just one more name,",
+  "start": 134.78,
+  "end": 137.24,
+  "words": [
+   134.78,
+   135.06,
+   135.26,
+   135.38,
+   136.0,
+   136.2,
+   136.44,
+   136.56
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and nothing will ever be the same,"
+   }
+  ],
+  "sung": "and nothing will ever be the same,",
+  "start": 137.24,
+  "end": 139.6,
+  "words": [
+   137.24,
+   137.46,
+   137.74,
+   138.08,
+   138.48,
+   138.8,
+   138.96
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "just one more list..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "just one more list... (Just one more!)",
+  "start": 139.6,
+  "end": 141.96,
+  "words": [
+   139.6,
+   139.8,
+   140.04,
+   140.24,
+   140.8,
+   141.0,
+   141.32
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...and then I swear we've won."
+   }
+  ],
+  "sung": "...and then I swear we've won.",
+  "start": 141.96,
+  "end": 146.44,
+  "words": [
+   141.96,
+   142.28,
+   142.58,
+   142.8,
+   143.14,
+   144.16
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "How many now?"
+   }
+  ],
+  "sung": "How many now?",
+  "start": 159.28,
+  "end": 160.1,
+  "words": [
+   159.28,
+   159.28,
+   159.46
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Does it matter?"
+   }
+  ],
+  "sung": "Does it matter?",
+  "start": 160.1,
+  "end": 160.74,
+  "words": [
+   160.1,
+   160.12,
+   160.28
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "How many?"
+   }
+  ],
+  "sung": "How many?",
+  "start": 160.74,
+  "end": 161.2,
+  "words": [
+   160.74,
+   160.84
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Three hundred and twelve."
+   }
+  ],
+  "sung": "...Three hundred and twelve.",
+  "start": 161.46,
+  "end": 162.7,
+  "words": [
+   161.46,
+   161.66,
+   162.0,
+   162.28
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You said twelve."
+   }
+  ],
+  "sung": "You said twelve.",
+  "start": 162.7,
+  "end": 163.5,
+  "words": [
+   162.7,
+   162.8,
+   162.98
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The twelve had friends."
+   }
+  ],
+  "sung": "The twelve had friends.",
+  "start": 164.12,
+  "end": 165.16,
+  "words": [
+   164.12,
+   164.12,
+   164.42,
+   164.64
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the friends had friends."
+   }
+  ],
+  "sung": "And the friends had friends.",
+  "start": 165.16,
+  "end": 166.4,
+  "words": [
+   165.16,
+   165.24,
+   165.38,
+   165.66,
+   165.9
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That's how it works. That's how he did it to us."
+   }
+  ],
+  "sung": "That's how it works. That's how he did it to us.",
+  "start": 166.4,
+  "end": 168.84,
+  "words": [
+   166.4,
+   166.54,
+   166.68,
+   166.82,
+   167.48,
+   167.68,
+   167.78,
+   167.92,
+   168.08,
+   168.22,
+   168.38
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Yeah. That's what I'm scared of."
+   }
+  ],
+  "sung": "...Yeah. That's what I'm scared of.",
+  "start": 168.84,
+  "end": 170.68,
+  "words": [
+   168.84,
+   169.22,
+   169.34,
+   169.42,
+   169.72,
+   169.9
+  ],
+  "p": 0.88,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Here's tonight's."
+   },
+   {
+    "voice": "male",
+    "text": "How many?"
+   },
+   {
+    "voice": "female",
+    "text": "Thirty."
+   },
+   {
+    "voice": "male",
+    "text": "Thirty more?"
+   }
+  ],
+  "sung": "Here's tonight's. How many? Thirty. Thirty more?",
+  "start": 170.68,
+  "end": 172.78,
+  "words": [
+   170.68,
+   170.78,
+   171.34,
+   171.36,
+   171.74,
+   172.04,
+   172.22
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The ones who fed the twelve, the ones who left them an open door,"
+   }
+  ],
+  "sung": "The ones who fed the twelve, the ones who left them an open door,",
+  "start": 172.78,
+  "end": 175.0,
+  "words": [
+   172.78,
+   172.88,
+   173.04,
+   173.16,
+   173.3,
+   173.46,
+   173.78,
+   173.78,
+   173.94,
+   174.14,
+   174.24,
+   174.34,
+   174.46,
+   174.62
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the ones who knew?"
+   },
+   {
+    "voice": "female",
+    "text": "The ones who knew and didn't say a thing."
+   }
+  ],
+  "sung": "the ones who knew? The ones who knew and didn't say a thing.",
+  "start": 175.0,
+  "end": 177.14,
+  "words": [
+   175.0,
+   175.0,
+   175.14,
+   175.3,
+   175.46,
+   175.6,
+   175.74,
+   175.9,
+   176.04,
+   176.24,
+   176.48,
+   176.66,
+   176.8
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then the whole damn city's guilty, sis. We all knelt and kissed the ring."
+   }
+  ],
+  "sung": "Then the whole damn city's guilty, sis. We all knelt and kissed the ring.",
+  "start": 177.14,
+  "end": 179.7,
+  "words": [
+   177.14,
+   177.24,
+   177.4,
+   177.52,
+   177.66,
+   178.0,
+   178.36,
+   178.54,
+   178.64,
+   178.84,
+   179.04,
+   179.22,
+   179.34,
+   179.52
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That was different."
+   },
+   {
+    "voice": "male",
+    "text": "Was it?"
+   },
+   {
+    "voice": "female",
+    "text": "Brother, read the list. And go."
+   }
+  ],
+  "sung": "That was different. Was it? Brother, read the list. And go.",
+  "start": 179.7,
+  "end": 182.2,
+  "words": [
+   179.7,
+   179.92,
+   180.08,
+   180.44,
+   180.58,
+   180.82,
+   181.1,
+   181.14,
+   181.34,
+   181.64,
+   181.74
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Fourth from the bottom... sister."
+   },
+   {
+    "voice": "female",
+    "text": "Yes. I know."
+   }
+  ],
+  "sung": "Fourth from the bottom... sister. Yes. I know.",
+  "start": 182.2,
+  "end": 184.3,
+  "words": [
+   182.2,
+   182.2,
+   182.38,
+   182.54,
+   182.86,
+   183.14,
+   183.62,
+   183.62
+  ],
+  "p": 0.55
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That's the baker. That's the baker!"
+   },
+   {
+    "voice": "female",
+    "text": "And his flour's in the hills."
+   }
+  ],
+  "sung": "That's the baker. That's the baker! And his flour's in the hills.",
+  "start": 184.3,
+  "end": 186.4,
+  "words": [
+   184.3,
+   184.3,
+   184.3,
+   184.7,
+   184.78,
+   184.86,
+   185.22,
+   185.34,
+   185.46,
+   185.9,
+   186.0,
+   186.12
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He buried his boy under our flag!"
+   },
+   {
+    "voice": "female",
+    "text": "And he's feeding men who'll fill"
+   }
+  ],
+  "sung": "He buried his boy under our flag! And he's feeding men who'll fill",
+  "start": 186.4,
+  "end": 189.14,
+  "words": [
+   186.4,
+   186.4,
+   186.72,
+   186.82,
+   186.98,
+   187.18,
+   187.4,
+   187.74,
+   187.76,
+   187.94,
+   188.12,
+   188.34,
+   188.54
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten more graves with ten more boys."
+   },
+   {
+    "voice": "male",
+    "text": "He's grieving!"
+   },
+   {
+    "voice": "female",
+    "text": "So am I. Now take him."
+   },
+   {
+    "voice": "male",
+    "text": "Sis—"
+   }
+  ],
+  "sung": "ten more graves with ten more boys. He's grieving! So am I. Now take him. Sis—",
+  "start": 189.14,
+  "end": 193.68,
+  "words": [
+   189.14,
+   189.3,
+   189.58,
+   190.1,
+   190.34,
+   190.54,
+   190.82,
+   191.24,
+   191.56,
+   192.04,
+   192.1,
+   192.3,
+   192.62,
+   192.76,
+   192.98,
+   193.4
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more list."
+   },
+   {
+    "voice": "male",
+    "text": "And then what?"
+   },
+   {
+    "voice": "female",
+    "text": "...Then this."
+   }
+  ],
+  "sung": "Just one more list. And then what? ...Then this.",
+  "start": 193.68,
+  "end": 196.82,
+  "words": [
+   193.68,
+   193.78,
+   194.1,
+   194.46,
+   194.84,
+   194.98,
+   195.14,
+   196.04,
+   196.2
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more list, and then we're done,"
+   }
+  ],
+  "sung": "Just one more list, and then we're done,",
+  "start": 197.42,
+  "end": 202.02,
+  "words": [
+   197.42,
+   197.8,
+   198.48,
+   199.14,
+   199.9,
+   200.38,
+   200.94,
+   201.74
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "(Just one more!)",
+  "start": 202.02,
+  "end": 203.38,
+  "words": [
+   202.02,
+   202.18,
+   202.52
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "just one more night, and then the sun,"
+   }
+  ],
+  "sung": "just one more night, and then the sun,",
+  "start": 203.38,
+  "end": 206.76,
+  "words": [
+   203.38,
+   203.38,
+   203.74,
+   204.0,
+   205.04,
+   205.28,
+   205.88,
+   206.3
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just one more door, just one more name,"
+   }
+  ],
+  "sung": "just one more door, just one more name,",
+  "start": 206.76,
+  "end": 209.44,
+  "words": [
+   206.76,
+   207.0,
+   207.26,
+   207.38,
+   208.02,
+   208.2,
+   208.44,
+   208.56
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and nothing will ever be the same,"
+   }
+  ],
+  "sung": "and nothing will ever be the same,",
+  "start": 209.44,
+  "end": 211.6,
+  "words": [
+   209.44,
+   209.44,
+   209.76,
+   210.04,
+   210.48,
+   210.8,
+   210.96
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "just one more list..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "just one more list... (Just one more!)",
+  "start": 211.6,
+  "end": 213.82,
+  "words": [
+   211.6,
+   211.82,
+   212.08,
+   212.28,
+   212.8,
+   213.04,
+   213.32
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...that's what you said when it was twelve."
+   }
+  ],
+  "sung": "...that's what you said when it was twelve.",
+  "start": 213.82,
+  "end": 216.7,
+  "words": [
+   213.82,
+   214.02,
+   214.14,
+   214.26,
+   214.62,
+   215.08,
+   215.18,
+   215.34
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 70,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more."
+   }
+  ],
+  "sung": "Just one more.",
+  "start": 216.7,
+  "end": 218.0,
+  "words": [
+   216.7,
+   216.98,
+   217.5
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 71,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more."
+   }
+  ],
+  "sung": "Just one more.",
+  "start": 222.8,
+  "end": 225.4,
+  "words": [
+   222.8,
+   223.36,
+   224.4
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 72,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more."
+   }
+  ],
+  "sung": "Just one more.",
+  "start": 226.5,
+  "end": 230.2,
+  "words": [
+   226.5,
+   227.3,
+   228.78
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 73,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more."
+   }
+  ],
+  "sung": "Just one more.",
+  "start": 231.5,
+  "end": 232.8,
+  "words": [
+   231.5,
+   231.78,
+   232.3
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 74,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more."
+   }
+  ],
+  "sung": "Just one more.",
+  "start": 236.7,
+  "end": 237.6,
+  "words": [
+   236.7,
+   236.89,
+   237.25
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 75,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more."
+   }
+  ],
+  "sung": "Just one more.",
+  "start": 238.8,
+  "end": 240.2,
+  "words": [
+   238.8,
+   239.1,
+   239.66
+  ],
+  "p": 0.59
+ }
+]

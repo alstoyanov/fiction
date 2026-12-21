@@ -1,0 +1,1827 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Get upstairs."
+   }
+  ],
+  "sung": "Get upstairs.",
+  "start": 6.44,
+  "end": 7.54,
+  "words": [
+   6.44,
+   6.54
+  ],
+  "p": 0.46
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What are you doing?"
+   }
+  ],
+  "sung": "What are you doing?",
+  "start": 8.74,
+  "end": 9.68,
+  "words": [
+   8.74,
+   8.86,
+   9.0,
+   9.16
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Get. Upstairs."
+   }
+  ],
+  "sung": "Get. Upstairs.",
+  "start": 10.22,
+  "end": 11.32,
+  "words": [
+   10.22,
+   10.56
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They came at three in the morning like they always do, with the boots,"
+   }
+  ],
+  "sung": "They came at three in the morning like they always do, with the boots,",
+  "start": 30.38,
+  "end": 33.52,
+  "words": [
+   30.38,
+   30.38,
+   30.88,
+   31.1,
+   31.3,
+   31.46,
+   31.6,
+   31.78,
+   32.0,
+   32.18,
+   32.42,
+   32.86,
+   33.0,
+   33.14
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "with the lamps, with the list, with the knock that rattles your roots,"
+   }
+  ],
+  "sung": "with the lamps, with the list, with the knock that rattles your roots,",
+  "start": 33.52,
+  "end": 35.66,
+  "words": [
+   33.52,
+   33.52,
+   33.58,
+   33.84,
+   33.98,
+   34.14,
+   34.34,
+   34.4,
+   34.54,
+   34.66,
+   34.82,
+   35.08,
+   35.24
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and they asked for her by name, and I was standing in the hall,"
+   }
+  ],
+  "sung": "and they asked for her by name, and I was standing in the hall,",
+  "start": 35.66,
+  "end": 37.78,
+  "words": [
+   35.66,
+   35.68,
+   35.82,
+   35.94,
+   36.08,
+   36.18,
+   36.36,
+   36.54,
+   36.64,
+   36.76,
+   36.88,
+   37.12,
+   37.34,
+   37.48
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "with the forge hammer I'd brought home 'cause I knew they'd come to call,"
+   }
+  ],
+  "sung": "with the forge hammer I'd brought home 'cause I knew they'd come to call,",
+  "start": 37.78,
+  "end": 40.28,
+  "words": [
+   37.78,
+   37.94,
+   38.04,
+   38.26,
+   38.54,
+   38.78,
+   38.82,
+   39.14,
+   39.28,
+   39.44,
+   39.56,
+   39.76,
+   39.84,
+   40.0
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I've been angry since I'm ten, I've been angry in my sleep,"
+   }
+  ],
+  "sung": "and I've been angry since I'm ten, I've been angry in my sleep,",
+  "start": 40.28,
+  "end": 42.54,
+  "words": [
+   40.28,
+   40.32,
+   40.5,
+   40.6,
+   40.78,
+   40.98,
+   41.18,
+   41.38,
+   41.6,
+   41.72,
+   41.92,
+   42.08,
+   42.2
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been angry at the anvil, I've been angry at the street,"
+   }
+  ],
+  "sung": "I've been angry at the anvil, I've been angry at the street,",
+  "start": 42.54,
+  "end": 44.92,
+  "words": [
+   42.54,
+   42.74,
+   42.82,
+   43.04,
+   43.24,
+   43.42,
+   43.76,
+   43.84,
+   43.96,
+   44.16,
+   44.34,
+   44.44
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been angry at the bell, at the stone, at my own knees,"
+   }
+  ],
+  "sung": "I've been angry at the bell, at the stone, at my own knees,",
+  "start": 44.92,
+  "end": 47.1,
+  "words": [
+   44.92,
+   44.96,
+   45.06,
+   45.3,
+   45.48,
+   45.56,
+   45.96,
+   46.02,
+   46.1,
+   46.38,
+   46.44,
+   46.6,
+   46.72
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been angry at my sister for the neck she used to squeeze,"
+   }
+  ],
+  "sung": "I've been angry at my sister for the neck she used to squeeze,",
+  "start": 47.1,
+  "end": 49.38,
+  "words": [
+   47.1,
+   47.2,
+   47.3,
+   47.52,
+   47.68,
+   47.8,
+   48.02,
+   48.24,
+   48.4,
+   48.5,
+   48.66,
+   48.8,
+   48.94
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it never had a door, it was a fire in a box,"
+   }
+  ],
+  "sung": "and it never had a door, it was a fire in a box,",
+  "start": 49.38,
+  "end": 51.44,
+  "words": [
+   49.38,
+   49.42,
+   49.52,
+   49.74,
+   49.96,
+   50.1,
+   50.34,
+   50.38,
+   50.5,
+   50.6,
+   50.9,
+   51.1,
+   51.18
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it was a dog without a target, it was rattling the locks,"
+   }
+  ],
+  "sung": "it was a dog without a target, it was rattling the locks,",
+  "start": 51.44,
+  "end": 53.82,
+  "words": [
+   51.44,
+   51.5,
+   51.62,
+   51.74,
+   51.92,
+   52.16,
+   52.34,
+   52.64,
+   52.74,
+   52.84,
+   53.28,
+   53.4
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then three men in the doorway reach right past me for her arm,"
+   }
+  ],
+  "sung": "then three men in the doorway reach right past me for her arm,",
+  "start": 53.82,
+  "end": 56.06,
+  "words": [
+   53.82,
+   53.84,
+   54.0,
+   54.28,
+   54.44,
+   54.54,
+   54.8,
+   54.98,
+   55.12,
+   55.24,
+   55.4,
+   55.54,
+   55.7
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the box flies open, and for the first time in my life, the fire is warm."
+   }
+  ],
+  "sung": "and the box flies open, and for the first time in my life, the fire is warm.",
+  "start": 56.06,
+  "end": 61.02,
+  "words": [
+   56.06,
+   56.12,
+   56.22,
+   56.44,
+   56.78,
+   57.54,
+   57.64,
+   57.76,
+   57.92,
+   58.04,
+   58.22,
+   58.34,
+   58.5,
+   59.5,
+   59.54,
+   59.92,
+   60.14
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, put it down, brother, think it through,"
+   }
+  ],
+  "sung": "Brother, put it down, brother, think it through,",
+  "start": 61.02,
+  "end": 64.52,
+  "words": [
+   61.02,
+   61.32,
+   61.46,
+   61.9,
+   62.6,
+   63.08,
+   63.28,
+   63.7
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every swing you take, they'll take ten from you..."
+   }
+  ],
+  "sung": "every swing you take, they'll take ten from you...",
+  "start": 64.82,
+  "end": 68.86,
+  "words": [
+   64.82,
+   65.08,
+   65.54,
+   65.9,
+   66.72,
+   66.98,
+   67.38,
+   67.8,
+   68.38
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then I'll swing eleven!"
+   }
+  ],
+  "sung": "Then I'll swing eleven!",
+  "start": 68.86,
+  "end": 69.9,
+  "words": [
+   68.86,
+   68.92,
+   69.24,
+   69.46
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "Give me a reason to swing! (Swing!)",
+  "start": 69.9,
+  "end": 72.58,
+  "words": [
+   69.9,
+   69.9,
+   70.58,
+   70.7,
+   71.06,
+   71.38,
+   72.22
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been holding this hammer since I was a kid,"
+   }
+  ],
+  "sung": "I've been holding this hammer since I was a kid,",
+  "start": 72.96,
+  "end": 75.16,
+  "words": [
+   72.96,
+   73.06,
+   73.12,
+   73.32,
+   73.64,
+   73.88,
+   74.1,
+   74.38,
+   74.56,
+   74.84
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "he's been carrying a fire that he never once hid,"
+   }
+  ],
+  "sung": "he's been carrying a fire that he never once hid,",
+  "start": 75.16,
+  "end": 77.6,
+  "words": [
+   75.16,
+   75.24,
+   75.34,
+   75.64,
+   75.86,
+   76.16,
+   76.36,
+   76.48,
+   76.7,
+   77.02
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "give me a reason to swing! (Swing!)",
+  "start": 77.6,
+  "end": 79.66,
+  "words": [
+   77.6,
+   77.6,
+   77.86,
+   78.06,
+   78.52,
+   78.88,
+   79.6
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and the anvil rings, and the anvil rings,"
+   }
+  ],
+  "sung": "and the anvil rings, and the anvil rings,",
+  "start": 79.66,
+  "end": 85.86,
+  "words": [
+   79.66,
+   79.72,
+   79.96,
+   80.32,
+   82.94,
+   83.04,
+   83.2,
+   84.74
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just give me a reason to swing!"
+   }
+  ],
+  "sung": "just give me a reason to swing!",
+  "start": 86.4,
+  "end": 89.4,
+  "words": [
+   86.4,
+   87.08,
+   87.34,
+   87.8,
+   88.12,
+   88.6,
+   89.0
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm on the stairs with a lamp, and my little brother's in the door,"
+   }
+  ],
+  "sung": "I'm on the stairs with a lamp, and my little brother's in the door,",
+  "start": 89.4,
+  "end": 93.66,
+  "words": [
+   89.4,
+   89.64,
+   89.74,
+   89.88,
+   90.16,
+   90.36,
+   90.48,
+   90.86,
+   90.92,
+   91.06,
+   91.3,
+   91.68,
+   92.04,
+   92.3
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and three men are on the step, and one is crawling on the floor,"
+   }
+  ],
+  "sung": "and three men are on the step, and one is crawling on the floor,",
+  "start": 94.08,
+  "end": 97.62,
+  "words": [
+   94.08,
+   94.12,
+   94.32,
+   94.54,
+   94.68,
+   94.84,
+   94.96,
+   95.26,
+   95.28,
+   95.38,
+   95.52,
+   95.92,
+   96.5,
+   96.86
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and he turns around, and he's grinning, and his chest is going like a drum,"
+   }
+  ],
+  "sung": "and he turns around, and he's grinning, and his chest is going like a drum,",
+  "start": 97.62,
+  "end": 100.56,
+  "words": [
+   97.62,
+   97.66,
+   97.78,
+   98.06,
+   98.64,
+   98.78,
+   98.96,
+   99.28,
+   99.32,
+   99.46,
+   99.6,
+   99.76,
+   99.94,
+   100.18,
+   100.34
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and for one second I don't know him, and I don't know what he's become,"
+   }
+  ],
+  "sung": "and for one second I don't know him, and I don't know what he's become,",
+  "start": 100.56,
+  "end": 103.12,
+  "words": [
+   100.56,
+   100.56,
+   100.7,
+   100.86,
+   101.08,
+   101.28,
+   101.44,
+   101.58,
+   101.72,
+   101.86,
+   102.0,
+   102.12,
+   102.26,
+   102.4,
+   102.56
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause I stood up for a reason, and the reason was a word,"
+   }
+  ],
+  "sung": "'cause I stood up for a reason, and the reason was a word,",
+  "start": 103.12,
+  "end": 105.38,
+  "words": [
+   103.12,
+   103.24,
+   103.4,
+   103.52,
+   103.7,
+   103.82,
+   103.98,
+   104.28,
+   104.38,
+   104.52,
+   104.72,
+   104.92,
+   105.08
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "was a page, was a voice, was a square that finally heard,"
+   }
+  ],
+  "sung": "was a page, was a voice, was a square that finally heard,",
+  "start": 105.38,
+  "end": 107.74,
+  "words": [
+   105.38,
+   105.54,
+   105.64,
+   105.92,
+   106.04,
+   106.18,
+   106.6,
+   106.62,
+   106.72,
+   106.88,
+   107.0,
+   107.26
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and you can't print a hammer, and you can't make a fist a speech,"
+   }
+  ],
+  "sung": "and you can't print a hammer, and you can't make a fist a speech,",
+  "start": 107.74,
+  "end": 110.46,
+  "words": [
+   107.74,
+   107.74,
+   107.84,
+   108.18,
+   108.3,
+   108.42,
+   108.8,
+   108.86,
+   108.98,
+   109.28,
+   109.46,
+   109.56,
+   109.8,
+   109.92
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the minute we start swinging, we're the thing we came to teach,"
+   }
+  ],
+  "sung": "and the minute we start swinging, we're the thing we came to teach,",
+  "start": 110.46,
+  "end": 112.58,
+  "words": [
+   110.46,
+   110.54,
+   110.66,
+   110.84,
+   111.04,
+   111.18,
+   111.58,
+   111.68,
+   111.78,
+   111.92,
+   112.06,
+   112.2,
+   112.34
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "but they'd have dragged me off tonight, and I'd be on a list by noon,"
+   }
+  ],
+  "sung": "but they'd have dragged me off tonight, and I'd be on a list by noon,",
+  "start": 112.58,
+  "end": 114.92,
+  "words": [
+   112.58,
+   112.64,
+   112.84,
+   112.88,
+   113.06,
+   113.22,
+   113.38,
+   113.7,
+   113.76,
+   114.02,
+   114.04,
+   114.2,
+   114.28,
+   114.42,
+   114.58
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I know it, and I hate it, and I'm grateful, and it's too soon,"
+   }
+  ],
+  "sung": "and I know it, and I hate it, and I'm grateful, and it's too soon,",
+  "start": 114.92,
+  "end": 117.44,
+  "words": [
+   114.92,
+   115.04,
+   115.14,
+   115.3,
+   115.58,
+   115.6,
+   115.74,
+   115.88,
+   116.12,
+   116.16,
+   116.3,
+   116.66,
+   116.7,
+   116.86,
+   117.0
+  ],
+  "p": 0.93,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so I'll give you a reason, brother, but a reason's not a key,"
+   }
+  ],
+  "sung": "so I'll give you a reason, brother, but a reason's not a key,",
+  "start": 117.44,
+  "end": 120.1,
+  "words": [
+   117.44,
+   117.52,
+   117.84,
+   117.9,
+   118.12,
+   118.48,
+   118.68,
+   118.84,
+   118.96,
+   119.08,
+   119.38,
+   119.52,
+   119.66
+  ],
+  "p": 0.8,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the reason's not the hammer. And the reason isn't me."
+   }
+  ],
+  "sung": "and the reason's not the hammer. And the reason isn't me.",
+  "start": 120.1,
+  "end": 123.3,
+  "words": [
+   120.1,
+   120.1,
+   120.18,
+   120.5,
+   120.62,
+   120.74,
+   121.12,
+   121.18,
+   121.3,
+   121.54,
+   121.9
+  ],
+  "p": 0.68,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 37,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, put it down, brother, think it through,"
+   }
+  ],
+  "sung": "Brother, put it down, brother, think it through,",
+  "start": 123.3,
+  "end": 127.1,
+  "words": [
+   123.3,
+   123.54,
+   123.72,
+   124.14,
+   124.88,
+   125.34,
+   125.54,
+   125.96
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 38,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every swing you take, they'll take ten from you..."
+   }
+  ],
+  "sung": "every swing you take, they'll take ten from you...",
+  "start": 127.1,
+  "end": 131.1,
+  "words": [
+   127.1,
+   127.32,
+   127.78,
+   128.16,
+   128.96,
+   129.22,
+   129.62,
+   130.06,
+   130.58
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 39,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then I'll swing eleven!"
+   }
+  ],
+  "sung": "Then I'll swing eleven!",
+  "start": 131.1,
+  "end": 132.58,
+  "words": [
+   131.1,
+   131.14,
+   131.5,
+   131.7
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "Give me a reason to swing! (Swing!)",
+  "start": 132.58,
+  "end": 134.8,
+  "words": [
+   132.58,
+   132.66,
+   132.82,
+   132.96,
+   133.3,
+   133.62,
+   134.48
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been holding this hammer since I was a kid,"
+   }
+  ],
+  "sung": "I've been holding this hammer since I was a kid,",
+  "start": 135.18,
+  "end": 137.4,
+  "words": [
+   135.18,
+   135.28,
+   135.36,
+   135.56,
+   135.88,
+   136.1,
+   136.34,
+   136.6,
+   136.8,
+   137.0
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "he's been carrying a fire that he never once hid,"
+   }
+  ],
+  "sung": "he's been carrying a fire that he never once hid,",
+  "start": 137.4,
+  "end": 139.74,
+  "words": [
+   137.4,
+   137.46,
+   137.6,
+   137.88,
+   138.12,
+   138.4,
+   138.6,
+   138.72,
+   138.92,
+   139.24
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "give me a reason to swing! (Swing!)",
+  "start": 139.74,
+  "end": 141.88,
+  "words": [
+   139.74,
+   139.74,
+   140.08,
+   140.26,
+   140.74,
+   141.12,
+   141.84
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and the anvil rings, and the anvil rings,"
+   }
+  ],
+  "sung": "and the anvil rings, and the anvil rings,",
+  "start": 141.88,
+  "end": 149.1,
+  "words": [
+   141.88,
+   141.94,
+   142.18,
+   142.56,
+   143.32,
+   143.84,
+   145.46,
+   147.02
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just give me a reason to swing!"
+   }
+  ],
+  "sung": "just give me a reason to swing!",
+  "start": 149.1,
+  "end": 152.58,
+  "words": [
+   149.1,
+   149.24,
+   149.56,
+   149.96,
+   150.4,
+   150.88,
+   151.26
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You want to know the truth?"
+   }
+  ],
+  "sung": "You want to know the truth?",
+  "start": 161.68,
+  "end": 162.66,
+  "words": [
+   161.68,
+   161.68,
+   161.84,
+   161.94,
+   162.06,
+   162.24
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Always."
+   }
+  ],
+  "sung": "Always.",
+  "start": 163.5,
+  "end": 163.82,
+  "words": [
+   163.5
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...I liked it."
+   }
+  ],
+  "sung": "...I liked it.",
+  "start": 164.4,
+  "end": 165.4,
+  "words": [
+   164.4,
+   164.7,
+   164.8
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "God help me. I liked it."
+   }
+  ],
+  "sung": "God help me. I liked it.",
+  "start": 165.4,
+  "end": 166.55,
+  "words": [
+   165.4,
+   165.58,
+   165.78,
+   166.12,
+   166.12,
+   166.3
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I know. I saw."
+   }
+  ],
+  "sung": "I know. I saw.",
+  "start": 166.7,
+  "end": 167.48,
+  "words": [
+   166.7,
+   166.82,
+   167.2,
+   167.2
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "So here's the deal: I'll write the words, and you keep the words alive,"
+   }
+  ],
+  "sung": "So here's the deal: I'll write the words, and you keep the words alive,",
+  "start": 167.92,
+  "end": 171.44,
+  "words": [
+   167.92,
+   168.38,
+   168.78,
+   168.88,
+   169.36,
+   169.5,
+   169.64,
+   169.76,
+   170.34,
+   170.44,
+   170.54,
+   170.72,
+   170.88,
+   171.04
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you talk the square to standing, and I make sure that it survives,"
+   }
+  ],
+  "sung": "you talk the square to standing, and I make sure that it survives,",
+  "start": 171.44,
+  "end": 173.46,
+  "words": [
+   171.44,
+   171.44,
+   171.56,
+   171.7,
+   171.86,
+   171.98,
+   172.38,
+   172.44,
+   172.54,
+   172.7,
+   172.86,
+   172.98,
+   173.06
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "you only swing at boots that come for doors at three a.m.,"
+   }
+  ],
+  "sung": "you only swing at boots that come for doors at three a.m.,",
+  "start": 173.46,
+  "end": 175.36,
+  "words": [
+   173.46,
+   173.46,
+   173.64,
+   173.84,
+   174.0,
+   174.14,
+   174.3,
+   174.38,
+   174.52,
+   174.74,
+   174.88,
+   175.02
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "what if they come at noon?"
+   },
+   {
+    "voice": "female",
+    "text": "Then swing at noon. But only them."
+   }
+  ],
+  "sung": "what if they come at noon? Then swing at noon. But only them.",
+  "start": 175.36,
+  "end": 177.72,
+  "words": [
+   175.36,
+   175.44,
+   175.54,
+   175.68,
+   175.86,
+   175.96,
+   176.36,
+   176.48,
+   176.68,
+   176.82,
+   177.02,
+   177.14,
+   177.34
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only them."
+   },
+   {
+    "voice": "female",
+    "text": "Only them. Not the cook who serves them bread,"
+   }
+  ],
+  "sung": "Only them. Only them. Not the cook who serves them bread,",
+  "start": 177.72,
+  "end": 179.98,
+  "words": [
+   177.72,
+   177.88,
+   178.28,
+   178.48,
+   178.8,
+   178.92,
+   179.1,
+   179.22,
+   179.34,
+   179.5,
+   179.64
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "not the boy who wears the coat 'cause his family needs to be fed,"
+   }
+  ],
+  "sung": "not the boy who wears the coat 'cause his family needs to be fed,",
+  "start": 179.98,
+  "end": 182.44,
+  "words": [
+   179.98,
+   180.06,
+   180.2,
+   180.36,
+   180.48,
+   180.64,
+   180.8,
+   180.92,
+   181.06,
+   181.2,
+   181.44,
+   181.62,
+   181.76,
+   181.88
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "promise me."
+   },
+   {
+    "voice": "male",
+    "text": "I promise."
+   },
+   {
+    "voice": "female",
+    "text": "Say it like Dad would have said,"
+   }
+  ],
+  "sung": "promise me. I promise. Say it like Dad would have said,",
+  "start": 182.44,
+  "end": 184.5,
+  "words": [
+   182.44,
+   182.44,
+   182.86,
+   182.9,
+   183.24,
+   183.34,
+   183.48,
+   183.58,
+   183.86,
+   184.02,
+   184.2
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I swing for the ones who can't, and never for the fire in my head."
+   }
+  ],
+  "sung": "I swing for the ones who can't, and never for the fire in my head.",
+  "start": 184.5,
+  "end": 186.88,
+  "words": [
+   184.5,
+   184.5,
+   184.58,
+   184.7,
+   184.78,
+   184.9,
+   185.02,
+   185.34,
+   185.34,
+   185.5,
+   185.72,
+   185.88,
+   186.1,
+   186.3,
+   186.44
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And the anvil rings on the barricade, and the city starts to sing,"
+   }
+  ],
+  "sung": "And the anvil rings on the barricade, and the city starts to sing,",
+  "start": 186.88,
+  "end": 189.6,
+  "words": [
+   186.88,
+   186.88,
+   187.04,
+   187.3,
+   187.56,
+   187.72,
+   187.86,
+   188.48,
+   188.58,
+   188.72,
+   188.88,
+   189.1,
+   189.26
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I gave the city a reason to stand..."
+   },
+   {
+    "voice": "male",
+    "text": "you gave me one to swing."
+   }
+  ],
+  "sung": "I gave the city a reason to stand... you gave me one to swing.",
+  "start": 189.6,
+  "end": 193.38,
+  "words": [
+   189.6,
+   189.6,
+   189.7,
+   189.86,
+   190.1,
+   190.26,
+   190.5,
+   190.72,
+   191.56,
+   191.58,
+   191.78,
+   192.04,
+   192.4,
+   192.6
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "Give me a reason to swing! (Swing!)",
+  "start": 193.38,
+  "end": 195.88,
+  "words": [
+   193.38,
+   193.38,
+   193.54,
+   193.7,
+   194.02,
+   194.3,
+   195.04
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been holding this hammer since I was a kid,"
+   }
+  ],
+  "sung": "I've been holding this hammer since I was a kid,",
+  "start": 195.88,
+  "end": 198.1,
+  "words": [
+   195.88,
+   195.98,
+   196.04,
+   196.26,
+   196.62,
+   196.84,
+   197.04,
+   197.3,
+   197.48,
+   197.7
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "he's been carrying a fire that he never once hid,"
+   }
+  ],
+  "sung": "he's been carrying a fire that he never once hid,",
+  "start": 198.1,
+  "end": 200.62,
+  "words": [
+   198.1,
+   198.18,
+   198.3,
+   198.6,
+   198.84,
+   199.12,
+   199.3,
+   199.44,
+   199.64,
+   199.96
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "give me a reason to swing! (Swing!)",
+  "start": 200.62,
+  "end": 202.54,
+  "words": [
+   200.62,
+   200.64,
+   200.84,
+   201.02,
+   201.48,
+   201.84,
+   202.32
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and the anvil rings, and the anvil rings,"
+   }
+  ],
+  "sung": "and the anvil rings, and the anvil rings,",
+  "start": 202.54,
+  "end": 207.66,
+  "words": [
+   202.54,
+   202.66,
+   202.88,
+   203.28,
+   205.58,
+   205.58,
+   206.16,
+   206.62
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "only them..."
+   }
+  ],
+  "sung": "only them...",
+  "start": 207.66,
+  "end": 209.62,
+  "words": [
+   207.66,
+   207.66
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...just give me a reason to swing!"
+   }
+  ],
+  "sung": "...just give me a reason to swing!",
+  "start": 209.62,
+  "end": 212.38,
+  "words": [
+   209.62,
+   210.0,
+   210.26,
+   210.68,
+   211.12,
+   211.56,
+   211.96
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 68,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Swing! Swing! Swing!"
+   }
+  ],
+  "sung": "Swing! Swing! Swing!",
+  "start": 212.38,
+  "end": 215.48,
+  "words": [
+   212.38,
+   213.52,
+   214.86
+  ],
+  "p": 0.55
+ },
+ {
+  "id": 69,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only them."
+   }
+  ],
+  "sung": "Only them.",
+  "start": 220.6,
+  "end": 221.8,
+  "words": [
+   220.6,
+   221.75
+  ],
+  "p": 0.33
+ },
+ {
+  "id": 70,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Only them."
+   }
+  ],
+  "sung": "...Only them.",
+  "start": 222.8,
+  "end": 223.9,
+  "words": [
+   222.8,
+   223.06
+  ],
+  "p": 0.49,
+  "check": "sounds like HER"
+ }
+]

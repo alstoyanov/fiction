@@ -1,0 +1,739 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can hear the press from down here."
+   }
+  ],
+  "sung": "I can hear the press from down here."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...I know."
+   }
+  ],
+  "sung": "...I know."
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They put me in the cells under the palace, where the fire couldn't go,"
+   }
+  ],
+  "sung": "They put me in the cells under the palace, where the fire couldn't go,"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there are tally marks on every wall from the Old Man's guests, in rows,"
+   }
+  ],
+  "sung": "there are tally marks on every wall from the Old Man's guests, in rows,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and in the corner near the floor, in crooked letters, small and close,"
+   }
+  ],
+  "sung": "and in the corner near the floor, in crooked letters, small and close,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's Dad's name. Scratched in with a button. Like he's waited here for me."
+   }
+  ],
+  "sung": "there's Dad's name. Scratched in with a button. Like he's waited here for me."
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I sit with my back against it, where his back used to be,"
+   }
+  ],
+  "sung": "So I sit with my back against it, where his back used to be,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm not scared. I thought I would be. I'm not scared at all,"
+   }
+  ],
+  "sung": "and I'm not scared. I thought I would be. I'm not scared at all,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause I spent my whole life angry, and the anger's gone, that's all,"
+   }
+  ],
+  "sung": "'cause I spent my whole life angry, and the anger's gone, that's all,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I know exactly who I am, and I know which side I'm on,"
+   }
+  ],
+  "sung": "and I know exactly who I am, and I know which side I'm on,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it's not hers, and it's not his, and it isn't any throne,"
+   }
+  ],
+  "sung": "and it's not hers, and it's not his, and it isn't any throne,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's the girl with ink on her hands. It's Dad. Standing. In the square."
+   }
+  ],
+  "sung": "it's the girl with ink on her hands. It's Dad. Standing. In the square."
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And tomorrow, when they call my name... I'll be standing there."
+   }
+  ],
+  "sung": "And tomorrow, when they call my name... I'll be standing there."
+ },
+ {
+  "id": 14,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It was supposed to stop,"
+   },
+   {
+    "voice": "male",
+    "text": "it was supposed to end,"
+   }
+  ],
+  "sung": "It was supposed to stop, it was supposed to end,"
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "at twelve names,"
+   },
+   {
+    "voice": "male",
+    "text": "at a hundred,"
+   }
+  ],
+  "sung": "at twelve names, at a hundred,"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "at the last of our friends..."
+   }
+  ],
+  "sung": "at the last of our friends..."
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "The revolution eats its own! (Eats its own!)"
+   }
+  ],
+  "sung": "The revolution eats its own! (Eats its own!)"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It starts with a spark, and it ends with a throne,"
+   }
+  ],
+  "sung": "It starts with a spark, and it ends with a throne,"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "first the tyrant, then the traitor, then the friend, then the brother,"
+   }
+  ],
+  "sung": "first the tyrant, then the traitor, then the friend, then the brother,"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and it never gets full, it just asks for another,"
+   }
+  ],
+  "sung": "and it never gets full, it just asks for another,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "the revolution eats its own! (Eats its own!)"
+   }
+  ],
+  "sung": "the revolution eats its own! (Eats its own!)"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...the revolution eats its own."
+   }
+  ],
+  "sung": "...the revolution eats its own."
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I set his name myself. I wouldn't let another hand."
+   }
+  ],
+  "sung": "I set his name myself. I wouldn't let another hand."
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "At the press, at three a.m., with the stick, the way Dad planned,"
+   }
+  ],
+  "sung": "At the press, at three a.m., with the stick, the way Dad planned,"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and you set the letters backwards, did you know? Back to front, in lead,"
+   }
+  ],
+  "sung": "and you set the letters backwards, did you know? Back to front, in lead,"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so the page comes out the right way round, so it's the truth when it's read,"
+   }
+  ],
+  "sung": "so the page comes out the right way round, so it's the truth when it's read,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I've been reading backwards for so long that I forgot"
+   }
+  ],
+  "sung": "and I've been reading backwards for so long that I forgot"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "that the thing in my hands is the mirror, and the page is what I've got,"
+   }
+  ],
+  "sung": "that the thing in my hands is the mirror, and the page is what I've got,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and his name looks wrong reversed, it looks foreign, it looks small,"
+   }
+  ],
+  "sung": "and his name looks wrong reversed, it looks foreign, it looks small,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I set it, and I lock it, and I print it, and that's all,"
+   }
+  ],
+  "sung": "and I set it, and I lock it, and I print it, and that's all,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I tell myself it's the law, and the law can't have a brother,"
+   }
+  ],
+  "sung": "and I tell myself it's the law, and the law can't have a brother,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause if I pardon him, then every list's a lie, and every other"
+   }
+  ],
+  "sung": "'cause if I pardon him, then every list's a lie, and every other"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "name was murder. Every one. Three thousand ghosts. Three thousand graves."
+   }
+  ],
+  "sung": "name was murder. Every one. Three thousand ghosts. Three thousand graves."
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "So it's him, or it's every name. And it's me that no one saves."
+   }
+  ],
+  "sung": "So it's him, or it's every name. And it's me that no one saves."
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "The revolution eats its own! (Eats its own!)"
+   }
+  ],
+  "sung": "The revolution eats its own! (Eats its own!)"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It starts with a spark, and it ends with a throne,"
+   }
+  ],
+  "sung": "It starts with a spark, and it ends with a throne,"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "first the tyrant, then the traitor, then the friend, then the brother,"
+   }
+  ],
+  "sung": "first the tyrant, then the traitor, then the friend, then the brother,"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and it never gets full, it just asks for another,"
+   }
+  ],
+  "sung": "and it never gets full, it just asks for another,"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "the revolution eats its own! (Eats its own!)"
+   }
+  ],
+  "sung": "the revolution eats its own! (Eats its own!)"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...the revolution eats its own."
+   }
+  ],
+  "sung": "...the revolution eats its own."
+ },
+ {
+  "id": 41,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Kneel."
+   }
+  ],
+  "sung": "Kneel."
+ },
+ {
+  "id": 42,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Kneel, and I can pardon you. Just once. In front of them. Just kneel."
+   }
+  ],
+  "sung": "Kneel, and I can pardon you. Just once. In front of them. Just kneel."
+ },
+ {
+  "id": 43,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Dad didn't."
+   }
+  ],
+  "sung": "Dad didn't."
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Dad's dead!"
+   }
+  ],
+  "sung": "Dad's dead!"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Dad didn't."
+   }
+  ],
+  "sung": "...Dad didn't."
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Then I'll do it for you. Like before. Head down, little brother."
+   }
+  ],
+  "sung": "Then I'll do it for you. Like before. Head down, little brother."
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not this time."
+   }
+  ],
+  "sung": "Not this time."
+ },
+ {
+  "id": 48,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I've got my hand on the back of his neck like I had it when he was ten,"
+   }
+  ],
+  "sung": "And I've got my hand on the back of his neck like I had it when he was ten,"
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I feel it shaking, sister, and it's shaking like it shook back then,"
+   }
+  ],
+  "sung": "and I feel it shaking, sister, and it's shaking like it shook back then,"
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "just bow your head."
+   },
+   {
+    "voice": "male",
+    "text": "No."
+   },
+   {
+    "voice": "female",
+    "text": "Just an inch, and it's over, you go home."
+   }
+  ],
+  "sung": "just bow your head. No. Just an inch, and it's over, you go home."
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "An inch?"
+   },
+   {
+    "voice": "female",
+    "text": "An inch!"
+   },
+   {
+    "voice": "male",
+    "text": "That's how it starts. That's how a chair becomes a throne."
+   }
+  ],
+  "sung": "An inch? An inch! That's how it starts. That's how a chair becomes a throne."
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm trying to save you!"
+   },
+   {
+    "voice": "male",
+    "text": "You saved me once. You held me to the ground."
+   }
+  ],
+  "sung": "I'm trying to save you! You saved me once. You held me to the ground."
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I was seventeen!"
+   },
+   {
+    "voice": "male",
+    "text": "I know. I know. So look. Look round."
+   }
+  ],
+  "sung": "I was seventeen! I know. I know. So look. Look round."
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...They're standing."
+   },
+   {
+    "voice": "male",
+    "text": "The baker's wife. The girl. The painter's mother. Off the floor."
+   }
+  ],
+  "sung": "...They're standing. The baker's wife. The girl. The painter's mother. Off the floor."
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "All of them?"
+   },
+   {
+    "voice": "male",
+    "text": "Not all. Enough. Just like before."
+   }
+  ],
+  "sung": "All of them? Not all. Enough. Just like before."
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Just like before."
+   },
+   {
+    "voice": "both",
+    "text": "And they're not kneeling any more."
+   }
+  ],
+  "sung": "...Just like before. And they're not kneeling any more."
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Let him go."
+   }
+  ],
+  "sung": "...Let him go."
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "The revolution eats its own! (Eats its own!)"
+   }
+  ],
+  "sung": "The revolution eats its own! (Eats its own!)"
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It starts with a spark, and it ends with a throne,"
+   }
+  ],
+  "sung": "It starts with a spark, and it ends with a throne,"
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "first the tyrant, then the traitor, then the friend, then the brother,"
+   }
+  ],
+  "sung": "first the tyrant, then the traitor, then the friend, then the brother,"
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and it never gets full, it just asks for another,"
+   }
+  ],
+  "sung": "and it never gets full, it just asks for another,"
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "the revolution eats its own!"
+   }
+  ],
+  "sung": "the revolution eats its own!"
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...but not this one. Not my own."
+   }
+  ],
+  "sung": "...but not this one. Not my own."
+ }
+]

@@ -1,0 +1,818 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where did this come from?"
+   }
+  ],
+  "sung": "Where did this come from?"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every wall on the east side."
+   }
+  ],
+  "sung": "Every wall on the east side."
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Find the press."
+   }
+  ],
+  "sung": "...Find the press."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "We broke the siege in autumn, and the hired swords went home,"
+   }
+  ],
+  "sung": "We broke the siege in autumn, and the hired swords went home,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man died of fever in a tent, without a throne,"
+   }
+  ],
+  "sung": "and the Old Man died of fever in a tent, without a throne,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the lists don't stop. The lists have got a life now, like a mill,"
+   }
+  ],
+  "sung": "but the lists don't stop. The lists have got a life now, like a mill,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the press runs every night, and the cells are never still,"
+   }
+  ],
+  "sung": "and the press runs every night, and the cells are never still,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then one morning there are pages on the walls, still damp with ink,"
+   }
+  ],
+  "sung": "then one morning there are pages on the walls, still damp with ink,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "from a cheap press, a cellar job, and I read the top, and I can't think,"
+   }
+  ],
+  "sung": "from a cheap press, a cellar job, and I read the top, and I can't think,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause it's Dad's words. Dad's own words, set crooked, by a hand that's new:"
+   }
+  ],
+  "sung": "'cause it's Dad's words. Dad's own words, set crooked, by a hand that's new:"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "\"a chair's just a chair. It's the kneeling makes a throne.\" And it's true."
+   }
+  ],
+  "sung": "\"a chair's just a chair. It's the kneeling makes a throne.\" And it's true."
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And my sister reads it too, and she goes white, and then goes still,"
+   }
+  ],
+  "sung": "And my sister reads it too, and she goes white, and then goes still,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and she says \"find the press,\" and I say \"yes, sister.\" 'Cause I always will."
+   }
+  ],
+  "sung": "and she says \"find the press,\" and I say \"yes, sister.\" 'Cause I always will."
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And on Sunday, when the bell rings and the whole square bends like grain,"
+   }
+  ],
+  "sung": "And on Sunday, when the bell rings and the whole square bends like grain,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's a girl in the middle, standing up. With ink on her hands. Again."
+   }
+  ],
+  "sung": "there's a girl in the middle, standing up. With ink on her hands. Again."
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take her."
+   },
+   {
+    "voice": "male",
+    "text": "She's a kid."
+   }
+  ],
+  "sung": "Take her. She's a kid."
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take her."
+   },
+   {
+    "voice": "male",
+    "text": "She's you."
+   }
+  ],
+  "sung": "Take her. She's you."
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take her now."
+   },
+   {
+    "voice": "male",
+    "text": "...Sister."
+   }
+  ],
+  "sung": "Take her now. ...Sister."
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What did we do?"
+   }
+  ],
+  "sung": "What did we do?"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "Sister, don't make me! (Don't make me!)"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, don't make me ask you twice,"
+   }
+  ],
+  "sung": "Brother, don't make me ask you twice,"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "sister, don't make me! (Don't make me!)"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "everything we built has got a price,"
+   }
+  ],
+  "sung": "everything we built has got a price,"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "she's standing like you stood,"
+   },
+   {
+    "voice": "female",
+    "text": "she doesn't know,"
+   }
+  ],
+  "sung": "she's standing like you stood, she doesn't know,"
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "don't make me choose between you..."
+   }
+  ],
+  "sung": "don't make me choose between you..."
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Don't make me go!"
+   }
+  ],
+  "sung": "Don't make me go!"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I see her from the balcony, nineteen, maybe less,"
+   }
+  ],
+  "sung": "I see her from the balcony, nineteen, maybe less,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "with her sleeves rolled to the elbow, and ink across her dress,"
+   }
+  ],
+  "sung": "with her sleeves rolled to the elbow, and ink across her dress,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and ten thousand bodies kneeling, and one girl, standing straight,"
+   }
+  ],
+  "sung": "and ten thousand bodies kneeling, and one girl, standing straight,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "like a nail in a wooden floor, like a key turned in a gate,"
+   }
+  ],
+  "sung": "like a nail in a wooden floor, like a key turned in a gate,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and she looks at me. And I know that look. I wore it. In this square."
+   }
+  ],
+  "sung": "and she looks at me. And I know that look. I wore it. In this square."
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And my knees remember shaking. And my chest remembers air."
+   }
+  ],
+  "sung": "And my knees remember shaking. And my chest remembers air."
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I want to tell her: you don't know the funerals, the lists, the cost,"
+   }
+  ],
+  "sung": "And I want to tell her: you don't know the funerals, the lists, the cost,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "you can stand because I knelt for you, for every friend we lost,"
+   }
+  ],
+  "sung": "you can stand because I knelt for you, for every friend we lost,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and she can't hear me, and she wouldn't care, and she's right, and I'm right, so"
+   }
+  ],
+  "sung": "and she can't hear me, and she wouldn't care, and she's right, and I'm right, so"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I lean over the stone rail, and I tell my brother: \"Go.\""
+   }
+  ],
+  "sung": "I lean over the stone rail, and I tell my brother: \"Go.\""
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "Sister, don't make me! (Don't make me!)"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, don't make me ask you twice,"
+   }
+  ],
+  "sung": "Brother, don't make me ask you twice,"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "sister, don't make me! (Don't make me!)"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "everything we built has got a price,"
+   }
+  ],
+  "sung": "everything we built has got a price,"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "she's standing like you stood,"
+   },
+   {
+    "voice": "female",
+    "text": "she doesn't know,"
+   }
+  ],
+  "sung": "she's standing like you stood, she doesn't know,"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "don't make me choose between you..."
+   }
+  ],
+  "sung": "don't make me choose between you..."
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Don't make me go!"
+   }
+  ],
+  "sung": "Don't make me go!"
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I walk down. Across the square. Through all of them, on their knees."
+   }
+  ],
+  "sung": "I walk down. Across the square. Through all of them, on their knees."
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take her."
+   }
+  ],
+  "sung": "Take her."
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Her knees are shaking. But she's standing."
+   }
+  ],
+  "sung": "Her knees are shaking. But she's standing."
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother. Take her."
+   }
+  ],
+  "sung": "Brother. Take her."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...She asked me my name. So she'd know it. After."
+   }
+  ],
+  "sung": "...She asked me my name. So she'd know it. After."
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can't do it, sister!"
+   },
+   {
+    "voice": "female",
+    "text": "You've done it a hundred times!"
+   }
+  ],
+  "sung": "I can't do it, sister! You've done it a hundred times!"
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not like this!"
+   },
+   {
+    "voice": "female",
+    "text": "Exactly like this. Same press, same lines,"
+   }
+  ],
+  "sung": "Not like this! Exactly like this. Same press, same lines,"
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "she's got ink on her hands!"
+   },
+   {
+    "voice": "female",
+    "text": "So did I! So did Dad! So what?"
+   }
+  ],
+  "sung": "she's got ink on her hands! So did I! So did Dad! So what?"
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then you know who she is!"
+   },
+   {
+    "voice": "female",
+    "text": "I know what she'll cost. I know what we've got."
+   }
+  ],
+  "sung": "Then you know who she is! I know what she'll cost. I know what we've got."
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You made me promise on the barricade: I only swing at boots,"
+   }
+  ],
+  "sung": "You made me promise on the barricade: I only swing at boots,"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "at the ones who come for doors at night!"
+   },
+   {
+    "voice": "female",
+    "text": "Then swing at her. She's at the roots."
+   }
+  ],
+  "sung": "at the ones who come for doors at night! Then swing at her. She's at the roots."
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "She's a kid with a pamphlet!"
+   },
+   {
+    "voice": "female",
+    "text": "So was I! And look what I became!"
+   }
+  ],
+  "sung": "She's a kid with a pamphlet! So was I! And look what I became!"
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Yeah. Look what you became."
+   },
+   {
+    "voice": "female",
+    "text": "Don't."
+   },
+   {
+    "voice": "male",
+    "text": "Look what we became."
+   }
+  ],
+  "sung": "...Yeah. Look what you became. Don't. Look what we became."
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I take off the coat."
+   },
+   {
+    "voice": "female",
+    "text": "Don't."
+   },
+   {
+    "voice": "male",
+    "text": "I take off the coat."
+   },
+   {
+    "voice": "female",
+    "text": "Don't you dare."
+   }
+  ],
+  "sung": "So I take off the coat. Don't. I take off the coat. Don't you dare."
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I drop it on the cobbles. And I stand beside her there."
+   }
+  ],
+  "sung": "And I drop it on the cobbles. And I stand beside her there."
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "Sister, don't make me! (Don't make me!)"
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, don't make me ask you twice,"
+   }
+  ],
+  "sung": "Brother, don't make me ask you twice,"
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "sister, don't make me! (Don't make me!)"
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "everything we built has got a price,"
+   }
+  ],
+  "sung": "everything we built has got a price,"
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm standing like you stood,"
+   },
+   {
+    "voice": "female",
+    "text": "I know, I know,"
+   }
+  ],
+  "sung": "I'm standing like you stood, I know, I know,"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "don't make me choose between you..."
+   }
+  ],
+  "sung": "don't make me choose between you..."
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm not gonna go!"
+   }
+  ],
+  "sung": "I'm not gonna go!"
+ },
+ {
+  "id": 66,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Two."
+   }
+  ],
+  "sung": "Two."
+ },
+ {
+  "id": 67,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Guards."
+   }
+  ],
+  "sung": "...Guards."
+ },
+ {
+  "id": 68,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take them both."
+   }
+  ],
+  "sung": "Take them both."
+ }
+]

@@ -1,0 +1,1794 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where did this come from?"
+   }
+  ],
+  "sung": "Where did this come from?",
+  "start": 12.45,
+  "end": 13.73,
+  "words": [
+   12.45,
+   12.61,
+   12.79,
+   13.01,
+   13.21
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every wall on the east side."
+   }
+  ],
+  "sung": "Every wall on the east side.",
+  "start": 15.31,
+  "end": 16.71,
+  "words": [
+   15.31,
+   15.41,
+   15.71,
+   15.87,
+   15.99,
+   16.17
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Find the press."
+   }
+  ],
+  "sung": "...Find the press.",
+  "start": 17.77,
+  "end": 18.77,
+  "words": [
+   17.77,
+   18.03,
+   18.27
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "We broke the siege in autumn, and the hired swords went home,"
+   }
+  ],
+  "sung": "We broke the siege in autumn, and the hired swords went home,",
+  "start": 56.18,
+  "end": 58.72,
+  "words": [
+   56.18,
+   56.18,
+   56.4,
+   56.6,
+   56.86,
+   57.12,
+   57.42,
+   57.5,
+   57.64,
+   57.94,
+   58.18,
+   58.36
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man died of fever in a tent, without a throne,"
+   }
+  ],
+  "sung": "and the Old Man died of fever in a tent, without a throne,",
+  "start": 58.72,
+  "end": 61.02,
+  "words": [
+   58.72,
+   58.8,
+   58.94,
+   59.1,
+   59.2,
+   59.36,
+   59.54,
+   59.74,
+   59.98,
+   60.1,
+   60.3,
+   60.52,
+   60.72
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but the lists don't stop. The lists have got a life now, like a mill,"
+   }
+  ],
+  "sung": "but the lists don't stop. The lists have got a life now, like a mill,",
+  "start": 61.02,
+  "end": 63.4,
+  "words": [
+   61.02,
+   61.14,
+   61.32,
+   61.42,
+   61.56,
+   61.84,
+   61.92,
+   62.02,
+   62.18,
+   62.34,
+   62.46,
+   62.58,
+   62.82,
+   62.9,
+   63.12
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the press runs every night, and the cells are never still,"
+   }
+  ],
+  "sung": "and the press runs every night, and the cells are never still,",
+  "start": 63.4,
+  "end": 65.74,
+  "words": [
+   63.4,
+   63.5,
+   63.64,
+   63.76,
+   63.94,
+   64.18,
+   64.5,
+   64.66,
+   64.8,
+   64.94,
+   65.12,
+   65.28
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then one morning there are pages on the walls, still damp with ink,"
+   }
+  ],
+  "sung": "then one morning there are pages on the walls, still damp with ink,",
+  "start": 65.74,
+  "end": 67.94,
+  "words": [
+   65.74,
+   65.86,
+   66.0,
+   66.24,
+   66.48,
+   66.58,
+   66.82,
+   67.04,
+   67.18,
+   67.36,
+   67.46,
+   67.6,
+   67.74
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "from a cheap press, a cellar job, and I read the top, and I can't think,"
+   }
+  ],
+  "sung": "from a cheap press, a cellar job, and I read the top, and I can't think,",
+  "start": 67.94,
+  "end": 70.42,
+  "words": [
+   67.94,
+   68.06,
+   68.16,
+   68.2,
+   68.48,
+   68.62,
+   68.88,
+   69.12,
+   69.18,
+   69.28,
+   69.34,
+   69.7,
+   69.82,
+   69.82,
+   69.94,
+   70.12
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause it's Dad's words. Dad's own words, set crooked, by a hand that's new:"
+   }
+  ],
+  "sung": "'cause it's Dad's words. Dad's own words, set crooked, by a hand that's new:",
+  "start": 70.42,
+  "end": 73.1,
+  "words": [
+   70.42,
+   70.42,
+   70.64,
+   70.92,
+   71.26,
+   71.36,
+   71.46,
+   71.86,
+   71.86,
+   72.3,
+   72.32,
+   72.44,
+   72.6,
+   72.78
+  ],
+  "p": 0.48
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "\"a chair's just a chair. It's the kneeling makes a throne.\" And it's true."
+   }
+  ],
+  "sung": "\"a chair's just a chair. It's the kneeling makes a throne.\" And it's true.",
+  "start": 73.1,
+  "end": 75.86,
+  "words": [
+   73.1,
+   73.1,
+   73.36,
+   73.5,
+   73.62,
+   73.96,
+   74.1,
+   74.18,
+   74.4,
+   74.66,
+   74.8,
+   75.12,
+   75.26,
+   75.48
+  ],
+  "p": 0.6
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And my sister reads it too, and she goes white, and then goes still,"
+   }
+  ],
+  "sung": "And my sister reads it too, and she goes white, and then goes still,",
+  "start": 75.86,
+  "end": 79.1,
+  "words": [
+   75.86,
+   75.86,
+   76.14,
+   76.26,
+   76.44,
+   76.56,
+   76.82,
+   76.84,
+   76.98,
+   77.14,
+   77.46,
+   77.48,
+   77.58,
+   77.7
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and she says \"find the press,\" and I say \"yes, sister.\" 'Cause I always will."
+   }
+  ],
+  "sung": "and she says \"find the press,\" and I say \"yes, sister.\" 'Cause I always will.",
+  "start": 79.1,
+  "end": 83.94,
+  "words": [
+   79.1,
+   79.16,
+   79.32,
+   79.48,
+   79.74,
+   79.96,
+   80.26,
+   80.42,
+   80.54,
+   80.66,
+   81.04,
+   81.54,
+   81.74,
+   81.92,
+   82.32
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And on Sunday, when the bell rings and the whole square bends like grain,"
+   }
+  ],
+  "sung": "And on Sunday, when the bell rings and the whole square bends like grain,",
+  "start": 83.94,
+  "end": 86.96,
+  "words": [
+   83.94,
+   83.94,
+   84.12,
+   84.58,
+   84.66,
+   84.78,
+   85.04,
+   85.38,
+   85.58,
+   85.7,
+   85.88,
+   86.22,
+   86.44,
+   86.6
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's a girl in the middle, standing up. With ink on her hands. Again."
+   }
+  ],
+  "sung": "there's a girl in the middle, standing up. With ink on her hands. Again.",
+  "start": 86.96,
+  "end": 89.7,
+  "words": [
+   86.96,
+   87.04,
+   87.14,
+   87.44,
+   87.62,
+   87.72,
+   88.02,
+   88.28,
+   88.58,
+   88.66,
+   88.94,
+   89.12,
+   90.26,
+   90.26
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take her."
+   },
+   {
+    "voice": "male",
+    "text": "She's a kid."
+   }
+  ],
+  "sung": "Take her. She's a kid.",
+  "start": 89.7,
+  "end": 92.5,
+  "words": [
+   89.7,
+   90.56,
+   91.38,
+   91.38,
+   91.38
+  ],
+  "p": 0.49
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take her."
+   },
+   {
+    "voice": "male",
+    "text": "She's you."
+   }
+  ],
+  "sung": "Take her. She's you.",
+  "start": 92.5,
+  "end": 92.96,
+  "words": [
+   92.5,
+   92.5,
+   92.7,
+   92.96
+  ],
+  "p": 0.58
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take her now."
+   },
+   {
+    "voice": "male",
+    "text": "...Sister."
+   }
+  ],
+  "sung": "Take her now. ...Sister.",
+  "start": 92.96,
+  "end": 94.44,
+  "words": [
+   92.96,
+   92.96,
+   93.04,
+   93.66
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What did we do?"
+   }
+  ],
+  "sung": "What did we do?",
+  "start": 94.44,
+  "end": 96.9,
+  "words": [
+   94.44,
+   94.54,
+   95.08,
+   95.72
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "Sister, don't make me! (Don't make me!)",
+  "start": 96.9,
+  "end": 99.62,
+  "words": [
+   96.9,
+   97.28,
+   97.76,
+   97.98,
+   98.58,
+   98.98,
+   99.22
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, don't make me ask you twice,"
+   }
+  ],
+  "sung": "Brother, don't make me ask you twice,",
+  "start": 99.62,
+  "end": 102.02,
+  "words": [
+   99.62,
+   99.88,
+   100.12,
+   100.36,
+   100.66,
+   101.02,
+   101.22
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "sister, don't make me! (Don't make me!)",
+  "start": 102.02,
+  "end": 104.58,
+  "words": [
+   102.02,
+   102.22,
+   102.46,
+   102.7,
+   103.32,
+   103.7,
+   103.9
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "everything we built has got a price,"
+   }
+  ],
+  "sung": "everything we built has got a price,",
+  "start": 104.58,
+  "end": 106.24,
+  "words": [
+   104.58,
+   104.58,
+   104.8,
+   105.04,
+   105.4,
+   105.74,
+   106.06
+  ],
+  "p": 0.38
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "she's standing like you stood,"
+   },
+   {
+    "voice": "female",
+    "text": "she doesn't know,"
+   }
+  ],
+  "sung": "she's standing like you stood, she doesn't know,",
+  "start": 106.24,
+  "end": 108.76,
+  "words": [
+   106.24,
+   106.58,
+   106.76,
+   107.0,
+   107.16,
+   107.44,
+   107.76,
+   108.34
+  ],
+  "p": 0.54
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "don't make me choose between you..."
+   }
+  ],
+  "sung": "don't make me choose between you...",
+  "start": 108.76,
+  "end": 114.11,
+  "words": [
+   108.76,
+   109.02,
+   109.2,
+   109.46,
+   112.85,
+   112.85
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Don't make me go!"
+   }
+  ],
+  "sung": "Don't make me go!",
+  "start": 114.11,
+  "end": 115.36,
+  "words": [
+   114.11,
+   114.29,
+   114.47,
+   114.75
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I see her from the balcony, nineteen, maybe less,"
+   }
+  ],
+  "sung": "I see her from the balcony, nineteen, maybe less,",
+  "start": 115.36,
+  "end": 117.58,
+  "words": [
+   115.36,
+   115.36,
+   115.56,
+   115.68,
+   115.84,
+   116.02,
+   116.5,
+   116.98,
+   117.12
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "with her sleeves rolled to the elbow, and ink across her dress,"
+   }
+  ],
+  "sung": "with her sleeves rolled to the elbow, and ink across her dress,",
+  "start": 117.58,
+  "end": 119.76,
+  "words": [
+   117.58,
+   117.62,
+   117.74,
+   117.92,
+   118.04,
+   118.22,
+   118.42,
+   118.86,
+   118.94,
+   119.12,
+   119.36,
+   119.52
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and ten thousand bodies kneeling, and one girl, standing straight,"
+   }
+  ],
+  "sung": "and ten thousand bodies kneeling, and one girl, standing straight,",
+  "start": 119.76,
+  "end": 122.24,
+  "words": [
+   119.76,
+   119.84,
+   119.96,
+   120.32,
+   120.68,
+   121.04,
+   121.14,
+   121.28,
+   121.48,
+   121.76
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "like a nail in a wooden floor, like a key turned in a gate,"
+   }
+  ],
+  "sung": "like a nail in a wooden floor, like a key turned in a gate,",
+  "start": 122.24,
+  "end": 124.56,
+  "words": [
+   122.24,
+   122.32,
+   122.46,
+   122.6,
+   122.72,
+   122.8,
+   122.94,
+   123.36,
+   123.5,
+   123.64,
+   123.78,
+   123.96,
+   124.12,
+   124.22
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and she looks at me. And I know that look. I wore it. In this square."
+   }
+  ],
+  "sung": "and she looks at me. And I know that look. I wore it. In this square.",
+  "start": 124.56,
+  "end": 127.32,
+  "words": [
+   124.56,
+   124.64,
+   124.8,
+   124.98,
+   125.14,
+   125.42,
+   125.58,
+   125.7,
+   125.84,
+   125.98,
+   126.26,
+   126.32,
+   126.46,
+   126.64,
+   126.74,
+   126.86
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And my knees remember shaking. And my chest remembers air."
+   }
+  ],
+  "sung": "And my knees remember shaking. And my chest remembers air.",
+  "start": 127.32,
+  "end": 129.44,
+  "words": [
+   127.32,
+   127.34,
+   127.48,
+   127.62,
+   127.94,
+   128.44,
+   128.48,
+   128.62,
+   128.76,
+   129.14
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I want to tell her: you don't know the funerals, the lists, the cost,"
+   }
+  ],
+  "sung": "And I want to tell her: you don't know the funerals, the lists, the cost,",
+  "start": 129.44,
+  "end": 132.0,
+  "words": [
+   129.44,
+   129.5,
+   129.58,
+   129.7,
+   129.84,
+   129.98,
+   130.16,
+   130.24,
+   130.42,
+   130.54,
+   130.68,
+   131.22,
+   131.28,
+   131.54,
+   131.54
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "you can stand because I knelt for you, for every friend we lost,"
+   }
+  ],
+  "sung": "you can stand because I knelt for you, for every friend we lost,",
+  "start": 132.0,
+  "end": 134.16,
+  "words": [
+   132.0,
+   132.0,
+   132.12,
+   132.32,
+   132.58,
+   132.74,
+   132.88,
+   133.02,
+   133.26,
+   133.36,
+   133.56,
+   133.76,
+   133.92
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and she can't hear me, and she wouldn't care, and she's right, and I'm right, so"
+   }
+  ],
+  "sung": "and she can't hear me, and she wouldn't care, and she's right, and I'm right, so",
+  "start": 134.16,
+  "end": 137.16,
+  "words": [
+   134.16,
+   134.22,
+   134.34,
+   134.58,
+   134.68,
+   134.9,
+   134.96,
+   135.1,
+   135.44,
+   135.74,
+   135.82,
+   136.08,
+   136.38,
+   136.44,
+   136.62,
+   136.92
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I lean over the stone rail, and I tell my brother: \"Go.\""
+   }
+  ],
+  "sung": "I lean over the stone rail, and I tell my brother: \"Go.\"",
+  "start": 137.16,
+  "end": 140.68,
+  "words": [
+   137.16,
+   137.22,
+   137.34,
+   137.56,
+   137.74,
+   138.02,
+   138.52,
+   138.54,
+   138.68,
+   138.76,
+   138.94,
+   140.1
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "Sister, don't make me! (Don't make me!)",
+  "start": 141.6,
+  "end": 144.44,
+  "words": [
+   141.6,
+   141.94,
+   142.44,
+   142.7,
+   143.36,
+   143.7,
+   143.9
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, don't make me ask you twice,"
+   }
+  ],
+  "sung": "Brother, don't make me ask you twice,",
+  "start": 144.44,
+  "end": 146.58,
+  "words": [
+   144.44,
+   144.7,
+   144.84,
+   145.1,
+   145.44,
+   145.66,
+   145.9
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "sister, don't make me! (Don't make me!)",
+  "start": 146.58,
+  "end": 149.26,
+  "words": [
+   146.58,
+   146.62,
+   147.18,
+   147.4,
+   148.02,
+   148.4,
+   148.56
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "everything we built has got a price,"
+   }
+  ],
+  "sung": "everything we built has got a price,",
+  "start": 149.26,
+  "end": 150.88,
+  "words": [
+   149.26,
+   149.28,
+   149.52,
+   149.74,
+   150.06,
+   150.46,
+   150.72
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "she's standing like you stood,"
+   },
+   {
+    "voice": "female",
+    "text": "she doesn't know,"
+   }
+  ],
+  "sung": "she's standing like you stood, she doesn't know,",
+  "start": 150.88,
+  "end": 153.4,
+  "words": [
+   150.88,
+   151.36,
+   151.5,
+   151.7,
+   151.86,
+   152.16,
+   152.48,
+   153.04
+  ],
+  "p": 0.44
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "don't make me choose between you..."
+   }
+  ],
+  "sung": "don't make me choose between you...",
+  "start": 153.4,
+  "end": 158.76,
+  "words": [
+   153.4,
+   153.7,
+   153.92,
+   154.14,
+   157.64,
+   157.64
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Don't make me go!"
+   }
+  ],
+  "sung": "Don't make me go!",
+  "start": 158.76,
+  "end": 160.12,
+  "words": [
+   158.76,
+   158.94,
+   159.18,
+   159.44
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I walk down. Across the square. Through all of them, on their knees."
+   }
+  ],
+  "sung": "I walk down. Across the square. Through all of them, on their knees.",
+  "start": 169.92,
+  "end": 174.38,
+  "words": [
+   169.92,
+   169.92,
+   170.12,
+   170.8,
+   170.8,
+   171.08,
+   172.5,
+   172.64,
+   172.84,
+   172.98,
+   173.3,
+   173.42,
+   173.6
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take her."
+   }
+  ],
+  "sung": "Take her.",
+  "start": 174.38,
+  "end": 174.86,
+  "words": [
+   174.38,
+   174.46
+  ],
+  "p": 0.51
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Her knees are shaking. But she's standing."
+   }
+  ],
+  "sung": "Her knees are shaking. But she's standing.",
+  "start": 175.28,
+  "end": 178.02,
+  "words": [
+   175.28,
+   175.4,
+   175.64,
+   175.88,
+   176.74,
+   176.84,
+   177.2
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother. Take her."
+   }
+  ],
+  "sung": "Brother. Take her.",
+  "start": 178.02,
+  "end": 178.96,
+  "words": [
+   178.02,
+   178.44,
+   178.62
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...She asked me my name. So she'd know it. After."
+   }
+  ],
+  "sung": "...She asked me my name. So she'd know it. After.",
+  "start": 179.84,
+  "end": 183.26,
+  "words": [
+   179.84,
+   180.04,
+   180.24,
+   180.4,
+   180.56,
+   182.0,
+   182.18,
+   182.48,
+   182.58,
+   182.82
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can't do it, sister!"
+   },
+   {
+    "voice": "female",
+    "text": "You've done it a hundred times!"
+   }
+  ],
+  "sung": "I can't do it, sister! You've done it a hundred times!",
+  "start": 183.26,
+  "end": 185.6,
+  "words": [
+   183.26,
+   183.3,
+   183.64,
+   183.78,
+   184.14,
+   184.28,
+   184.48,
+   184.54,
+   184.7,
+   184.84,
+   185.12
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not like this!"
+   },
+   {
+    "voice": "female",
+    "text": "Exactly like this. Same press, same lines,"
+   }
+  ],
+  "sung": "Not like this! Exactly like this. Same press, same lines,",
+  "start": 185.6,
+  "end": 187.94,
+  "words": [
+   185.6,
+   185.86,
+   185.96,
+   186.52,
+   186.52,
+   186.74,
+   187.14,
+   187.14,
+   187.52,
+   187.66
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "she's got ink on her hands!"
+   },
+   {
+    "voice": "female",
+    "text": "So did I! So did Dad! So what?"
+   }
+  ],
+  "sung": "she's got ink on her hands! So did I! So did Dad! So what?",
+  "start": 187.94,
+  "end": 191.06,
+  "words": [
+   187.94,
+   188.22,
+   188.28,
+   188.52,
+   188.68,
+   188.8,
+   189.24,
+   189.36,
+   189.54,
+   189.8,
+   189.94,
+   190.12,
+   190.4,
+   190.58
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then you know who she is!"
+   },
+   {
+    "voice": "female",
+    "text": "I know what she'll cost. I know what we've got."
+   }
+  ],
+  "sung": "Then you know who she is! I know what she'll cost. I know what we've got.",
+  "start": 191.06,
+  "end": 194.56,
+  "words": [
+   191.06,
+   191.12,
+   191.26,
+   191.48,
+   191.68,
+   191.86,
+   192.32,
+   192.44,
+   192.64,
+   192.84,
+   193.08,
+   193.58,
+   193.64,
+   193.84,
+   194.02,
+   194.32
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You made me promise on the barricade: I only swing at boots,"
+   }
+  ],
+  "sung": "You made me promise on the barricade: I only swing at boots,",
+  "start": 194.56,
+  "end": 196.9,
+  "words": [
+   194.56,
+   194.56,
+   194.68,
+   194.82,
+   195.06,
+   195.26,
+   195.42,
+   195.96,
+   196.0,
+   196.2,
+   196.46,
+   196.56
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "at the ones who come for doors at night!"
+   },
+   {
+    "voice": "female",
+    "text": "Then swing at her. She's at the roots."
+   }
+  ],
+  "sung": "at the ones who come for doors at night! Then swing at her. She's at the roots.",
+  "start": 196.9,
+  "end": 200.52,
+  "words": [
+   196.9,
+   197.0,
+   197.14,
+   197.32,
+   197.42,
+   197.56,
+   197.7,
+   197.92,
+   198.26,
+   198.42,
+   198.54,
+   198.9,
+   199.24,
+   199.52,
+   199.76,
+   199.88,
+   200.1
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "She's a kid with a pamphlet!"
+   },
+   {
+    "voice": "female",
+    "text": "So was I! And look what I became!"
+   }
+  ],
+  "sung": "She's a kid with a pamphlet! So was I! And look what I became!",
+  "start": 200.52,
+  "end": 204.14,
+  "words": [
+   200.52,
+   200.6,
+   200.68,
+   200.94,
+   201.14,
+   201.26,
+   201.9,
+   202.02,
+   202.24,
+   202.96,
+   203.06,
+   203.18,
+   203.36,
+   203.5
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Yeah. Look what you became."
+   },
+   {
+    "voice": "female",
+    "text": "Don't."
+   },
+   {
+    "voice": "male",
+    "text": "Look what we became."
+   }
+  ],
+  "sung": "...Yeah. Look what you became. Don't. Look what we became.",
+  "start": 204.14,
+  "end": 206.36,
+  "words": [
+   204.14,
+   204.34,
+   204.36,
+   204.52,
+   204.66,
+   205.28,
+   205.38,
+   205.54,
+   205.68,
+   205.84
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I take off the coat."
+   },
+   {
+    "voice": "female",
+    "text": "Don't."
+   },
+   {
+    "voice": "male",
+    "text": "I take off the coat."
+   },
+   {
+    "voice": "female",
+    "text": "Don't you dare."
+   }
+  ],
+  "sung": "So I take off the coat. Don't. I take off the coat. Don't you dare.",
+  "start": 206.36,
+  "end": 209.38,
+  "words": [
+   206.36,
+   206.42,
+   206.58,
+   206.84,
+   207.04,
+   207.16,
+   207.48,
+   207.76,
+   207.9,
+   208.08,
+   208.22,
+   208.32,
+   208.66,
+   208.82,
+   208.94
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I drop it on the cobbles. And I stand beside her there."
+   }
+  ],
+  "sung": "And I drop it on the cobbles. And I stand beside her there.",
+  "start": 209.38,
+  "end": 211.12,
+  "words": [
+   209.38,
+   209.38,
+   209.52,
+   209.68,
+   209.84,
+   209.98,
+   210.1,
+   210.48,
+   210.54,
+   210.66,
+   210.84,
+   211.2,
+   211.3
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "Sister, don't make me! (Don't make me!)",
+  "start": 211.12,
+  "end": 215.0,
+  "words": [
+   211.12,
+   212.18,
+   213.02,
+   213.26,
+   213.92,
+   214.28,
+   214.48
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, don't make me ask you twice,"
+   }
+  ],
+  "sung": "Brother, don't make me ask you twice,",
+  "start": 215.0,
+  "end": 217.24,
+  "words": [
+   215.0,
+   215.14,
+   215.38,
+   215.64,
+   215.94,
+   216.26,
+   216.48
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "sister, don't make me! (Don't make me!)"
+   }
+  ],
+  "sung": "sister, don't make me! (Don't make me!)",
+  "start": 217.24,
+  "end": 219.84,
+  "words": [
+   217.24,
+   217.4,
+   217.7,
+   218.0,
+   218.58,
+   218.96,
+   219.2
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "everything we built has got a price,"
+   }
+  ],
+  "sung": "everything we built has got a price,",
+  "start": 219.84,
+  "end": 221.52,
+  "words": [
+   219.84,
+   219.86,
+   220.08,
+   220.32,
+   220.64,
+   220.94,
+   221.32
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm standing like you stood,"
+   },
+   {
+    "voice": "female",
+    "text": "I know, I know,"
+   }
+  ],
+  "sung": "I'm standing like you stood, I know, I know,",
+  "start": 221.52,
+  "end": 223.98,
+  "words": [
+   221.52,
+   221.82,
+   222.06,
+   222.3,
+   222.46,
+   222.78,
+   223.04,
+   223.48,
+   223.58
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "don't make me choose between you..."
+   }
+  ],
+  "sung": "don't make me choose between you...",
+  "start": 223.98,
+  "end": 228.76,
+  "words": [
+   223.98,
+   224.24,
+   224.48,
+   224.72,
+   225.08,
+   225.7
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm not gonna go!"
+   }
+  ],
+  "sung": "I'm not gonna go!",
+  "start": 229.2,
+  "end": 239.5,
+  "words": [
+   229.2,
+   229.43,
+   235.44,
+   236.12
+  ],
+  "p": 0.29
+ },
+ {
+  "id": 66,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Two."
+   }
+  ],
+  "sung": "Two.",
+  "start": 241.6,
+  "end": 241.95,
+  "words": [
+   241.6
+  ],
+  "p": 0.02,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 67,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Guards."
+   }
+  ],
+  "sung": "...Guards.",
+  "start": 242.0,
+  "end": 243.0,
+  "words": [
+   242.0
+  ],
+  "p": 0.49
+ },
+ {
+  "id": 68,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Take them both."
+   }
+  ],
+  "sung": "Take them both.",
+  "start": 244.88,
+  "end": 245.52,
+  "words": [
+   244.88,
+   245.06,
+   245.26
+  ],
+  "p": 0.76
+ }
+]

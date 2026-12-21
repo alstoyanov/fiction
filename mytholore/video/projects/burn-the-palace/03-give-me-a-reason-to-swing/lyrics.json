@@ -1,0 +1,792 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Get upstairs."
+   }
+  ],
+  "sung": "Get upstairs."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What are you doing?"
+   }
+  ],
+  "sung": "What are you doing?"
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Get. Upstairs."
+   }
+  ],
+  "sung": "Get. Upstairs."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They came at three in the morning like they always do, with the boots,"
+   }
+  ],
+  "sung": "They came at three in the morning like they always do, with the boots,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "with the lamps, with the list, with the knock that rattles your roots,"
+   }
+  ],
+  "sung": "with the lamps, with the list, with the knock that rattles your roots,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and they asked for her by name, and I was standing in the hall,"
+   }
+  ],
+  "sung": "and they asked for her by name, and I was standing in the hall,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "with the forge hammer I'd brought home 'cause I knew they'd come to call,"
+   }
+  ],
+  "sung": "with the forge hammer I'd brought home 'cause I knew they'd come to call,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I've been angry since I'm ten, I've been angry in my sleep,"
+   }
+  ],
+  "sung": "and I've been angry since I'm ten, I've been angry in my sleep,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been angry at the anvil, I've been angry at the street,"
+   }
+  ],
+  "sung": "I've been angry at the anvil, I've been angry at the street,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been angry at the bell, at the stone, at my own knees,"
+   }
+  ],
+  "sung": "I've been angry at the bell, at the stone, at my own knees,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been angry at my sister for the neck she used to squeeze,"
+   }
+  ],
+  "sung": "I've been angry at my sister for the neck she used to squeeze,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it never had a door, it was a fire in a box,"
+   }
+  ],
+  "sung": "and it never had a door, it was a fire in a box,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it was a dog without a target, it was rattling the locks,"
+   }
+  ],
+  "sung": "it was a dog without a target, it was rattling the locks,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "then three men in the doorway reach right past me for her arm,"
+   }
+  ],
+  "sung": "then three men in the doorway reach right past me for her arm,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the box flies open, and for the first time in my life, the fire is warm."
+   }
+  ],
+  "sung": "and the box flies open, and for the first time in my life, the fire is warm."
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, put it down, brother, think it through,"
+   }
+  ],
+  "sung": "Brother, put it down, brother, think it through,"
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every swing you take, they'll take ten from you..."
+   }
+  ],
+  "sung": "every swing you take, they'll take ten from you..."
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then I'll swing eleven!"
+   }
+  ],
+  "sung": "Then I'll swing eleven!"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "Give me a reason to swing! (Swing!)"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been holding this hammer since I was a kid,"
+   }
+  ],
+  "sung": "I've been holding this hammer since I was a kid,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "he's been carrying a fire that he never once hid,"
+   }
+  ],
+  "sung": "he's been carrying a fire that he never once hid,"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "give me a reason to swing! (Swing!)"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and the anvil rings, and the anvil rings,"
+   }
+  ],
+  "sung": "and the anvil rings, and the anvil rings,"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just give me a reason to swing!"
+   }
+  ],
+  "sung": "just give me a reason to swing!"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm on the stairs with a lamp, and my little brother's in the door,"
+   }
+  ],
+  "sung": "I'm on the stairs with a lamp, and my little brother's in the door,"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and three men are on the step, and one is crawling on the floor,"
+   }
+  ],
+  "sung": "and three men are on the step, and one is crawling on the floor,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and he turns around, and he's grinning, and his chest is going like a drum,"
+   }
+  ],
+  "sung": "and he turns around, and he's grinning, and his chest is going like a drum,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and for one second I don't know him, and I don't know what he's become,"
+   }
+  ],
+  "sung": "and for one second I don't know him, and I don't know what he's become,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause I stood up for a reason, and the reason was a word,"
+   }
+  ],
+  "sung": "'cause I stood up for a reason, and the reason was a word,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "was a page, was a voice, was a square that finally heard,"
+   }
+  ],
+  "sung": "was a page, was a voice, was a square that finally heard,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and you can't print a hammer, and you can't make a fist a speech,"
+   }
+  ],
+  "sung": "and you can't print a hammer, and you can't make a fist a speech,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the minute we start swinging, we're the thing we came to teach,"
+   }
+  ],
+  "sung": "and the minute we start swinging, we're the thing we came to teach,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "but they'd have dragged me off tonight, and I'd be on a list by noon,"
+   }
+  ],
+  "sung": "but they'd have dragged me off tonight, and I'd be on a list by noon,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I know it, and I hate it, and I'm grateful, and it's too soon,"
+   }
+  ],
+  "sung": "and I know it, and I hate it, and I'm grateful, and it's too soon,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so I'll give you a reason, brother, but a reason's not a key,"
+   }
+  ],
+  "sung": "so I'll give you a reason, brother, but a reason's not a key,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the reason's not the hammer. And the reason isn't me."
+   }
+  ],
+  "sung": "and the reason's not the hammer. And the reason isn't me."
+ },
+ {
+  "id": 37,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Brother, put it down, brother, think it through,"
+   }
+  ],
+  "sung": "Brother, put it down, brother, think it through,"
+ },
+ {
+  "id": 38,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every swing you take, they'll take ten from you..."
+   }
+  ],
+  "sung": "every swing you take, they'll take ten from you..."
+ },
+ {
+  "id": 39,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then I'll swing eleven!"
+   }
+  ],
+  "sung": "Then I'll swing eleven!"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "Give me a reason to swing! (Swing!)"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been holding this hammer since I was a kid,"
+   }
+  ],
+  "sung": "I've been holding this hammer since I was a kid,"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "he's been carrying a fire that he never once hid,"
+   }
+  ],
+  "sung": "he's been carrying a fire that he never once hid,"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "give me a reason to swing! (Swing!)"
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and the anvil rings, and the anvil rings,"
+   }
+  ],
+  "sung": "and the anvil rings, and the anvil rings,"
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just give me a reason to swing!"
+   }
+  ],
+  "sung": "just give me a reason to swing!"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You want to know the truth?"
+   }
+  ],
+  "sung": "You want to know the truth?"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Always."
+   }
+  ],
+  "sung": "Always."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...I liked it."
+   }
+  ],
+  "sung": "...I liked it."
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "God help me. I liked it."
+   }
+  ],
+  "sung": "God help me. I liked it."
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I know. I saw."
+   }
+  ],
+  "sung": "I know. I saw."
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "So here's the deal: I'll write the words, and you keep the words alive,"
+   }
+  ],
+  "sung": "So here's the deal: I'll write the words, and you keep the words alive,"
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you talk the square to standing, and I make sure that it survives,"
+   }
+  ],
+  "sung": "you talk the square to standing, and I make sure that it survives,"
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "you only swing at boots that come for doors at three a.m.,"
+   }
+  ],
+  "sung": "you only swing at boots that come for doors at three a.m.,"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "what if they come at noon?"
+   },
+   {
+    "voice": "female",
+    "text": "Then swing at noon. But only them."
+   }
+  ],
+  "sung": "what if they come at noon? Then swing at noon. But only them."
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only them."
+   },
+   {
+    "voice": "female",
+    "text": "Only them. Not the cook who serves them bread,"
+   }
+  ],
+  "sung": "Only them. Only them. Not the cook who serves them bread,"
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "not the boy who wears the coat 'cause his family needs to be fed,"
+   }
+  ],
+  "sung": "not the boy who wears the coat 'cause his family needs to be fed,"
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "promise me."
+   },
+   {
+    "voice": "male",
+    "text": "I promise."
+   },
+   {
+    "voice": "female",
+    "text": "Say it like Dad would have said,"
+   }
+  ],
+  "sung": "promise me. I promise. Say it like Dad would have said,"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I swing for the ones who can't, and never for the fire in my head."
+   }
+  ],
+  "sung": "I swing for the ones who can't, and never for the fire in my head."
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And the anvil rings on the barricade, and the city starts to sing,"
+   }
+  ],
+  "sung": "And the anvil rings on the barricade, and the city starts to sing,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I gave the city a reason to stand..."
+   },
+   {
+    "voice": "male",
+    "text": "you gave me one to swing."
+   }
+  ],
+  "sung": "I gave the city a reason to stand... you gave me one to swing."
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "Give me a reason to swing! (Swing!)"
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been holding this hammer since I was a kid,"
+   }
+  ],
+  "sung": "I've been holding this hammer since I was a kid,"
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "he's been carrying a fire that he never once hid,"
+   }
+  ],
+  "sung": "he's been carrying a fire that he never once hid,"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "give me a reason to swing! (Swing!)"
+   }
+  ],
+  "sung": "give me a reason to swing! (Swing!)"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and the anvil rings, and the anvil rings,"
+   }
+  ],
+  "sung": "and the anvil rings, and the anvil rings,"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "only them..."
+   }
+  ],
+  "sung": "only them..."
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...just give me a reason to swing!"
+   }
+  ],
+  "sung": "...just give me a reason to swing!"
+ },
+ {
+  "id": 68,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Swing! Swing! Swing!"
+   }
+  ],
+  "sung": "Swing! Swing! Swing!"
+ },
+ {
+  "id": 69,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only them."
+   }
+  ],
+  "sung": "Only them."
+ },
+ {
+  "id": 70,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Only them."
+   }
+  ],
+  "sung": "...Only them."
+ }
+]

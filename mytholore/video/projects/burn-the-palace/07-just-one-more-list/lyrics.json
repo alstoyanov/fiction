@@ -1,0 +1,840 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Twelve names."
+   }
+  ],
+  "sung": "Twelve names."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Just twelve?"
+   }
+  ],
+  "sung": "Just twelve?"
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just twelve."
+   }
+  ],
+  "sung": "Just twelve."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The granary went up on Thursday, half the winter gone to smoke,"
+   }
+  ],
+  "sung": "The granary went up on Thursday, half the winter gone to smoke,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and on Friday at the council someone left a box, and it spoke,"
+   }
+  ],
+  "sung": "and on Friday at the council someone left a box, and it spoke,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "four good men in the ground by Sunday, and a wife in black at my door,"
+   }
+  ],
+  "sung": "four good men in the ground by Sunday, and a wife in black at my door,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "saying \"Sister, you know who did it. So what are we waiting for?\""
+   }
+  ],
+  "sung": "saying \"Sister, you know who did it. So what are we waiting for?\""
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I did know. Twelve officers, the Old Man's, in the hills,"
+   }
+  ],
+  "sung": "And I did know. Twelve officers, the Old Man's, in the hills,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "with his gold and with his rifles and a list of who to kill,"
+   }
+  ],
+  "sung": "with his gold and with his rifles and a list of who to kill,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so I sat down at my father's press, and I set twelve names in lead,"
+   }
+  ],
+  "sung": "so I sat down at my father's press, and I set twelve names in lead,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "twelve names, that's all, twelve men who'd like to see this city dead,"
+   }
+  ],
+  "sung": "twelve names, that's all, twelve men who'd like to see this city dead,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I printed it on Saturday, and I pinned it to the wall,"
+   }
+  ],
+  "sung": "and I printed it on Saturday, and I pinned it to the wall,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I told myself it's twelve men, and it's war, and that is all,"
+   }
+  ],
+  "sung": "and I told myself it's twelve men, and it's war, and that is all,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the city cheered the poster, and the widow kissed my hand,"
+   }
+  ],
+  "sung": "and the city cheered the poster, and the widow kissed my hand,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I slept that night like a child, 'cause it was only twelve. Understand?"
+   }
+  ],
+  "sung": "and I slept that night like a child, 'cause it was only twelve. Understand?"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Twelve names, forty names, a hundred and six,"
+   }
+  ],
+  "sung": "Twelve names, forty names, a hundred and six,"
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "ink on her fingers, and the press goes click..."
+   }
+  ],
+  "sung": "ink on her fingers, and the press goes click..."
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more list, and then we're done,"
+   }
+  ],
+  "sung": "Just one more list, and then we're done,"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "(Just one more!)"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "just one more night, and then the sun,"
+   }
+  ],
+  "sung": "just one more night, and then the sun,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just one more door, just one more name,"
+   }
+  ],
+  "sung": "just one more door, just one more name,"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and nothing will ever be the same,"
+   }
+  ],
+  "sung": "and nothing will ever be the same,"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "just one more list..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "just one more list... (Just one more!)"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...and then I swear we've won."
+   }
+  ],
+  "sung": "...and then I swear we've won."
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They give me the guard. They give me a coat, and twenty men,"
+   }
+  ],
+  "sung": "They give me the guard. They give me a coat, and twenty men,"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and they give me a list, and they give me a lamp, and they tell me when,"
+   }
+  ],
+  "sung": "and they give me a list, and they give me a lamp, and they tell me when,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it's three a.m., 'cause that's when people are at home and slow,"
+   }
+  ],
+  "sung": "and it's three a.m., 'cause that's when people are at home and slow,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I know that, 'cause I know that, 'cause I learned it long ago,"
+   }
+  ],
+  "sung": "and I know that, 'cause I know that, 'cause I learned it long ago,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I knock. And the knock's the knock. It's the same knock, it's the same,"
+   }
+  ],
+  "sung": "and I knock. And the knock's the knock. It's the same knock, it's the same,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "it's the knock that shook our door the night they came with her name,"
+   }
+  ],
+  "sung": "it's the knock that shook our door the night they came with her name,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and a man comes down in his nightshirt, and he's begging, and he's grey,"
+   }
+  ],
+  "sung": "and a man comes down in his nightshirt, and he's begging, and he's grey,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and there's a kid up on the staircase with a lamp, who won't look away,"
+   }
+  ],
+  "sung": "and there's a kid up on the staircase with a lamp, who won't look away,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and she's staring at me the way my sister stared from the stairs with a light,"
+   }
+  ],
+  "sung": "and she's staring at me the way my sister stared from the stairs with a light,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "at the three men at our door, the night I swung. The night I was right."
+   }
+  ],
+  "sung": "at the three men at our door, the night I swung. The night I was right."
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the man is on the list, and the man is guilty, so I'm told,"
+   }
+  ],
+  "sung": "And the man is on the list, and the man is guilty, so I'm told,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I take him, and the kid's still watching. And the stairs are cold."
+   }
+  ],
+  "sung": "and I take him, and the kid's still watching. And the stairs are cold."
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more list, and then we're done,"
+   }
+  ],
+  "sung": "Just one more list, and then we're done,"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "(Just one more!)"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "just one more night, and then the sun,"
+   }
+  ],
+  "sung": "just one more night, and then the sun,"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just one more door, just one more name,"
+   }
+  ],
+  "sung": "just one more door, just one more name,"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and nothing will ever be the same,"
+   }
+  ],
+  "sung": "and nothing will ever be the same,"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "just one more list..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "just one more list... (Just one more!)"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...and then I swear we've won."
+   }
+  ],
+  "sung": "...and then I swear we've won."
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "How many now?"
+   }
+  ],
+  "sung": "How many now?"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Does it matter?"
+   }
+  ],
+  "sung": "Does it matter?"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "How many?"
+   }
+  ],
+  "sung": "How many?"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Three hundred and twelve."
+   }
+  ],
+  "sung": "...Three hundred and twelve."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You said twelve."
+   }
+  ],
+  "sung": "You said twelve."
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The twelve had friends."
+   }
+  ],
+  "sung": "The twelve had friends."
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the friends had friends."
+   }
+  ],
+  "sung": "And the friends had friends."
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That's how it works. That's how he did it to us."
+   }
+  ],
+  "sung": "That's how it works. That's how he did it to us."
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Yeah. That's what I'm scared of."
+   }
+  ],
+  "sung": "...Yeah. That's what I'm scared of."
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Here's tonight's."
+   },
+   {
+    "voice": "male",
+    "text": "How many?"
+   },
+   {
+    "voice": "female",
+    "text": "Thirty."
+   },
+   {
+    "voice": "male",
+    "text": "Thirty more?"
+   }
+  ],
+  "sung": "Here's tonight's. How many? Thirty. Thirty more?"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The ones who fed the twelve, the ones who left them an open door,"
+   }
+  ],
+  "sung": "The ones who fed the twelve, the ones who left them an open door,"
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the ones who knew?"
+   },
+   {
+    "voice": "female",
+    "text": "The ones who knew and didn't say a thing."
+   }
+  ],
+  "sung": "the ones who knew? The ones who knew and didn't say a thing."
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then the whole damn city's guilty, sis. We all knelt and kissed the ring."
+   }
+  ],
+  "sung": "Then the whole damn city's guilty, sis. We all knelt and kissed the ring."
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That was different."
+   },
+   {
+    "voice": "male",
+    "text": "Was it?"
+   },
+   {
+    "voice": "female",
+    "text": "Brother, read the list. And go."
+   }
+  ],
+  "sung": "That was different. Was it? Brother, read the list. And go."
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Fourth from the bottom... sister."
+   },
+   {
+    "voice": "female",
+    "text": "Yes. I know."
+   }
+  ],
+  "sung": "Fourth from the bottom... sister. Yes. I know."
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That's the baker. That's the baker!"
+   },
+   {
+    "voice": "female",
+    "text": "And his flour's in the hills."
+   }
+  ],
+  "sung": "That's the baker. That's the baker! And his flour's in the hills."
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He buried his boy under our flag!"
+   },
+   {
+    "voice": "female",
+    "text": "And he's feeding men who'll fill"
+   }
+  ],
+  "sung": "He buried his boy under our flag! And he's feeding men who'll fill"
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten more graves with ten more boys."
+   },
+   {
+    "voice": "male",
+    "text": "He's grieving!"
+   },
+   {
+    "voice": "female",
+    "text": "So am I. Now take him."
+   },
+   {
+    "voice": "male",
+    "text": "Sis—"
+   }
+  ],
+  "sung": "ten more graves with ten more boys. He's grieving! So am I. Now take him. Sis—"
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more list."
+   },
+   {
+    "voice": "male",
+    "text": "And then what?"
+   },
+   {
+    "voice": "female",
+    "text": "...Then this."
+   }
+  ],
+  "sung": "Just one more list. And then what? ...Then this."
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more list, and then we're done,"
+   }
+  ],
+  "sung": "Just one more list, and then we're done,"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "(Just one more!)"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "just one more night, and then the sun,"
+   }
+  ],
+  "sung": "just one more night, and then the sun,"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "just one more door, just one more name,"
+   }
+  ],
+  "sung": "just one more door, just one more name,"
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and nothing will ever be the same,"
+   }
+  ],
+  "sung": "and nothing will ever be the same,"
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "just one more list..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Just one more!)"
+   }
+  ],
+  "sung": "just one more list... (Just one more!)"
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...that's what you said when it was twelve."
+   }
+  ],
+  "sung": "...that's what you said when it was twelve."
+ },
+ {
+  "id": 70,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Just one more."
+   }
+  ],
+  "sung": "Just one more."
+ }
+]

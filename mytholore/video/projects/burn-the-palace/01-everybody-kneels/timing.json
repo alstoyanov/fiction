@@ -1,0 +1,1809 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Kneel. Kneel. Kneel."
+   }
+  ],
+  "sung": "Kneel. Kneel. Kneel.",
+  "start": 7.58,
+  "end": 10.07,
+  "words": [
+   7.58,
+   8.68,
+   9.82
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Head down, little brother. Head down."
+   }
+  ],
+  "sung": "Head down, little brother. Head down.",
+  "start": 11.84,
+  "end": 15.52,
+  "words": [
+   11.84,
+   12.06,
+   14.02,
+   14.2,
+   14.74,
+   14.84
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every Sunday, twelve o'clock, the bell begins to swing,"
+   }
+  ],
+  "sung": "Every Sunday, twelve o'clock, the bell begins to swing,",
+  "start": 43.02,
+  "end": 45.4,
+  "words": [
+   43.02,
+   43.02,
+   43.56,
+   43.64,
+   44.04,
+   44.14,
+   44.28,
+   44.6,
+   44.8
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the whole town hits the cobbles like it's praying to a king,"
+   }
+  ],
+  "sung": "and the whole town hits the cobbles like it's praying to a king,",
+  "start": 45.4,
+  "end": 48.08,
+  "words": [
+   45.4,
+   45.4,
+   45.5,
+   45.62,
+   45.8,
+   45.98,
+   46.2,
+   46.46,
+   46.62,
+   46.86,
+   47.04,
+   47.28,
+   47.54
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I know every crack in the stone beneath my knee,"
+   }
+  ],
+  "sung": "and I know every crack in the stone beneath my knee,",
+  "start": 48.08,
+  "end": 50.58,
+  "words": [
+   48.08,
+   48.14,
+   48.3,
+   48.48,
+   48.74,
+   49.1,
+   49.32,
+   49.46,
+   49.64,
+   49.9,
+   50.18
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been staring at the same one since the day they came for me,"
+   }
+  ],
+  "sung": "I've been staring at the same one since the day they came for me,",
+  "start": 50.58,
+  "end": 53.24,
+  "words": [
+   50.58,
+   50.74,
+   50.82,
+   51.08,
+   51.3,
+   51.46,
+   51.66,
+   51.78,
+   51.98,
+   52.16,
+   52.32,
+   52.46,
+   52.66,
+   52.84
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no, for him, for our father, but they came for me as well,"
+   }
+  ],
+  "sung": "no, for him, for our father, but they came for me as well,",
+  "start": 53.24,
+  "end": 55.9,
+  "words": [
+   53.24,
+   53.42,
+   53.52,
+   53.84,
+   53.98,
+   54.18,
+   54.46,
+   54.68,
+   54.84,
+   55.02,
+   55.2,
+   55.34,
+   55.52
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause a boy who sees his father dragged is a boy who's half in hell,"
+   }
+  ],
+  "sung": "'cause a boy who sees his father dragged is a boy who's half in hell,",
+  "start": 55.9,
+  "end": 58.6,
+  "words": [
+   55.9,
+   56.02,
+   56.18,
+   56.34,
+   56.48,
+   56.68,
+   56.86,
+   57.1,
+   57.36,
+   57.5,
+   57.64,
+   57.72,
+   57.96,
+   58.1,
+   58.22
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm twenty now, I'm built like the anvil that I strike,"
+   }
+  ],
+  "sung": "and I'm twenty now, I'm built like the anvil that I strike,",
+  "start": 58.6,
+  "end": 61.38,
+  "words": [
+   58.6,
+   58.7,
+   58.86,
+   59.12,
+   59.5,
+   59.6,
+   59.76,
+   60.02,
+   60.26,
+   60.52,
+   60.72,
+   60.84
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can bend a bar of iron, I can hammer what I like,"
+   }
+  ],
+  "sung": "I can bend a bar of iron, I can hammer what I like,",
+  "start": 61.38,
+  "end": 64.0,
+  "words": [
+   61.38,
+   61.38,
+   61.52,
+   61.72,
+   61.9,
+   62.1,
+   62.28,
+   62.64,
+   62.72,
+   62.86,
+   63.16,
+   63.42,
+   63.56
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but on Sunday I'm a kid again, my forehead to the ground,"
+   }
+  ],
+  "sung": "but on Sunday I'm a kid again, my forehead to the ground,",
+  "start": 64.0,
+  "end": 66.66,
+  "words": [
+   64.0,
+   64.08,
+   64.26,
+   64.54,
+   64.84,
+   64.92,
+   65.12,
+   65.58,
+   65.58,
+   65.84,
+   66.04,
+   66.22
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "with my sister's hand on the back of my neck, holding me down,"
+   }
+  ],
+  "sung": "with my sister's hand on the back of my neck, holding me down,",
+  "start": 66.66,
+  "end": 69.2,
+  "words": [
+   66.66,
+   66.72,
+   66.92,
+   67.3,
+   67.42,
+   67.54,
+   67.62,
+   67.76,
+   67.86,
+   67.96,
+   68.2,
+   68.5,
+   68.76
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man on the balcony, he doesn't even look,"
+   }
+  ],
+  "sung": "and the Old Man on the balcony, he doesn't even look,",
+  "start": 69.2,
+  "end": 71.68,
+  "words": [
+   69.2,
+   69.22,
+   69.32,
+   69.42,
+   69.62,
+   69.78,
+   69.98,
+   70.52,
+   70.6,
+   71.02,
+   71.18
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "he just counts us like a shepherd, like a number in a book."
+   }
+  ],
+  "sung": "he just counts us like a shepherd, like a number in a book.",
+  "start": 71.68,
+  "end": 74.3,
+  "words": [
+   71.68,
+   71.78,
+   71.94,
+   72.16,
+   72.3,
+   72.46,
+   72.6,
+   72.84,
+   73.12,
+   73.3,
+   73.56,
+   73.82,
+   73.92
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Don't look up, don't look up,"
+   }
+  ],
+  "sung": "Don't look up, don't look up,",
+  "start": 74.3,
+  "end": 77.66,
+  "words": [
+   74.3,
+   74.98,
+   75.16,
+   75.86,
+   76.32,
+   76.52
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "they can see it in your eyes,"
+   }
+  ],
+  "sung": "they can see it in your eyes,",
+  "start": 77.66,
+  "end": 80.22,
+  "words": [
+   77.66,
+   77.76,
+   77.9,
+   78.36,
+   78.72,
+   78.94,
+   79.32
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "don't look up, don't look up,"
+   }
+  ],
+  "sung": "don't look up, don't look up,",
+  "start": 80.22,
+  "end": 83.0,
+  "words": [
+   80.22,
+   80.36,
+   80.6,
+   81.44,
+   81.68,
+   81.9
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause the ones who look up never rise..."
+   }
+  ],
+  "sung": "'cause the ones who look up never rise...",
+  "start": 83.0,
+  "end": 86.3,
+  "words": [
+   83.0,
+   83.14,
+   83.38,
+   83.62,
+   83.84,
+   84.04,
+   84.26,
+   84.64
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "Everybody kneels! (Everybody kneels!)",
+  "start": 87.16,
+  "end": 89.82,
+  "words": [
+   87.16,
+   87.16,
+   88.14,
+   88.46
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When the bell rings noon and the Old Man smiles,"
+   }
+  ],
+  "sung": "When the bell rings noon and the Old Man smiles,",
+  "start": 89.86,
+  "end": 92.5,
+  "words": [
+   89.86,
+   89.86,
+   90.02,
+   90.32,
+   90.64,
+   91.0,
+   91.26,
+   91.4,
+   91.72,
+   91.9
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "everybody kneels! (Everybody kneels!)",
+  "start": 92.58,
+  "end": 95.12,
+  "words": [
+   92.58,
+   92.58,
+   93.54,
+   93.86
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten thousand heads bowed down for miles,"
+   }
+  ],
+  "sung": "ten thousand heads bowed down for miles,",
+  "start": 95.12,
+  "end": 97.82,
+  "words": [
+   95.12,
+   95.26,
+   96.2,
+   96.3,
+   96.62,
+   97.02,
+   97.22
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the stone is cold, and the shame is real,"
+   }
+  ],
+  "sung": "and the stone is cold, and the shame is real,",
+  "start": 97.82,
+  "end": 100.5,
+  "words": [
+   97.82,
+   97.88,
+   98.0,
+   98.38,
+   98.56,
+   99.14,
+   99.24,
+   99.34,
+   99.72,
+   99.94
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a chair's just a chair..."
+   },
+   {
+    "voice": "both",
+    "text": "but everybody kneels!"
+   }
+  ],
+  "sung": "and a chair's just a chair... but everybody kneels!",
+  "start": 100.5,
+  "end": 103.36,
+  "words": [
+   100.5,
+   100.58,
+   100.72,
+   101.14,
+   101.26,
+   101.48,
+   101.82,
+   102.02,
+   102.66
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Ten years ago, the same bell rang, the same cold Sunday sun,"
+   }
+  ],
+  "sung": "Ten years ago, the same bell rang, the same cold Sunday sun,",
+  "start": 103.36,
+  "end": 106.08,
+  "words": [
+   103.36,
+   103.36,
+   103.64,
+   104.06,
+   104.12,
+   104.32,
+   104.46,
+   104.68,
+   104.78,
+   105.04,
+   105.36,
+   105.72
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the whole square dropped like wheat before the scythe, all but one,"
+   }
+  ],
+  "sung": "and the whole square dropped like wheat before the scythe, all but one,",
+  "start": 106.08,
+  "end": 108.72,
+  "words": [
+   106.08,
+   106.08,
+   106.16,
+   106.28,
+   106.44,
+   106.64,
+   106.8,
+   106.98,
+   107.28,
+   107.5,
+   107.84,
+   108.0,
+   108.12
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "our father in his printer's apron, ink up to the wrist,"
+   }
+  ],
+  "sung": "our father in his printer's apron, ink up to the wrist,",
+  "start": 108.72,
+  "end": 111.24,
+  "words": [
+   108.72,
+   108.84,
+   109.1,
+   109.38,
+   109.48,
+   109.9,
+   110.22,
+   110.32,
+   110.46,
+   110.68,
+   110.86
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "standing straight in a sea of backs, like a man who can't be missed,"
+   }
+  ],
+  "sung": "standing straight in a sea of backs, like a man who can't be missed,",
+  "start": 111.24,
+  "end": 113.86,
+  "words": [
+   111.24,
+   111.38,
+   111.64,
+   111.78,
+   111.88,
+   112.0,
+   112.2,
+   112.44,
+   112.66,
+   112.82,
+   113.04,
+   113.18,
+   113.36,
+   113.52
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and they read his name off a list in a voice that didn't care,"
+   }
+  ],
+  "sung": "and they read his name off a list in a voice that didn't care,",
+  "start": 113.86,
+  "end": 116.58,
+  "words": [
+   113.86,
+   114.04,
+   114.18,
+   114.36,
+   114.52,
+   114.7,
+   114.82,
+   114.92,
+   115.2,
+   115.38,
+   115.52,
+   115.68,
+   115.86,
+   116.2
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and he looked across ten thousand heads and found us kneeling there,"
+   }
+  ],
+  "sung": "and he looked across ten thousand heads and found us kneeling there,",
+  "start": 116.58,
+  "end": 119.4,
+  "words": [
+   116.58,
+   116.72,
+   116.86,
+   117.04,
+   117.36,
+   117.52,
+   117.78,
+   118.0,
+   118.18,
+   118.36,
+   118.5,
+   118.8
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and he'd told me at the press once, setting letters, all alone,"
+   }
+  ],
+  "sung": "and he'd told me at the press once, setting letters, all alone,",
+  "start": 119.4,
+  "end": 122.14,
+  "words": [
+   119.4,
+   119.4,
+   119.64,
+   119.72,
+   119.92,
+   120.08,
+   120.16,
+   120.38,
+   120.72,
+   120.84,
+   121.34,
+   121.42
+  ],
+  "p": 0.58
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "\"a chair's just a chair, love. It's the kneeling makes a throne,\""
+   }
+  ],
+  "sung": "\"a chair's just a chair, love. It's the kneeling makes a throne,\"",
+  "start": 122.14,
+  "end": 124.68,
+  "words": [
+   122.14,
+   122.2,
+   122.6,
+   122.74,
+   122.86,
+   123.2,
+   123.36,
+   123.46,
+   123.56,
+   123.84,
+   124.1,
+   124.2
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I nodded like I knew it, and I thought I knew it too,"
+   }
+  ],
+  "sung": "and I nodded like I knew it, and I thought I knew it too,",
+  "start": 124.68,
+  "end": 127.32,
+  "words": [
+   124.68,
+   124.74,
+   124.88,
+   125.16,
+   125.4,
+   125.58,
+   125.74,
+   126.02,
+   126.16,
+   126.26,
+   126.42,
+   126.6,
+   126.76,
+   126.88
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and that Sunday I was seventeen... and I knelt. Like all of you."
+   }
+  ],
+  "sung": "and that Sunday I was seventeen... and I knelt. Like all of you.",
+  "start": 127.32,
+  "end": 129.88,
+  "words": [
+   127.32,
+   127.44,
+   127.56,
+   127.88,
+   128.1,
+   128.26,
+   128.76,
+   128.88,
+   128.96,
+   129.16,
+   129.3,
+   129.46,
+   129.6
+  ],
+  "p": 0.74,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I put my hand on my brother's neck, and I pushed his head down low,"
+   }
+  ],
+  "sung": "And I put my hand on my brother's neck, and I pushed his head down low,",
+  "start": 129.88,
+  "end": 132.5,
+  "words": [
+   129.88,
+   129.88,
+   129.98,
+   130.08,
+   130.28,
+   130.46,
+   130.54,
+   130.66,
+   131.0,
+   131.16,
+   131.22,
+   131.3,
+   131.46,
+   131.62,
+   131.84,
+   132.08
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause I'd lost one, and I wouldn't lose two. And he's never let it go."
+   }
+  ],
+  "sung": "'cause I'd lost one, and I wouldn't lose two. And he's never let it go.",
+  "start": 132.5,
+  "end": 135.06,
+  "words": [
+   132.5,
+   132.56,
+   132.68,
+   132.8,
+   133.14,
+   133.22,
+   133.32,
+   133.5,
+   133.64,
+   134.1,
+   134.16,
+   134.34,
+   134.58,
+   134.84,
+   135.0
+  ],
+  "p": 0.77,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 37,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Don't look up, don't look up,"
+   }
+  ],
+  "sung": "Don't look up, don't look up,",
+  "start": 135.06,
+  "end": 137.42,
+  "words": [
+   135.06,
+   135.52,
+   135.52,
+   135.92,
+   136.68,
+   136.88
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 38,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause the ones who look up never rise..."
+   }
+  ],
+  "sung": "'cause the ones who look up never rise...",
+  "start": 137.42,
+  "end": 140.74,
+  "words": [
+   137.42,
+   137.48,
+   137.7,
+   137.96,
+   138.16,
+   138.34,
+   138.88,
+   139.36
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "Everybody kneels! (Everybody kneels!)",
+  "start": 140.74,
+  "end": 143.48,
+  "words": [
+   140.74,
+   140.74,
+   141.84,
+   142.12
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When the bell rings noon and the Old Man smiles,"
+   }
+  ],
+  "sung": "When the bell rings noon and the Old Man smiles,",
+  "start": 143.48,
+  "end": 146.14,
+  "words": [
+   143.48,
+   143.48,
+   143.64,
+   143.92,
+   144.28,
+   144.62,
+   144.88,
+   145.08,
+   145.3,
+   145.56
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "everybody kneels! (Everybody kneels!)",
+  "start": 146.14,
+  "end": 148.78,
+  "words": [
+   146.14,
+   146.28,
+   147.14,
+   147.54
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten thousand heads bowed down for miles,"
+   }
+  ],
+  "sung": "ten thousand heads bowed down for miles,",
+  "start": 148.78,
+  "end": 151.42,
+  "words": [
+   148.78,
+   148.9,
+   149.48,
+   149.96,
+   150.24,
+   150.68,
+   150.88
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the stone is cold, and the shame is real,"
+   }
+  ],
+  "sung": "and the stone is cold, and the shame is real,",
+  "start": 151.42,
+  "end": 154.18,
+  "words": [
+   151.42,
+   151.54,
+   151.66,
+   152.04,
+   152.2,
+   152.78,
+   152.88,
+   152.98,
+   153.4,
+   153.56
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a chair's just a chair..."
+   },
+   {
+    "voice": "both",
+    "text": "but everybody kneels!"
+   }
+  ],
+  "sung": "and a chair's just a chair... but everybody kneels!",
+  "start": 154.18,
+  "end": 157.22,
+  "words": [
+   154.18,
+   154.26,
+   154.36,
+   154.8,
+   154.92,
+   155.06,
+   155.48,
+   155.7,
+   156.34
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He didn't shout. He didn't fight."
+   }
+  ],
+  "sung": "He didn't shout. He didn't fight.",
+  "start": 162.74,
+  "end": 165.5,
+  "words": [
+   162.74,
+   162.88,
+   163.24,
+   164.48,
+   164.64,
+   165.1
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He just... stood."
+   }
+  ],
+  "sung": "He just... stood.",
+  "start": 166.46,
+  "end": 167.56,
+  "words": [
+   166.46,
+   166.62,
+   167.18
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And you pushed my head down."
+   }
+  ],
+  "sung": "And you pushed my head down.",
+  "start": 167.56,
+  "end": 169.0,
+  "words": [
+   167.56,
+   167.6,
+   167.74,
+   168.02,
+   168.28,
+   168.5
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I know."
+   }
+  ],
+  "sung": "I know.",
+  "start": 169.0,
+  "end": 169.48,
+  "words": [
+   169.0,
+   169.14
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I wanted to stand with him."
+   }
+  ],
+  "sung": "I wanted to stand with him.",
+  "start": 169.82,
+  "end": 171.06,
+  "words": [
+   169.82,
+   169.92,
+   170.1,
+   170.3,
+   170.56,
+   170.8
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I know. That's why."
+   }
+  ],
+  "sung": "I know. That's why.",
+  "start": 171.52,
+  "end": 173.7,
+  "words": [
+   171.52,
+   171.68,
+   173.1,
+   173.38
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Ten years I've felt your hand on my neck every Sunday at noon,"
+   }
+  ],
+  "sung": "Ten years I've felt your hand on my neck every Sunday at noon,",
+  "start": 175.74,
+  "end": 178.2,
+  "words": [
+   175.74,
+   175.74,
+   176.02,
+   176.24,
+   176.34,
+   176.52,
+   176.72,
+   176.82,
+   176.92,
+   177.08,
+   177.44,
+   177.74,
+   177.9
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten years I've worked a cellar press by the light of a stolen moon,"
+   }
+  ],
+  "sung": "ten years I've worked a cellar press by the light of a stolen moon,",
+  "start": 178.2,
+  "end": 180.92,
+  "words": [
+   178.2,
+   178.22,
+   178.4,
+   178.6,
+   178.76,
+   178.92,
+   179.16,
+   179.38,
+   179.56,
+   179.72,
+   179.92,
+   180.06,
+   180.2,
+   180.48
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the press they smashed?"
+   },
+   {
+    "voice": "female",
+    "text": "I fixed it, piece by piece, and set his words in lead,"
+   }
+  ],
+  "sung": "the press they smashed? I fixed it, piece by piece, and set his words in lead,",
+  "start": 180.92,
+  "end": 183.66,
+  "words": [
+   180.92,
+   180.92,
+   181.08,
+   181.22,
+   181.62,
+   181.7,
+   181.82,
+   181.98,
+   182.1,
+   182.24,
+   182.52,
+   182.62,
+   182.78,
+   182.92,
+   183.12,
+   183.32
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "his pamphlets?"
+   },
+   {
+    "voice": "female",
+    "text": "Every one they burned. While you slept, I printed what he said."
+   }
+  ],
+  "sung": "his pamphlets? Every one they burned. While you slept, I printed what he said.",
+  "start": 183.66,
+  "end": 186.54,
+  "words": [
+   183.66,
+   183.66,
+   183.96,
+   184.28,
+   184.44,
+   184.54,
+   184.82,
+   184.9,
+   185.02,
+   185.48,
+   185.56,
+   185.86,
+   186.16,
+   186.26
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You never told me."
+   },
+   {
+    "voice": "female",
+    "text": "You'd have swung at the first guard you saw,"
+   }
+  ],
+  "sung": "You never told me. You'd have swung at the first guard you saw,",
+  "start": 186.54,
+  "end": 189.02,
+  "words": [
+   186.54,
+   186.62,
+   186.86,
+   187.14,
+   187.36,
+   187.52,
+   187.56,
+   187.76,
+   187.9,
+   187.98,
+   188.2,
+   188.46,
+   188.62
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "damn right I would."
+   },
+   {
+    "voice": "female",
+    "text": "And they'd have hung you, and I'd be kneeling here with nothing at all."
+   }
+  ],
+  "sung": "damn right I would. And they'd have hung you, and I'd be kneeling here with nothing at all.",
+  "start": 189.02,
+  "end": 192.0,
+  "words": [
+   189.02,
+   189.02,
+   189.2,
+   189.36,
+   189.52,
+   189.66,
+   189.9,
+   189.96,
+   190.12,
+   190.32,
+   190.38,
+   190.6,
+   190.64,
+   190.9,
+   191.14,
+   191.28,
+   191.54,
+   191.7
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So what now? We keep kneeling? We keep counting cracks in stone?"
+   }
+  ],
+  "sung": "So what now? We keep kneeling? We keep counting cracks in stone?",
+  "start": 192.0,
+  "end": 194.4,
+  "words": [
+   192.0,
+   192.0,
+   192.16,
+   192.46,
+   192.52,
+   192.64,
+   193.08,
+   193.18,
+   193.3,
+   193.58,
+   193.84,
+   194.0
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No. I think I'm done with kneeling. And I'm done with it alone."
+   }
+  ],
+  "sung": "No. I think I'm done with kneeling. And I'm done with it alone.",
+  "start": 194.4,
+  "end": 197.16,
+  "words": [
+   194.4,
+   194.6,
+   194.68,
+   194.82,
+   195.04,
+   195.18,
+   195.36,
+   195.78,
+   195.86,
+   196.08,
+   196.22,
+   196.42,
+   196.6
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "'Cause a chair's just a chair, and a crown's just tin and gold,"
+   }
+  ],
+  "sung": "'Cause a chair's just a chair, and a crown's just tin and gold,",
+  "start": 197.16,
+  "end": 199.74,
+  "words": [
+   197.16,
+   197.16,
+   197.34,
+   197.74,
+   197.86,
+   198.0,
+   198.44,
+   198.54,
+   198.68,
+   199.0,
+   199.06,
+   199.22,
+   199.4
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and ten thousand people kneeling is ten thousand people told."
+   }
+  ],
+  "sung": "and ten thousand people kneeling is ten thousand people told.",
+  "start": 199.74,
+  "end": 203.14,
+  "words": [
+   199.74,
+   199.76,
+   199.92,
+   200.3,
+   200.64,
+   200.98,
+   201.2,
+   201.36,
+   201.66,
+   202.0
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "Everybody kneels! (Everybody kneels!)",
+  "start": 203.8,
+  "end": 206.56,
+  "words": [
+   203.8,
+   203.8,
+   204.92,
+   205.2
+  ],
+  "p": 0.55
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When the bell rings noon and the Old Man smiles,"
+   }
+  ],
+  "sung": "When the bell rings noon and the Old Man smiles,",
+  "start": 206.56,
+  "end": 208.84,
+  "words": [
+   206.56,
+   206.56,
+   206.72,
+   207.02,
+   207.34,
+   207.66,
+   207.96,
+   208.16,
+   208.4,
+   208.62
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "everybody kneels! (Everybody kneels!)",
+  "start": 208.84,
+  "end": 211.84,
+  "words": [
+   208.84,
+   209.32,
+   210.24,
+   210.6
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten thousand heads bowed down for miles,"
+   }
+  ],
+  "sung": "ten thousand heads bowed down for miles,",
+  "start": 211.84,
+  "end": 214.5,
+  "words": [
+   211.84,
+   211.96,
+   212.56,
+   213.02,
+   213.32,
+   213.74,
+   213.94
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the stone is cold, and the shame is real,"
+   }
+  ],
+  "sung": "and the stone is cold, and the shame is real,",
+  "start": 214.5,
+  "end": 217.2,
+  "words": [
+   214.5,
+   214.62,
+   214.74,
+   215.12,
+   215.28,
+   215.88,
+   215.96,
+   216.06,
+   216.44,
+   216.7
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a chair's just a chair..."
+   }
+  ],
+  "sung": "and a chair's just a chair...",
+  "start": 217.2,
+  "end": 220.42,
+  "words": [
+   217.2,
+   217.32,
+   217.46,
+   217.86,
+   218.0,
+   218.24
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and next week, nobody kneels."
+   }
+  ],
+  "sung": "...and next week, nobody kneels.",
+  "start": 220.42,
+  "end": 224.8,
+  "words": [
+   220.42,
+   221.16,
+   221.4,
+   223.14,
+   223.74
+  ],
+  "p": 0.46
+ },
+ {
+  "id": 68,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Next Sunday."
+   }
+  ],
+  "sung": "Next Sunday.",
+  "start": 226.9,
+  "end": 227.76,
+  "words": [
+   226.9,
+   227.04
+  ],
+  "p": 0.38
+ },
+ {
+  "id": 69,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Next Sunday, what?"
+   }
+  ],
+  "sung": "Next Sunday, what?",
+  "start": 229.0,
+  "end": 230.13,
+  "words": [
+   229.0,
+   229.28,
+   229.88
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 70,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...I stand."
+   }
+  ],
+  "sung": "...I stand.",
+  "start": 231.6,
+  "end": 232.48,
+  "words": [
+   231.6,
+   231.8
+  ],
+  "p": 0.64
+ }
+]

@@ -1,0 +1,817 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Look at the roofs."
+   }
+  ],
+  "sung": "Look at the roofs."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Is that paper?"
+   }
+  ],
+  "sung": "...Is that paper?"
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That's Dad."
+   }
+  ],
+  "sung": "That's Dad."
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The bell swings once, the square goes down, the same old Sunday wave,"
+   }
+  ],
+  "sung": "The bell swings once, the square goes down, the same old Sunday wave,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten thousand backs like a frozen sea, ten thousand heads that behave,"
+   }
+  ],
+  "sung": "ten thousand backs like a frozen sea, ten thousand heads that behave,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and my knees go too, from habit, 'cause the habit's in my bones,"
+   }
+  ],
+  "sung": "and my knees go too, from habit, 'cause the habit's in my bones,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten years of Sunday noon have taught my body to be stone,"
+   }
+  ],
+  "sung": "ten years of Sunday noon have taught my body to be stone,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "but last night the rooftops snowed with paper, every gutter, every street,"
+   }
+  ],
+  "sung": "but last night the rooftops snowed with paper, every gutter, every street,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "a hundred thousand pages of our father, folded neat,"
+   }
+  ],
+  "sung": "a hundred thousand pages of our father, folded neat,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the guards spent half the morning tearing pamphlets off the doors,"
+   }
+  ],
+  "sung": "and the guards spent half the morning tearing pamphlets off the doors,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the people kneeling round me have his words in all their drawers,"
+   }
+  ],
+  "sung": "and the people kneeling round me have his words in all their drawers,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so I put one hand on the cobbles, and I push, and I'm aware"
+   }
+  ],
+  "sung": "so I put one hand on the cobbles, and I push, and I'm aware"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "that every eye in the city's watching one girl leave the prayer,"
+   }
+  ],
+  "sung": "that every eye in the city's watching one girl leave the prayer,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the organ stops, mid-hymn, and the Old Man turns his head,"
+   }
+  ],
+  "sung": "and the organ stops, mid-hymn, and the Old Man turns his head,"
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I hear my father: \"Well. Go on, then. Say it.\" So I said..."
+   }
+  ],
+  "sung": "and I hear my father: \"Well. Go on, then. Say it.\" So I said..."
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm not a soldier, I'm a printer's daughter,"
+   }
+  ],
+  "sung": "I'm not a soldier, I'm a printer's daughter,"
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "my father stood here, and you watched them take him,"
+   }
+  ],
+  "sung": "my father stood here, and you watched them take him,"
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I'm not a soldier, I don't have an army,"
+   }
+  ],
+  "sung": "I'm not a soldier, I don't have an army,"
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I only have my legs... and I'm standing on them!"
+   }
+  ],
+  "sung": "I only have my legs... and I'm standing on them!"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square! (One spark!)"
+   }
+  ],
+  "sung": "One spark in the square! (One spark!)"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square!"
+   }
+  ],
+  "sung": "One spark in the square!"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It only takes one to be standing there,"
+   }
+  ],
+  "sung": "It only takes one to be standing there,"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the fire doesn't ask, and the fire doesn't care,"
+   }
+  ],
+  "sung": "and the fire doesn't ask, and the fire doesn't care,"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it only takes one..."
+   },
+   {
+    "voice": "choir",
+    "text": "(One!)"
+   }
+  ],
+  "sung": "it only takes one... (One!)"
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...one spark in the square!"
+   }
+  ],
+  "sung": "...one spark in the square!"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No, no, no, no, sister, get down, get down, get down,"
+   }
+  ],
+  "sung": "No, no, no, no, sister, get down, get down, get down,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can hear the guards' boots turning, I can hear them coming round,"
+   }
+  ],
+  "sung": "I can hear the guards' boots turning, I can hear them coming round,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it's ten years back, I'm ten years old, and the bell is in my teeth,"
+   }
+  ],
+  "sung": "and it's ten years back, I'm ten years old, and the bell is in my teeth,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and Dad's standing, and they've got him, and the world drops out beneath,"
+   }
+  ],
+  "sung": "and Dad's standing, and they've got him, and the world drops out beneath,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and my hand goes out to grab her coat and drag her to the stone,"
+   }
+  ],
+  "sung": "and my hand goes out to grab her coat and drag her to the stone,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the way she pulled me, the way she saved me, the only way I've known,"
+   }
+  ],
+  "sung": "the way she pulled me, the way she saved me, the only way I've known,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I've got the hem, I've got it in my fist, I could pull her down to me,"
+   }
+  ],
+  "sung": "and I've got the hem, I've got it in my fist, I could pull her down to me,"
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and she'd hate me, but she'd live, and that's enough, that's all I need,"
+   }
+  ],
+  "sung": "and she'd hate me, but she'd live, and that's enough, that's all I need,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but she looks down, and she's not scared, or she's scared and doesn't care,"
+   }
+  ],
+  "sung": "but she looks down, and she's not scared, or she's scared and doesn't care,"
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and she's got Dad's face, she's got Dad's eyes, she's got Dad standing there,"
+   }
+  ],
+  "sung": "and she's got Dad's face, she's got Dad's eyes, she's got Dad standing there,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I let go of the coat. I let go of ten years. I let go of the floor."
+   }
+  ],
+  "sung": "and I let go of the coat. I let go of ten years. I let go of the floor."
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I stand up next to my sister, 'cause I'm not kneeling any more."
+   }
+  ],
+  "sung": "And I stand up next to my sister, 'cause I'm not kneeling any more."
+ },
+ {
+  "id": 38,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "She's not a soldier, she doesn't have an army,"
+   }
+  ],
+  "sung": "She's not a soldier, she doesn't have an army,"
+ },
+ {
+  "id": 39,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "we only have our legs... and we're standing on them!"
+   }
+  ],
+  "sung": "we only have our legs... and we're standing on them!"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square! (One spark!)"
+   }
+  ],
+  "sung": "One spark in the square! (One spark!)"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square!"
+   }
+  ],
+  "sung": "One spark in the square!"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It only takes one to be standing there,"
+   }
+  ],
+  "sung": "It only takes one to be standing there,"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the fire doesn't ask, and the fire doesn't care,"
+   }
+  ],
+  "sung": "and the fire doesn't ask, and the fire doesn't care,"
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it only takes one..."
+   },
+   {
+    "voice": "choir",
+    "text": "(One!)"
+   }
+  ],
+  "sung": "it only takes one... (One!)"
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...one spark in the square!"
+   }
+  ],
+  "sung": "...one spark in the square!"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Two."
+   }
+  ],
+  "sung": "Two."
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...Two."
+   }
+  ],
+  "sung": "...Two."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Look."
+   }
+  ],
+  "sung": "Look."
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The baker."
+   }
+  ],
+  "sung": "The baker."
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The widow from the corner."
+   }
+  ],
+  "sung": "The widow from the corner."
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The old teacher. With his cane."
+   }
+  ],
+  "sung": "The old teacher. With his cane."
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Stand up."
+   }
+  ],
+  "sung": "Stand up."
+ },
+ {
+  "id": 53,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Stand up. Stand up. Stand up."
+   }
+  ],
+  "sung": "Stand up. Stand up. Stand up."
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then four, then ten, then a whole row rising, like a wave that's turning back,"
+   }
+  ],
+  "sung": "Then four, then ten, then a whole row rising, like a wave that's turning back,"
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "then the fountain steps, then the market stalls, then the whole east side has cracked,"
+   }
+  ],
+  "sung": "then the fountain steps, then the market stalls, then the whole east side has cracked,"
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the guards have got their rifles up, but they don't know where to aim,"
+   }
+  ],
+  "sung": "and the guards have got their rifles up, but they don't know where to aim,"
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause you can shoot a man for standing, but ten thousand? That's a different game,"
+   }
+  ],
+  "sung": "'cause you can shoot a man for standing, but ten thousand? That's a different game,"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the captain's shouting \"kneel!\" but his voice is cracking like a boy's,"
+   }
+  ],
+  "sung": "and the captain's shouting \"kneel!\" but his voice is cracking like a boy's,"
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the square's not quiet any more, the square is full of noise,"
+   }
+  ],
+  "sung": "and the square's not quiet any more, the square is full of noise,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man on the balcony, I see his fingers grip the rail,"
+   }
+  ],
+  "sung": "and the Old Man on the balcony, I see his fingers grip the rail,"
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "for the first time in his life he's looking down at something that could fail,"
+   }
+  ],
+  "sung": "for the first time in his life he's looking down at something that could fail,"
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and it isn't me, and it isn't you, it's the whole square, it's the air,"
+   }
+  ],
+  "sung": "and it isn't me, and it isn't you, it's the whole square, it's the air,"
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it only took one, and now there's ten thousand in the square!"
+   }
+  ],
+  "sung": "it only took one, and now there's ten thousand in the square!"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square! (One spark!)"
+   }
+  ],
+  "sung": "One spark in the square! (One spark!)"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "One spark in the square!"
+   }
+  ],
+  "sung": "One spark in the square!"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It only takes one to be standing there,"
+   }
+  ],
+  "sung": "It only takes one to be standing there,"
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the fire doesn't ask, and the fire doesn't care,"
+   }
+  ],
+  "sung": "and the fire doesn't ask, and the fire doesn't care,"
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it only took one..."
+   },
+   {
+    "voice": "choir",
+    "text": "(One!)"
+   }
+  ],
+  "sung": "it only took one... (One!)"
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and now the whole square!"
+   }
+  ],
+  "sung": "...and now the whole square!"
+ },
+ {
+  "id": 70,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He went inside."
+   }
+  ],
+  "sung": "He went inside."
+ },
+ {
+  "id": 71,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He went inside!"
+   }
+  ],
+  "sung": "He went inside!"
+ },
+ {
+  "id": 72,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Now they'll come for us."
+   }
+  ],
+  "sung": "...Now they'll come for us."
+ },
+ {
+  "id": 73,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Let them come."
+   }
+  ],
+  "sung": "Let them come."
+ }
+]

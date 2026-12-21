@@ -1,0 +1,796 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Kneel. Kneel. Kneel."
+   }
+  ],
+  "sung": "Kneel. Kneel. Kneel."
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Head down, little brother. Head down."
+   }
+  ],
+  "sung": "Head down, little brother. Head down."
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every Sunday, twelve o'clock, the bell begins to swing,"
+   }
+  ],
+  "sung": "Every Sunday, twelve o'clock, the bell begins to swing,"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the whole town hits the cobbles like it's praying to a king,"
+   }
+  ],
+  "sung": "and the whole town hits the cobbles like it's praying to a king,"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I know every crack in the stone beneath my knee,"
+   }
+  ],
+  "sung": "and I know every crack in the stone beneath my knee,"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I've been staring at the same one since the day they came for me,"
+   }
+  ],
+  "sung": "I've been staring at the same one since the day they came for me,"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no, for him, for our father, but they came for me as well,"
+   }
+  ],
+  "sung": "no, for him, for our father, but they came for me as well,"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause a boy who sees his father dragged is a boy who's half in hell,"
+   }
+  ],
+  "sung": "'cause a boy who sees his father dragged is a boy who's half in hell,"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm twenty now, I'm built like the anvil that I strike,"
+   }
+  ],
+  "sung": "and I'm twenty now, I'm built like the anvil that I strike,"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I can bend a bar of iron, I can hammer what I like,"
+   }
+  ],
+  "sung": "I can bend a bar of iron, I can hammer what I like,"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but on Sunday I'm a kid again, my forehead to the ground,"
+   }
+  ],
+  "sung": "but on Sunday I'm a kid again, my forehead to the ground,"
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "with my sister's hand on the back of my neck, holding me down,"
+   }
+  ],
+  "sung": "with my sister's hand on the back of my neck, holding me down,"
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man on the balcony, he doesn't even look,"
+   }
+  ],
+  "sung": "and the Old Man on the balcony, he doesn't even look,"
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "he just counts us like a shepherd, like a number in a book."
+   }
+  ],
+  "sung": "he just counts us like a shepherd, like a number in a book."
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Don't look up, don't look up,"
+   }
+  ],
+  "sung": "Don't look up, don't look up,"
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "they can see it in your eyes,"
+   }
+  ],
+  "sung": "they can see it in your eyes,"
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "don't look up, don't look up,"
+   }
+  ],
+  "sung": "don't look up, don't look up,"
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause the ones who look up never rise..."
+   }
+  ],
+  "sung": "'cause the ones who look up never rise..."
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "Everybody kneels! (Everybody kneels!)"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When the bell rings noon and the Old Man smiles,"
+   }
+  ],
+  "sung": "When the bell rings noon and the Old Man smiles,"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "everybody kneels! (Everybody kneels!)"
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten thousand heads bowed down for miles,"
+   }
+  ],
+  "sung": "ten thousand heads bowed down for miles,"
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the stone is cold, and the shame is real,"
+   }
+  ],
+  "sung": "and the stone is cold, and the shame is real,"
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a chair's just a chair..."
+   },
+   {
+    "voice": "both",
+    "text": "but everybody kneels!"
+   }
+  ],
+  "sung": "and a chair's just a chair... but everybody kneels!"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Ten years ago, the same bell rang, the same cold Sunday sun,"
+   }
+  ],
+  "sung": "Ten years ago, the same bell rang, the same cold Sunday sun,"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the whole square dropped like wheat before the scythe, all but one,"
+   }
+  ],
+  "sung": "and the whole square dropped like wheat before the scythe, all but one,"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "our father in his printer's apron, ink up to the wrist,"
+   }
+  ],
+  "sung": "our father in his printer's apron, ink up to the wrist,"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "standing straight in a sea of backs, like a man who can't be missed,"
+   }
+  ],
+  "sung": "standing straight in a sea of backs, like a man who can't be missed,"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and they read his name off a list in a voice that didn't care,"
+   }
+  ],
+  "sung": "and they read his name off a list in a voice that didn't care,"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and he looked across ten thousand heads and found us kneeling there,"
+   }
+  ],
+  "sung": "and he looked across ten thousand heads and found us kneeling there,"
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and he'd told me at the press once, setting letters, all alone,"
+   }
+  ],
+  "sung": "and he'd told me at the press once, setting letters, all alone,"
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "\"a chair's just a chair, love. It's the kneeling makes a throne,\""
+   }
+  ],
+  "sung": "\"a chair's just a chair, love. It's the kneeling makes a throne,\""
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I nodded like I knew it, and I thought I knew it too,"
+   }
+  ],
+  "sung": "and I nodded like I knew it, and I thought I knew it too,"
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and that Sunday I was seventeen... and I knelt. Like all of you."
+   }
+  ],
+  "sung": "and that Sunday I was seventeen... and I knelt. Like all of you."
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I put my hand on my brother's neck, and I pushed his head down low,"
+   }
+  ],
+  "sung": "And I put my hand on my brother's neck, and I pushed his head down low,"
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause I'd lost one, and I wouldn't lose two. And he's never let it go."
+   }
+  ],
+  "sung": "'cause I'd lost one, and I wouldn't lose two. And he's never let it go."
+ },
+ {
+  "id": 37,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Don't look up, don't look up,"
+   }
+  ],
+  "sung": "Don't look up, don't look up,"
+ },
+ {
+  "id": 38,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "'cause the ones who look up never rise..."
+   }
+  ],
+  "sung": "'cause the ones who look up never rise..."
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "Everybody kneels! (Everybody kneels!)"
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When the bell rings noon and the Old Man smiles,"
+   }
+  ],
+  "sung": "When the bell rings noon and the Old Man smiles,"
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "everybody kneels! (Everybody kneels!)"
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten thousand heads bowed down for miles,"
+   }
+  ],
+  "sung": "ten thousand heads bowed down for miles,"
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the stone is cold, and the shame is real,"
+   }
+  ],
+  "sung": "and the stone is cold, and the shame is real,"
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a chair's just a chair..."
+   },
+   {
+    "voice": "both",
+    "text": "but everybody kneels!"
+   }
+  ],
+  "sung": "and a chair's just a chair... but everybody kneels!"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He didn't shout. He didn't fight."
+   }
+  ],
+  "sung": "He didn't shout. He didn't fight."
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He just... stood."
+   }
+  ],
+  "sung": "He just... stood."
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And you pushed my head down."
+   }
+  ],
+  "sung": "And you pushed my head down."
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I know."
+   }
+  ],
+  "sung": "I know."
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I wanted to stand with him."
+   }
+  ],
+  "sung": "I wanted to stand with him."
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I know. That's why."
+   }
+  ],
+  "sung": "I know. That's why."
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Ten years I've felt your hand on my neck every Sunday at noon,"
+   }
+  ],
+  "sung": "Ten years I've felt your hand on my neck every Sunday at noon,"
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten years I've worked a cellar press by the light of a stolen moon,"
+   }
+  ],
+  "sung": "ten years I've worked a cellar press by the light of a stolen moon,"
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "the press they smashed?"
+   },
+   {
+    "voice": "female",
+    "text": "I fixed it, piece by piece, and set his words in lead,"
+   }
+  ],
+  "sung": "the press they smashed? I fixed it, piece by piece, and set his words in lead,"
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "his pamphlets?"
+   },
+   {
+    "voice": "female",
+    "text": "Every one they burned. While you slept, I printed what he said."
+   }
+  ],
+  "sung": "his pamphlets? Every one they burned. While you slept, I printed what he said."
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You never told me."
+   },
+   {
+    "voice": "female",
+    "text": "You'd have swung at the first guard you saw,"
+   }
+  ],
+  "sung": "You never told me. You'd have swung at the first guard you saw,"
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "damn right I would."
+   },
+   {
+    "voice": "female",
+    "text": "And they'd have hung you, and I'd be kneeling here with nothing at all."
+   }
+  ],
+  "sung": "damn right I would. And they'd have hung you, and I'd be kneeling here with nothing at all."
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So what now? We keep kneeling? We keep counting cracks in stone?"
+   }
+  ],
+  "sung": "So what now? We keep kneeling? We keep counting cracks in stone?"
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No. I think I'm done with kneeling. And I'm done with it alone."
+   }
+  ],
+  "sung": "No. I think I'm done with kneeling. And I'm done with it alone."
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "'Cause a chair's just a chair, and a crown's just tin and gold,"
+   }
+  ],
+  "sung": "'Cause a chair's just a chair, and a crown's just tin and gold,"
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and ten thousand people kneeling is ten thousand people told."
+   }
+  ],
+  "sung": "and ten thousand people kneeling is ten thousand people told."
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "Everybody kneels! (Everybody kneels!)"
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When the bell rings noon and the Old Man smiles,"
+   }
+  ],
+  "sung": "When the bell rings noon and the Old Man smiles,"
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "everybody kneels! (Everybody kneels!)"
+   }
+  ],
+  "sung": "everybody kneels! (Everybody kneels!)"
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "ten thousand heads bowed down for miles,"
+   }
+  ],
+  "sung": "ten thousand heads bowed down for miles,"
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the stone is cold, and the shame is real,"
+   }
+  ],
+  "sung": "and the stone is cold, and the shame is real,"
+ },
+ {
+  "id": 66,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a chair's just a chair..."
+   }
+  ],
+  "sung": "and a chair's just a chair..."
+ },
+ {
+  "id": 67,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and next week, nobody kneels."
+   }
+  ],
+  "sung": "...and next week, nobody kneels."
+ },
+ {
+  "id": 68,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Next Sunday."
+   }
+  ],
+  "sung": "Next Sunday."
+ },
+ {
+  "id": 69,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Next Sunday, what?"
+   }
+  ],
+  "sung": "Next Sunday, what?"
+ },
+ {
+  "id": 70,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...I stand."
+   }
+  ],
+  "sung": "...I stand."
+ }
+]

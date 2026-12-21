@@ -1,0 +1,1803 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So. We won."
+   }
+  ],
+  "sung": "So. We won.",
+  "start": 9.78,
+  "end": 10.58,
+  "words": [
+   9.78,
+   10.06,
+   10.1
+  ],
+  "p": 0.46
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Now what?"
+   }
+  ],
+  "sung": "...Now what?",
+  "start": 11.52,
+  "end": 13.0,
+  "words": [
+   11.52,
+   11.76
+  ],
+  "p": 0.45
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Day one, every street is singing, there's wine in every fountain,"
+   }
+  ],
+  "sung": "Day one, every street is singing, there's wine in every fountain,",
+  "start": 41.22,
+  "end": 46.68,
+  "words": [
+   41.22,
+   41.5,
+   44.38,
+   44.58,
+   44.82,
+   45.0,
+   45.5,
+   45.64,
+   45.78,
+   45.96,
+   46.18
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "there's a drunk band playing marches, and they're marching up the mountain,"
+   }
+  ],
+  "sung": "there's a drunk band playing marches, and they're marching up the mountain,",
+  "start": 46.68,
+  "end": 49.12,
+  "words": [
+   46.68,
+   46.72,
+   46.88,
+   47.0,
+   47.12,
+   47.4,
+   47.92,
+   47.96,
+   48.12,
+   48.32,
+   48.54,
+   48.72
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "day two, somebody's looted the mill, and there's flour in the drain,"
+   }
+  ],
+  "sung": "day two, somebody's looted the mill, and there's flour in the drain,",
+  "start": 49.12,
+  "end": 51.76,
+  "words": [
+   49.12,
+   49.14,
+   49.5,
+   50.0,
+   50.18,
+   50.4,
+   50.62,
+   50.72,
+   50.88,
+   51.12,
+   51.36,
+   51.48
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "day three, the dockers want a council, and the merchants want the same,"
+   }
+  ],
+  "sung": "day three, the dockers want a council, and the merchants want the same,",
+  "start": 51.76,
+  "end": 54.2,
+  "words": [
+   51.76,
+   51.76,
+   52.08,
+   52.12,
+   52.42,
+   52.6,
+   52.76,
+   53.12,
+   53.22,
+   53.38,
+   53.58,
+   53.8,
+   53.92
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "but a different council, with a different flag, and a different set of rules,"
+   }
+  ],
+  "sung": "but a different council, with a different flag, and a different set of rules,",
+  "start": 54.2,
+  "end": 56.48,
+  "words": [
+   54.2,
+   54.26,
+   54.4,
+   54.52,
+   54.86,
+   55.0,
+   55.08,
+   55.2,
+   55.52,
+   55.62,
+   55.72,
+   55.82,
+   55.98,
+   56.14
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the students want a manifesto, and the soldiers want their dues,"
+   }
+  ],
+  "sung": "and the students want a manifesto, and the soldiers want their dues,",
+  "start": 56.48,
+  "end": 59.22,
+  "words": [
+   56.48,
+   56.6,
+   56.72,
+   57.0,
+   57.24,
+   57.44,
+   58.0,
+   58.14,
+   58.28,
+   58.5,
+   58.76,
+   58.88
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the Old Man's officers are in the hills, and they've got guns, so people say,"
+   }
+  ],
+  "sung": "and the Old Man's officers are in the hills, and they've got guns, so people say,",
+  "start": 59.22,
+  "end": 62.12,
+  "words": [
+   59.22,
+   59.22,
+   59.24,
+   59.38,
+   59.66,
+   59.92,
+   60.16,
+   60.32,
+   60.44,
+   60.7,
+   60.78,
+   61.0,
+   61.06,
+   61.36,
+   61.38,
+   61.6
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the bakers are on strike, and nobody's been paid since yesterday,"
+   }
+  ],
+  "sung": "and the bakers are on strike, and nobody's been paid since yesterday,",
+  "start": 62.12,
+  "end": 64.74,
+  "words": [
+   62.12,
+   62.18,
+   62.3,
+   62.58,
+   62.78,
+   62.86,
+   63.24,
+   63.26,
+   63.74,
+   63.82,
+   64.02,
+   64.18
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I'm walking round with a hammer, and I'm everybody's friend,"
+   }
+  ],
+  "sung": "and I'm walking round with a hammer, and I'm everybody's friend,",
+  "start": 64.74,
+  "end": 67.3,
+  "words": [
+   64.74,
+   64.76,
+   65.04,
+   65.04,
+   65.26,
+   65.56,
+   65.7,
+   66.18,
+   66.2,
+   66.42,
+   67.0
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and everybody stops me in the street to ask me \"where's the end?\""
+   }
+  ],
+  "sung": "and everybody stops me in the street to ask me \"where's the end?\"",
+  "start": 67.3,
+  "end": 69.66,
+  "words": [
+   67.3,
+   67.3,
+   67.72,
+   68.0,
+   68.2,
+   68.34,
+   68.46,
+   68.62,
+   68.8,
+   68.96,
+   69.1,
+   69.32,
+   69.46
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I don't know, I'm a blacksmith, I know fire and I know steel,"
+   }
+  ],
+  "sung": "and I don't know, I'm a blacksmith, I know fire and I know steel,",
+  "start": 69.66,
+  "end": 72.32,
+  "words": [
+   69.66,
+   69.76,
+   69.92,
+   70.12,
+   70.4,
+   70.58,
+   70.64,
+   71.04,
+   71.08,
+   71.14,
+   71.4,
+   71.64,
+   71.74,
+   71.84
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "we were good at tearing down. Nobody taught us how to build."
+   }
+  ],
+  "sung": "we were good at tearing down. Nobody taught us how to build.",
+  "start": 72.32,
+  "end": 74.9,
+  "words": [
+   72.32,
+   72.36,
+   72.48,
+   72.68,
+   72.8,
+   73.08,
+   73.54,
+   73.64,
+   73.94,
+   74.1,
+   74.24,
+   74.42
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 15,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "We tore it down, we burned it bright,"
+   }
+  ],
+  "sung": "We tore it down, we burned it bright,",
+  "start": 74.9,
+  "end": 80.0,
+  "words": [
+   74.9,
+   74.9,
+   76.18,
+   76.28,
+   77.36,
+   77.44,
+   78.18,
+   78.72
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "but nobody told us what comes after the night..."
+   }
+  ],
+  "sung": "but nobody told us what comes after the night...",
+  "start": 80.0,
+  "end": 86.26,
+  "words": [
+   80.0,
+   80.06,
+   80.92,
+   81.66,
+   82.08,
+   82.32,
+   82.72,
+   83.4,
+   83.74
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "Who sits on the throne now? (Who? Who?)",
+  "start": 89.38,
+  "end": 92.1,
+  "words": [
+   89.38,
+   89.46,
+   89.8,
+   90.14,
+   90.24,
+   90.48,
+   91.18,
+   91.58
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The king is gone, and the palace burned,"
+   }
+  ],
+  "sung": "The king is gone, and the palace burned,",
+  "start": 92.1,
+  "end": 94.26,
+  "words": [
+   92.1,
+   92.1,
+   92.46,
+   92.7,
+   93.2,
+   93.24,
+   93.4,
+   93.64
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "who sits on the throne now? (Who? Who?)",
+  "start": 94.26,
+  "end": 96.14,
+  "words": [
+   94.26,
+   94.48,
+   94.8,
+   95.1,
+   95.22,
+   95.48,
+   95.88,
+   96.04
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the whole square's looking where the Old Man turned,"
+   }
+  ],
+  "sung": "and the whole square's looking where the Old Man turned,",
+  "start": 96.14,
+  "end": 98.68,
+  "words": [
+   96.14,
+   96.3,
+   96.48,
+   96.64,
+   97.1,
+   97.26,
+   97.54,
+   97.72,
+   97.96,
+   98.22
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "somebody's gotta stand up there, somebody's gotta say \"I'm here,\""
+   }
+  ],
+  "sung": "somebody's gotta stand up there, somebody's gotta say \"I'm here,\"",
+  "start": 98.68,
+  "end": 104.18,
+  "words": [
+   98.68,
+   99.26,
+   99.38,
+   99.84,
+   100.18,
+   100.74,
+   101.72,
+   101.9,
+   102.26,
+   102.7
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "who sits on the throne now?"
+   }
+  ],
+  "sung": "who sits on the throne now?",
+  "start": 104.18,
+  "end": 107.8,
+  "words": [
+   104.18,
+   104.42,
+   105.0,
+   105.74,
+   106.18,
+   107.0
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Who?)"
+   }
+  ],
+  "sung": "(Who?)",
+  "start": 107.8,
+  "end": 108.4,
+  "words": [
+   107.8
+  ],
+  "p": 0.42
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The council meets in the old exchange, and they shout from noon till dark,"
+   }
+  ],
+  "sung": "The council meets in the old exchange, and they shout from noon till dark,",
+  "start": 108.4,
+  "end": 113.32,
+  "words": [
+   108.4,
+   108.76,
+   109.06,
+   109.42,
+   109.62,
+   109.76,
+   109.9,
+   110.48,
+   110.5,
+   110.64,
+   110.88,
+   111.26,
+   111.68,
+   112.24
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "there's a motion on the motion, and a fistfight in the park,"
+   }
+  ],
+  "sung": "there's a motion on the motion, and a fistfight in the park,",
+  "start": 113.5,
+  "end": 117.78,
+  "words": [
+   113.5,
+   113.62,
+   113.8,
+   114.22,
+   114.8,
+   115.0,
+   115.76,
+   116.04,
+   116.2,
+   116.72,
+   117.12,
+   117.4
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the bread's run out on the east side, there's a riot at the mill,"
+   }
+  ],
+  "sung": "and the bread's run out on the east side, there's a riot at the mill,",
+  "start": 117.78,
+  "end": 122.74,
+  "words": [
+   117.78,
+   117.92,
+   118.1,
+   118.42,
+   118.6,
+   118.92,
+   119.16,
+   119.34,
+   119.6,
+   120.14,
+   120.42,
+   120.58,
+   120.82,
+   121.06,
+   121.2
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and a mother held her baby up to me and said \"who pays the bill?\""
+   }
+  ],
+  "sung": "and a mother held her baby up to me and said \"who pays the bill?\"",
+  "start": 122.74,
+  "end": 127.64,
+  "words": [
+   122.74,
+   122.84,
+   122.96,
+   123.26,
+   123.44,
+   123.62,
+   124.0,
+   124.32,
+   124.56,
+   124.84,
+   125.16,
+   125.4,
+   125.88,
+   126.54,
+   127.04
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and they come to me at midnight, every faction, hat in hand,"
+   }
+  ],
+  "sung": "and they come to me at midnight, every faction, hat in hand,",
+  "start": 127.64,
+  "end": 130.14,
+  "words": [
+   127.64,
+   127.78,
+   127.92,
+   128.08,
+   128.24,
+   128.4,
+   128.58,
+   129.02,
+   129.16,
+   129.58,
+   129.62,
+   129.8
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "\"you're the one they'll listen to, you're the one who made them stand,\""
+   }
+  ],
+  "sung": "\"you're the one they'll listen to, you're the one who made them stand,\"",
+  "start": 130.14,
+  "end": 132.7,
+  "words": [
+   130.14,
+   130.28,
+   130.4,
+   130.56,
+   130.76,
+   130.96,
+   131.26,
+   131.52,
+   131.66,
+   131.8,
+   131.96,
+   132.1,
+   132.22
+  ],
+  "p": 0.71,
+  "check": "sounds like HIM"
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "\"just for now. Just till the spring. Just till the bread comes back, and calm,"
+   }
+  ],
+  "sung": "\"just for now. Just till the spring. Just till the bread comes back, and calm,",
+  "start": 132.7,
+  "end": 135.14,
+  "words": [
+   132.7,
+   132.7,
+   132.86,
+   133.14,
+   133.18,
+   133.32,
+   133.46,
+   133.78,
+   133.8,
+   134.0,
+   134.08,
+   134.26,
+   134.4,
+   134.68,
+   134.7
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "then we'll vote. We'll write it down. We'll sign it, palm to palm.\""
+   }
+  ],
+  "sung": "then we'll vote. We'll write it down. We'll sign it, palm to palm.\"",
+  "start": 135.14,
+  "end": 137.54,
+  "words": [
+   135.14,
+   135.2,
+   135.4,
+   135.6,
+   135.7,
+   135.84,
+   135.98,
+   136.22,
+   136.32,
+   136.44,
+   136.82,
+   136.86,
+   137.06
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I know how it sounds. I know it. I'm a printer, I've read it all,"
+   }
+  ],
+  "sung": "And I know how it sounds. I know it. I'm a printer, I've read it all,",
+  "start": 137.54,
+  "end": 140.68,
+  "words": [
+   137.54,
+   137.7,
+   137.84,
+   138.08,
+   138.28,
+   138.4,
+   138.72,
+   138.74,
+   138.9,
+   139.14,
+   139.26,
+   139.34,
+   139.86,
+   140.06,
+   140.18,
+   140.34
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "every tyrant in the books started out by answering a call,"
+   }
+  ],
+  "sung": "every tyrant in the books started out by answering a call,",
+  "start": 140.68,
+  "end": 143.12,
+  "words": [
+   140.68,
+   140.86,
+   141.18,
+   141.4,
+   141.5,
+   141.66,
+   141.84,
+   142.0,
+   142.2,
+   142.5,
+   142.74
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "but the baby's still crying, and the mill's still black with smoke,"
+   }
+  ],
+  "sung": "but the baby's still crying, and the mill's still black with smoke,",
+  "start": 143.12,
+  "end": 145.98,
+  "words": [
+   143.12,
+   143.22,
+   143.64,
+   143.74,
+   143.9,
+   144.4,
+   144.48,
+   144.58,
+   144.94,
+   145.12,
+   145.4,
+   145.52
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "so I say yes. Just for now. Until. And that's the joke."
+   }
+  ],
+  "sung": "so I say yes. Just for now. Until. And that's the joke.",
+  "start": 145.98,
+  "end": 148.28,
+  "words": [
+   145.98,
+   145.98,
+   146.14,
+   146.38,
+   146.84,
+   146.88,
+   147.06,
+   147.44,
+   147.66,
+   147.72,
+   148.02,
+   148.02
+  ],
+  "p": 0.57
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "Who sits on the throne now? (Who? Who?)",
+  "start": 148.74,
+  "end": 151.42,
+  "words": [
+   148.74,
+   148.74,
+   149.12,
+   149.42,
+   149.56,
+   149.78,
+   150.2,
+   150.7
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The king is gone, and the palace burned,"
+   }
+  ],
+  "sung": "The king is gone, and the palace burned,",
+  "start": 151.42,
+  "end": 153.64,
+  "words": [
+   151.42,
+   151.42,
+   151.7,
+   152.02,
+   152.42,
+   152.58,
+   152.72,
+   152.88
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "who sits on the throne now? (Who? Who?)",
+  "start": 153.64,
+  "end": 155.42,
+  "words": [
+   153.64,
+   153.76,
+   154.04,
+   154.36,
+   154.5,
+   154.74,
+   155.18,
+   155.4
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the whole square's looking where the Old Man turned,"
+   }
+  ],
+  "sung": "and the whole square's looking where the Old Man turned,",
+  "start": 155.42,
+  "end": 158.0,
+  "words": [
+   155.42,
+   155.6,
+   155.78,
+   155.96,
+   156.4,
+   156.6,
+   156.84,
+   157.06,
+   157.3,
+   157.58
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "somebody's gotta stand up there, somebody's gotta say \"I'm here,\""
+   }
+  ],
+  "sung": "somebody's gotta stand up there, somebody's gotta say \"I'm here,\"",
+  "start": 158.0,
+  "end": 163.5,
+  "words": [
+   158.0,
+   158.56,
+   158.7,
+   159.14,
+   159.44,
+   160.18,
+   161.04,
+   161.22,
+   161.6,
+   162.02
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "who sits on the throne now?"
+   }
+  ],
+  "sung": "who sits on the throne now?",
+  "start": 163.5,
+  "end": 167.4,
+  "words": [
+   163.5,
+   163.56,
+   163.69,
+   163.92,
+   164.03,
+   166.6
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "(Who?)"
+   }
+  ],
+  "sung": "(Who?)",
+  "start": 177.0,
+  "end": 178.1,
+  "words": [
+   177.0
+  ],
+  "p": 0.0
+ },
+ {
+  "id": 43,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Who put that there?"
+   }
+  ],
+  "sung": "Who put that there?",
+  "start": 178.4,
+  "end": 180.3,
+  "words": [
+   178.4,
+   178.76,
+   179.19,
+   179.46
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 44,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The dockers. They scrubbed off the soot. They said I need somewhere to sit."
+   }
+  ],
+  "sung": "The dockers. They scrubbed off the soot. They said I need somewhere to sit.",
+  "start": 180.4,
+  "end": 185.32,
+  "words": [
+   180.4,
+   180.54,
+   181.46,
+   181.6,
+   182.14,
+   182.24,
+   182.46,
+   183.68,
+   183.82,
+   184.0,
+   184.14,
+   184.3,
+   184.62,
+   184.9
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There's a hundred chairs in the city."
+   }
+  ],
+  "sung": "There's a hundred chairs in the city.",
+  "start": 185.56,
+  "end": 187.52,
+  "words": [
+   185.56,
+   185.74,
+   185.84,
+   186.1,
+   186.52,
+   186.72,
+   186.9
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I've been standing for a year, brother. My feet hurt."
+   }
+  ],
+  "sung": "I've been standing for a year, brother. My feet hurt.",
+  "start": 187.52,
+  "end": 190.78,
+  "words": [
+   187.52,
+   187.72,
+   187.82,
+   188.3,
+   188.6,
+   188.82,
+   189.22,
+   189.6,
+   189.8,
+   190.14
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...It's just a chair."
+   }
+  ],
+  "sung": "...It's just a chair.",
+  "start": 190.78,
+  "end": 191.92,
+  "words": [
+   190.78,
+   190.94,
+   191.1,
+   191.26
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It's just a chair."
+   }
+  ],
+  "sung": "It's just a chair.",
+  "start": 191.92,
+  "end": 193.12,
+  "words": [
+   191.92,
+   192.1,
+   192.28,
+   192.54
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 49,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And she sits. And it's quiet. And the stone's still warm from the fire,"
+   }
+  ],
+  "sung": "And she sits. And it's quiet. And the stone's still warm from the fire,",
+  "start": 195.32,
+  "end": 198.46,
+  "words": [
+   195.32,
+   195.34,
+   195.48,
+   195.94,
+   196.0,
+   196.2,
+   196.6,
+   196.68,
+   196.8,
+   197.18,
+   197.34,
+   197.66,
+   197.88,
+   198.02
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 50,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and it's colder than I thought, and it's higher, so much higher,"
+   }
+  ],
+  "sung": "and it's colder than I thought, and it's higher, so much higher,",
+  "start": 198.46,
+  "end": 200.86,
+  "words": [
+   198.46,
+   198.5,
+   198.74,
+   198.9,
+   199.14,
+   199.3,
+   199.54,
+   199.74,
+   199.98,
+   200.24,
+   200.36,
+   200.52
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you can see the whole square from it."
+   },
+   {
+    "voice": "female",
+    "text": "Every street, every lane,"
+   }
+  ],
+  "sung": "you can see the whole square from it. Every street, every lane,",
+  "start": 200.86,
+  "end": 203.76,
+  "words": [
+   200.86,
+   201.0,
+   201.12,
+   201.28,
+   201.46,
+   201.66,
+   201.96,
+   202.26,
+   202.42,
+   202.68,
+   203.08,
+   203.28
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "every roof."
+   },
+   {
+    "voice": "female",
+    "text": "Every window. Every door that's locked again,"
+   }
+  ],
+  "sung": "every roof. Every window. Every door that's locked again,",
+  "start": 203.76,
+  "end": 206.12,
+  "words": [
+   203.76,
+   203.9,
+   204.28,
+   204.56,
+   204.96,
+   205.16,
+   205.36,
+   205.52,
+   205.68
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you can see who's in the market."
+   },
+   {
+    "voice": "female",
+    "text": "You can see who's out at night,"
+   }
+  ],
+  "sung": "you can see who's in the market. You can see who's out at night,",
+  "start": 206.12,
+  "end": 208.32,
+  "words": [
+   206.12,
+   206.12,
+   206.16,
+   206.26,
+   206.48,
+   206.62,
+   206.76,
+   207.08,
+   207.2,
+   207.4,
+   207.56,
+   207.76,
+   207.88,
+   208.04
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "that's how he did it, isn't it? Sat up here and kept us all in sight."
+   }
+  ],
+  "sung": "that's how he did it, isn't it? Sat up here and kept us all in sight.",
+  "start": 208.32,
+  "end": 211.16,
+  "words": [
+   208.32,
+   208.36,
+   208.48,
+   208.62,
+   208.8,
+   209.0,
+   209.1,
+   209.3,
+   209.4,
+   209.6,
+   209.74,
+   209.9,
+   210.04,
+   210.18,
+   210.34,
+   210.54
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No. He saw a number. I see faces. I see you."
+   }
+  ],
+  "sung": "No. He saw a number. I see faces. I see you.",
+  "start": 211.16,
+  "end": 213.36,
+  "words": [
+   211.16,
+   211.42,
+   211.44,
+   211.6,
+   211.72,
+   212.14,
+   212.18,
+   212.28,
+   212.78,
+   212.78,
+   213.0
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And then the bell."
+   },
+   {
+    "voice": "female",
+    "text": "It's Sunday."
+   },
+   {
+    "voice": "male",
+    "text": "It's noon."
+   },
+   {
+    "voice": "female",
+    "text": "I didn't ask them to—"
+   }
+  ],
+  "sung": "And then the bell. It's Sunday. It's noon. I didn't ask them to—",
+  "start": 213.36,
+  "end": 216.5,
+  "words": [
+   213.36,
+   213.36,
+   213.44,
+   213.56,
+   213.84,
+   214.24,
+   214.74,
+   214.88,
+   215.04,
+   215.18,
+   215.56,
+   215.72,
+   215.9
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "but the square is full of people, and the bell's a beating drum,"
+   }
+  ],
+  "sung": "but the square is full of people, and the bell's a beating drum,",
+  "start": 216.5,
+  "end": 219.02,
+  "words": [
+   216.5,
+   216.5,
+   216.64,
+   216.86,
+   217.02,
+   217.26,
+   217.36,
+   217.74,
+   217.84,
+   217.94,
+   218.22,
+   218.26,
+   218.48
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and nobody called them here... and still, they come."
+   }
+  ],
+  "sung": "and nobody called them here... and still, they come.",
+  "start": 219.02,
+  "end": 223.42,
+  "words": [
+   219.02,
+   219.06,
+   219.4,
+   219.66,
+   219.82,
+   220.2,
+   220.28,
+   221.14,
+   221.4
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "Who sits on the throne now? (Who? Who?)",
+  "start": 225.78,
+  "end": 228.48,
+  "words": [
+   225.78,
+   225.88,
+   226.22,
+   226.54,
+   226.64,
+   226.92,
+   227.34,
+   227.72
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The king is gone, and the palace burned,"
+   }
+  ],
+  "sung": "The king is gone, and the palace burned,",
+  "start": 228.48,
+  "end": 230.72,
+  "words": [
+   228.48,
+   228.5,
+   228.82,
+   229.08,
+   229.58,
+   229.64,
+   229.82,
+   230.04
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "who sits on the throne now? (Who? Who?)"
+   }
+  ],
+  "sung": "who sits on the throne now? (Who? Who?)",
+  "start": 230.72,
+  "end": 232.58,
+  "words": [
+   230.72,
+   230.92,
+   231.2,
+   231.48,
+   231.64,
+   231.88,
+   232.32,
+   232.5
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the whole square's looking where the Old Man turned,"
+   }
+  ],
+  "sung": "and the whole square's looking where the Old Man turned,",
+  "start": 232.58,
+  "end": 235.1,
+  "words": [
+   232.58,
+   232.74,
+   232.92,
+   233.08,
+   233.56,
+   233.74,
+   234.0,
+   234.14,
+   234.42,
+   234.7
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "somebody had to stand up there, somebody had to say \"I'm here,\""
+   }
+  ],
+  "sung": "somebody had to stand up there, somebody had to say \"I'm here,\"",
+  "start": 235.1,
+  "end": 240.66,
+  "words": [
+   235.1,
+   235.64,
+   235.82,
+   235.94,
+   236.28,
+   236.6,
+   237.4,
+   238.08,
+   238.32,
+   238.44,
+   238.74,
+   239.14
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "who sits on the throne now?"
+   }
+  ],
+  "sung": "who sits on the throne now?",
+  "start": 240.66,
+  "end": 247.22,
+  "words": [
+   240.66,
+   240.9,
+   241.48,
+   242.24,
+   242.66,
+   244.22
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Just for now."
+   }
+  ],
+  "sung": "...Just for now.",
+  "start": 247.22,
+  "end": 248.7,
+  "words": [
+   247.22,
+   247.64,
+   247.88
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 66,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...They're kneeling."
+   }
+  ],
+  "sung": "...They're kneeling.",
+  "start": 249.86,
+  "end": 251.04,
+  "words": [
+   249.86,
+   250.06
+  ],
+  "p": 0.56,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 67,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I didn't ask them to."
+   }
+  ],
+  "sung": "I didn't ask them to.",
+  "start": 251.04,
+  "end": 252.34,
+  "words": [
+   251.04,
+   251.12,
+   251.46,
+   251.58,
+   251.84
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 68,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then tell them to stand."
+   }
+  ],
+  "sung": "Then tell them to stand.",
+  "start": 253.62,
+  "end": 255.04,
+  "words": [
+   253.62,
+   253.72,
+   253.94,
+   254.1,
+   254.24
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 69,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Next week."
+   }
+  ],
+  "sung": "...Next week.",
+  "start": 255.74,
+  "end": 257.36,
+  "words": [
+   255.74,
+   256.1
+  ],
+  "p": 0.73
+ }
+]

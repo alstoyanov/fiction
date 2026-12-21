@@ -1,0 +1,1795 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Lower him slow."
+   }
+  ],
+  "sung": "Lower him slow.",
+  "start": 12.98,
+  "end": 14.54,
+  "words": [
+   12.98,
+   13.1,
+   13.42
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He weighs nothing."
+   }
+  ],
+  "sung": "He weighs nothing.",
+  "start": 16.02,
+  "end": 17.1,
+  "words": [
+   16.02,
+   16.14,
+   16.42
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He was sixteen."
+   }
+  ],
+  "sung": "He was sixteen.",
+  "start": 18.74,
+  "end": 20.0,
+  "words": [
+   18.74,
+   18.92,
+   19.18
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Six of us lift the box, and the box is lighter than it ought to weigh,"
+   }
+  ],
+  "sung": "Six of us lift the box, and the box is lighter than it ought to weigh,",
+  "start": 43.7,
+  "end": 49.0,
+  "words": [
+   43.7,
+   43.7,
+   44.03,
+   44.38,
+   44.73,
+   44.98,
+   45.66,
+   45.74,
+   46.01,
+   46.25,
+   46.53,
+   46.83,
+   47.18,
+   47.51,
+   47.7,
+   48.02
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "'cause the baker's boy was sixteen, and sixteen's thin as the light of day,"
+   }
+  ],
+  "sung": "'cause the baker's boy was sixteen, and sixteen's thin as the light of day,",
+  "start": 50.28,
+  "end": 55.48,
+  "words": [
+   50.28,
+   51.12,
+   51.38,
+   51.76,
+   51.96,
+   52.22,
+   52.84,
+   53.0,
+   53.68,
+   53.96,
+   54.18,
+   54.38,
+   54.58,
+   54.76
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "he threw the first stone at the bridge, and he laughed when it hit the shield,"
+   }
+  ],
+  "sung": "he threw the first stone at the bridge, and he laughed when it hit the shield,",
+  "start": 56.32,
+  "end": 60.76,
+  "words": [
+   56.32,
+   56.48,
+   56.68,
+   56.92,
+   57.1,
+   57.66,
+   57.76,
+   57.94,
+   58.26,
+   58.5,
+   58.72,
+   59.0,
+   59.2,
+   59.42,
+   59.52,
+   59.7
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I told him \"keep your head down,\" like I ever kept mine concealed,"
+   }
+  ],
+  "sung": "and I told him \"keep your head down,\" like I ever kept mine concealed,",
+  "start": 61.68,
+  "end": 66.18,
+  "words": [
+   61.68,
+   62.04,
+   62.22,
+   62.38,
+   62.56,
+   62.72,
+   62.98,
+   63.2,
+   63.82,
+   64.22,
+   64.4,
+   64.64,
+   64.96,
+   65.36
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the girl who painted chairs on every wall from here down to the docks,"
+   }
+  ],
+  "sung": "and the girl who painted chairs on every wall from here down to the docks,",
+  "start": 67.48,
+  "end": 71.4,
+  "words": [
+   67.48,
+   67.78,
+   68.0,
+   68.16,
+   68.36,
+   68.54,
+   68.88,
+   69.06,
+   69.32,
+   69.54,
+   69.76,
+   70.0,
+   70.36,
+   70.6,
+   70.9
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "she's in the next box over, with the paint still on her frocks,"
+   }
+  ],
+  "sung": "she's in the next box over, with the paint still on her frocks,",
+  "start": 71.4,
+  "end": 74.64,
+  "words": [
+   71.4,
+   71.58,
+   71.72,
+   71.86,
+   72.1,
+   72.48,
+   73.02,
+   73.16,
+   73.26,
+   73.48,
+   73.68,
+   73.86,
+   74.04
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the old man with the cane, the teacher, first to stand behind her in the square,"
+   }
+  ],
+  "sung": "and the old man with the cane, the teacher, first to stand behind her in the square,",
+  "start": 74.64,
+  "end": 78.9,
+  "words": [
+   74.64,
+   74.66,
+   74.76,
+   75.02,
+   75.38,
+   75.58,
+   75.82,
+   76.08,
+   76.14,
+   76.52,
+   76.68,
+   76.84,
+   77.06,
+   77.4,
+   77.6,
+   77.76,
+   77.88
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "he's the third box. I'm the fourth hand on the handle. And I'm counting what's not there."
+   }
+  ],
+  "sung": "he's the third box. I'm the fourth hand on the handle. And I'm counting what's not there.",
+  "start": 78.9,
+  "end": 84.78,
+  "words": [
+   78.9,
+   79.22,
+   79.38,
+   79.62,
+   80.22,
+   80.3,
+   80.48,
+   80.74,
+   81.14,
+   81.34,
+   81.48,
+   82.52,
+   82.76,
+   83.06,
+   83.34,
+   83.94,
+   84.12
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And every one of them I promised, at the barricade, at night,"
+   }
+  ],
+  "sung": "And every one of them I promised, at the barricade, at night,",
+  "start": 84.78,
+  "end": 87.44,
+  "words": [
+   84.78,
+   84.78,
+   85.04,
+   85.3,
+   85.46,
+   85.62,
+   85.82,
+   86.28,
+   86.34,
+   86.48,
+   87.18,
+   87.24
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "\"I'll get you through it,\" like a liar with a hammer and a light,"
+   }
+  ],
+  "sung": "\"I'll get you through it,\" like a liar with a hammer and a light,",
+  "start": 87.44,
+  "end": 90.5,
+  "words": [
+   87.44,
+   87.6,
+   87.74,
+   87.9,
+   88.14,
+   88.28,
+   88.48,
+   88.7,
+   88.94,
+   89.2,
+   89.36,
+   89.66,
+   89.94,
+   90.04
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the flag goes on the coffin, and the flag was someone's bed,"
+   }
+  ],
+  "sung": "and the flag goes on the coffin, and the flag was someone's bed,",
+  "start": 90.5,
+  "end": 93.5,
+  "words": [
+   90.5,
+   90.62,
+   90.8,
+   91.0,
+   91.14,
+   91.38,
+   91.48,
+   92.04,
+   92.04,
+   92.24,
+   92.4,
+   92.54,
+   93.04
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and somebody's mother sewed it. And that somebody's dead."
+   }
+  ],
+  "sung": "and somebody's mother sewed it. And that somebody's dead.",
+  "start": 93.5,
+  "end": 96.72,
+  "words": [
+   93.5,
+   93.54,
+   94.06,
+   94.22,
+   94.66,
+   94.76,
+   94.9,
+   95.06,
+   95.92
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Lower him slow, lower him slow,"
+   }
+  ],
+  "sung": "Lower him slow, lower him slow,",
+  "start": 96.84,
+  "end": 99.44,
+  "words": [
+   96.84,
+   96.84,
+   97.2,
+   97.94,
+   98.24,
+   98.74
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "fold the corners the way that we know,"
+   }
+  ],
+  "sung": "fold the corners the way that we know,",
+  "start": 99.44,
+  "end": 102.34,
+  "words": [
+   99.44,
+   99.7,
+   99.96,
+   100.44,
+   100.74,
+   101.04,
+   101.26,
+   101.48
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "an empty chair in a field of white,"
+   }
+  ],
+  "sung": "an empty chair in a field of white,",
+  "start": 102.34,
+  "end": 105.74,
+  "words": [
+   102.34,
+   102.4,
+   102.92,
+   103.44,
+   103.7,
+   103.76,
+   104.18,
+   104.46
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 19,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "we're running out of sheets tonight..."
+   }
+  ],
+  "sung": "we're running out of sheets tonight...",
+  "start": 105.74,
+  "end": 109.4,
+  "words": [
+   105.74,
+   105.98,
+   106.42,
+   107.1,
+   107.38,
+   107.78
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What's the price of a flag? (What's the price?)"
+   }
+  ],
+  "sung": "What's the price of a flag? (What's the price?)",
+  "start": 109.4,
+  "end": 111.86,
+  "words": [
+   109.4,
+   109.52,
+   109.66,
+   110.0,
+   110.24,
+   110.36,
+   110.76,
+   111.16,
+   111.16
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A bedsheet, a brush, and a mother's hands,"
+   }
+  ],
+  "sung": "A bedsheet, a brush, and a mother's hands,",
+  "start": 111.86,
+  "end": 115.08,
+  "words": [
+   111.86,
+   111.92,
+   112.5,
+   112.64,
+   113.04,
+   113.16,
+   113.3,
+   113.94
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "what's the price of a flag? (What's the price?)"
+   }
+  ],
+  "sung": "what's the price of a flag? (What's the price?)",
+  "start": 115.08,
+  "end": 117.3,
+  "words": [
+   115.08,
+   115.48,
+   115.48,
+   115.76,
+   116.0,
+   116.24,
+   116.52,
+   116.78,
+   116.98
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "ask the boys underneath it, they'll understand,"
+   }
+  ],
+  "sung": "ask the boys underneath it, they'll understand,",
+  "start": 117.3,
+  "end": 120.08,
+  "words": [
+   117.3,
+   117.42,
+   117.62,
+   117.94,
+   118.42,
+   118.86,
+   119.12
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "it's a chair with nobody in it, it's a sheet, it's a rag,"
+   }
+  ],
+  "sung": "it's a chair with nobody in it, it's a sheet, it's a rag,",
+  "start": 120.08,
+  "end": 123.9,
+  "words": [
+   120.08,
+   120.34,
+   120.54,
+   120.82,
+   121.02,
+   121.7,
+   122.14,
+   122.38,
+   122.52,
+   122.6,
+   123.1,
+   123.26,
+   123.48
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it's everything we had..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Everything!)"
+   }
+  ],
+  "sung": "it's everything we had... (Everything!)",
+  "start": 123.9,
+  "end": 128.54,
+  "words": [
+   123.9,
+   124.16,
+   124.5,
+   124.76,
+   125.88
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...that's the price of a flag."
+   }
+  ],
+  "sung": "...that's the price of a flag.",
+  "start": 128.54,
+  "end": 131.86,
+  "words": [
+   128.54,
+   131.1,
+   131.34,
+   131.54,
+   131.8,
+   132.1
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And I stand up on a cart at every grave, and I speak,"
+   }
+  ],
+  "sung": "And I stand up on a cart at every grave, and I speak,",
+  "start": 131.86,
+  "end": 135.4,
+  "words": [
+   131.86,
+   132.48,
+   132.6,
+   132.88,
+   133.08,
+   133.26,
+   133.48,
+   133.62,
+   133.84,
+   134.08,
+   134.6,
+   134.66,
+   134.8
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the crowd at every grave is twice the crowd of last week,"
+   }
+  ],
+  "sung": "and the crowd at every grave is twice the crowd of last week,",
+  "start": 135.4,
+  "end": 138.02,
+  "words": [
+   135.4,
+   135.42,
+   135.54,
+   135.8,
+   136.0,
+   136.24,
+   136.46,
+   136.68,
+   136.82,
+   137.0,
+   137.22,
+   137.4,
+   137.66
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I say their names like bells, and I make the city weep,"
+   }
+  ],
+  "sung": "and I say their names like bells, and I make the city weep,",
+  "start": 138.02,
+  "end": 140.94,
+  "words": [
+   138.02,
+   138.18,
+   138.36,
+   138.64,
+   138.82,
+   138.94,
+   139.18,
+   139.56,
+   139.72,
+   139.88,
+   140.08,
+   140.24,
+   140.52
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the city goes home angry, and the city doesn't sleep,"
+   }
+  ],
+  "sung": "and the city goes home angry, and the city doesn't sleep,",
+  "start": 140.94,
+  "end": 143.86,
+  "words": [
+   140.94,
+   141.18,
+   141.34,
+   141.58,
+   141.86,
+   142.06,
+   142.42,
+   142.6,
+   142.78,
+   143.02,
+   143.42
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I'm good at it. God, I'm good at it. I find the perfect line,"
+   }
+  ],
+  "sung": "and I'm good at it. God, I'm good at it. I find the perfect line,",
+  "start": 143.86,
+  "end": 147.1,
+  "words": [
+   143.86,
+   144.02,
+   144.26,
+   144.38,
+   144.56,
+   144.8,
+   145.02,
+   145.14,
+   145.28,
+   145.52,
+   145.74,
+   145.96,
+   146.18,
+   146.34,
+   146.62
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "the baker's flour on his sleeve, the painter's last design,"
+   }
+  ],
+  "sung": "the baker's flour on his sleeve, the painter's last design,",
+  "start": 147.26,
+  "end": 149.92,
+  "words": [
+   147.26,
+   147.44,
+   147.8,
+   148.06,
+   148.36,
+   148.5,
+   148.74,
+   148.92,
+   149.28,
+   149.42
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the grief goes through the crowd like a fire through dry grass,"
+   }
+  ],
+  "sung": "and the grief goes through the crowd like a fire through dry grass,",
+  "start": 150.26,
+  "end": 153.36,
+  "words": [
+   150.26,
+   150.26,
+   150.34,
+   150.46,
+   150.64,
+   150.82,
+   151.0,
+   151.34,
+   151.58,
+   151.74,
+   152.06,
+   152.44,
+   152.72
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and they're signing up by hundreds before the last spade's passed,"
+   }
+  ],
+  "sung": "and they're signing up by hundreds before the last spade's passed,",
+  "start": 153.36,
+  "end": 156.86,
+  "words": [
+   153.36,
+   153.44,
+   153.54,
+   153.84,
+   154.08,
+   154.24,
+   154.56,
+   154.92,
+   155.34,
+   155.62,
+   156.16
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I hate how well it works, I hate the part of me that knows"
+   }
+  ],
+  "sung": "and I hate how well it works, I hate the part of me that knows",
+  "start": 156.86,
+  "end": 159.6,
+  "words": [
+   156.86,
+   156.96,
+   157.14,
+   157.3,
+   157.48,
+   157.68,
+   157.84,
+   158.18,
+   158.2,
+   158.44,
+   158.56,
+   158.78,
+   158.96,
+   159.12,
+   159.26
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "that every coffin is a speech, and every speech is how it grows,"
+   }
+  ],
+  "sung": "that every coffin is a speech, and every speech is how it grows,",
+  "start": 159.6,
+  "end": 162.56,
+  "words": [
+   159.6,
+   159.7,
+   159.94,
+   160.32,
+   160.62,
+   160.72,
+   161.04,
+   161.14,
+   161.36,
+   161.66,
+   161.82,
+   162.0,
+   162.14
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I go home and scrub the ink off till the water's turning grey,"
+   }
+  ],
+  "sung": "and I go home and scrub the ink off till the water's turning grey,",
+  "start": 162.56,
+  "end": 165.42,
+  "words": [
+   162.56,
+   162.56,
+   162.72,
+   162.86,
+   163.1,
+   163.24,
+   163.4,
+   163.62,
+   163.82,
+   163.94,
+   164.14,
+   164.38,
+   164.74,
+   164.98
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I'm writing the next one in my head before it's even day."
+   }
+  ],
+  "sung": "and I'm writing the next one in my head before it's even day.",
+  "start": 165.42,
+  "end": 169.74,
+  "words": [
+   165.42,
+   165.44,
+   165.64,
+   165.88,
+   166.12,
+   166.3,
+   166.5,
+   166.66,
+   166.84,
+   167.02,
+   167.32,
+   167.66,
+   167.86
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What's the price of a flag? (What's the price?)"
+   }
+  ],
+  "sung": "What's the price of a flag? (What's the price?)",
+  "start": 171.24,
+  "end": 173.7,
+  "words": [
+   171.24,
+   171.34,
+   171.48,
+   171.78,
+   172.04,
+   172.16,
+   172.58,
+   172.84,
+   172.96
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A bedsheet, a brush, and a mother's hands,"
+   }
+  ],
+  "sung": "A bedsheet, a brush, and a mother's hands,",
+  "start": 173.7,
+  "end": 176.86,
+  "words": [
+   173.7,
+   173.76,
+   174.34,
+   174.36,
+   174.78,
+   174.94,
+   175.1,
+   175.74
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "what's the price of a flag? (What's the price?)"
+   }
+  ],
+  "sung": "what's the price of a flag? (What's the price?)",
+  "start": 176.86,
+  "end": 179.1,
+  "words": [
+   176.86,
+   177.16,
+   177.24,
+   177.56,
+   177.8,
+   178.08,
+   178.5,
+   178.6,
+   178.8
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "ask the boys underneath it, they'll understand,"
+   }
+  ],
+  "sung": "ask the boys underneath it, they'll understand,",
+  "start": 179.1,
+  "end": 181.9,
+  "words": [
+   179.1,
+   179.24,
+   179.42,
+   179.76,
+   180.24,
+   180.62,
+   180.92
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "it's a chair with nobody in it, it's a sheet, it's a rag,"
+   }
+  ],
+  "sung": "it's a chair with nobody in it, it's a sheet, it's a rag,",
+  "start": 181.9,
+  "end": 185.7,
+  "words": [
+   181.9,
+   182.14,
+   182.38,
+   182.64,
+   182.86,
+   183.46,
+   183.94,
+   184.2,
+   184.32,
+   184.44,
+   184.9,
+   185.06,
+   185.3
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it's everything we had..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Everything!)"
+   }
+  ],
+  "sung": "it's everything we had... (Everything!)",
+  "start": 185.7,
+  "end": 192.74,
+  "words": [
+   185.7,
+   185.96,
+   186.32,
+   191.94,
+   192.68
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...that's the price of a flag."
+   }
+  ],
+  "sung": "...that's the price of a flag.",
+  "start": 192.74,
+  "end": 194.64,
+  "words": [
+   192.74,
+   192.9,
+   193.04,
+   193.36,
+   193.6,
+   193.76
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What's this?"
+   }
+  ],
+  "sung": "What's this?",
+  "start": 202.04,
+  "end": 202.78,
+  "words": [
+   202.04,
+   202.34
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Put that down."
+   }
+  ],
+  "sung": "Put that down.",
+  "start": 203.56,
+  "end": 204.42,
+  "words": [
+   203.56,
+   203.64,
+   203.86
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "These are speeches. These are names. People who aren't dead."
+   }
+  ],
+  "sung": "These are speeches. These are names. People who aren't dead.",
+  "start": 206.26,
+  "end": 213.96,
+  "words": [
+   206.26,
+   206.44,
+   206.64,
+   209.12,
+   209.32,
+   209.54,
+   212.62,
+   212.94,
+   213.46,
+   213.56
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not yet."
+   }
+  ],
+  "sung": "Not yet.",
+  "start": 214.88,
+  "end": 215.4,
+  "words": [
+   214.88,
+   215.04
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...This one's mine."
+   }
+  ],
+  "sung": "...This one's mine.",
+  "start": 217.34,
+  "end": 218.32,
+  "words": [
+   217.34,
+   217.48,
+   217.86
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 51,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You wrote one for me."
+   },
+   {
+    "voice": "female",
+    "text": "In case."
+   },
+   {
+    "voice": "male",
+    "text": "In case of what?"
+   },
+   {
+    "voice": "female",
+    "text": "You know."
+   }
+  ],
+  "sung": "You wrote one for me. In case. In case of what? You know.",
+  "start": 219.5,
+  "end": 222.82,
+  "words": [
+   219.5,
+   219.62,
+   219.9,
+   220.24,
+   220.5,
+   220.88,
+   221.04,
+   221.34,
+   221.46,
+   221.66,
+   221.9,
+   222.3,
+   222.48
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 52,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "You wrote my funeral by candle while I'm sleeping down below?"
+   }
+  ],
+  "sung": "You wrote my funeral by candle while I'm sleeping down below?",
+  "start": 222.82,
+  "end": 225.8,
+  "words": [
+   222.82,
+   222.86,
+   223.04,
+   223.28,
+   223.56,
+   223.94,
+   224.28,
+   224.52,
+   224.78,
+   224.98,
+   225.28
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 53,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I wrote it so if they get you, I'd have something I could do,"
+   }
+  ],
+  "sung": "I wrote it so if they get you, I'd have something I could do,",
+  "start": 225.8,
+  "end": 228.38,
+  "words": [
+   225.8,
+   225.8,
+   225.98,
+   226.26,
+   226.38,
+   226.54,
+   226.7,
+   226.9,
+   227.18,
+   227.28,
+   227.34,
+   227.64,
+   227.86,
+   228.02
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 54,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "is it good?"
+   },
+   {
+    "voice": "female",
+    "text": "Don't ask me that."
+   },
+   {
+    "voice": "male",
+    "text": "Is it good?"
+   },
+   {
+    "voice": "female",
+    "text": "...It's the best I ever wrote. It's you."
+   }
+  ],
+  "sung": "is it good? Don't ask me that. Is it good? ...It's the best I ever wrote. It's you.",
+  "start": 228.38,
+  "end": 232.78,
+  "words": [
+   228.38,
+   228.56,
+   228.66,
+   229.08,
+   229.3,
+   229.44,
+   229.62,
+   229.86,
+   229.98,
+   230.18,
+   230.54,
+   230.74,
+   230.88,
+   231.08,
+   231.3,
+   231.48,
+   232.12,
+   232.32
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 55,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then burn it."
+   },
+   {
+    "voice": "female",
+    "text": "What?"
+   },
+   {
+    "voice": "male",
+    "text": "Just burn it. I don't wanna be a speech,"
+   }
+  ],
+  "sung": "Then burn it. What? Just burn it. I don't wanna be a speech,",
+  "start": 232.78,
+  "end": 236.2,
+  "words": [
+   232.78,
+   232.9,
+   233.26,
+   233.46,
+   233.8,
+   234.18,
+   234.4,
+   234.62,
+   234.76,
+   235.0,
+   235.18,
+   235.48,
+   235.6
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 56,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I don't wanna be a flag, I don't wanna be a lesson that you teach,"
+   }
+  ],
+  "sung": "I don't wanna be a flag, I don't wanna be a lesson that you teach,",
+  "start": 236.2,
+  "end": 239.84,
+  "words": [
+   236.2,
+   236.22,
+   236.46,
+   236.6,
+   236.98,
+   237.08,
+   237.54,
+   237.66,
+   237.9,
+   238.12,
+   238.38,
+   238.56,
+   238.86,
+   239.12,
+   239.24
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 57,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "then stay alive."
+   },
+   {
+    "voice": "male",
+    "text": "Then stop writing."
+   },
+   {
+    "voice": "female",
+    "text": "I can't promise both of those,"
+   }
+  ],
+  "sung": "then stay alive. Then stop writing. I can't promise both of those,",
+  "start": 239.84,
+  "end": 242.98,
+  "words": [
+   239.84,
+   239.94,
+   240.24,
+   240.84,
+   240.9,
+   240.98,
+   241.64,
+   241.64,
+   241.92,
+   242.14,
+   242.42,
+   242.58
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "so the candle takes the corner... and we watch the paper go."
+   }
+  ],
+  "sung": "so the candle takes the corner... and we watch the paper go.",
+  "start": 242.98,
+  "end": 246.88,
+  "words": [
+   242.98,
+   243.08,
+   243.28,
+   243.56,
+   243.82,
+   244.02,
+   244.5,
+   244.56,
+   244.7,
+   244.92,
+   245.12,
+   245.38
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What's the price of a flag? (What's the price?)"
+   }
+  ],
+  "sung": "What's the price of a flag? (What's the price?)",
+  "start": 248.86,
+  "end": 251.36,
+  "words": [
+   248.86,
+   248.98,
+   249.1,
+   249.46,
+   249.68,
+   249.86,
+   250.38,
+   250.5,
+   250.6
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A bedsheet, a brush, and a mother's hands,"
+   }
+  ],
+  "sung": "A bedsheet, a brush, and a mother's hands,",
+  "start": 251.36,
+  "end": 254.54,
+  "words": [
+   251.36,
+   251.36,
+   252.1,
+   252.24,
+   252.5,
+   252.62,
+   252.82,
+   253.46
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 61,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "what's the price of a flag? (What's the price?)"
+   }
+  ],
+  "sung": "what's the price of a flag? (What's the price?)",
+  "start": 254.58,
+  "end": 256.82,
+  "words": [
+   254.58,
+   254.84,
+   254.92,
+   255.26,
+   255.5,
+   255.78,
+   256.06,
+   256.32,
+   256.42
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 62,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "ask the boys underneath it, they'll understand,"
+   }
+  ],
+  "sung": "ask the boys underneath it, they'll understand,",
+  "start": 256.82,
+  "end": 259.7,
+  "words": [
+   256.82,
+   257.0,
+   257.2,
+   257.5,
+   257.98,
+   258.4,
+   258.66
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 63,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "it's a chair with nobody in it, it's a sheet, it's a rag,"
+   }
+  ],
+  "sung": "it's a chair with nobody in it, it's a sheet, it's a rag,",
+  "start": 259.7,
+  "end": 263.66,
+  "words": [
+   259.7,
+   259.9,
+   260.1,
+   260.38,
+   260.64,
+   261.34,
+   261.74,
+   261.9,
+   262.12,
+   262.2,
+   262.72,
+   262.88,
+   263.1
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 64,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "it's everything we had..."
+   },
+   {
+    "voice": "choir",
+    "text": "(Everything!)"
+   }
+  ],
+  "sung": "it's everything we had... (Everything!)",
+  "start": 263.66,
+  "end": 268.46,
+  "words": [
+   263.66,
+   263.8,
+   264.14,
+   264.42,
+   265.26
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 65,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...and we're still paying for the flag."
+   }
+  ],
+  "sung": "...and we're still paying for the flag.",
+  "start": 269.44,
+  "end": 272.68,
+  "words": [
+   269.44,
+   269.74,
+   269.84,
+   270.12,
+   270.76,
+   271.38,
+   271.68
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 66,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Write something for the living, sis."
+   }
+  ],
+  "sung": "Write something for the living, sis.",
+  "start": 282.94,
+  "end": 284.57,
+  "words": [
+   282.94,
+   282.94,
+   283.32,
+   283.54,
+   283.74,
+   284.32
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 67,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...I'll try."
+   }
+  ],
+  "sung": "...I'll try.",
+  "start": 292.78,
+  "end": 295.66,
+  "words": [
+   292.78,
+   295.28
+  ],
+  "p": 0.63
+ }
+]

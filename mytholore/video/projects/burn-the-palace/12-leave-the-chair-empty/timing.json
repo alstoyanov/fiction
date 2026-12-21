@@ -1,0 +1,2028 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "This is every list. Every name I ever set."
+   }
+  ],
+  "sung": "This is every list. Every name I ever set.",
+  "start": 8.3,
+  "end": 13.0,
+  "words": [
+   8.3,
+   8.38,
+   8.49,
+   8.65,
+   10.0,
+   10.13,
+   10.24,
+   12.66,
+   12.99
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...There's one more at the bottom."
+   }
+  ],
+  "sung": "...There's one more at the bottom.",
+  "start": 16.1,
+  "end": 17.8,
+  "words": [
+   16.1,
+   16.11,
+   16.14,
+   16.16,
+   16.19,
+   17.75
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Mine."
+   }
+  ],
+  "sung": "Mine.",
+  "start": 19.0,
+  "end": 19.8,
+  "words": [
+   19.0
+  ],
+  "p": 0.2
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I came down from the balcony, and I didn't go back up,"
+   }
+  ],
+  "sung": "I came down from the balcony, and I didn't go back up,",
+  "start": 31.6,
+  "end": 34.86,
+  "words": [
+   31.6,
+   31.6,
+   31.78,
+   32.16,
+   32.4,
+   32.58,
+   33.48,
+   33.7,
+   33.86,
+   34.14,
+   34.34,
+   34.5
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I left the keys upon the rail, I left the seal, I left the cup,"
+   }
+  ],
+  "sung": "I left the keys upon the rail, I left the seal, I left the cup,",
+  "start": 34.86,
+  "end": 37.4,
+  "words": [
+   34.86,
+   34.9,
+   35.0,
+   35.16,
+   35.34,
+   35.64,
+   35.88,
+   36.12,
+   36.18,
+   36.28,
+   36.44,
+   36.76,
+   36.84,
+   36.94,
+   37.1
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I went down to the cellar, and I fired up the press,"
+   }
+  ],
+  "sung": "and I went down to the cellar, and I fired up the press,",
+  "start": 37.4,
+  "end": 40.14,
+  "words": [
+   37.4,
+   37.48,
+   37.64,
+   37.76,
+   38.04,
+   38.34,
+   38.44,
+   38.84,
+   38.96,
+   39.06,
+   39.4,
+   39.58,
+   39.72
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I printed every list we ever made. Not one name less."
+   }
+  ],
+  "sung": "and I printed every list we ever made. Not one name less.",
+  "start": 40.14,
+  "end": 43.24,
+  "words": [
+   40.14,
+   40.3,
+   40.4,
+   40.66,
+   40.96,
+   41.18,
+   41.38,
+   41.6,
+   41.94,
+   42.04,
+   42.32,
+   42.6
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Three thousand names, I set them all, from dark to rising sun,"
+   }
+  ],
+  "sung": "Three thousand names, I set them all, from dark to rising sun,",
+  "start": 43.24,
+  "end": 45.72,
+  "words": [
+   43.24,
+   43.34,
+   43.56,
+   43.9,
+   43.96,
+   44.12,
+   44.3,
+   44.44,
+   44.64,
+   44.76,
+   44.98,
+   45.2
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I didn't read them backwards. I read every single one,"
+   }
+  ],
+  "sung": "and I didn't read them backwards. I read every single one,",
+  "start": 45.72,
+  "end": 48.36,
+  "words": [
+   45.72,
+   45.88,
+   45.98,
+   46.24,
+   46.4,
+   46.6,
+   46.82,
+   47.06,
+   47.24,
+   47.48,
+   47.78
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I said each one out loud, and not a single one the same,"
+   }
+  ],
+  "sung": "and I said each one out loud, and not a single one the same,",
+  "start": 48.36,
+  "end": 50.76,
+  "words": [
+   48.36,
+   48.36,
+   48.36,
+   48.56,
+   48.7,
+   48.92,
+   49.1,
+   49.5,
+   49.56,
+   49.7,
+   49.84,
+   50.1,
+   50.34,
+   50.42
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "a father, a brother, a baker, every one of them a name,"
+   }
+  ],
+  "sung": "a father, a brother, a baker, every one of them a name,",
+  "start": 50.76,
+  "end": 53.76,
+  "words": [
+   50.76,
+   50.78,
+   51.18,
+   51.3,
+   51.8,
+   51.8,
+   52.28,
+   52.4,
+   52.66,
+   52.78,
+   52.94,
+   53.12
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and at the bottom of the last page, I set one more. Just one."
+   }
+  ],
+  "sung": "and at the bottom of the last page, I set one more. Just one.",
+  "start": 53.76,
+  "end": 58.76,
+  "words": [
+   53.76,
+   53.78,
+   54.0,
+   54.1,
+   54.34,
+   54.6,
+   54.74,
+   55.0,
+   55.48,
+   55.66,
+   55.9,
+   56.34,
+   57.44,
+   57.7
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 13,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In my father's type, the way he taught me, slow, the way it's done:"
+   }
+  ],
+  "sung": "In my father's type, the way he taught me, slow, the way it's done:",
+  "start": 58.76,
+  "end": 63.74,
+  "words": [
+   58.76,
+   58.8,
+   58.98,
+   59.36,
+   59.86,
+   59.96,
+   60.2,
+   60.3,
+   60.5,
+   60.96,
+   62.4,
+   62.54,
+   62.86,
+   63.2
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 14,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "my name. On my list. And I laid them on the stone,"
+   }
+  ],
+  "sung": "my name. On my list. And I laid them on the stone,",
+  "start": 63.74,
+  "end": 66.28,
+  "words": [
+   63.74,
+   63.78,
+   64.24,
+   64.34,
+   64.52,
+   64.96,
+   65.0,
+   65.2,
+   65.32,
+   65.5,
+   65.62,
+   65.76
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 15,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and I stood there, like Dad stood there. And I didn't stand alone."
+   }
+  ],
+  "sung": "and I stood there, like Dad stood there. And I didn't stand alone.",
+  "start": 66.28,
+  "end": 72.86,
+  "words": [
+   66.28,
+   66.3,
+   66.44,
+   66.66,
+   67.28,
+   67.44,
+   67.66,
+   67.98,
+   68.66,
+   68.84,
+   69.12,
+   70.08,
+   70.84
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 16,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No more balcony, no more bell at noon,"
+   }
+  ],
+  "sung": "No more balcony, no more bell at noon,",
+  "start": 73.72,
+  "end": 77.5,
+  "words": [
+   73.72,
+   73.94,
+   74.24,
+   76.12,
+   76.48,
+   76.94,
+   77.28,
+   77.46
+  ],
+  "p": 0.44
+ },
+ {
+  "id": 17,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "no more knocking at three a.m., no more lamps across the room,"
+   }
+  ],
+  "sung": "no more knocking at three a.m., no more lamps across the room,",
+  "start": 77.5,
+  "end": 80.06,
+  "words": [
+   77.5,
+   77.74,
+   77.74,
+   77.74,
+   77.74,
+   77.74,
+   78.28,
+   78.38,
+   78.54,
+   78.74,
+   79.04,
+   79.28
+  ],
+  "p": 0.57
+ },
+ {
+  "id": 18,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "no one up above us..."
+   },
+   {
+    "voice": "choir",
+    "text": "(No more!)"
+   }
+  ],
+  "sung": "no one up above us... (No more!)",
+  "start": 80.06,
+  "end": 84.26,
+  "words": [
+   80.06,
+   80.06,
+   80.86,
+   81.54,
+   82.36,
+   83.0,
+   83.34
+  ],
+  "p": 0.49
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)",
+  "start": 84.26,
+  "end": 86.92,
+  "words": [
+   84.26,
+   84.26,
+   84.44,
+   84.8,
+   85.3,
+   85.72,
+   85.96
+  ],
+  "p": 0.57
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave it standing in the rain,"
+   }
+  ],
+  "sung": "Leave it standing in the rain,",
+  "start": 86.92,
+  "end": 89.56,
+  "words": [
+   86.92,
+   86.92,
+   87.14,
+   87.78,
+   88.32,
+   88.56
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the children climb up on it,"
+   }
+  ],
+  "sung": "let the children climb up on it,",
+  "start": 89.56,
+  "end": 92.0,
+  "words": [
+   89.56,
+   89.56,
+   89.84,
+   90.32,
+   90.9,
+   91.28,
+   91.46
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the stone forget its name,"
+   }
+  ],
+  "sung": "let the stone forget its name,",
+  "start": 92.0,
+  "end": 94.3,
+  "words": [
+   92.0,
+   92.12,
+   92.3,
+   92.82,
+   93.36,
+   93.72
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 23,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "let it sit there in the square, where everybody's gotta see"
+   }
+  ],
+  "sung": "let it sit there in the square, where everybody's gotta see",
+  "start": 94.3,
+  "end": 96.78,
+  "words": [
+   94.3,
+   94.36,
+   94.48,
+   94.66,
+   94.86,
+   95.0,
+   95.1,
+   95.46,
+   95.54,
+   96.18,
+   96.34
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 24,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "what a chair looks like with nobody in it..."
+   }
+  ],
+  "sung": "what a chair looks like with nobody in it...",
+  "start": 96.78,
+  "end": 100.08,
+  "words": [
+   96.78,
+   97.0,
+   97.18,
+   97.42,
+   97.66,
+   98.06,
+   98.22,
+   98.86,
+   99.28
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 25,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...free."
+   }
+  ],
+  "sung": "...free.",
+  "start": 100.08,
+  "end": 101.8,
+  "words": [
+   100.08
+  ],
+  "p": 0.17
+ },
+ {
+  "id": 26,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)",
+  "start": 101.8,
+  "end": 104.8,
+  "words": [
+   101.8,
+   101.94,
+   102.18,
+   102.64,
+   103.62,
+   103.94,
+   104.24
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 27,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and leave it be."
+   }
+  ],
+  "sung": "...and leave it be.",
+  "start": 104.8,
+  "end": 106.1,
+  "words": [
+   104.8,
+   105.0,
+   105.2,
+   105.4
+  ],
+  "p": 0.51
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then we went up to the balcony with every rope the dockers had,"
+   }
+  ],
+  "sung": "Then we went up to the balcony with every rope the dockers had,",
+  "start": 106.1,
+  "end": 109.06,
+  "words": [
+   106.1,
+   106.1,
+   106.24,
+   106.42,
+   106.58,
+   106.76,
+   106.98,
+   107.28,
+   107.6,
+   107.84,
+   108.04,
+   108.24,
+   108.56
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and a hundred hands below us, every forge boy, every lad,"
+   }
+  ],
+  "sung": "and a hundred hands below us, every forge boy, every lad,",
+  "start": 109.06,
+  "end": 111.54,
+  "words": [
+   109.06,
+   109.06,
+   109.22,
+   109.44,
+   109.66,
+   109.98,
+   110.2,
+   110.46,
+   110.66,
+   110.92,
+   111.1
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and we dragged it down the hill on logs, and the whole town pulled the line,"
+   }
+  ],
+  "sung": "and we dragged it down the hill on logs, and the whole town pulled the line,",
+  "start": 111.54,
+  "end": 114.46,
+  "words": [
+   111.54,
+   111.66,
+   111.78,
+   111.98,
+   112.12,
+   112.28,
+   112.44,
+   112.62,
+   112.8,
+   113.14,
+   113.22,
+   113.3,
+   113.44,
+   113.7,
+   113.9,
+   114.12
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 31,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and we set it in the middle of the square, where we knelt, where the cobbles shine,"
+   }
+  ],
+  "sung": "and we set it in the middle of the square, where we knelt, where the cobbles shine,",
+  "start": 114.46,
+  "end": 117.52,
+  "words": [
+   114.46,
+   114.54,
+   114.7,
+   114.84,
+   114.94,
+   115.02,
+   115.12,
+   115.2,
+   115.32,
+   115.42,
+   115.8,
+   115.86,
+   116.08,
+   116.5,
+   116.5,
+   116.72,
+   117.02
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 32,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I picked my forge hammer up, the one from the door, the one from the war,"
+   }
+  ],
+  "sung": "and I picked my forge hammer up, the one from the door, the one from the war,",
+  "start": 117.52,
+  "end": 120.34,
+  "words": [
+   117.52,
+   117.62,
+   117.72,
+   117.8,
+   117.98,
+   118.22,
+   118.6,
+   118.92,
+   119.02,
+   119.12,
+   119.24,
+   119.34,
+   119.58,
+   119.64,
+   119.76,
+   119.9,
+   120.06
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 33,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and I swung it at the stone with everything I had, and then some more,"
+   }
+  ],
+  "sung": "and I swung it at the stone with everything I had, and then some more,",
+  "start": 120.34,
+  "end": 123.5,
+  "words": [
+   120.34,
+   120.44,
+   120.58,
+   120.76,
+   121.08,
+   121.08,
+   121.2,
+   121.46,
+   121.62,
+   121.94,
+   122.26,
+   122.54,
+   122.58,
+   122.7,
+   122.88
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 34,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and it rang out like a bell. And it didn't even chip. Not a crack. Not a seam."
+   }
+  ],
+  "sung": "and it rang out like a bell. And it didn't even chip. Not a crack. Not a seam.",
+  "start": 123.5,
+  "end": 127.0,
+  "words": [
+   123.5,
+   123.5,
+   123.58,
+   123.72,
+   123.9,
+   124.04,
+   124.18,
+   124.72,
+   124.8,
+   124.88,
+   125.04,
+   125.16,
+   125.58,
+   125.68,
+   125.82,
+   126.24,
+   126.32,
+   126.52
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 35,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I laughed until I cried, 'cause I finally saw it clean:"
+   }
+  ],
+  "sung": "And I laughed until I cried, 'cause I finally saw it clean:",
+  "start": 127.0,
+  "end": 129.54,
+  "words": [
+   127.0,
+   127.0,
+   127.16,
+   127.34,
+   127.6,
+   127.78,
+   128.16,
+   128.26,
+   128.46,
+   128.7,
+   128.94,
+   129.08
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 36,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "you don't smash a throne. You leave it. Leave it empty in the rain,"
+   }
+  ],
+  "sung": "you don't smash a throne. You leave it. Leave it empty in the rain,",
+  "start": 129.54,
+  "end": 132.12,
+  "words": [
+   129.54,
+   129.66,
+   129.76,
+   129.94,
+   130.06,
+   130.3,
+   130.4,
+   130.6,
+   130.78,
+   130.88,
+   131.06,
+   131.36,
+   131.56,
+   131.66
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 37,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "till it's only stone again, and the stone forgets its name."
+   }
+  ],
+  "sung": "till it's only stone again, and the stone forgets its name.",
+  "start": 132.12,
+  "end": 134.7,
+  "words": [
+   132.12,
+   132.22,
+   132.4,
+   132.58,
+   132.84,
+   133.38,
+   133.52,
+   133.62,
+   133.82,
+   134.22,
+   134.32
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 38,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "So I put the hammer down. The first time since I was ten."
+   }
+  ],
+  "sung": "So I put the hammer down. The first time since I was ten.",
+  "start": 134.7,
+  "end": 137.46,
+  "words": [
+   134.7,
+   134.8,
+   134.94,
+   135.12,
+   135.26,
+   135.52,
+   135.82,
+   135.92,
+   136.08,
+   136.32,
+   136.56,
+   136.8,
+   136.9
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 39,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And I walked back to my sister. And I stood beside her again."
+   }
+  ],
+  "sung": "And I walked back to my sister. And I stood beside her again.",
+  "start": 137.46,
+  "end": 140.74,
+  "words": [
+   137.46,
+   137.46,
+   137.56,
+   137.7,
+   137.88,
+   138.04,
+   138.2,
+   138.66,
+   138.72,
+   138.9,
+   139.08,
+   139.66,
+   140.0
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)",
+  "start": 141.64,
+  "end": 144.32,
+  "words": [
+   141.64,
+   141.64,
+   141.86,
+   142.2,
+   142.98,
+   143.12,
+   143.38
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 41,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave it standing in the rain,"
+   }
+  ],
+  "sung": "Leave it standing in the rain,",
+  "start": 144.32,
+  "end": 146.94,
+  "words": [
+   144.32,
+   144.32,
+   144.5,
+   145.18,
+   145.72,
+   146.0
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 42,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the children climb up on it,"
+   }
+  ],
+  "sung": "let the children climb up on it,",
+  "start": 146.94,
+  "end": 149.4,
+  "words": [
+   146.94,
+   146.94,
+   147.16,
+   147.76,
+   148.28,
+   148.66,
+   148.86
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 43,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the stone forget its name,"
+   }
+  ],
+  "sung": "let the stone forget its name,",
+  "start": 149.4,
+  "end": 151.66,
+  "words": [
+   149.4,
+   149.54,
+   149.74,
+   150.12,
+   150.72,
+   151.12
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 44,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "let it sit there in the square, where everybody's gotta see"
+   }
+  ],
+  "sung": "let it sit there in the square, where everybody's gotta see",
+  "start": 151.66,
+  "end": 154.2,
+  "words": [
+   151.66,
+   151.78,
+   151.92,
+   152.1,
+   152.24,
+   152.38,
+   152.54,
+   152.8,
+   152.96,
+   153.6,
+   153.74
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 45,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "what a chair looks like with nobody in it..."
+   }
+  ],
+  "sung": "what a chair looks like with nobody in it...",
+  "start": 154.2,
+  "end": 157.52,
+  "words": [
+   154.2,
+   154.36,
+   154.6,
+   154.82,
+   155.08,
+   155.46,
+   155.62,
+   156.3,
+   156.7
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 46,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...free."
+   }
+  ],
+  "sung": "...free.",
+  "start": 157.52,
+  "end": 158.24,
+  "words": [
+   157.52
+  ],
+  "p": 0.17
+ },
+ {
+  "id": 47,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)",
+  "start": 159.36,
+  "end": 162.18,
+  "words": [
+   159.36,
+   159.36,
+   159.52,
+   159.96,
+   161.0,
+   161.34,
+   161.66
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 48,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and leave it be."
+   }
+  ],
+  "sung": "...and leave it be.",
+  "start": 162.18,
+  "end": 164.16,
+  "words": [
+   162.18,
+   162.32,
+   162.54,
+   162.8
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Do you think they'll forgive you?"
+   }
+  ],
+  "sung": "Do you think they'll forgive you?",
+  "start": 176.07,
+  "end": 178.21,
+  "words": [
+   176.07,
+   176.33,
+   176.47,
+   176.67,
+   176.91,
+   177.15
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No."
+   }
+  ],
+  "sung": "No.",
+  "start": 178.21,
+  "end": 178.46,
+  "words": [
+   178.21
+  ],
+  "p": 0.58
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Do you want them to?"
+   }
+  ],
+  "sung": "Do you want them to?",
+  "start": 178.87,
+  "end": 179.77,
+  "words": [
+   178.87,
+   178.99,
+   179.13,
+   179.31,
+   179.45
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I want them to decide. Not me. That's the whole point."
+   }
+  ],
+  "sung": "I want them to decide. Not me. That's the whole point.",
+  "start": 179.97,
+  "end": 183.49,
+  "words": [
+   179.97,
+   180.09,
+   180.25,
+   180.43,
+   180.59,
+   181.59,
+   181.79,
+   182.57,
+   182.79,
+   182.93,
+   183.09
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 53,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...I don't forgive you either."
+   }
+  ],
+  "sung": "...I don't forgive you either.",
+  "start": 184.47,
+  "end": 185.61,
+  "words": [
+   184.47,
+   184.57,
+   184.75,
+   185.03,
+   185.23
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 54,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I know."
+   }
+  ],
+  "sung": "I know.",
+  "start": 186.25,
+  "end": 186.69,
+  "words": [
+   186.25,
+   186.37
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 55,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I'm still standing here."
+   }
+  ],
+  "sung": "I'm still standing here.",
+  "start": 187.31,
+  "end": 188.43,
+  "words": [
+   187.31,
+   187.45,
+   187.61,
+   188.01
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 56,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "...Two."
+   }
+  ],
+  "sung": "...Two.",
+  "start": 189.09,
+  "end": 189.67,
+  "words": [
+   189.09
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 57,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Two."
+   }
+  ],
+  "sung": "Two.",
+  "start": 189.97,
+  "end": 190.46,
+  "words": [
+   189.97
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 58,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And the council's a disaster, and a vote takes half a year,"
+   }
+  ],
+  "sung": "And the council's a disaster, and a vote takes half a year,",
+  "start": 190.46,
+  "end": 193.06,
+  "words": [
+   190.46,
+   190.46,
+   190.58,
+   191.02,
+   191.14,
+   191.62,
+   191.82,
+   191.92,
+   192.06,
+   192.28,
+   192.44,
+   192.66
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 59,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the dockers shout the merchants down, and nobody's in charge here,"
+   }
+  ],
+  "sung": "and the dockers shout the merchants down, and nobody's in charge here,",
+  "start": 193.06,
+  "end": 195.76,
+  "words": [
+   193.06,
+   193.1,
+   193.3,
+   193.58,
+   193.7,
+   193.92,
+   194.12,
+   194.46,
+   194.56,
+   195.1,
+   195.28,
+   195.46
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 60,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and it's slow, and it's loud, and it's ugly, and it's ours,"
+   }
+  ],
+  "sung": "and it's slow, and it's loud, and it's ugly, and it's ours,",
+  "start": 195.76,
+  "end": 198.2,
+  "words": [
+   195.76,
+   195.76,
+   195.94,
+   196.24,
+   196.36,
+   196.58,
+   196.86,
+   197.02,
+   197.22,
+   197.64,
+   197.68,
+   198.0
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 61,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "and the kids climb on the chair, and play at kings and queens for hours,"
+   }
+  ],
+  "sung": "and the kids climb on the chair, and play at kings and queens for hours,",
+  "start": 198.2,
+  "end": 200.78,
+  "words": [
+   198.2,
+   198.34,
+   198.46,
+   198.62,
+   198.82,
+   199.02,
+   199.12,
+   199.38,
+   199.52,
+   199.68,
+   199.82,
+   199.96,
+   200.14,
+   200.28,
+   200.48
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 62,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "then they get bored, and they jump off."
+   },
+   {
+    "voice": "male",
+    "text": "And it's Sunday."
+   },
+   {
+    "voice": "female",
+    "text": "And it's noon."
+   }
+  ],
+  "sung": "then they get bored, and they jump off. And it's Sunday. And it's noon.",
+  "start": 200.78,
+  "end": 203.54,
+  "words": [
+   200.78,
+   200.88,
+   200.96,
+   201.18,
+   201.48,
+   201.6,
+   201.88,
+   201.98,
+   202.18,
+   202.3,
+   202.48,
+   202.76,
+   202.9,
+   203.18
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 63,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And the bell swings out of habit, the same rope, the same old tune,"
+   }
+  ],
+  "sung": "And the bell swings out of habit, the same rope, the same old tune,",
+  "start": 203.54,
+  "end": 206.22,
+  "words": [
+   203.54,
+   203.58,
+   203.7,
+   203.86,
+   204.08,
+   204.28,
+   204.34,
+   204.8,
+   204.86,
+   205.04,
+   205.38,
+   205.4,
+   205.56,
+   205.72
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 64,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and the widow from the corner starts to bend..."
+   },
+   {
+    "voice": "male",
+    "text": "and then she stops,"
+   }
+  ],
+  "sung": "and the widow from the corner starts to bend... and then she stops,",
+  "start": 206.22,
+  "end": 208.82,
+  "words": [
+   206.22,
+   206.24,
+   206.36,
+   206.58,
+   206.82,
+   207.0,
+   207.22,
+   207.48,
+   207.72,
+   208.1,
+   208.1,
+   208.12,
+   208.26
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 65,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "and she looks around the square,"
+   },
+   {
+    "voice": "male",
+    "text": "and she laughs,"
+   },
+   {
+    "voice": "female",
+    "text": "and her shawl drops,"
+   }
+  ],
+  "sung": "and she looks around the square, and she laughs, and her shawl drops,",
+  "start": 208.82,
+  "end": 211.46,
+  "words": [
+   208.82,
+   208.82,
+   208.96,
+   209.16,
+   209.42,
+   209.62,
+   209.94,
+   210.1,
+   210.24,
+   210.66,
+   210.78,
+   210.88,
+   211.3
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 66,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "and she stands back up, and nobody's up there, nobody on the stair,"
+   }
+  ],
+  "sung": "and she stands back up, and nobody's up there, nobody on the stair,",
+  "start": 211.46,
+  "end": 215.26,
+  "words": [
+   211.46,
+   211.46,
+   211.56,
+   211.86,
+   212.18,
+   212.68,
+   212.78,
+   213.34,
+   213.52,
+   214.02,
+   214.48,
+   214.74,
+   214.86
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 67,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "just the stone and the rain... and the empty chair."
+   }
+  ],
+  "sung": "just the stone and the rain... and the empty chair.",
+  "start": 215.26,
+  "end": 219.24,
+  "words": [
+   215.26,
+   215.38,
+   215.5,
+   215.88,
+   216.08,
+   216.18,
+   216.74,
+   216.74,
+   217.0,
+   217.66
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 68,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)",
+  "start": 224.22,
+  "end": 226.72,
+  "words": [
+   224.22,
+   224.22,
+   224.52,
+   224.74,
+   225.48,
+   225.7,
+   225.98
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 69,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Leave it standing in the rain,"
+   }
+  ],
+  "sung": "Leave it standing in the rain,",
+  "start": 226.72,
+  "end": 229.34,
+  "words": [
+   226.72,
+   226.88,
+   227.08,
+   227.76,
+   228.3,
+   228.66
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 70,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the children climb up on it,"
+   }
+  ],
+  "sung": "let the children climb up on it,",
+  "start": 229.34,
+  "end": 231.98,
+  "words": [
+   229.34,
+   229.54,
+   229.84,
+   230.36,
+   230.84,
+   231.3,
+   231.48
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 71,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "let the stone forget its name,"
+   }
+  ],
+  "sung": "let the stone forget its name,",
+  "start": 231.98,
+  "end": 234.26,
+  "words": [
+   231.98,
+   232.14,
+   232.38,
+   232.82,
+   233.34,
+   233.78
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 72,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "let it sit there in the square, where everybody's gotta see"
+   }
+  ],
+  "sung": "let it sit there in the square, where everybody's gotta see",
+  "start": 234.26,
+  "end": 236.8,
+  "words": [
+   234.26,
+   234.38,
+   234.52,
+   234.72,
+   234.88,
+   235.02,
+   235.16,
+   235.52,
+   235.62,
+   236.22,
+   236.38
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 73,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "what a chair looks like with nobody in it..."
+   }
+  ],
+  "sung": "what a chair looks like with nobody in it...",
+  "start": 236.8,
+  "end": 240.14,
+  "words": [
+   236.8,
+   236.98,
+   237.24,
+   237.46,
+   237.72,
+   238.1,
+   238.26,
+   238.88,
+   239.36
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 74,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...free!"
+   }
+  ],
+  "sung": "...free!",
+  "start": 240.14,
+  "end": 241.9,
+  "words": [
+   240.14
+  ],
+  "p": 0.24
+ },
+ {
+  "id": 75,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "choir",
+    "text": "Leave the chair empty! (Leave it empty!)"
+   }
+  ],
+  "sung": "Leave the chair empty! (Leave it empty!)",
+  "start": 241.9,
+  "end": 244.88,
+  "words": [
+   241.9,
+   242.0,
+   242.26,
+   242.6,
+   243.7,
+   244.02,
+   244.36
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 76,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "...and leave it be."
+   }
+  ],
+  "sung": "...and leave it be.",
+  "start": 244.88,
+  "end": 246.68,
+  "words": [
+   244.88,
+   245.14,
+   245.2,
+   245.46
+  ],
+  "p": 0.57
+ },
+ {
+  "id": 77,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A chair's just a chair."
+   }
+  ],
+  "sung": "A chair's just a chair.",
+  "start": 261.0,
+  "end": 263.4,
+  "words": [
+   261.0,
+   261.19,
+   262.07,
+   262.41,
+   262.9
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 78,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...when nobody kneels."
+   }
+  ],
+  "sung": "...when nobody kneels.",
+  "start": 265.1,
+  "end": 266.4,
+  "words": [
+   265.1,
+   265.27,
+   265.71
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 79,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A chair's just a chair."
+   }
+  ],
+  "sung": "A chair's just a chair.",
+  "start": 282.2,
+  "end": 285.6,
+  "words": [
+   282.2,
+   282.47,
+   283.72,
+   284.2,
+   284.89
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 80,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "...when nobody kneels."
+   }
+  ],
+  "sung": "...when nobody kneels.",
+  "start": 289.3,
+  "end": 290.6,
+  "words": [
+   289.3,
+   289.47,
+   289.91
+  ],
+  "p": 0.75,
+  "check": "sounds like HER"
+ }
+]
