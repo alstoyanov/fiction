@@ -1,0 +1,1233 @@
+[
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the shadow of the throne room"
+   }
+  ],
+  "sung": "In the shadow of the throne room",
+  "start": 15.72,
+  "end": 18.74,
+  "words": [
+   15.72,
+   15.9,
+   16.2,
+   16.7,
+   17.42,
+   17.7,
+   18.02
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where the torchlight barely moves"
+   }
+  ],
+  "sung": "Where the torchlight barely moves",
+  "start": 19.14,
+  "end": 22.0,
+  "words": [
+   19.14,
+   19.36,
+   19.58,
+   20.28,
+   20.96
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Stands a knight with silent longing"
+   }
+  ],
+  "sung": "Stands a knight with silent longing",
+  "start": 22.64,
+  "end": 25.28,
+  "words": [
+   22.64,
+   22.82,
+   23.14,
+   23.38,
+   23.72,
+   24.38
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Bound by vows he cannot lose"
+   }
+  ],
+  "sung": "Bound by vows he cannot lose",
+  "start": 25.7,
+  "end": 29.28,
+  "words": [
+   25.7,
+   25.9,
+   26.26,
+   26.92,
+   27.28,
+   27.72
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He has sworn his life to honor"
+   }
+  ],
+  "sung": "He has sworn his life to honor",
+  "start": 29.54,
+  "end": 32.1,
+  "words": [
+   29.54,
+   29.66,
+   29.88,
+   30.34,
+   30.6,
+   31.06,
+   31.56
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "To the king, to sword, to name"
+   }
+  ],
+  "sung": "To the king, to sword, to name",
+  "start": 32.84,
+  "end": 36.06,
+  "words": [
+   32.84,
+   33.06,
+   33.34,
+   33.98,
+   34.12,
+   34.92,
+   35.12
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet within the quiet stillness"
+   }
+  ],
+  "sung": "Yet within the quiet stillness",
+  "start": 36.2,
+  "end": 39.52,
+  "words": [
+   36.2,
+   36.48,
+   36.94,
+   37.42,
+   38.04
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Grows a slow, consuming flame"
+   }
+  ],
+  "sung": "Grows a slow, consuming flame",
+  "start": 39.52,
+  "end": 43.12,
+  "words": [
+   39.52,
+   39.74,
+   40.04,
+   40.54,
+   41.5
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "One glance becomes a fracture"
+   }
+  ],
+  "sung": "One glance becomes a fracture",
+  "start": 43.43,
+  "end": 46.03,
+  "words": [
+   43.43,
+   43.43,
+   44.13,
+   44.99,
+   45.09
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "One moment breaks the line"
+   }
+  ],
+  "sung": "One moment breaks the line",
+  "start": 46.63,
+  "end": 50.97,
+  "words": [
+   46.63,
+   46.89,
+   47.65,
+   48.21,
+   48.65
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame ignites"
+   }
+  ],
+  "sung": "The forbidden flame ignites",
+  "start": 51.94,
+  "end": 54.62,
+  "words": [
+   51.94,
+   51.94,
+   52.46,
+   53.32
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In the dark, in hidden sight"
+   }
+  ],
+  "sung": "In the dark, in hidden sight",
+  "start": 55.16,
+  "end": 58.22,
+  "words": [
+   55.16,
+   55.34,
+   55.64,
+   56.3,
+   56.32,
+   56.9
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame takes hold"
+   }
+  ],
+  "sung": "The forbidden flame takes hold",
+  "start": 58.5,
+  "end": 61.74,
+  "words": [
+   58.5,
+   58.76,
+   59.36,
+   60.06,
+   60.62
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "More than hearts were meant to hold"
+   }
+  ],
+  "sung": "More than hearts were meant to hold",
+  "start": 61.74,
+  "end": 64.8,
+  "words": [
+   61.74,
+   61.98,
+   62.22,
+   62.8,
+   63.24,
+   63.56,
+   64.12
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the vow and what is true"
+   }
+  ],
+  "sung": "Between the vow and what is true",
+  "start": 64.8,
+  "end": 68.18,
+  "words": [
+   64.8,
+   65.32,
+   65.64,
+   66.28,
+   66.6,
+   67.0,
+   67.3
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the crown and something new"
+   }
+  ],
+  "sung": "Between the crown and something new",
+  "start": 68.24,
+  "end": 71.86,
+  "words": [
+   68.24,
+   68.68,
+   69.06,
+   69.6,
+   70.18,
+   70.7
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame will rise"
+   }
+  ],
+  "sung": "The forbidden flame will rise",
+  "start": 72.16,
+  "end": 75.76,
+  "words": [
+   72.16,
+   72.5,
+   73.1,
+   73.9,
+   74.34
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And burn beneath unseeing eyes"
+   }
+  ],
+  "sung": "And burn beneath unseeing eyes",
+  "start": 75.76,
+  "end": 80.68,
+  "words": [
+   75.76,
+   76.04,
+   76.72,
+   77.34,
+   78.82
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the halls where eyes are watching"
+   }
+  ],
+  "sung": "In the halls where eyes are watching",
+  "start": 93.08,
+  "end": 95.84,
+  "words": [
+   93.08,
+   93.08,
+   93.3,
+   93.64,
+   94.02,
+   94.44,
+   94.8
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where each word is weighed and known"
+   }
+  ],
+  "sung": "Where each word is weighed and known",
+  "start": 96.08,
+  "end": 99.08,
+  "words": [
+   96.08,
+   96.38,
+   96.58,
+   97.14,
+   97.36,
+   97.86,
+   98.12
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Lives a truth I dare not speak of"
+   }
+  ],
+  "sung": "Lives a truth I dare not speak of",
+  "start": 99.62,
+  "end": 102.72,
+  "words": [
+   99.62,
+   99.9,
+   100.16,
+   100.46,
+   100.86,
+   101.18,
+   101.5,
+   102.02
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A seed of fire I’ve never sown"
+   }
+  ],
+  "sung": "A seed of fire I’ve never sown",
+  "start": 102.72,
+  "end": 106.22,
+  "words": [
+   102.72,
+   102.88,
+   103.18,
+   103.6,
+   103.98,
+   104.4,
+   104.84
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He is not the one I stand with"
+   }
+  ],
+  "sung": "He is not the one I stand with",
+  "start": 106.26,
+  "end": 109.52,
+  "words": [
+   106.26,
+   106.5,
+   106.74,
+   107.08,
+   107.68,
+   108.08,
+   108.3,
+   108.82
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not the hand I’m meant to hold"
+   }
+  ],
+  "sung": "Not the hand I’m meant to hold",
+  "start": 109.52,
+  "end": 112.96,
+  "words": [
+   109.52,
+   109.84,
+   110.26,
+   110.66,
+   111.14,
+   111.44,
+   111.88
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet in every stolen moment"
+   }
+  ],
+  "sung": "Yet in every stolen moment",
+  "start": 112.96,
+  "end": 116.34,
+  "words": [
+   112.96,
+   113.26,
+   113.74,
+   114.26,
+   115.12
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There’s a warmth I can’t control"
+   }
+  ],
+  "sung": "There’s a warmth I can’t control",
+  "start": 116.34,
+  "end": 119.56,
+  "words": [
+   116.34,
+   117.0,
+   117.42,
+   117.62,
+   117.94,
+   118.38
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A step too far"
+   }
+  ],
+  "sung": "A step too far",
+  "start": 119.78,
+  "end": 122.28,
+  "words": [
+   119.78,
+   119.78,
+   120.06,
+   120.68
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A line undone"
+   }
+  ],
+  "sung": "A line undone",
+  "start": 123.24,
+  "end": 124.76,
+  "words": [
+   123.24,
+   123.24,
+   123.66
+  ],
+  "p": 0.02
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame ignites"
+   }
+  ],
+  "sung": "The forbidden flame ignites",
+  "start": 127.36,
+  "end": 130.06,
+  "words": [
+   127.36,
+   127.36,
+   127.88,
+   128.88
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In the dark, in hidden sight"
+   }
+  ],
+  "sung": "In the dark, in hidden sight",
+  "start": 130.58,
+  "end": 133.62,
+  "words": [
+   130.58,
+   130.78,
+   130.98,
+   131.68,
+   131.74,
+   132.2
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame takes hold"
+   }
+  ],
+  "sung": "The forbidden flame takes hold",
+  "start": 134.06,
+  "end": 137.06,
+  "words": [
+   134.06,
+   134.22,
+   134.78,
+   135.5,
+   136.04
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "More than hearts were meant to hold"
+   }
+  ],
+  "sung": "More than hearts were meant to hold",
+  "start": 137.06,
+  "end": 140.34,
+  "words": [
+   137.06,
+   137.46,
+   137.7,
+   138.22,
+   138.68,
+   139.06,
+   139.5
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the vow and what is true"
+   }
+  ],
+  "sung": "Between the vow and what is true",
+  "start": 140.34,
+  "end": 143.64,
+  "words": [
+   140.34,
+   140.78,
+   141.04,
+   141.72,
+   142.0,
+   142.4,
+   142.78
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the crown and something new"
+   }
+  ],
+  "sung": "Between the crown and something new",
+  "start": 143.7,
+  "end": 147.5,
+  "words": [
+   143.7,
+   144.14,
+   144.46,
+   144.98,
+   145.56,
+   146.22
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame will rise"
+   }
+  ],
+  "sung": "The forbidden flame will rise",
+  "start": 147.62,
+  "end": 151.16,
+  "words": [
+   147.62,
+   147.92,
+   148.52,
+   149.34,
+   149.74
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And burn beneath unseeing eyes"
+   }
+  ],
+  "sung": "And burn beneath unseeing eyes",
+  "start": 151.16,
+  "end": 156.1,
+  "words": [
+   151.16,
+   151.52,
+   152.14,
+   152.8,
+   154.22
+  ],
+  "p": 0.55
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I am bound to sword and king"
+   }
+  ],
+  "sung": "I am bound to sword and king",
+  "start": 168.5,
+  "end": 171.2,
+  "words": [
+   168.5,
+   168.5,
+   168.7,
+   169.08,
+   169.42,
+   169.84,
+   170.22
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I am bound to crown and name"
+   }
+  ],
+  "sung": "I am bound to crown and name",
+  "start": 171.38,
+  "end": 174.7,
+  "words": [
+   171.38,
+   171.72,
+   172.08,
+   172.56,
+   172.94,
+   173.28,
+   173.86
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet something breaks within my will"
+   }
+  ],
+  "sung": "Yet something breaks within my will",
+  "start": 174.7,
+  "end": 177.88,
+  "words": [
+   174.7,
+   174.72,
+   175.24,
+   175.86,
+   176.46,
+   176.98
+  ],
+  "p": 0.96,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet nothing here can stay the same"
+   }
+  ],
+  "sung": "Yet nothing here can stay the same",
+  "start": 177.88,
+  "end": 181.64,
+  "words": [
+   177.88,
+   178.14,
+   178.64,
+   179.3,
+   179.64,
+   180.24,
+   180.48
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every oath begins to fracture"
+   }
+  ],
+  "sung": "Every oath begins to fracture",
+  "start": 181.64,
+  "end": 184.8,
+  "words": [
+   181.64,
+   182.14,
+   182.64,
+   183.38,
+   183.8
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Every truth begins to bend"
+   }
+  ],
+  "sung": "Every truth begins to bend",
+  "start": 185.02,
+  "end": 188.28,
+  "words": [
+   185.02,
+   185.48,
+   186.22,
+   186.9,
+   187.46
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "For the fire we tried to silence"
+   }
+  ],
+  "sung": "For the fire we tried to silence",
+  "start": 188.88,
+  "end": 192.0,
+  "words": [
+   188.88,
+   189.1,
+   189.38,
+   189.68,
+   189.94,
+   190.32,
+   190.64
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Is the fire that will not end"
+   }
+  ],
+  "sung": "Is the fire that will not end",
+  "start": 192.46,
+  "end": 195.84,
+  "words": [
+   192.46,
+   192.46,
+   192.64,
+   193.1,
+   193.48,
+   193.7,
+   194.44
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "If this is wrong, then why does it feel"
+   }
+  ],
+  "sung": "If this is wrong, then why does it feel",
+  "start": 196.8,
+  "end": 205.32,
+  "words": [
+   196.8,
+   196.8,
+   198.3,
+   199.34,
+   200.92,
+   201.2,
+   201.88,
+   202.52,
+   202.98
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Like the only truth I’ve ever known"
+   }
+  ],
+  "sung": "Like the only truth I’ve ever known",
+  "start": 206.74,
+  "end": 210.92,
+  "words": [
+   206.74,
+   207.08,
+   207.46,
+   207.9,
+   208.5,
+   209.18,
+   209.74
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame consumes the night"
+   }
+  ],
+  "sung": "The forbidden flame consumes the night",
+  "start": 213.04,
+  "end": 216.48,
+  "words": [
+   213.04,
+   213.04,
+   213.6,
+   214.4,
+   215.14,
+   215.76
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No vow can stand against its light"
+   }
+  ],
+  "sung": "No vow can stand against its light",
+  "start": 216.48,
+  "end": 219.96,
+  "words": [
+   216.48,
+   216.6,
+   217.06,
+   217.42,
+   218.02,
+   218.68,
+   219.06
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame will grow"
+   }
+  ],
+  "sung": "The forbidden flame will grow",
+  "start": 219.96,
+  "end": 222.66,
+  "words": [
+   219.96,
+   219.96,
+   220.48,
+   221.34,
+   221.7
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Though it leads to ruin below"
+   }
+  ],
+  "sung": "Though it leads to ruin below",
+  "start": 222.82,
+  "end": 225.8,
+  "words": [
+   222.82,
+   223.02,
+   223.34,
+   223.86,
+   224.36,
+   224.84
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the crown and what must fall"
+   }
+  ],
+  "sung": "Between the crown and what must fall",
+  "start": 226.0,
+  "end": 229.4,
+  "words": [
+   226.0,
+   226.42,
+   226.78,
+   227.4,
+   227.86,
+   228.0,
+   228.38
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the love that breaks it all"
+   }
+  ],
+  "sung": "Between the love that breaks it all",
+  "start": 229.4,
+  "end": 233.1,
+  "words": [
+   229.4,
+   229.8,
+   230.26,
+   230.74,
+   231.12,
+   231.54,
+   232.06
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The forbidden flame will rise"
+   }
+  ],
+  "sung": "The forbidden flame will rise",
+  "start": 233.32,
+  "end": 236.7,
+  "words": [
+   233.32,
+   233.66,
+   234.22,
+   235.06,
+   235.54
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And bring the end before its time"
+   }
+  ],
+  "sung": "And bring the end before its time",
+  "start": 236.7,
+  "end": 245.08,
+  "words": [
+   236.7,
+   237.18,
+   237.82,
+   238.42,
+   240.88,
+   242.0,
+   244.02
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What we have begun…"
+   }
+  ],
+  "sung": "What we have begun…",
+  "start": 249.66,
+  "end": 256.14,
+  "words": [
+   249.66,
+   249.9,
+   250.16,
+   252.88
+  ],
+  "p": 0.46
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Cannot be undone…"
+   }
+  ],
+  "sung": "Cannot be undone…",
+  "start": 256.64,
+  "end": 258.76,
+  "words": [
+   256.64,
+   256.92,
+   257.46
+  ],
+  "p": 0.23
+ }
+]

@@ -1,0 +1,1237 @@
+[
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the hall where fire is burning"
+   }
+  ],
+  "sung": "In the hall where fire is burning",
+  "start": 19.6,
+  "end": 25.98,
+  "words": [
+   19.6,
+   20.7,
+   23.8,
+   24.2,
+   24.6,
+   25.04,
+   25.34
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Stands a table carved in stone"
+   }
+  ],
+  "sung": "Stands a table carved in stone",
+  "start": 25.98,
+  "end": 29.12,
+  "words": [
+   25.98,
+   26.54,
+   26.78,
+   27.4,
+   27.94,
+   28.22
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not for power, not for glory"
+   }
+  ],
+  "sung": "Not for power, not for glory",
+  "start": 29.12,
+  "end": 32.08,
+  "words": [
+   29.12,
+   29.34,
+   29.6,
+   30.62,
+   30.78,
+   31.08
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But a place where none alone"
+   }
+  ],
+  "sung": "But a place where none alone",
+  "start": 32.08,
+  "end": 34.62,
+  "words": [
+   32.08,
+   32.26,
+   32.54,
+   32.96,
+   33.38,
+   33.76
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No crown divides, no rank is greater"
+   }
+  ],
+  "sung": "No crown divides, no rank is greater",
+  "start": 34.62,
+  "end": 37.58,
+  "words": [
+   34.62,
+   34.8,
+   35.22,
+   36.12,
+   36.3,
+   36.74,
+   36.92
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice is lost, no hand denied"
+   }
+  ],
+  "sung": "No voice is lost, no hand denied",
+  "start": 37.58,
+  "end": 40.74,
+  "words": [
+   37.58,
+   37.78,
+   38.22,
+   38.42,
+   39.02,
+   39.24,
+   39.66
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Here the oath is forged in honor"
+   }
+  ],
+  "sung": "Here the oath is forged in honor",
+  "start": 40.78,
+  "end": 43.88,
+  "words": [
+   40.78,
+   41.12,
+   41.44,
+   41.88,
+   42.26,
+   42.58,
+   42.9
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Side by side, no man above"
+   }
+  ],
+  "sung": "Side by side, no man above",
+  "start": 43.88,
+  "end": 47.78,
+  "words": [
+   43.88,
+   44.04,
+   44.3,
+   45.54,
+   45.82,
+   46.7
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A circle bound"
+   }
+  ],
+  "sung": "A circle bound",
+  "start": 47.78,
+  "end": 49.92,
+  "words": [
+   47.78,
+   47.96,
+   48.66
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 13,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "By word and will"
+   }
+  ],
+  "sung": "By word and will",
+  "start": 50.68,
+  "end": 52.54,
+  "words": [
+   50.68,
+   50.94,
+   51.46,
+   51.74
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Swear the oath, the sacred vow"
+   }
+  ],
+  "sung": "Swear the oath, the sacred vow",
+  "start": 52.54,
+  "end": 55.24,
+  "words": [
+   52.54,
+   52.8,
+   53.16,
+   53.7,
+   53.92,
+   54.44
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "By steel and soul, we bind it now"
+   }
+  ],
+  "sung": "By steel and soul, we bind it now",
+  "start": 55.24,
+  "end": 58.38,
+  "words": [
+   55.24,
+   55.3,
+   55.74,
+   56.02,
+   56.8,
+   56.8,
+   57.28,
+   57.58
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Swear the oath, let all be known"
+   }
+  ],
+  "sung": "Swear the oath, let all be known",
+  "start": 58.38,
+  "end": 61.28,
+  "words": [
+   58.38,
+   58.7,
+   59.0,
+   59.6,
+   59.84,
+   60.16,
+   60.48
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No man here shall stand alone"
+   }
+  ],
+  "sung": "No man here shall stand alone",
+  "start": 61.28,
+  "end": 64.32,
+  "words": [
+   61.28,
+   61.48,
+   61.8,
+   62.22,
+   62.58,
+   63.12
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Round the table, equal stand"
+   }
+  ],
+  "sung": "Round the table, equal stand",
+  "start": 64.34,
+  "end": 66.9,
+  "words": [
+   64.34,
+   64.52,
+   64.78,
+   65.9,
+   66.1
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "By heart, by blade, by chosen hand"
+   }
+  ],
+  "sung": "By heart, by blade, by chosen hand",
+  "start": 66.9,
+  "end": 70.06,
+  "words": [
+   66.9,
+   67.1,
+   67.58,
+   67.68,
+   68.26,
+   68.54,
+   69.08
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In this bond forever tied"
+   }
+  ],
+  "sung": "In this bond forever tied",
+  "start": 70.06,
+  "end": 72.64,
+  "words": [
+   70.06,
+   70.3,
+   70.78,
+   71.12,
+   71.82
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "We rise as one, we fall as one"
+   }
+  ],
+  "sung": "We rise as one, we fall as one",
+  "start": 72.64,
+  "end": 78.76,
+  "words": [
+   72.64,
+   72.9,
+   73.34,
+   73.76,
+   75.58,
+   75.76,
+   76.22,
+   76.54
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "From distant lands they came together"
+   }
+  ],
+  "sung": "From distant lands they came together",
+  "start": 81.66,
+  "end": 84.66,
+  "words": [
+   81.66,
+   81.66,
+   82.24,
+   82.78,
+   83.1,
+   83.56
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Warriors shaped by fire and past"
+   }
+  ],
+  "sung": "Warriors shaped by fire and past",
+  "start": 84.66,
+  "end": 87.72,
+  "words": [
+   84.66,
+   85.12,
+   85.66,
+   86.02,
+   86.54,
+   86.84
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Names that echo into legend"
+   }
+  ],
+  "sung": "Names that echo into legend",
+  "start": 87.72,
+  "end": 90.58,
+  "words": [
+   87.72,
+   87.98,
+   88.26,
+   88.92,
+   89.56
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Built to fight, to serve, to last"
+   }
+  ],
+  "sung": "Built to fight, to serve, to last",
+  "start": 90.64,
+  "end": 93.38,
+  "words": [
+   90.64,
+   90.78,
+   91.06,
+   91.68,
+   91.78,
+   92.46,
+   92.54
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Among them stands the brightest blade"
+   }
+  ],
+  "sung": "Among them stands the brightest blade",
+  "start": 93.44,
+  "end": 96.14,
+  "words": [
+   93.44,
+   93.68,
+   94.06,
+   94.68,
+   94.96,
+   95.4
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A knight whose name the world will know"
+   }
+  ],
+  "sung": "A knight whose name the world will know",
+  "start": 96.14,
+  "end": 99.32,
+  "words": [
+   96.14,
+   96.42,
+   96.72,
+   97.04,
+   97.46,
+   97.72,
+   98.0,
+   98.3
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Lancelot, unmatched in strength and grace"
+   }
+  ],
+  "sung": "Lancelot, unmatched in strength and grace",
+  "start": 99.48,
+  "end": 102.84,
+  "words": [
+   99.48,
+   100.44,
+   100.96,
+   101.42,
+   101.8,
+   102.1
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A rising star in Camelot’s glow"
+   }
+  ],
+  "sung": "A rising star in Camelot’s glow",
+  "start": 102.98,
+  "end": 106.54,
+  "words": [
+   102.98,
+   103.08,
+   103.52,
+   104.14,
+   104.5,
+   105.84
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But even light"
+   }
+  ],
+  "sung": "But even light",
+  "start": 106.54,
+  "end": 108.4,
+  "words": [
+   106.54,
+   106.54,
+   107.12
+  ],
+  "p": 0.58
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Can cast a shadow"
+   }
+  ],
+  "sung": "Can cast a shadow",
+  "start": 109.08,
+  "end": 112.0,
+  "words": [
+   109.08,
+   109.46,
+   109.96,
+   110.2
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Swear the oath, the sacred vow"
+   }
+  ],
+  "sung": "Swear the oath, the sacred vow",
+  "start": 112.6,
+  "end": 115.3,
+  "words": [
+   112.6,
+   112.82,
+   113.18,
+   113.8,
+   113.92,
+   114.44
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "By steel and soul, we bind it now"
+   }
+  ],
+  "sung": "By steel and soul, we bind it now",
+  "start": 115.3,
+  "end": 118.26,
+  "words": [
+   115.3,
+   115.3,
+   115.74,
+   115.98,
+   116.7,
+   116.8,
+   117.26,
+   117.58
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Swear the oath, let all be known"
+   }
+  ],
+  "sung": "Swear the oath, let all be known",
+  "start": 118.26,
+  "end": 120.98,
+  "words": [
+   118.26,
+   118.72,
+   119.04,
+   119.56,
+   119.86,
+   120.16,
+   120.48
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No man here shall stand alone"
+   }
+  ],
+  "sung": "No man here shall stand alone",
+  "start": 121.26,
+  "end": 124.32,
+  "words": [
+   121.26,
+   121.5,
+   121.78,
+   122.2,
+   122.56,
+   123.12
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Round the table, equal stand"
+   }
+  ],
+  "sung": "Round the table, equal stand",
+  "start": 124.32,
+  "end": 126.88,
+  "words": [
+   124.32,
+   124.54,
+   124.78,
+   125.88,
+   126.14
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "By heart, by blade, by chosen hand"
+   }
+  ],
+  "sung": "By heart, by blade, by chosen hand",
+  "start": 126.88,
+  "end": 130.02,
+  "words": [
+   126.88,
+   127.08,
+   127.6,
+   127.7,
+   128.28,
+   128.54,
+   129.08
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In this bond forever tied"
+   }
+  ],
+  "sung": "In this bond forever tied",
+  "start": 130.02,
+  "end": 132.64,
+  "words": [
+   130.02,
+   130.4,
+   130.78,
+   131.12,
+   131.82
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "We rise as one, we fall as one"
+   }
+  ],
+  "sung": "We rise as one, we fall as one",
+  "start": 132.64,
+  "end": 137.82,
+  "words": [
+   132.64,
+   132.9,
+   133.36,
+   133.76,
+   135.6,
+   135.74,
+   136.24,
+   136.54
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A brotherhood of sword and honor"
+   }
+  ],
+  "sung": "A brotherhood of sword and honor",
+  "start": 147.71,
+  "end": 150.45,
+  "words": [
+   147.71,
+   147.71,
+   148.75,
+   148.95,
+   149.47,
+   149.73
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Guardians of a fragile peace"
+   }
+  ],
+  "sung": "Guardians of a fragile peace",
+  "start": 150.45,
+  "end": 153.41,
+  "words": [
+   150.45,
+   151.25,
+   151.85,
+   152.07,
+   152.41
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Sworn to shield the weak and broken"
+   }
+  ],
+  "sung": "Sworn to shield the weak and broken",
+  "start": 153.41,
+  "end": 156.53,
+  "words": [
+   153.41,
+   153.79,
+   153.99,
+   154.51,
+   154.93,
+   155.25,
+   155.51
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Till their final breath release"
+   }
+  ],
+  "sung": "Till their final breath release",
+  "start": 156.61,
+  "end": 159.01,
+  "words": [
+   156.61,
+   156.71,
+   157.05,
+   157.57,
+   158.01
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet in the forge of noble promise"
+   }
+  ],
+  "sung": "Yet in the forge of noble promise",
+  "start": 159.01,
+  "end": 162.23,
+  "words": [
+   159.01,
+   159.35,
+   159.71,
+   160.07,
+   160.37,
+   160.81,
+   161.25
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where the purest vows are made"
+   }
+  ],
+  "sung": "Where the purest vows are made",
+  "start": 162.23,
+  "end": 165.15,
+  "words": [
+   162.23,
+   162.57,
+   162.85,
+   163.65,
+   164.05,
+   164.33
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Lies the weight of future fracture"
+   }
+  ],
+  "sung": "Lies the weight of future fracture",
+  "start": 165.25,
+  "end": 167.95,
+  "words": [
+   165.25,
+   165.45,
+   165.77,
+   166.19,
+   166.67,
+   167.07
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 47,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where even unity can fade"
+   }
+  ],
+  "sung": "Where even unity can fade",
+  "start": 167.95,
+  "end": 171.19,
+  "words": [
+   167.95,
+   168.15,
+   168.73,
+   169.49,
+   170.13
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In circles perfect, fate is drawn"
+   }
+  ],
+  "sung": "In circles perfect, fate is drawn",
+  "start": 171.4,
+  "end": 176.98,
+  "words": [
+   171.4,
+   171.62,
+   172.44,
+   174.46,
+   174.94,
+   175.68
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What rises whole can come undone"
+   }
+  ],
+  "sung": "What rises whole can come undone",
+  "start": 177.28,
+  "end": 184.2,
+  "words": [
+   177.28,
+   177.32,
+   178.26,
+   179.36,
+   180.08,
+   182.1
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Swear the oath, the sacred vow"
+   }
+  ],
+  "sung": "Swear the oath, the sacred vow",
+  "start": 212.16,
+  "end": 214.8,
+  "words": [
+   212.16,
+   212.36,
+   212.74,
+   213.24,
+   213.34,
+   214.04
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Though time may break what binds it now"
+   }
+  ],
+  "sung": "Though time may break what binds it now",
+  "start": 214.8,
+  "end": 217.9,
+  "words": [
+   214.8,
+   214.82,
+   215.24,
+   215.52,
+   215.94,
+   216.3,
+   216.78,
+   217.08
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Swear the oath, though none can see"
+   }
+  ],
+  "sung": "Swear the oath, though none can see",
+  "start": 217.9,
+  "end": 220.44,
+  "words": [
+   217.9,
+   218.18,
+   218.52,
+   219.08,
+   219.22,
+   219.6,
+   219.94
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The cracks within eternity"
+   }
+  ],
+  "sung": "The cracks within eternity",
+  "start": 220.44,
+  "end": 223.5,
+  "words": [
+   220.44,
+   220.68,
+   221.08,
+   221.74
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Round the table, legends stand"
+   }
+  ],
+  "sung": "Round the table, legends stand",
+  "start": 223.88,
+  "end": 226.72,
+  "words": [
+   223.88,
+   224.04,
+   224.32,
+   225.4,
+   225.7
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Bound by more than steel or hand"
+   }
+  ],
+  "sung": "Bound by more than steel or hand",
+  "start": 226.72,
+  "end": 229.48,
+  "words": [
+   226.72,
+   226.96,
+   227.18,
+   227.64,
+   228.02,
+   228.48,
+   228.84
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In this bond forever tied"
+   }
+  ],
+  "sung": "In this bond forever tied",
+  "start": 229.48,
+  "end": 232.2,
+  "words": [
+   229.48,
+   229.82,
+   230.22,
+   230.6,
+   231.32
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "We rise as one… we fall as one…"
+   }
+  ],
+  "sung": "We rise as one… we fall as one…",
+  "start": 232.2,
+  "end": 240.46,
+  "words": [
+   232.2,
+   232.4,
+   232.88,
+   233.32,
+   236.24,
+   238.18,
+   238.7,
+   239.02
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And so it was sworn"
+   }
+  ],
+  "sung": "And so it was sworn",
+  "start": 240.54,
+  "end": 244.04,
+  "words": [
+   240.54,
+   240.54,
+   240.92,
+   241.36,
+   241.86
+  ],
+  "p": 0.29
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In fire… and fate…"
+   }
+  ],
+  "sung": "In fire… and fate…",
+  "start": 244.04,
+  "end": 248.64,
+  "words": [
+   244.04,
+   244.1,
+   245.6,
+   246.4
+  ],
+  "p": 0.04,
+  "check": "sung?"
+ }
+]

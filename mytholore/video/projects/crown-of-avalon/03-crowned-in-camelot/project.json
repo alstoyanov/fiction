@@ -1,0 +1,828 @@
+{
+ "row": 22,
+ "darken": 0.015,
+ "gamma": 1.15,
+ "vignette": "PI/7",
+ "title": {
+  "text": "CROWNED IN\nCAMELOT",
+  "start": 0.6,
+  "end": 9.6,
+  "words": [
+   0.6,
+   1.5,
+   2.4
+  ]
+ },
+ "groups": [],
+ "backgrounds": [
+  {
+   "file": "bg/01.jpeg",
+   "start": 0,
+   "move": "push",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   }
+  },
+  {
+   "file": "bg/17.jpeg",
+   "start": 19.0,
+   "move": "push",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "mist",
+   "fade": 2.0
+  },
+  {
+   "file": "bg/02.jpeg",
+   "start": 37.19,
+   "move": "pull+up",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "beams": 0.5,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "depth",
+   "fade": 1.8
+  },
+  {
+   "file": "bg/03.jpeg",
+   "start": 44.95,
+   "move": "push+left",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shaft",
+   "fade": 1.4
+  },
+  {
+   "file": "bg/05.jpeg",
+   "start": 53.37,
+   "move": "push+right",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "rack",
+   "fade": 1.0
+  },
+  {
+   "file": "bg/04.jpeg",
+   "start": 60.52,
+   "move": "left",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shroud",
+   "fade": 1.6
+  },
+  {
+   "file": "bg/07.jpeg",
+   "start": 68.2,
+   "move": "push",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "embers": 0.35,
+    "flicker": 0.45,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "mist",
+   "fade": 2.0
+  },
+  {
+   "file": "bg/06.jpeg",
+   "start": 82.35,
+   "move": "pull",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "depth",
+   "fade": 1.8
+  },
+  {
+   "file": "bg/04.jpeg",
+   "start": 89.63,
+   "move": "right",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shaft",
+   "fade": 1.4
+  },
+  {
+   "file": "bg/01.jpeg",
+   "start": 97.57,
+   "move": "pull",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "rack",
+   "fade": 1.0
+  },
+  {
+   "file": "bg/03.jpeg",
+   "start": 104.66,
+   "move": "pull+right",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shroud",
+   "fade": 1.6
+  },
+  {
+   "file": "bg/08.jpeg",
+   "start": 120.8,
+   "move": "up",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "mist",
+   "fade": 2.0
+  },
+  {
+   "file": "bg/09.jpeg",
+   "start": 128.35,
+   "move": "push",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "beams": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "depth",
+   "fade": 1.8
+  },
+  {
+   "file": "bg/10.jpeg",
+   "start": 136.19,
+   "move": "pull+up",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shaft",
+   "fade": 1.4
+  },
+  {
+   "file": "bg/08.jpeg",
+   "start": 144.17,
+   "move": "down",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "rack",
+   "fade": 1.0
+  },
+  {
+   "file": "bg/14.jpeg",
+   "start": 151.96,
+   "move": "pull",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shroud",
+   "fade": 1.6
+  },
+  {
+   "file": "bg/06.jpeg",
+   "start": 165.36,
+   "move": "push",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "mist",
+   "fade": 2.0
+  },
+  {
+   "file": "bg/17.jpeg",
+   "start": 172.59,
+   "move": "pull",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "depth",
+   "fade": 1.8
+  },
+  {
+   "file": "bg/04.jpeg",
+   "start": 180.09,
+   "move": "left",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shaft",
+   "fade": 1.4
+  },
+  {
+   "file": "bg/01.jpeg",
+   "start": 188.33,
+   "move": "push",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "rack",
+   "fade": 1.0
+  },
+  {
+   "file": "bg/11.jpeg",
+   "start": 211.64,
+   "move": "push+left",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shroud",
+   "fade": 1.6
+  },
+  {
+   "file": "bg/13.jpeg",
+   "start": 215.22,
+   "move": "push+right",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "mist",
+   "fade": 2.0
+  },
+  {
+   "file": "bg/12.jpeg",
+   "start": 219.03,
+   "move": "left",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "depth",
+   "fade": 1.8
+  },
+  {
+   "file": "bg/14.jpeg",
+   "start": 227.61,
+   "move": "push",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "shaft",
+   "fade": 1.4
+  },
+  {
+   "file": "bg/16.jpeg",
+   "start": 235.53,
+   "move": "up",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "flicker": 0.4,
+    "beams": 0.5,
+    "gleam": 0.5,
+    "aura": 0.4
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "rack",
+   "fade": 1.0
+  },
+  {
+   "file": "bg/15.jpeg",
+   "start": 250.03,
+   "move": "right",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5,
+    "fog": 0.5,
+    "wisps": 0.3,
+    "leaves": 0.25
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "shroud",
+   "fade": 1.6
+  },
+  {
+   "file": "bg/13.jpeg",
+   "start": 263.1,
+   "move": "pull+left",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "mist",
+   "fade": 2.0
+  },
+  {
+   "file": "bg/12.jpeg",
+   "start": 270.51,
+   "move": "right",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.635,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "depth",
+   "fade": 1.8
+  },
+  {
+   "file": "bg/01.jpeg",
+   "start": 277.71,
+   "move": "pull",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "shaft",
+   "fade": 1.4
+  },
+  {
+   "file": "bg/16.jpeg",
+   "start": 285.77,
+   "move": "down",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "flicker": 0.4,
+    "beams": 0.5,
+    "gleam": 0.5,
+    "aura": 0.4
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.365,
+    "y": 0.3,
+    "width": 0.6
+   },
+   "transition": "rack",
+   "fade": 1.0
+  },
+  {
+   "file": "bg/18.jpeg",
+   "start": 300.57,
+   "move": "pull+up",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "embers": 0.35,
+    "flicker": 0.45,
+    "gleam": 0.5,
+    "aura": 0.4
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "shroud",
+   "fade": 1.6
+  },
+  {
+   "file": "bg/15.jpeg",
+   "start": 313.0,
+   "move": "left",
+   "amount": 1.4,
+   "fx": {
+    "dust": 0.3,
+    "gleam": 0.5,
+    "fog": 0.5,
+    "wisps": 0.3,
+    "leaves": 0.25
+   },
+   "depth": 0.6,
+   "text": {
+    "x": 0.5,
+    "y": 0.28,
+    "width": 0.7
+   },
+   "transition": "mist",
+   "fade": 2.0
+  }
+ ],
+ "style": {
+  "font": "Metamorphous-Regular.ttf",
+  "max_size": 1.0,
+  "extrude": 0.18,
+  "bevel": 0.028,
+  "weight": 0.006,
+  "metallic": 0.85,
+  "roughness": 0.32,
+  "bump": 0.25,
+  "emission": 0.05,
+  "glow": 0.3,
+  "light": 0.62,
+  "env_strength": 1.0,
+  "key": [
+   1,
+   0.9,
+   0.75
+  ],
+  "rim": [
+   1,
+   0.5,
+   0.2
+  ],
+  "samples": 16,
+  "side": [
+   0.05,
+   0.025,
+   0.012
+  ],
+  "voices": {
+   "lead": [
+    0.6,
+    0.36,
+    0.17
+   ],
+   "male": [
+    0.6,
+    0.36,
+    0.17
+   ],
+   "female": [
+    0.5,
+    0.72,
+    1
+   ],
+   "both": [
+    0.7,
+    0.77,
+    0.9
+   ],
+   "choir": [
+    0.7,
+    0.77,
+    0.9
+   ]
+  },
+  "singers": {
+   "male": {
+    "motion": "rise",
+    "scale": 1.0,
+    "fade": [
+     5,
+     10
+    ]
+   },
+   "female": {
+    "font": "CormorantGaramond-BoldItalic.ttf",
+    "color": [
+     0.5,
+     0.72,
+     1
+    ],
+    "motion": "drift",
+    "scale": 1.05,
+    "fade": [
+     12,
+     20
+    ],
+    "extrude": 0.1,
+    "bevel": 0.012,
+    "weight": 0,
+    "leading": 0.85,
+    "metallic": 0.15,
+    "roughness": 0.45,
+    "bump": 0,
+    "emission": 0.12,
+    "light": 0.3,
+    "glint": 1.0,
+    "key": [
+     0.75,
+     0.88,
+     1
+    ],
+    "rim": [
+     0.4,
+     0.6,
+     1
+    ],
+    "side": [
+     0.05,
+     0.09,
+     0.18
+    ],
+    "hot": [
+     0.55,
+     0.8,
+     1
+    ],
+    "heat": 0.7,
+    "lean": -8,
+    "turn": 14
+   },
+   "both": {
+    "font": "Cinzel-ExtraBold.ttf",
+    "color": [
+     0.7,
+     0.77,
+     0.9
+    ],
+    "scale": 1.0,
+    "extrude": 0.18,
+    "bevel": 0.022,
+    "weight": 0,
+    "leading": 1.0,
+    "metallic": 0.85,
+    "roughness": 0.28,
+    "bump": 0.1,
+    "emission": 0.07,
+    "light": 0.62,
+    "glint": 0.7,
+    "env_strength": 1.0,
+    "key": [
+     0.86,
+     0.93,
+     1
+    ],
+    "rim": [
+     1,
+     0.52,
+     0.16
+    ],
+    "side": [
+     0.42,
+     0.22,
+     0.06
+    ],
+    "hot": [
+     0.35,
+     0.62,
+     1
+    ],
+    "heat": 0.8,
+    "lean": -10,
+    "turn": 14
+   }
+  },
+  "shadow": 0.95,
+  "heat": 0.9,
+  "hot": [
+   1,
+   0.2,
+   0.02
+  ],
+  "lean": -10,
+  "turn": 16,
+  "glint": 0.45
+ },
+ "effects": {
+  "title": {
+   "in": "forge",
+   "speed": 0.6,
+   "out": "mist",
+   "out_s": 1.9,
+   "scale": 1.3
+  },
+  "male": {
+   "in": "forge",
+   "out": "mist",
+   "out_s": 1.1
+  },
+  "male/chorus": {
+   "in": "strike",
+   "scale": 1.12
+  },
+  "male/final": {
+   "in": "strike",
+   "scale": 1.12
+  },
+  "male/bridge": {
+   "speed": 1.5,
+   "out_s": 0.6
+  },
+  "male/outro": {
+   "speed": 0.6,
+   "out_s": 2.2
+  },
+  "female": {
+   "in": "breath",
+   "out": "mist",
+   "out_s": 1.2,
+   "sway": 0.012
+  },
+  "female/bridge": {
+   "speed": 1.4,
+   "out_s": 0.8
+  },
+  "female/pre-chorus": {
+   "speed": 1.5,
+   "out_s": 0.9
+  },
+  "female/outro": {
+   "speed": 0.7,
+   "out_s": 2.2
+  },
+  "both": {
+   "in": "meet",
+   "out": "mist",
+   "out_s": 1.1,
+   "scale": 1.15
+  }
+ }
+}

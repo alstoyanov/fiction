@@ -1,0 +1,618 @@
+[
+ {
+  "id": 1,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the square where silence gathers"
+   }
+  ],
+  "sung": "In the square where silence gathers"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beneath a sky of iron gray"
+   }
+  ],
+  "sung": "Beneath a sky of iron gray"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A blade rests bound in ancient stone"
+   }
+  ],
+  "sung": "A blade rests bound in ancient stone"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No hand has drawn it away"
+   }
+  ],
+  "sung": "No hand has drawn it away"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Kings and warriors came before"
+   }
+  ],
+  "sung": "Kings and warriors came before"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "With strength and pride they tried in vain"
+   }
+  ],
+  "sung": "With strength and pride they tried in vain"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For none could move the sacred steel"
+   }
+  ],
+  "sung": "For none could move the sacred steel"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Nor break the unseen chain"
+   }
+  ],
+  "sung": "Nor break the unseen chain"
+ },
+ {
+  "id": 9,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not by force, nor by command"
+   }
+  ],
+  "sung": "Not by force, nor by command"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But by fate’s unseen hand"
+   }
+  ],
+  "sung": "But by fate’s unseen hand"
+ },
+ {
+  "id": 11,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Draw the sword, awaken the sign"
+   }
+  ],
+  "sung": "Draw the sword, awaken the sign"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What is written now aligns"
+   }
+  ],
+  "sung": "What is written now aligns"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Draw the sword, let truth be shown"
+   }
+  ],
+  "sung": "Draw the sword, let truth be shown"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The rightful king shall claim the throne"
+   }
+  ],
+  "sung": "The rightful king shall claim the throne"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From the stone the light shall rise"
+   }
+  ],
+  "sung": "From the stone the light shall rise"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Before the fate in hidden eyes"
+   }
+  ],
+  "sung": "Before the fate in hidden eyes"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What no man could take by might"
+   }
+  ],
+  "sung": "What no man could take by might"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Shall yield to one by destined right"
+   }
+  ],
+  "sung": "Shall yield to one by destined right"
+ },
+ {
+  "id": 19,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Among the crowd a quiet figure"
+   }
+  ],
+  "sung": "Among the crowd a quiet figure"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No crown, no armor, no command"
+   }
+  ],
+  "sung": "No crown, no armor, no command"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A servant boy with dust and burden"
+   }
+  ],
+  "sung": "A servant boy with dust and burden"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And no thought of royal hand"
+   }
+  ],
+  "sung": "And no thought of royal hand"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He steps where kings have stood defeated"
+   }
+  ],
+  "sung": "He steps where kings have stood defeated"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not in pride, nor driven by name"
+   }
+  ],
+  "sung": "Not in pride, nor driven by name"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But seeking only what was needed"
+   }
+  ],
+  "sung": "But seeking only what was needed"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Unaware of rising flame"
+   }
+  ],
+  "sung": "Unaware of rising flame"
+ },
+ {
+  "id": 27,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The world holds breath, the moment near"
+   }
+  ],
+  "sung": "The world holds breath, the moment near"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The hidden path becomes clear"
+   }
+  ],
+  "sung": "The hidden path becomes clear"
+ },
+ {
+  "id": 29,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Draw the sword, awaken the sign"
+   }
+  ],
+  "sung": "Draw the sword, awaken the sign"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What is written now aligns"
+   }
+  ],
+  "sung": "What is written now aligns"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Draw the sword, let truth be shown"
+   }
+  ],
+  "sung": "Draw the sword, let truth be shown"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The rightful king shall claim the throne"
+   }
+  ],
+  "sung": "The rightful king shall claim the throne"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From the stone the light shall rise"
+   }
+  ],
+  "sung": "From the stone the light shall rise"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Before the fate in hidden eyes"
+   }
+  ],
+  "sung": "Before the fate in hidden eyes"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What no man could take by might"
+   }
+  ],
+  "sung": "What no man could take by might"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Shall yield to one by destined right"
+   }
+  ],
+  "sung": "Shall yield to one by destined right"
+ },
+ {
+  "id": 37,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A simple grasp, a silent motion"
+   }
+  ],
+  "sung": "A simple grasp, a silent motion"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No thunder cracks, no heavens cry"
+   }
+  ],
+  "sung": "No thunder cracks, no heavens cry"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet steel releases from the stone"
+   }
+  ],
+  "sung": "Yet steel releases from the stone"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "As if it always knew why"
+   }
+  ],
+  "sung": "As if it always knew why"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The crowd stands frozen in the moment"
+   }
+  ],
+  "sung": "The crowd stands frozen in the moment"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "As disbelief begins to break"
+   }
+  ],
+  "sung": "As disbelief begins to break"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For in his hand the ancient blade"
+   }
+  ],
+  "sung": "For in his hand the ancient blade"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Reveals the path none could take"
+   }
+  ],
+  "sung": "Reveals the path none could take"
+ },
+ {
+  "id": 45,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The unseen crown now finds its bearer"
+   }
+  ],
+  "sung": "The unseen crown now finds its bearer"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The nameless child becomes the heir"
+   }
+  ],
+  "sung": "The nameless child becomes the heir"
+ },
+ {
+  "id": 47,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Draw the sword, the world has turned"
+   }
+  ],
+  "sung": "Draw the sword, the world has turned"
+ },
+ {
+  "id": 48,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A king is named, a fate is earned"
+   }
+  ],
+  "sung": "A king is named, a fate is earned"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Draw the sword, let all now see"
+   }
+  ],
+  "sung": "Draw the sword, let all now see"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The hand that shapes destiny"
+   }
+  ],
+  "sung": "The hand that shapes destiny"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From the stone the light has come"
+   }
+  ],
+  "sung": "From the stone the light has come"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The age of kings has now begun"
+   }
+  ],
+  "sung": "The age of kings has now begun"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What none could take by might or throne"
+   }
+  ],
+  "sung": "What none could take by might or throne"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Was claimed by one who stood alone"
+   }
+  ],
+  "sung": "Was claimed by one who stood alone"
+ },
+ {
+  "id": 55,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And in that hand…"
+   }
+  ],
+  "sung": "And in that hand…"
+ },
+ {
+  "id": 56,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A kingdom wakes…"
+   }
+  ],
+  "sung": "A kingdom wakes…"
+ }
+]

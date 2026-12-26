@@ -1,0 +1,50 @@
+[
+ {
+  "song": "01-the-prophecy-of-the-sword",
+  "start": 0.0
+ },
+ {
+  "song": "02-the-sword-in-the-stone",
+  "start": 332.13
+ },
+ {
+  "song": "03-crowned-in-camelot",
+  "start": 679.82
+ },
+ {
+  "song": "04-the-round-table-oath",
+  "start": 1011.02
+ },
+ {
+  "song": "05-guineveres-song",
+  "start": 1282.03
+ },
+ {
+  "song": "06-whispers-of-avalon",
+  "start": 1616.82
+ },
+ {
+  "song": "07-the-forbidden-flame",
+  "start": 1991.36
+ },
+ {
+  "song": "08-the-queens-lament",
+  "start": 2257.95
+ },
+ {
+  "song": "09-the-fall-of-brotherhood",
+  "start": 2544.41
+ },
+ {
+  "song": "10-the-battle-of-camlann",
+  "start": 2841.55
+ },
+ {
+  "song": "11-avalons-veil",
+  "start": 3104.88
+ },
+ {
+  "song": "12-the-once-and-future-king",
+  "start": 3375.52
+ }
+]

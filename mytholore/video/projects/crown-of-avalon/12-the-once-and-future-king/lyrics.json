@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He is not gone…"
+   }
+  ],
+  "sung": "He is not gone…"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He only sleeps…"
+   }
+  ],
+  "sung": "He only sleeps…"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In every tale the fire still lingers"
+   }
+  ],
+  "sung": "In every tale the fire still lingers"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In every song his name remains"
+   }
+  ],
+  "sung": "In every song his name remains"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Though time has buried crown and kingdom"
+   }
+  ],
+  "sung": "Though time has buried crown and kingdom"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The echo moves through mortal veins"
+   }
+  ],
+  "sung": "The echo moves through mortal veins"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The sword once drawn, the oath once spoken"
+   }
+  ],
+  "sung": "The sword once drawn, the oath once spoken"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Still lives beyond the fall of stone"
+   }
+  ],
+  "sung": "Still lives beyond the fall of stone"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what was built in truth and honor"
+   }
+  ],
+  "sung": "For what was built in truth and honor"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Can never truly stand alone"
+   }
+  ],
+  "sung": "Can never truly stand alone"
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond the veil"
+   }
+  ],
+  "sung": "Beyond the veil"
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond the years"
+   }
+  ],
+  "sung": "Beyond the years"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king will rise"
+   }
+  ],
+  "sung": "The once and future king will rise"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond the edge of time and skies"
+   }
+  ],
+  "sung": "Beyond the edge of time and skies"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king remains"
+   }
+  ],
+  "sung": "The once and future king remains"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Unbound by death, untouched by chains"
+   }
+  ],
+  "sung": "Unbound by death, untouched by chains"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "When darkness falls and hope is thin"
+   }
+  ],
+  "sung": "When darkness falls and hope is thin"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The sleeping crown will wake again"
+   }
+  ],
+  "sung": "The sleeping crown will wake again"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king shall stand"
+   }
+  ],
+  "sung": "The once and future king shall stand"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "When fate returns to claim the land"
+   }
+  ],
+  "sung": "When fate returns to claim the land"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In whispered winds across the mountains"
+   }
+  ],
+  "sung": "In whispered winds across the mountains"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In silent lakes where shadows lie"
+   }
+  ],
+  "sung": "In silent lakes where shadows lie"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In every heart that seeks for justice"
+   }
+  ],
+  "sung": "In every heart that seeks for justice"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "His unseen presence passes by"
+   }
+  ],
+  "sung": "His unseen presence passes by"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not just a man, not just a ruler"
+   }
+  ],
+  "sung": "Not just a man, not just a ruler"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But something more the world became"
+   }
+  ],
+  "sung": "But something more the world became"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A symbol carved in myth eternal"
+   }
+  ],
+  "sung": "A symbol carved in myth eternal"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A truth that outlives any name"
+   }
+  ],
+  "sung": "A truth that outlives any name"
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end, no grave"
+   }
+  ],
+  "sung": "No end, no grave"
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No final rest"
+   }
+  ],
+  "sung": "No final rest"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king will rise"
+   }
+  ],
+  "sung": "The once and future king will rise"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond the edge of time and skies"
+   }
+  ],
+  "sung": "Beyond the edge of time and skies"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king remains"
+   }
+  ],
+  "sung": "The once and future king remains"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Unbound by death, untouched by chains"
+   }
+  ],
+  "sung": "Unbound by death, untouched by chains"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "When darkness falls and hope is thin"
+   }
+  ],
+  "sung": "When darkness falls and hope is thin"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The sleeping crown will wake again"
+   }
+  ],
+  "sung": "The sleeping crown will wake again"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king shall stand"
+   }
+  ],
+  "sung": "The once and future king shall stand"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "When fate returns to claim the land"
+   }
+  ],
+  "sung": "When fate returns to claim the land"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "If ever kingdoms fall to shadow"
+   }
+  ],
+  "sung": "If ever kingdoms fall to shadow"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "If ever truth is lost to fear"
+   }
+  ],
+  "sung": "If ever truth is lost to fear"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The blade will call, the crown awaken"
+   }
+  ],
+  "sung": "The blade will call, the crown awaken"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And he will rise once more from here"
+   }
+  ],
+  "sung": "And he will rise once more from here"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not for glory, not for power"
+   }
+  ],
+  "sung": "Not for glory, not for power"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But for balance, for the light"
+   }
+  ],
+  "sung": "But for balance, for the light"
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "For the world that once was broken"
+   }
+  ],
+  "sung": "For the world that once was broken"
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Still remembers how to fight"
+   }
+  ],
+  "sung": "Still remembers how to fight"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He waits beyond the turning tide"
+   }
+  ],
+  "sung": "He waits beyond the turning tide"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where time and legend both collide"
+   }
+  ],
+  "sung": "Where time and legend both collide"
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king will rise"
+   }
+  ],
+  "sung": "The once and future king will rise"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "When hope returns to fading eyes"
+   }
+  ],
+  "sung": "When hope returns to fading eyes"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king shall reign"
+   }
+  ],
+  "sung": "The once and future king shall reign"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond all loss, beyond all pain"
+   }
+  ],
+  "sung": "Beyond all loss, beyond all pain"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In every age, in every land"
+   }
+  ],
+  "sung": "In every age, in every land"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The call will rise, the blade in hand"
+   }
+  ],
+  "sung": "The call will rise, the blade in hand"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The once and future king remains"
+   }
+  ],
+  "sung": "The once and future king remains"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Eternal through the shifting chains"
+   }
+  ],
+  "sung": "Eternal through the shifting chains"
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When the world calls…"
+   }
+  ],
+  "sung": "When the world calls…"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He will return…"
+   }
+  ],
+  "sung": "He will return…"
+ }
+]

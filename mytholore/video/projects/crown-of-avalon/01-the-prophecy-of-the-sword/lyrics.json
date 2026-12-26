@@ -1,0 +1,541 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In shadowed halls where silence breathes"
+   }
+  ],
+  "sung": "In shadowed halls where silence breathes"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Before the crown, before the king"
+   }
+  ],
+  "sung": "Before the crown, before the king"
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The threads of fate are softly drawn"
+   }
+  ],
+  "sung": "The threads of fate are softly drawn"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In a land divided, cold and worn"
+   }
+  ],
+  "sung": "In a land divided, cold and worn"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where broken banners line the dawn"
+   }
+  ],
+  "sung": "Where broken banners line the dawn"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No hand could heal the fractured throne"
+   }
+  ],
+  "sung": "No hand could heal the fractured throne"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice could claim what was not known"
+   }
+  ],
+  "sung": "No voice could claim what was not known"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet in the dark, a whisper grew"
+   }
+  ],
+  "sung": "Yet in the dark, a whisper grew"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Of one unseen, of blood yet true"
+   }
+  ],
+  "sung": "Of one unseen, of blood yet true"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A child unknown to crown or name"
+   }
+  ],
+  "sung": "A child unknown to crown or name"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But marked by fate, by fire, by flame"
+   }
+  ],
+  "sung": "But marked by fate, by fire, by flame"
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I see the future in the flame"
+   }
+  ],
+  "sung": "I see the future in the flame"
+ },
+ {
+  "id": 13,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A crown, a sword, a hidden name"
+   }
+  ],
+  "sung": "A crown, a sword, a hidden name"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Rise, O king not yet crowned"
+   }
+  ],
+  "sung": "Rise, O king not yet crowned"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From silent earth, from sacred ground"
+   }
+  ],
+  "sung": "From silent earth, from sacred ground"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The blade shall choose, the stone shall break"
+   }
+  ],
+  "sung": "The blade shall choose, the stone shall break"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The world shall tremble in your wake"
+   }
+  ],
+  "sung": "The world shall tremble in your wake"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Rise, O king the fates have sworn"
+   }
+  ],
+  "sung": "Rise, O king the fates have sworn"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From shadowed night to golden morn"
+   }
+  ],
+  "sung": "From shadowed night to golden morn"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The hand that draws the destined blade"
+   }
+  ],
+  "sung": "The hand that draws the destined blade"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Will forge a kingdom unafraid"
+   }
+  ],
+  "sung": "Will forge a kingdom unafraid"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No throne awaits his humble hand"
+   }
+  ],
+  "sung": "No throne awaits his humble hand"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No court that sees or understands"
+   }
+  ],
+  "sung": "No court that sees or understands"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A life unmarked by royal sign"
+   }
+  ],
+  "sung": "A life unmarked by royal sign"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet bound within the grand design"
+   }
+  ],
+  "sung": "Yet bound within the grand design"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The old king fades, the realm grows weak"
+   }
+  ],
+  "sung": "The old king fades, the realm grows weak"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The land itself begins to speak"
+   }
+  ],
+  "sung": "The land itself begins to speak"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Through wind and fire, through dream and scar"
+   }
+  ],
+  "sung": "Through wind and fire, through dream and scar"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It calls the one who knows not who they are"
+   }
+  ],
+  "sung": "It calls the one who knows not who they are"
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The wheel is turning, time will bend"
+   }
+  ],
+  "sung": "The wheel is turning, time will bend"
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The lost shall rise, the old shall end"
+   }
+  ],
+  "sung": "The lost shall rise, the old shall end"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Rise, O king not yet crowned"
+   }
+  ],
+  "sung": "Rise, O king not yet crowned"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From silent earth, from sacred ground"
+   }
+  ],
+  "sung": "From silent earth, from sacred ground"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The blade shall choose, the stone shall break"
+   }
+  ],
+  "sung": "The blade shall choose, the stone shall break"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The world shall tremble in your wake"
+   }
+  ],
+  "sung": "The world shall tremble in your wake"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Rise, O king the fates have sworn"
+   }
+  ],
+  "sung": "Rise, O king the fates have sworn"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "From shadowed night to golden morn"
+   }
+  ],
+  "sung": "From shadowed night to golden morn"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The hand that draws the destined blade"
+   }
+  ],
+  "sung": "The hand that draws the destined blade"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Will forge a kingdom unafraid"
+   }
+  ],
+  "sung": "Will forge a kingdom unafraid"
+ },
+ {
+  "id": 40,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Through Avalon’s mist I call your name"
+   }
+  ],
+  "sung": "Through Avalon’s mist I call your name"
+ },
+ {
+  "id": 41,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Though you do not yet know it"
+   }
+  ],
+  "sung": "Though you do not yet know it"
+ },
+ {
+  "id": 42,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Through time and blood, through loss and flame"
+   }
+  ],
+  "sung": "Through time and blood, through loss and flame"
+ },
+ {
+  "id": 43,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Your fate has long been woven"
+   }
+  ],
+  "sung": "Your fate has long been woven"
+ },
+ {
+  "id": 44,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Rise, O king, the hour is near"
+   }
+  ],
+  "sung": "Rise, O king, the hour is near"
+ },
+ {
+  "id": 45,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The land awaits, the path is clear"
+   }
+  ],
+  "sung": "The land awaits, the path is clear"
+ },
+ {
+  "id": 46,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The sword, the stone, the sacred sign"
+   }
+  ],
+  "sung": "The sword, the stone, the sacred sign"
+ },
+ {
+  "id": 47,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The crown was always yours by right divine"
+   }
+  ],
+  "sung": "The crown was always yours by right divine"
+ },
+ {
+  "id": 48,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Before the crown… before the throne…"
+   }
+  ],
+  "sung": "Before the crown… before the throne…"
+ },
+ {
+  "id": 49,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A king is born… unknown…"
+   }
+  ],
+  "sung": "A king is born… unknown…"
+ }
+]

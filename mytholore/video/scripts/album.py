@@ -1,12 +1,13 @@
 """Join finished songs into one album video.
-python scripts/album.py album <out.mp4>                        the whole album, with the joins in PLAN (one per pair of songs)
+python scripts/album.py album <out.mp4>                        the whole album, with the joins in PLANS (one per pair of songs)
+set ALBUM=crown-of-avalon to work on another album than Ashes of Albion
 python scripts/album.py sample <out.mp4> A:B:kind:T1:T2 ...    a short clip around each join, for listening (T2: "-" for one transition)
 kind: hard (a short pause after the last hit), mid (the next song starts as the last one fades), soft (they overlap)"""
-import json, pathlib, subprocess, sys, wave
+import json, os, pathlib, subprocess, sys, wave
 import cv2, numpy as np
 VIDEO = pathlib.Path("D:/Git/fiction/mytholore/video"); sys.path.insert(0, str(VIDEO / "scripts"))
 import transitions
-ALBUM = VIDEO / "projects/ashes-of-albion"; WORK = pathlib.Path(__file__).parent; PY = VIDEO / ".venv/Scripts/python.exe"
+ALBUM = VIDEO / "projects" / os.environ.get("ALBUM", "ashes-of-albion"); WORK = pathlib.Path(__file__).parent; PY = VIDEO / ".venv/Scripts/python.exe"
 FPS, W, H, D, B0, L_PREF, SR, TARGET = 24, 1920, 1080, 24, 12, 120, 48000, -14.0     # D: transition frames, B0: frames of the next song's fade-in skipped, L_PREF: card frames
 GAP = {"hard": 1.2, "mid": -.8, "soft": -2.5}      # seconds between the last sound of one song and the first of the next (minus: overlap)
 ROMAN = "I II III IV V VI VII VIII IX X XI XII".split()
@@ -82,8 +83,11 @@ def sample(dst, joins, pad=12):
         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", "-shortest", dst)
     print(dst)
 
-PLAN = [("mid", "crack", "-"), ("hard", "ashes", "flames"), ("hard", "snuff", "frost"), ("soft", "mist", "-"), ("mid", "shaft", "-"), ("mid", "gate", "-"),
-        ("hard", "shroud", "charge"), ("hard", "ashes", "rack"), ("hard", "shroud", "banner"), ("hard", "snuff", "mist"), ("soft", "ashes", "-")]
+PLANS = {"ashes-of-albion": [("mid", "crack", "-"), ("hard", "ashes", "flames"), ("hard", "snuff", "frost"), ("soft", "mist", "-"), ("mid", "shaft", "-"), ("mid", "gate", "-"),
+        ("hard", "shroud", "charge"), ("hard", "ashes", "rack"), ("hard", "shroud", "banner"), ("hard", "snuff", "mist"), ("soft", "ashes", "-")],
+         "crown-of-avalon": [("hard", "shade", "frost"), ("mid", "shaft", "-"), ("hard", "shade", "flames"), ("hard", "snuff", "shaft"), ("soft", "mist", "-"),
+        ("hard", "ripple", "flames"), ("hard", "snuff", "shade"), ("mid", "crack", "mist"), ("hard", "ashes", "charge"), ("mid", "mist", "-"), ("soft", "shaft", "-")]}
+PLAN = PLANS[ALBUM.name]
 def album(dst):
     dst = pathlib.Path(dst).resolve(); parts = dst.parent / "parts"; parts.mkdir(parents=True, exist_ok=True); ns = sorted(songs)
     js = [plan(a, b, k) | {"T": (t1, t2)} for (a, b), (k, t1, t2) in zip(zip(ns, ns[1:]), PLAN)]
@@ -112,6 +116,10 @@ def album(dst):
         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", dst)
     marks = [0.0] + [(start[i + 1] / FPS + j["sb"]) for i, j in enumerate(js)]
     (dst.parent / "chapters.json").write_text(json.dumps([{"song": songs[a].name, "start": round(t, 2)} for a, t in zip(ns, marks)], indent=1))
+    def srt(t): ms = round(t * 1000); return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+    cards = [(start[i] / FPS + c["start"], start[i] / FPS + c["end"], " ".join(q["text"] for q in c["parts"]).replace("\n", " "))
+             for i, a in enumerate(ns) for c in json.loads((songs[a] / "timing.json").read_text(encoding="utf-8"))]
+    (dst.parent / "captions.srt").write_text("\n".join(f"{k}\n{srt(t0)} --> {srt(t1)}\n{x}\n" for k, (t0, t1, x) in enumerate(cards, 1)), encoding="utf-8")
     print(dst, total, "frames", flush=True)
 
 if __name__ == "__main__" and sys.argv[1] == "sample":

@@ -1,0 +1,651 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond the veil… beyond the shore…"
+   }
+  ],
+  "sung": "Beyond the veil… beyond the shore…"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where time is still… forevermore…"
+   }
+  ],
+  "sung": "Where time is still… forevermore…"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In the mist where worlds lie hidden"
+   }
+  ],
+  "sung": "In the mist where worlds lie hidden"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Past the reach of mortal sight"
+   }
+  ],
+  "sung": "Past the reach of mortal sight"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "There’s a place where fate is woven"
+   }
+  ],
+  "sung": "There’s a place where fate is woven"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In the silence of the night"
+   }
+  ],
+  "sung": "In the silence of the night"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Waters still as glass and shadow"
+   }
+  ],
+  "sung": "Waters still as glass and shadow"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Hold the truths the world denies"
+   }
+  ],
+  "sung": "Hold the truths the world denies"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every ripple tells a story"
+   }
+  ],
+  "sung": "Every ripple tells a story"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every dream a hidden lie"
+   }
+  ],
+  "sung": "Every dream a hidden lie"
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A land untouched"
+   }
+  ],
+  "sung": "A land untouched"
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "By time or throne"
+   }
+  ],
+  "sung": "By time or throne"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon call your name"
+   }
+  ],
+  "sung": "Whispers of Avalon call your name"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through blood, through crown, through hidden flame"
+   }
+  ],
+  "sung": "Through blood, through crown, through hidden flame"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon softly bind"
+   }
+  ],
+  "sung": "Whispers of Avalon softly bind"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The threads of fate, the mortal mind"
+   }
+  ],
+  "sung": "The threads of fate, the mortal mind"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In silver mist the truth remains"
+   }
+  ],
+  "sung": "In silver mist the truth remains"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond the reach of earthly chains"
+   }
+  ],
+  "sung": "Beyond the reach of earthly chains"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon never fade"
+   }
+  ],
+  "sung": "Whispers of Avalon never fade"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In every choice… the price is paid"
+   }
+  ],
+  "sung": "In every choice… the price is paid"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "She walks the edge of worlds between them"
+   }
+  ],
+  "sung": "She walks the edge of worlds between them"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Born of shadow, born of light"
+   }
+  ],
+  "sung": "Born of shadow, born of light"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Morgan le Fay, keeper of the unseen"
+   }
+  ],
+  "sung": "Morgan le Fay, keeper of the unseen"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Watcher in the veiled twilight"
+   }
+  ],
+  "sung": "Watcher in the veiled twilight"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Neither foe nor faithful guardian"
+   }
+  ],
+  "sung": "Neither foe nor faithful guardian"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Neither bound nor truly free"
+   }
+  ],
+  "sung": "Neither bound nor truly free"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For her voice can shape the future"
+   }
+  ],
+  "sung": "For her voice can shape the future"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Or unmake what is to be"
+   }
+  ],
+  "sung": "Or unmake what is to be"
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A guiding hand"
+   }
+  ],
+  "sung": "A guiding hand"
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Or hidden blade"
+   }
+  ],
+  "sung": "Or hidden blade"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon call your name"
+   }
+  ],
+  "sung": "Whispers of Avalon call your name"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through blood, through crown, through hidden flame"
+   }
+  ],
+  "sung": "Through blood, through crown, through hidden flame"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon softly bind"
+   }
+  ],
+  "sung": "Whispers of Avalon softly bind"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The threads of fate, the mortal mind"
+   }
+  ],
+  "sung": "The threads of fate, the mortal mind"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In silver mist the truth remains"
+   }
+  ],
+  "sung": "In silver mist the truth remains"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond the reach of earthly chains"
+   }
+  ],
+  "sung": "Beyond the reach of earthly chains"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon never fade"
+   }
+  ],
+  "sung": "Whispers of Avalon never fade"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In every choice… the price is paid"
+   }
+  ],
+  "sung": "In every choice… the price is paid"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In the dreams of kings and queens"
+   }
+  ],
+  "sung": "In the dreams of kings and queens"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In the hearts that dare to stray"
+   }
+  ],
+  "sung": "In the hearts that dare to stray"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In the silence of the water"
+   }
+  ],
+  "sung": "In the silence of the water"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "She is never far away"
+   }
+  ],
+  "sung": "She is never far away"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For the world of men is fragile"
+   }
+  ],
+  "sung": "For the world of men is fragile"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Built on hope and fragile trust"
+   }
+  ],
+  "sung": "Built on hope and fragile trust"
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But beneath it flows a current"
+   }
+  ],
+  "sung": "But beneath it flows a current"
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That will turn it all to dust"
+   }
+  ],
+  "sung": "That will turn it all to dust"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The veil is thin"
+   }
+  ],
+  "sung": "The veil is thin"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The path is drawn"
+   }
+  ],
+  "sung": "The path is drawn"
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What sleeps in mist"
+   }
+  ],
+  "sung": "What sleeps in mist"
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Will soon be born"
+   }
+  ],
+  "sung": "Will soon be born"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon shape the end"
+   }
+  ],
+  "sung": "Whispers of Avalon shape the end"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Where love and ruin intertwine and bend"
+   }
+  ],
+  "sung": "Where love and ruin intertwine and bend"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon softly guide"
+   }
+  ],
+  "sung": "Whispers of Avalon softly guide"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of kings, the turning tide"
+   }
+  ],
+  "sung": "The fall of kings, the turning tide"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In silver mist the truth remains"
+   }
+  ],
+  "sung": "In silver mist the truth remains"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No crown escapes, no soul unchained"
+   }
+  ],
+  "sung": "No crown escapes, no soul unchained"
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Whispers of Avalon never fade"
+   }
+  ],
+  "sung": "Whispers of Avalon never fade"
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "For every light… must meet the shade"
+   }
+  ],
+  "sung": "For every light… must meet the shade"
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond the veil… she waits… she sees…"
+   }
+  ],
+  "sung": "Beyond the veil… she waits… she sees…"
+ }
+]

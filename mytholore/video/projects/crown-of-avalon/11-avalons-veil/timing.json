@@ -1,0 +1,1282 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Lay him down…"
+   }
+  ],
+  "sung": "Lay him down…",
+  "start": 5.94,
+  "end": 7.52,
+  "words": [
+   5.94,
+   6.42,
+   7.02
+  ],
+  "p": 0.22
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where the mist remembers…"
+   }
+  ],
+  "sung": "Where the mist remembers…",
+  "start": 11.54,
+  "end": 16.08,
+  "words": [
+   11.54,
+   11.9,
+   12.42,
+   14.12
+  ],
+  "p": 0.45
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The battle fades to distant echoes"
+   }
+  ],
+  "sung": "The battle fades to distant echoes",
+  "start": 30.02,
+  "end": 33.08,
+  "words": [
+   30.02,
+   30.02,
+   30.58,
+   31.2,
+   31.6,
+   32.24
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The steel grows cold within my hand"
+   }
+  ],
+  "sung": "The steel grows cold within my hand",
+  "start": 33.08,
+  "end": 36.12,
+  "words": [
+   33.08,
+   33.12,
+   33.48,
+   33.82,
+   34.28,
+   34.7,
+   35.32
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What once was mine now slips to silence"
+   }
+  ],
+  "sung": "What once was mine now slips to silence",
+  "start": 36.12,
+  "end": 38.92,
+  "words": [
+   36.12,
+   36.18,
+   36.5,
+   36.76,
+   37.2,
+   37.52,
+   37.96,
+   38.2
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Like grains of time across the sand"
+   }
+  ],
+  "sung": "Like grains of time across the sand",
+  "start": 38.92,
+  "end": 42.26,
+  "words": [
+   38.92,
+   39.16,
+   39.56,
+   39.74,
+   40.28,
+   40.9,
+   41.3
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The crown I bore, the world I carried"
+   }
+  ],
+  "sung": "The crown I bore, the world I carried",
+  "start": 42.26,
+  "end": 45.04,
+  "words": [
+   42.26,
+   42.26,
+   42.54,
+   42.94,
+   43.44,
+   43.58,
+   43.9,
+   44.28
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Now drifts beyond my failing sight"
+   }
+  ],
+  "sung": "Now drifts beyond my failing sight",
+  "start": 45.04,
+  "end": 48.06,
+  "words": [
+   45.04,
+   45.16,
+   45.5,
+   46.06,
+   46.42,
+   47.06
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For every king must face the ending"
+   }
+  ],
+  "sung": "For every king must face the ending",
+  "start": 48.06,
+  "end": 51.3,
+  "words": [
+   48.06,
+   48.28,
+   48.64,
+   49.06,
+   49.46,
+   50.1,
+   50.38
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And walk alone into the night"
+   }
+  ],
+  "sung": "And walk alone into the night",
+  "start": 51.3,
+  "end": 55.38,
+  "words": [
+   51.3,
+   51.3,
+   51.58,
+   52.34,
+   53.04,
+   54.1
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not death… but sleep"
+   }
+  ],
+  "sung": "Not death… but sleep",
+  "start": 55.38,
+  "end": 58.22,
+  "words": [
+   55.38,
+   55.56,
+   56.88,
+   57.04
+  ],
+  "p": 0.52
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not end… but veil"
+   }
+  ],
+  "sung": "Not end… but veil",
+  "start": 58.6,
+  "end": 61.3,
+  "words": [
+   58.6,
+   58.76,
+   59.66,
+   60.08
+  ],
+  "p": 0.5
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil he fades away"
+   }
+  ],
+  "sung": "Through Avalon’s veil he fades away",
+  "start": 62.86,
+  "end": 66.02,
+  "words": [
+   62.86,
+   63.12,
+   63.98,
+   64.26,
+   64.62,
+   65.04
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond the reach of mortal day"
+   }
+  ],
+  "sung": "Beyond the reach of mortal day",
+  "start": 66.02,
+  "end": 68.92,
+  "words": [
+   66.02,
+   66.4,
+   66.88,
+   67.18,
+   67.7,
+   68.18
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil the king is borne"
+   }
+  ],
+  "sung": "Through Avalon’s veil the king is borne",
+  "start": 68.92,
+  "end": 71.9,
+  "words": [
+   68.92,
+   69.14,
+   69.98,
+   70.24,
+   70.64,
+   71.04,
+   71.44
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Not lost to time, but reborn"
+   }
+  ],
+  "sung": "Not lost to time, but reborn",
+  "start": 71.9,
+  "end": 75.02,
+  "words": [
+   71.9,
+   72.08,
+   72.52,
+   72.82,
+   73.72,
+   73.98
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In silver mist where shadows rest"
+   }
+  ],
+  "sung": "In silver mist where shadows rest",
+  "start": 75.02,
+  "end": 78.04,
+  "words": [
+   75.02,
+   75.26,
+   75.68,
+   76.08,
+   76.48,
+   77.1
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The wounded king is laid to rest"
+   }
+  ],
+  "sung": "The wounded king is laid to rest",
+  "start": 78.04,
+  "end": 80.9,
+  "words": [
+   78.04,
+   78.28,
+   78.64,
+   79.2,
+   79.52,
+   79.8,
+   80.26
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil the truth remains"
+   }
+  ],
+  "sung": "Through Avalon’s veil the truth remains",
+  "start": 80.9,
+  "end": 84.24,
+  "words": [
+   80.9,
+   81.26,
+   82.02,
+   82.26,
+   82.64,
+   82.94
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A soul unbound by earthly chains"
+   }
+  ],
+  "sung": "A soul unbound by earthly chains",
+  "start": 84.24,
+  "end": 88.08,
+  "words": [
+   84.24,
+   84.26,
+   84.6,
+   85.28,
+   85.78,
+   86.68
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Upon the water still and endless"
+   }
+  ],
+  "sung": "Upon the water still and endless",
+  "start": 99.09,
+  "end": 102.13,
+  "words": [
+   99.09,
+   99.39,
+   99.89,
+   100.29,
+   100.89,
+   101.31
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A silent vessel drifts in light"
+   }
+  ],
+  "sung": "A silent vessel drifts in light",
+  "start": 102.13,
+  "end": 105.03,
+  "words": [
+   102.13,
+   102.27,
+   102.65,
+   103.39,
+   103.81,
+   104.25
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where hands unseen now guide the fallen"
+   }
+  ],
+  "sung": "Where hands unseen now guide the fallen",
+  "start": 105.03,
+  "end": 108.09,
+  "words": [
+   105.03,
+   105.19,
+   105.61,
+   106.19,
+   106.61,
+   107.05,
+   107.23
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Into the realm beyond all sight"
+   }
+  ],
+  "sung": "Into the realm beyond all sight",
+  "start": 108.09,
+  "end": 110.95,
+  "words": [
+   108.09,
+   108.35,
+   108.89,
+   109.25,
+   109.87,
+   110.39
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There waits the isle of hidden healing"
+   }
+  ],
+  "sung": "There waits the isle of hidden healing",
+  "start": 110.95,
+  "end": 113.93,
+  "words": [
+   110.95,
+   111.15,
+   111.49,
+   111.93,
+   112.37,
+   112.73,
+   113.09
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where time dissolves and wounds grow still"
+   }
+  ],
+  "sung": "Where time dissolves and wounds grow still",
+  "start": 113.93,
+  "end": 117.03,
+  "words": [
+   113.93,
+   114.15,
+   114.49,
+   115.25,
+   115.53,
+   115.79,
+   116.19
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where kings are not defined by crowns"
+   }
+  ],
+  "sung": "Where kings are not defined by crowns",
+  "start": 117.03,
+  "end": 119.85,
+  "words": [
+   117.03,
+   117.19,
+   117.55,
+   117.85,
+   118.21,
+   118.79,
+   119.11
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But by the strength of their will"
+   }
+  ],
+  "sung": "But by the strength of their will",
+  "start": 119.85,
+  "end": 124.29,
+  "words": [
+   119.85,
+   120.07,
+   120.81,
+   121.47,
+   122.17,
+   122.77,
+   123.15
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The blade is lowered"
+   }
+  ],
+  "sung": "The blade is lowered",
+  "start": 124.34,
+  "end": 127.52,
+  "words": [
+   124.34,
+   124.64,
+   125.34,
+   126.08
+  ],
+  "p": 0.45
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The war is done"
+   }
+  ],
+  "sung": "The war is done",
+  "start": 127.64,
+  "end": 130.06,
+  "words": [
+   127.64,
+   127.74,
+   128.34,
+   129.06
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil he fades away"
+   }
+  ],
+  "sung": "Through Avalon’s veil he fades away",
+  "start": 132.24,
+  "end": 135.06,
+  "words": [
+   132.24,
+   132.24,
+   133.04,
+   133.26,
+   133.58,
+   134.04
+  ],
+  "p": 0.44
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond the reach of mortal day"
+   }
+  ],
+  "sung": "Beyond the reach of mortal day",
+  "start": 135.06,
+  "end": 137.92,
+  "words": [
+   135.06,
+   135.44,
+   135.86,
+   136.16,
+   136.74,
+   137.16
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil the king is borne"
+   }
+  ],
+  "sung": "Through Avalon’s veil the king is borne",
+  "start": 137.92,
+  "end": 140.88,
+  "words": [
+   137.92,
+   138.22,
+   139.02,
+   139.26,
+   139.62,
+   140.02,
+   140.44
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Not lost to time, but reborn"
+   }
+  ],
+  "sung": "Not lost to time, but reborn",
+  "start": 140.88,
+  "end": 143.98,
+  "words": [
+   140.88,
+   141.08,
+   141.5,
+   141.84,
+   142.74,
+   142.96
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In silver mist where shadows rest"
+   }
+  ],
+  "sung": "In silver mist where shadows rest",
+  "start": 143.98,
+  "end": 147.06,
+  "words": [
+   143.98,
+   144.22,
+   144.68,
+   145.08,
+   145.56,
+   146.08
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The wounded king is laid to rest"
+   }
+  ],
+  "sung": "The wounded king is laid to rest",
+  "start": 147.06,
+  "end": 149.92,
+  "words": [
+   147.06,
+   147.26,
+   147.6,
+   148.22,
+   148.52,
+   148.8,
+   149.28
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil the truth remains"
+   }
+  ],
+  "sung": "Through Avalon’s veil the truth remains",
+  "start": 149.92,
+  "end": 153.22,
+  "words": [
+   149.92,
+   150.28,
+   151.04,
+   151.28,
+   151.62,
+   152.0
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A soul unbound by earthly chains"
+   }
+  ],
+  "sung": "A soul unbound by earthly chains",
+  "start": 153.24,
+  "end": 157.06,
+  "words": [
+   153.24,
+   153.28,
+   153.62,
+   154.26,
+   154.7,
+   155.54
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And those who watched the final passing"
+   }
+  ],
+  "sung": "And those who watched the final passing",
+  "start": 162.02,
+  "end": 165.18,
+  "words": [
+   162.02,
+   162.08,
+   162.52,
+   162.9,
+   163.28,
+   163.54,
+   164.14
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Speak in whispers, soft and low"
+   }
+  ],
+  "sung": "Speak in whispers, soft and low",
+  "start": 165.18,
+  "end": 168.02,
+  "words": [
+   165.18,
+   165.46,
+   165.82,
+   166.82,
+   167.1,
+   167.4
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That he is gone… yet not forever"
+   }
+  ],
+  "sung": "That he is gone… yet not forever",
+  "start": 168.02,
+  "end": 171.04,
+  "words": [
+   168.02,
+   168.16,
+   168.48,
+   168.82,
+   169.46,
+   169.56,
+   170.0
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That he may rise when needed most"
+   }
+  ],
+  "sung": "That he may rise when needed most",
+  "start": 171.04,
+  "end": 174.06,
+  "words": [
+   171.04,
+   171.22,
+   171.44,
+   171.7,
+   172.24,
+   172.62,
+   173.26
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For in the space between the worlds"
+   }
+  ],
+  "sung": "For in the space between the worlds",
+  "start": 174.06,
+  "end": 177.08,
+  "words": [
+   174.06,
+   174.26,
+   174.54,
+   174.7,
+   175.18,
+   175.82,
+   176.3
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where myth and memory intertwine"
+   }
+  ],
+  "sung": "Where myth and memory intertwine",
+  "start": 177.08,
+  "end": 180.06,
+  "words": [
+   177.08,
+   177.18,
+   177.5,
+   177.86,
+   178.4
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The once and future king is waiting"
+   }
+  ],
+  "sung": "The once and future king is waiting",
+  "start": 180.06,
+  "end": 183.1,
+  "words": [
+   180.06,
+   180.24,
+   180.54,
+   180.82,
+   181.48,
+   181.9,
+   182.2
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond the edge of mortal time"
+   }
+  ],
+  "sung": "Beyond the edge of mortal time",
+  "start": 183.1,
+  "end": 186.56,
+  "words": [
+   183.1,
+   183.48,
+   183.94,
+   184.34,
+   184.74,
+   185.26
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Sleep, O king beneath the veil"
+   }
+  ],
+  "sung": "Sleep, O king beneath the veil",
+  "start": 186.92,
+  "end": 191.52,
+  "words": [
+   186.92,
+   187.42,
+   187.7,
+   188.36,
+   189.46,
+   190.72
+  ],
+  "p": 0.6
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where no crown can ever fail"
+   }
+  ],
+  "sung": "Where no crown can ever fail",
+  "start": 191.52,
+  "end": 197.72,
+  "words": [
+   191.52,
+   192.16,
+   192.78,
+   194.32,
+   195.24,
+   196.52
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil he fades from sight"
+   }
+  ],
+  "sung": "Through Avalon’s veil he fades from sight",
+  "start": 198.26,
+  "end": 201.06,
+  "words": [
+   198.26,
+   198.26,
+   199.0,
+   199.24,
+   199.64,
+   199.96,
+   200.32
+  ],
+  "p": 0.52
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Carried beyond the edge of night"
+   }
+  ],
+  "sung": "Carried beyond the edge of night",
+  "start": 201.06,
+  "end": 203.92,
+  "words": [
+   201.06,
+   201.54,
+   202.18,
+   202.6,
+   203.08,
+   203.38
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil the legend grows"
+   }
+  ],
+  "sung": "Through Avalon’s veil the legend grows",
+  "start": 203.92,
+  "end": 206.94,
+  "words": [
+   203.92,
+   204.2,
+   204.94,
+   205.24,
+   205.68,
+   206.22
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In every heart the memory flows"
+   }
+  ],
+  "sung": "In every heart the memory flows",
+  "start": 206.94,
+  "end": 209.7,
+  "words": [
+   206.94,
+   207.28,
+   207.7,
+   208.28,
+   208.66,
+   209.2
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In silver mist his spirit remains"
+   }
+  ],
+  "sung": "In silver mist his spirit remains",
+  "start": 209.7,
+  "end": 213.08,
+  "words": [
+   209.7,
+   210.18,
+   210.66,
+   211.1,
+   211.44,
+   211.98
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Beyond all loss, beyond all pain"
+   }
+  ],
+  "sung": "Beyond all loss, beyond all pain",
+  "start": 213.08,
+  "end": 215.98,
+  "words": [
+   213.08,
+   213.5,
+   213.94,
+   214.44,
+   214.72,
+   215.4
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Through Avalon’s veil the king will stay"
+   }
+  ],
+  "sung": "Through Avalon’s veil the king will stay",
+  "start": 215.98,
+  "end": 219.14,
+  "words": [
+   215.98,
+   216.24,
+   217.02,
+   217.28,
+   217.66,
+   218.04,
+   218.34
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Until the world calls him one day"
+   }
+  ],
+  "sung": "Until the world calls him one day",
+  "start": 219.14,
+  "end": 223.16,
+  "words": [
+   219.14,
+   219.42,
+   219.82,
+   220.22,
+   220.68,
+   221.42,
+   221.98
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In mist and silence…"
+   }
+  ],
+  "sung": "In mist and silence…",
+  "start": 229.56,
+  "end": 233.02,
+  "words": [
+   229.56,
+   229.68,
+   230.54,
+   232.36
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He waits…"
+   }
+  ],
+  "sung": "He waits…",
+  "start": 233.02,
+  "end": 237.46,
+  "words": [
+   233.02,
+   237.1
+  ],
+  "p": 0.34
+ }
+]

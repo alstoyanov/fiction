@@ -1,0 +1,1302 @@
+[
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They dress me in the silk of kingdoms"
+   }
+  ],
+  "sung": "They dress me in the silk of kingdoms",
+  "start": 32.5,
+  "end": 36.12,
+  "words": [
+   32.5,
+   32.64,
+   33.04,
+   33.44,
+   34.0,
+   34.46,
+   34.84,
+   35.16
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They place the crown upon my head"
+   }
+  ],
+  "sung": "They place the crown upon my head",
+  "start": 36.66,
+  "end": 39.5,
+  "words": [
+   36.66,
+   36.72,
+   37.04,
+   37.32,
+   37.66,
+   38.14,
+   38.6
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "They speak of love as if it’s simple"
+   }
+  ],
+  "sung": "They speak of love as if it’s simple",
+  "start": 40.06,
+  "end": 43.02,
+  "words": [
+   40.06,
+   40.24,
+   40.52,
+   40.84,
+   41.36,
+   41.68,
+   41.92,
+   42.28
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A path already set and led"
+   }
+  ],
+  "sung": "A path already set and led",
+  "start": 43.88,
+  "end": 46.3,
+  "words": [
+   43.88,
+   43.98,
+   44.3,
+   44.92,
+   45.46,
+   45.84
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The court it sings of endless beauty"
+   }
+  ],
+  "sung": "The court it sings of endless beauty",
+  "start": 47.28,
+  "end": 50.34,
+  "words": [
+   47.28,
+   47.52,
+   47.78,
+   48.06,
+   48.46,
+   48.88,
+   49.34
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Of perfect lives and noble flame"
+   }
+  ],
+  "sung": "Of perfect lives and noble flame",
+  "start": 50.34,
+  "end": 53.78,
+  "words": [
+   50.34,
+   50.64,
+   51.08,
+   51.82,
+   52.12,
+   52.62
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But none can hear the quiet longing"
+   }
+  ],
+  "sung": "But none can hear the quiet longing",
+  "start": 53.82,
+  "end": 57.46,
+  "words": [
+   53.82,
+   54.1,
+   54.46,
+   54.78,
+   55.36,
+   55.66,
+   56.22
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 12,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That hides behind a royal name"
+   }
+  ],
+  "sung": "That hides behind a royal name",
+  "start": 57.58,
+  "end": 60.94,
+  "words": [
+   57.58,
+   57.72,
+   58.28,
+   59.2,
+   59.62,
+   59.92
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 13,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A queen of light, a heart confined"
+   }
+  ],
+  "sung": "A queen of light, a heart confined",
+  "start": 61.3,
+  "end": 66.66,
+  "words": [
+   61.3,
+   61.3,
+   61.98,
+   62.92,
+   64.1,
+   64.12,
+   64.42
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 14,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A truth no throne can bind"
+   }
+  ],
+  "sung": "A truth no throne can bind",
+  "start": 68.0,
+  "end": 73.08,
+  "words": [
+   68.0,
+   68.42,
+   69.16,
+   70.0,
+   70.9,
+   71.92
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In Camelot where roses bloom"
+   }
+  ],
+  "sung": "In Camelot where roses bloom",
+  "start": 75.58,
+  "end": 79.06,
+  "words": [
+   75.58,
+   75.58,
+   76.7,
+   77.32,
+   77.86
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Lies a heart that dares not move"
+   }
+  ],
+  "sung": "Lies a heart that dares not move",
+  "start": 79.6,
+  "end": 82.56,
+  "words": [
+   79.6,
+   79.64,
+   80.08,
+   80.44,
+   80.92,
+   81.26,
+   81.62
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In Camelot where songs are sung"
+   }
+  ],
+  "sung": "In Camelot where songs are sung",
+  "start": 82.56,
+  "end": 86.18,
+  "words": [
+   82.56,
+   82.78,
+   84.02,
+   84.4,
+   85.02,
+   85.28
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A silent war has just begun"
+   }
+  ],
+  "sung": "A silent war has just begun",
+  "start": 86.18,
+  "end": 89.64,
+  "words": [
+   86.18,
+   86.36,
+   86.96,
+   87.62,
+   88.06,
+   88.46
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the crown and what is true"
+   }
+  ],
+  "sung": "Between the crown and what is true",
+  "start": 89.64,
+  "end": 93.2,
+  "words": [
+   89.64,
+   90.18,
+   90.74,
+   91.28,
+   91.76,
+   92.02,
+   92.32
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the vow and something new"
+   }
+  ],
+  "sung": "Between the vow and something new",
+  "start": 93.2,
+  "end": 96.8,
+  "words": [
+   93.2,
+   93.9,
+   94.38,
+   94.84,
+   95.26,
+   95.8
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In golden halls she stands alone"
+   }
+  ],
+  "sung": "In golden halls she stands alone",
+  "start": 96.8,
+  "end": 100.62,
+  "words": [
+   96.8,
+   97.22,
+   97.76,
+   98.28,
+   98.64,
+   99.36
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 22,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A queen upon a fragile throne"
+   }
+  ],
+  "sung": "A queen upon a fragile throne",
+  "start": 100.62,
+  "end": 105.74,
+  "words": [
+   100.62,
+   100.7,
+   101.48,
+   103.64,
+   104.06,
+   104.7
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He is the king, the land’s salvation"
+   }
+  ],
+  "sung": "He is the king, the land’s salvation",
+  "start": 111.32,
+  "end": 114.94,
+  "words": [
+   111.32,
+   111.32,
+   111.84,
+   112.16,
+   113.16,
+   113.38,
+   113.86
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A man of honor, forged in fire"
+   }
+  ],
+  "sung": "A man of honor, forged in fire",
+  "start": 115.04,
+  "end": 118.34,
+  "words": [
+   115.04,
+   115.08,
+   115.52,
+   115.86,
+   116.86,
+   117.2,
+   117.44
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet something in the space between us"
+   }
+  ],
+  "sung": "Yet something in the space between us",
+  "start": 118.34,
+  "end": 122.6,
+  "words": [
+   118.34,
+   118.54,
+   119.2,
+   119.74,
+   120.08,
+   120.7,
+   121.28
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Feels untouched by true desire"
+   }
+  ],
+  "sung": "Feels untouched by true desire",
+  "start": 122.7,
+  "end": 125.68,
+  "words": [
+   122.7,
+   123.06,
+   123.68,
+   124.06,
+   124.5
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And in the court where knights are shining"
+   }
+  ],
+  "sung": "And in the court where knights are shining",
+  "start": 126.06,
+  "end": 129.28,
+  "words": [
+   126.06,
+   126.3,
+   126.46,
+   126.78,
+   127.26,
+   127.6,
+   128.02,
+   128.32
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where legends breathe and stories grow"
+   }
+  ],
+  "sung": "Where legends breathe and stories grow",
+  "start": 129.54,
+  "end": 132.78,
+  "words": [
+   129.54,
+   129.82,
+   130.34,
+   130.86,
+   131.26,
+   131.84
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "There walks a soul I should not follow"
+   }
+  ],
+  "sung": "There walks a soul I should not follow",
+  "start": 132.78,
+  "end": 136.4,
+  "words": [
+   132.78,
+   132.92,
+   133.38,
+   133.7,
+   134.22,
+   134.5,
+   134.92,
+   135.24
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 30,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A flame I fear… yet come to know"
+   }
+  ],
+  "sung": "A flame I fear… yet come to know",
+  "start": 136.66,
+  "end": 139.9,
+  "words": [
+   136.66,
+   136.68,
+   136.86,
+   137.14,
+   138.02,
+   138.14,
+   138.66,
+   138.98
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A glance, a spark, a hidden line"
+   }
+  ],
+  "sung": "A glance, a spark, a hidden line",
+  "start": 139.9,
+  "end": 146.76,
+  "words": [
+   139.9,
+   139.9,
+   141.66,
+   141.66,
+   142.88,
+   142.88,
+   143.34
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 32,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where fate and sin align"
+   }
+  ],
+  "sung": "Where fate and sin align",
+  "start": 146.76,
+  "end": 153.7,
+  "words": [
+   146.76,
+   147.1,
+   148.58,
+   150.26,
+   150.64
+  ],
+  "p": 0.34
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In Camelot where roses bloom"
+   }
+  ],
+  "sung": "In Camelot where roses bloom",
+  "start": 154.44,
+  "end": 157.94,
+  "words": [
+   154.44,
+   154.44,
+   155.64,
+   156.12,
+   156.72
+  ],
+  "p": 0.47
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Lies a heart that dares not move"
+   }
+  ],
+  "sung": "Lies a heart that dares not move",
+  "start": 158.1,
+  "end": 161.2,
+  "words": [
+   158.1,
+   158.48,
+   158.82,
+   159.3,
+   159.8,
+   160.1,
+   160.44
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In Camelot where songs are sung"
+   }
+  ],
+  "sung": "In Camelot where songs are sung",
+  "start": 161.2,
+  "end": 164.98,
+  "words": [
+   161.2,
+   161.7,
+   162.84,
+   163.22,
+   163.8,
+   164.18
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A silent war has just begun"
+   }
+  ],
+  "sung": "A silent war has just begun",
+  "start": 164.98,
+  "end": 168.34,
+  "words": [
+   164.98,
+   165.26,
+   165.78,
+   166.42,
+   166.8,
+   167.22
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the crown and what is true"
+   }
+  ],
+  "sung": "Between the crown and what is true",
+  "start": 168.38,
+  "end": 171.98,
+  "words": [
+   168.38,
+   168.7,
+   169.52,
+   170.06,
+   170.52,
+   170.86,
+   171.18
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the vow and something new"
+   }
+  ],
+  "sung": "Between the vow and something new",
+  "start": 171.98,
+  "end": 175.58,
+  "words": [
+   171.98,
+   172.64,
+   173.14,
+   173.66,
+   174.1,
+   174.56
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In golden halls she stands alone"
+   }
+  ],
+  "sung": "In golden halls she stands alone",
+  "start": 175.58,
+  "end": 179.4,
+  "words": [
+   175.58,
+   175.88,
+   176.58,
+   177.06,
+   177.44,
+   178.18
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 40,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A queen upon a fragile throne"
+   }
+  ],
+  "sung": "A queen upon a fragile throne",
+  "start": 179.4,
+  "end": 184.38,
+  "words": [
+   179.4,
+   179.54,
+   180.72,
+   182.46,
+   182.98,
+   183.58
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "If love is more than what is spoken"
+   }
+  ],
+  "sung": "If love is more than what is spoken",
+  "start": 211.61,
+  "end": 214.79,
+  "words": [
+   211.61,
+   211.75,
+   212.09,
+   212.31,
+   212.97,
+   213.53,
+   213.79,
+   213.99
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "If truth is more than what is seen"
+   }
+  ],
+  "sung": "If truth is more than what is seen",
+  "start": 215.63,
+  "end": 218.79,
+  "words": [
+   215.63,
+   215.71,
+   216.05,
+   216.33,
+   216.81,
+   217.05,
+   217.39,
+   217.77
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Then what am I beneath the title"
+   }
+  ],
+  "sung": "Then what am I beneath the title",
+  "start": 218.79,
+  "end": 222.17,
+  "words": [
+   218.79,
+   218.87,
+   219.23,
+   219.51,
+   220.21,
+   220.71,
+   221.21
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beneath the weight of being queen"
+   }
+  ],
+  "sung": "Beneath the weight of being queen",
+  "start": 222.67,
+  "end": 226.11,
+  "words": [
+   222.67,
+   223.07,
+   223.37,
+   223.85,
+   224.17,
+   224.65
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For every step within this palace"
+   }
+  ],
+  "sung": "For every step within this palace",
+  "start": 226.11,
+  "end": 229.47,
+  "words": [
+   226.11,
+   226.61,
+   226.97,
+   227.57,
+   228.05,
+   228.51
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Feels measured by a watching world"
+   }
+  ],
+  "sung": "Feels measured by a watching world",
+  "start": 230.05,
+  "end": 232.99,
+  "words": [
+   230.05,
+   230.35,
+   230.91,
+   231.31,
+   231.53,
+   231.97
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 47,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And every dream I try to silence"
+   }
+  ],
+  "sung": "And every dream I try to silence",
+  "start": 232.99,
+  "end": 236.33,
+  "words": [
+   232.99,
+   233.29,
+   233.77,
+   234.37,
+   234.81,
+   235.19,
+   235.55
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 48,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Still finds a way to come unfurled"
+   }
+  ],
+  "sung": "Still finds a way to come unfurled",
+  "start": 236.55,
+  "end": 240.05,
+  "words": [
+   236.55,
+   236.67,
+   237.29,
+   237.65,
+   238.03,
+   238.39,
+   238.93
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Am I the crown or am I the heart"
+   }
+  ],
+  "sung": "Am I the crown or am I the heart",
+  "start": 240.26,
+  "end": 243.4,
+  "words": [
+   240.26,
+   240.26,
+   240.76,
+   241.02,
+   241.66,
+   242.06,
+   242.34,
+   242.74,
+   242.9
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Am I the whole or just a part"
+   }
+  ],
+  "sung": "Am I the whole or just a part",
+  "start": 243.98,
+  "end": 247.42,
+  "words": [
+   243.98,
+   244.08,
+   244.46,
+   244.76,
+   245.34,
+   245.64,
+   246.12,
+   246.58
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Of something written long before"
+   }
+  ],
+  "sung": "Of something written long before",
+  "start": 247.42,
+  "end": 250.7,
+  "words": [
+   247.42,
+   247.42,
+   248.22,
+   248.84,
+   249.62
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 52,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A life I never chose at all"
+   }
+  ],
+  "sung": "A life I never chose at all",
+  "start": 251.24,
+  "end": 255.8,
+  "words": [
+   251.24,
+   251.24,
+   251.78,
+   252.26,
+   252.72,
+   254.12,
+   254.82
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In Camelot where roses bloom"
+   }
+  ],
+  "sung": "In Camelot where roses bloom",
+  "start": 269.49,
+  "end": 272.35,
+  "words": [
+   269.49,
+   269.49,
+   270.29,
+   270.75,
+   271.33
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The truth begins to slowly move"
+   }
+  ],
+  "sung": "The truth begins to slowly move",
+  "start": 272.35,
+  "end": 275.95,
+  "words": [
+   272.35,
+   272.49,
+   272.99,
+   273.83,
+   274.17,
+   274.87
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In Camelot where songs remain"
+   }
+  ],
+  "sung": "In Camelot where songs remain",
+  "start": 275.95,
+  "end": 279.59,
+  "words": [
+   275.95,
+   276.27,
+   277.37,
+   277.75,
+   278.43
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A quiet love will bring the pain"
+   }
+  ],
+  "sung": "A quiet love will bring the pain",
+  "start": 279.59,
+  "end": 283.07,
+  "words": [
+   279.59,
+   279.75,
+   280.23,
+   281.07,
+   281.51,
+   282.01,
+   282.37
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the crown and what must be"
+   }
+  ],
+  "sung": "Between the crown and what must be",
+  "start": 283.07,
+  "end": 286.51,
+  "words": [
+   283.07,
+   283.53,
+   284.19,
+   284.65,
+   285.03,
+   285.31,
+   285.69
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Between the heart and loyalty"
+   }
+  ],
+  "sung": "Between the heart and loyalty",
+  "start": 286.51,
+  "end": 289.93,
+  "words": [
+   286.51,
+   287.07,
+   287.79,
+   288.29,
+   288.59
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "In golden halls she stands alone"
+   }
+  ],
+  "sung": "In golden halls she stands alone",
+  "start": 290.57,
+  "end": 294.07,
+  "words": [
+   290.57,
+   290.71,
+   291.13,
+   291.73,
+   292.15,
+   292.83
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 60,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A queen… upon a breaking throne"
+   }
+  ],
+  "sung": "A queen… upon a breaking throne",
+  "start": 294.13,
+  "end": 299.97,
+  "words": [
+   294.13,
+   294.13,
+   297.05,
+   297.21,
+   297.89,
+   298.47
+  ],
+  "p": 0.6
+ },
+ {
+  "id": 61,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In silence grows…"
+   }
+  ],
+  "sung": "In silence grows…",
+  "start": 310.6,
+  "end": 317.4,
+  "words": [
+   310.6,
+   310.9,
+   315.88
+  ],
+  "p": 0.1
+ },
+ {
+  "id": 62,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What must not be…"
+   }
+  ],
+  "sung": "What must not be…",
+  "start": 317.4,
+  "end": 321.68,
+  "words": [
+   317.4,
+   318.2,
+   319.14,
+   319.86
+  ],
+  "p": 0.48
+ }
+]

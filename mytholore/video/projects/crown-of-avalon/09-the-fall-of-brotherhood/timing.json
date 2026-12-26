@@ -1,0 +1,1259 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What was sworn in fire…"
+   }
+  ],
+  "sung": "What was sworn in fire…",
+  "start": 6.54,
+  "end": 10.01,
+  "words": [
+   6.54,
+   6.7,
+   6.98,
+   7.84,
+   9.76
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Shall break in blood…"
+   }
+  ],
+  "sung": "Shall break in blood…",
+  "start": 12.6,
+  "end": 15.28,
+  "words": [
+   12.6,
+   12.82,
+   13.42,
+   13.94
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the hall where vows were spoken"
+   }
+  ],
+  "sung": "In the hall where vows were spoken",
+  "start": 48.13,
+  "end": 49.99,
+  "words": [
+   48.13,
+   48.13,
+   48.31,
+   48.61,
+   48.85,
+   49.27,
+   49.43
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now the silence cuts like steel"
+   }
+  ],
+  "sung": "Now the silence cuts like steel",
+  "start": 49.99,
+  "end": 53.05,
+  "words": [
+   49.99,
+   50.77,
+   51.01,
+   51.47,
+   51.81,
+   52.13
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Eyes once bound in trust and honor"
+   }
+  ],
+  "sung": "Eyes once bound in trust and honor",
+  "start": 53.05,
+  "end": 55.71,
+  "words": [
+   53.05,
+   53.27,
+   53.51,
+   53.95,
+   54.19,
+   54.57,
+   54.95
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Turn away what they must feel"
+   }
+  ],
+  "sung": "Turn away what they must feel",
+  "start": 55.71,
+  "end": 58.53,
+  "words": [
+   55.71,
+   55.89,
+   56.47,
+   56.87,
+   57.19,
+   57.47
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Whispers spread like unseen poison"
+   }
+  ],
+  "sung": "Whispers spread like unseen poison",
+  "start": 58.67,
+  "end": 61.23,
+  "words": [
+   58.67,
+   58.87,
+   59.23,
+   59.65,
+   60.21
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Through the bonds that once were strong"
+   }
+  ],
+  "sung": "Through the bonds that once were strong",
+  "start": 61.29,
+  "end": 63.75,
+  "words": [
+   61.29,
+   61.51,
+   61.65,
+   61.99,
+   62.17,
+   62.49,
+   62.79
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every truth begins to fracture"
+   }
+  ],
+  "sung": "Every truth begins to fracture",
+  "start": 63.75,
+  "end": 66.43,
+  "words": [
+   63.75,
+   64.17,
+   64.61,
+   65.03,
+   65.49
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every right becomes a wrong"
+   }
+  ],
+  "sung": "Every right becomes a wrong",
+  "start": 66.49,
+  "end": 69.0,
+  "words": [
+   66.49,
+   66.87,
+   67.29,
+   68.05,
+   68.31
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The circle breaks"
+   }
+  ],
+  "sung": "The circle breaks",
+  "start": 69.0,
+  "end": 71.24,
+  "words": [
+   69.0,
+   69.04,
+   69.62
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The oath undone"
+   }
+  ],
+  "sung": "The oath undone",
+  "start": 71.24,
+  "end": 73.64,
+  "words": [
+   71.24,
+   71.8,
+   72.2
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood begins"
+   }
+  ],
+  "sung": "The fall of brotherhood begins",
+  "start": 75.0,
+  "end": 78.64,
+  "words": [
+   75.0,
+   75.0,
+   75.7,
+   76.5,
+   77.32
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Where loyalty collides with sin"
+   }
+  ],
+  "sung": "Where loyalty collides with sin",
+  "start": 78.88,
+  "end": 84.58,
+  "words": [
+   78.88,
+   79.04,
+   79.76,
+   81.08,
+   83.0
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood takes hold"
+   }
+  ],
+  "sung": "The fall of brotherhood takes hold",
+  "start": 85.56,
+  "end": 89.48,
+  "words": [
+   85.56,
+   85.66,
+   86.42,
+   87.14,
+   87.96,
+   88.4
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A shattered vow, a story told"
+   }
+  ],
+  "sung": "A shattered vow, a story told",
+  "start": 89.52,
+  "end": 94.94,
+  "words": [
+   89.52,
+   89.68,
+   90.22,
+   92.36,
+   92.36,
+   93.3
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What once was forged in sacred flame"
+   }
+  ],
+  "sung": "What once was forged in sacred flame",
+  "start": 95.46,
+  "end": 98.32,
+  "words": [
+   95.46,
+   95.72,
+   96.1,
+   96.46,
+   96.84,
+   97.22,
+   97.52
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Now crumbles under guilt and blame"
+   }
+  ],
+  "sung": "Now crumbles under guilt and blame",
+  "start": 98.32,
+  "end": 101.24,
+  "words": [
+   98.32,
+   98.4,
+   99.0,
+   99.72,
+   100.06,
+   100.36
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood is near"
+   }
+  ],
+  "sung": "The fall of brotherhood is near",
+  "start": 101.46,
+  "end": 105.64,
+  "words": [
+   101.46,
+   101.74,
+   102.24,
+   102.62,
+   103.96,
+   104.32
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And none will leave this ending clear"
+   }
+  ],
+  "sung": "And none will leave this ending clear",
+  "start": 105.88,
+  "end": 109.48,
+  "words": [
+   105.88,
+   105.9,
+   106.1,
+   106.5,
+   106.9,
+   107.3,
+   108.34
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Blades once raised in shared devotion"
+   }
+  ],
+  "sung": "Blades once raised in shared devotion",
+  "start": 113.52,
+  "end": 115.88,
+  "words": [
+   113.52,
+   113.52,
+   113.78,
+   114.28,
+   114.48,
+   114.9
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now are drawn in silent rage"
+   }
+  ],
+  "sung": "Now are drawn in silent rage",
+  "start": 115.92,
+  "end": 118.68,
+  "words": [
+   115.92,
+   116.32,
+   116.46,
+   116.94,
+   117.3,
+   117.6
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Friend meets friend in bitter conflict"
+   }
+  ],
+  "sung": "Friend meets friend in bitter conflict",
+  "start": 118.68,
+  "end": 121.1,
+  "words": [
+   118.68,
+   118.86,
+   119.14,
+   119.56,
+   120.0,
+   120.3
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Bound by fate upon this stage"
+   }
+  ],
+  "sung": "Bound by fate upon this stage",
+  "start": 121.4,
+  "end": 124.14,
+  "words": [
+   121.4,
+   121.56,
+   121.84,
+   122.3,
+   122.72,
+   123.02
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Lancelot stands against his brothers"
+   }
+  ],
+  "sung": "Lancelot stands against his brothers",
+  "start": 124.14,
+  "end": 126.44,
+  "words": [
+   124.14,
+   124.72,
+   125.16,
+   125.58,
+   125.82
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not by hatred, but by choice"
+   }
+  ],
+  "sung": "Not by hatred, but by choice",
+  "start": 126.7,
+  "end": 129.34,
+  "words": [
+   126.7,
+   126.96,
+   127.22,
+   127.78,
+   128.22,
+   128.46
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For the truth that once lay hidden"
+   }
+  ],
+  "sung": "For the truth that once lay hidden",
+  "start": 129.34,
+  "end": 132.08,
+  "words": [
+   129.34,
+   129.68,
+   129.9,
+   130.2,
+   130.56,
+   130.88,
+   131.28
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now demands a final voice"
+   }
+  ],
+  "sung": "Now demands a final voice",
+  "start": 132.16,
+  "end": 134.64,
+  "words": [
+   132.16,
+   132.3,
+   133.28,
+   133.38,
+   133.78
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No path remains"
+   }
+  ],
+  "sung": "No path remains",
+  "start": 134.64,
+  "end": 136.56,
+  "words": [
+   134.64,
+   134.64,
+   135.08
+  ],
+  "p": 0.37
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No peace survives"
+   }
+  ],
+  "sung": "No peace survives",
+  "start": 137.0,
+  "end": 139.12,
+  "words": [
+   137.0,
+   137.28,
+   137.8
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood begins"
+   }
+  ],
+  "sung": "The fall of brotherhood begins",
+  "start": 140.64,
+  "end": 144.3,
+  "words": [
+   140.64,
+   140.64,
+   141.28,
+   142.12,
+   142.98
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Where loyalty collides with sin"
+   }
+  ],
+  "sung": "Where loyalty collides with sin",
+  "start": 144.3,
+  "end": 150.64,
+  "words": [
+   144.3,
+   144.66,
+   145.38,
+   146.8,
+   148.66
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood takes hold"
+   }
+  ],
+  "sung": "The fall of brotherhood takes hold",
+  "start": 151.16,
+  "end": 155.14,
+  "words": [
+   151.16,
+   151.28,
+   152.08,
+   152.7,
+   153.54,
+   154.04
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A shattered vow, a story told"
+   }
+  ],
+  "sung": "A shattered vow, a story told",
+  "start": 155.18,
+  "end": 160.52,
+  "words": [
+   155.18,
+   155.46,
+   155.84,
+   158.1,
+   158.22,
+   158.96
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What once was forged in sacred flame"
+   }
+  ],
+  "sung": "What once was forged in sacred flame",
+  "start": 161.08,
+  "end": 163.92,
+  "words": [
+   161.08,
+   161.38,
+   161.72,
+   162.06,
+   162.44,
+   162.82,
+   163.16
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "Now crumbles under guilt and blame"
+   }
+  ],
+  "sung": "Now crumbles under guilt and blame",
+  "start": 163.92,
+  "end": 167.1,
+  "words": [
+   163.92,
+   164.06,
+   164.46,
+   165.28,
+   165.72,
+   166.0
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood is near"
+   }
+  ],
+  "sung": "The fall of brotherhood is near",
+  "start": 167.1,
+  "end": 171.28,
+  "words": [
+   167.1,
+   167.36,
+   167.88,
+   168.24,
+   169.62,
+   169.96
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And none will leave this ending clear"
+   }
+  ],
+  "sung": "And none will leave this ending clear",
+  "start": 171.56,
+  "end": 175.18,
+  "words": [
+   171.56,
+   171.56,
+   171.74,
+   172.12,
+   172.56,
+   172.94,
+   174.08
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "King Arthur stands within the ruin"
+   }
+  ],
+  "sung": "King Arthur stands within the ruin",
+  "start": 195.0,
+  "end": 197.62,
+  "words": [
+   195.0,
+   195.0,
+   195.38,
+   196.06,
+   196.52,
+   196.88
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Of a dream he once believed"
+   }
+  ],
+  "sung": "Of a dream he once believed",
+  "start": 197.62,
+  "end": 200.42,
+  "words": [
+   197.62,
+   198.02,
+   198.24,
+   198.6,
+   198.94,
+   199.24
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Every bond now torn and broken"
+   }
+  ],
+  "sung": "Every bond now torn and broken",
+  "start": 200.42,
+  "end": 203.08,
+  "words": [
+   200.42,
+   200.8,
+   201.32,
+   201.54,
+   201.96,
+   202.26
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "By the truths they all concealed"
+   }
+  ],
+  "sung": "By the truths they all concealed",
+  "start": 203.22,
+  "end": 205.54,
+  "words": [
+   203.22,
+   203.38,
+   203.6,
+   203.9,
+   204.3,
+   204.52
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In the ashes of the Round Table"
+   }
+  ],
+  "sung": "In the ashes of the Round Table",
+  "start": 205.72,
+  "end": 208.56,
+  "words": [
+   205.72,
+   206.0,
+   206.32,
+   206.62,
+   207.06,
+   207.32,
+   207.54
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Lies the cost of fractured trust"
+   }
+  ],
+  "sung": "Lies the cost of fractured trust",
+  "start": 208.64,
+  "end": 211.08,
+  "words": [
+   208.64,
+   208.84,
+   209.02,
+   209.32,
+   209.66,
+   210.1
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For no kingdom built on honor"
+   }
+  ],
+  "sung": "For no kingdom built on honor",
+  "start": 211.14,
+  "end": 213.72,
+  "words": [
+   211.14,
+   211.34,
+   211.68,
+   212.16,
+   212.68,
+   213.02
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Can survive when hearts corrupt"
+   }
+  ],
+  "sung": "Can survive when hearts corrupt",
+  "start": 213.72,
+  "end": 217.72,
+  "words": [
+   213.72,
+   213.94,
+   214.66,
+   215.04,
+   216.66
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "From unity to endless divide"
+   }
+  ],
+  "sung": "From unity to endless divide",
+  "start": 218.36,
+  "end": 224.04,
+  "words": [
+   218.36,
+   218.36,
+   219.18,
+   221.04,
+   221.98
+  ],
+  "p": 0.52
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "From sacred oath to shattered pride"
+   }
+  ],
+  "sung": "From sacred oath to shattered pride",
+  "start": 224.74,
+  "end": 229.56,
+  "words": [
+   224.74,
+   225.04,
+   225.52,
+   226.02,
+   226.48,
+   227.56
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 49,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood has come"
+   }
+  ],
+  "sung": "The fall of brotherhood has come",
+  "start": 230.46,
+  "end": 234.02,
+  "words": [
+   230.46,
+   230.46,
+   231.04,
+   231.9,
+   232.66,
+   233.06
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The song of Camelot undone"
+   }
+  ],
+  "sung": "The song of Camelot undone",
+  "start": 234.3,
+  "end": 239.7,
+  "words": [
+   234.3,
+   234.3,
+   234.82,
+   235.2,
+   237.3
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood revealed"
+   }
+  ],
+  "sung": "The fall of brotherhood revealed",
+  "start": 240.72,
+  "end": 244.5,
+  "words": [
+   240.72,
+   241.1,
+   241.82,
+   242.56,
+   243.48
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "A kingdom’s fate no blade can shield"
+   }
+  ],
+  "sung": "A kingdom’s fate no blade can shield",
+  "start": 244.92,
+  "end": 250.94,
+  "words": [
+   244.92,
+   245.18,
+   246.0,
+   247.26,
+   247.76,
+   248.42,
+   249.06
+  ],
+  "p": 0.4
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "What once stood strong now fades away"
+   }
+  ],
+  "sung": "What once stood strong now fades away",
+  "start": 250.94,
+  "end": 253.62,
+  "words": [
+   250.94,
+   251.12,
+   251.52,
+   251.74,
+   252.22,
+   252.48,
+   252.82
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "No vow remains, no debt to pay"
+   }
+  ],
+  "sung": "No vow remains, no debt to pay",
+  "start": 253.62,
+  "end": 256.5,
+  "words": [
+   253.62,
+   253.84,
+   254.2,
+   254.98,
+   255.26,
+   255.52,
+   255.78
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "The fall of brotherhood is complete"
+   }
+  ],
+  "sung": "The fall of brotherhood is complete",
+  "start": 256.76,
+  "end": 261.98,
+  "words": [
+   256.76,
+   257.18,
+   257.64,
+   257.98,
+   258.92,
+   259.46
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "both",
+    "text": "And brings a kingdom to defeat"
+   }
+  ],
+  "sung": "And brings a kingdom to defeat",
+  "start": 263.9,
+  "end": 269.02,
+  "words": [
+   263.9,
+   263.9,
+   264.68,
+   265.32,
+   265.76,
+   267.56
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 57,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And in that hall…"
+   }
+  ],
+  "sung": "And in that hall…",
+  "start": 276.46,
+  "end": 282.5,
+  "words": [
+   276.46,
+   276.66,
+   279.06,
+   279.26
+  ],
+  "p": 0.05,
+  "check": "sounds like HER"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only echoes remain…"
+   }
+  ],
+  "sung": "Only echoes remain…",
+  "start": 290.08,
+  "end": 291.79,
+  "words": [
+   290.08,
+   290.38,
+   291.54
+  ],
+  "p": 0.0,
+  "check": "sung?"
+ }
+]
