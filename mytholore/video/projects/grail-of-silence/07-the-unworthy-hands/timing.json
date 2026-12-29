@@ -1,0 +1,1275 @@
+[
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They came with strength and hardened armor"
+   }
+  ],
+  "sung": "They came with strength and hardened armor",
+  "start": 17.57,
+  "end": 22.29,
+  "words": [
+   17.57,
+   17.57,
+   18.11,
+   18.45,
+   19.11,
+   19.51,
+   20.81
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "With names the world had come to praise"
+   }
+  ],
+  "sung": "With names the world had come to praise",
+  "start": 23.91,
+  "end": 28.47,
+  "words": [
+   23.91,
+   24.17,
+   24.73,
+   25.15,
+   25.55,
+   25.87,
+   26.43,
+   27.43
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They walked the path with steady purpose"
+   }
+  ],
+  "sung": "They walked the path with steady purpose",
+  "start": 30.43,
+  "end": 34.97,
+  "words": [
+   30.43,
+   30.75,
+   31.11,
+   31.43,
+   32.15,
+   32.53,
+   33.71
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Believing worth was what they raised"
+   }
+  ],
+  "sung": "Believing worth was what they raised",
+  "start": 37.05,
+  "end": 43.17,
+  "words": [
+   37.05,
+   37.65,
+   38.21,
+   38.97,
+   39.73,
+   40.23
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Through trials faced and battles conquered"
+   }
+  ],
+  "sung": "Through trials faced and battles conquered",
+  "start": 43.17,
+  "end": 47.51,
+  "words": [
+   43.17,
+   43.49,
+   44.17,
+   44.87,
+   45.63,
+   46.59
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Through wounds that proved their right to stand"
+   }
+  ],
+  "sung": "Through wounds that proved their right to stand",
+  "start": 49.73,
+  "end": 54.25,
+  "words": [
+   49.73,
+   49.95,
+   50.73,
+   50.97,
+   51.39,
+   51.77,
+   52.47,
+   53.07
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "They thought themselves prepared and worthy"
+   }
+  ],
+  "sung": "They thought themselves prepared and worthy",
+  "start": 56.11,
+  "end": 60.75,
+  "words": [
+   56.11,
+   56.43,
+   56.83,
+   57.73,
+   59.27,
+   59.53
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To claim what lay beyond their hand"
+   }
+  ],
+  "sung": "To claim what lay beyond their hand",
+  "start": 62.71,
+  "end": 67.64,
+  "words": [
+   62.71,
+   62.99,
+   63.57,
+   63.91,
+   64.39,
+   65.31,
+   66.17
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But what you are"
+   }
+  ],
+  "sung": "But what you are",
+  "start": 67.64,
+  "end": 70.84,
+  "words": [
+   67.64,
+   67.8,
+   68.68,
+   69.38
+  ],
+  "p": 0.55
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Is not enough"
+   }
+  ],
+  "sung": "Is not enough",
+  "start": 70.84,
+  "end": 73.66,
+  "words": [
+   70.84,
+   71.02,
+   72.16
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands will reach and fail"
+   }
+  ],
+  "sung": "The unworthy hands will reach and fail",
+  "start": 76.34,
+  "end": 79.64,
+  "words": [
+   76.34,
+   76.34,
+   76.96,
+   77.64,
+   78.0,
+   78.36,
+   78.78
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Before the light, their strength turns pale"
+   }
+  ],
+  "sung": "Before the light, their strength turns pale",
+  "start": 79.64,
+  "end": 82.84,
+  "words": [
+   79.64,
+   79.9,
+   80.38,
+   81.02,
+   81.16,
+   81.58,
+   82.04
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands cannot receive"
+   }
+  ],
+  "sung": "The unworthy hands cannot receive",
+  "start": 82.84,
+  "end": 86.04,
+  "words": [
+   82.84,
+   83.1,
+   83.7,
+   84.34,
+   84.84
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What only the pure can truly see"
+   }
+  ],
+  "sung": "What only the pure can truly see",
+  "start": 86.04,
+  "end": 89.26,
+  "words": [
+   86.04,
+   86.38,
+   86.8,
+   87.08,
+   87.3,
+   87.86,
+   88.42
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No blade can earn, no crown can claim"
+   }
+  ],
+  "sung": "No blade can earn, no crown can claim",
+  "start": 89.26,
+  "end": 92.54,
+  "words": [
+   89.26,
+   89.54,
+   90.04,
+   90.38,
+   90.92,
+   91.2,
+   91.62,
+   91.92
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No mortal right, no spoken name"
+   }
+  ],
+  "sung": "No mortal right, no spoken name",
+  "start": 92.54,
+  "end": 96.08,
+  "words": [
+   92.54,
+   92.9,
+   93.52,
+   94.32,
+   94.5,
+   95.08
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands will fall away"
+   }
+  ],
+  "sung": "The unworthy hands will fall away",
+  "start": 96.08,
+  "end": 99.72,
+  "words": [
+   96.08,
+   96.42,
+   97.0,
+   97.66,
+   97.96,
+   98.56
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Before the truth they cannot stay"
+   }
+  ],
+  "sung": "Before the truth they cannot stay",
+  "start": 99.86,
+  "end": 104.88,
+  "words": [
+   99.86,
+   100.06,
+   100.38,
+   101.06,
+   102.4,
+   102.96
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Lancelot stood near the sacred presence"
+   }
+  ],
+  "sung": "Lancelot stood near the sacred presence",
+  "start": 109.68,
+  "end": 113.9,
+  "words": [
+   109.68,
+   110.06,
+   110.5,
+   111.14,
+   111.54,
+   112.7
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A breath away from what he sought"
+   }
+  ],
+  "sung": "A breath away from what he sought",
+  "start": 116.12,
+  "end": 120.14,
+  "words": [
+   116.12,
+   116.36,
+   116.64,
+   117.92,
+   118.78,
+   119.06,
+   119.28
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet in that moment of near grace"
+   }
+  ],
+  "sung": "Yet in that moment of near grace",
+  "start": 122.28,
+  "end": 127.28,
+  "words": [
+   122.28,
+   122.66,
+   123.06,
+   123.32,
+   124.18,
+   125.2,
+   125.74
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He felt the weight of every fault"
+   }
+  ],
+  "sung": "He felt the weight of every fault",
+  "start": 128.32,
+  "end": 134.3,
+  "words": [
+   128.32,
+   128.46,
+   128.88,
+   129.34,
+   129.94,
+   130.86,
+   132.26
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail did not reject with anger"
+   }
+  ],
+  "sung": "The Grail did not reject with anger",
+  "start": 134.38,
+  "end": 140.54,
+  "words": [
+   134.38,
+   135.58,
+   136.06,
+   136.42,
+   136.82,
+   138.56,
+   138.82
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Nor turn away in force or flame"
+   }
+  ],
+  "sung": "Nor turn away in force or flame",
+  "start": 141.26,
+  "end": 147.14,
+  "words": [
+   141.26,
+   141.92,
+   142.8,
+   143.4,
+   143.96,
+   144.82,
+   145.5
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It simply was… beyond his being"
+   }
+  ],
+  "sung": "It simply was… beyond his being",
+  "start": 148.36,
+  "end": 153.92,
+  "words": [
+   148.36,
+   148.48,
+   149.12,
+   150.62,
+   151.16,
+   151.68
+  ],
+  "p": 0.52
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Untouched by glory, sin, or name"
+   }
+  ],
+  "sung": "Untouched by glory, sin, or name",
+  "start": 154.26,
+  "end": 159.36,
+  "words": [
+   154.26,
+   154.62,
+   154.96,
+   157.0,
+   157.98,
+   158.28
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It does not judge"
+   }
+  ],
+  "sung": "It does not judge",
+  "start": 160.08,
+  "end": 162.5,
+  "words": [
+   160.08,
+   160.08,
+   160.54,
+   161.28
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "It does not choose"
+   }
+  ],
+  "sung": "It does not choose",
+  "start": 162.78,
+  "end": 165.9,
+  "words": [
+   162.78,
+   163.02,
+   163.68,
+   164.8
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands will reach and fail"
+   }
+  ],
+  "sung": "The unworthy hands will reach and fail",
+  "start": 168.46,
+  "end": 171.82,
+  "words": [
+   168.46,
+   168.46,
+   168.96,
+   169.74,
+   170.08,
+   170.38,
+   170.74
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Before the light, their strength turns pale"
+   }
+  ],
+  "sung": "Before the light, their strength turns pale",
+  "start": 171.9,
+  "end": 174.98,
+  "words": [
+   171.9,
+   171.96,
+   172.38,
+   173.0,
+   173.2,
+   173.58,
+   174.1
+  ],
+  "p": 0.49
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands cannot receive"
+   }
+  ],
+  "sung": "The unworthy hands cannot receive",
+  "start": 174.98,
+  "end": 178.04,
+  "words": [
+   174.98,
+   175.16,
+   175.74,
+   176.4,
+   176.92
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What only the pure can truly see"
+   }
+  ],
+  "sung": "What only the pure can truly see",
+  "start": 178.04,
+  "end": 181.28,
+  "words": [
+   178.04,
+   178.44,
+   178.86,
+   179.14,
+   179.38,
+   179.88,
+   180.46
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No blade can earn, no crown can claim"
+   }
+  ],
+  "sung": "No blade can earn, no crown can claim",
+  "start": 181.28,
+  "end": 184.54,
+  "words": [
+   181.28,
+   181.56,
+   182.0,
+   182.38,
+   182.94,
+   183.22,
+   183.66,
+   183.94
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No mortal right, no spoken name"
+   }
+  ],
+  "sung": "No mortal right, no spoken name",
+  "start": 184.54,
+  "end": 188.1,
+  "words": [
+   184.54,
+   184.88,
+   185.48,
+   186.24,
+   186.42,
+   187.02
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands will fall away"
+   }
+  ],
+  "sung": "The unworthy hands will fall away",
+  "start": 188.1,
+  "end": 191.44,
+  "words": [
+   188.1,
+   188.36,
+   188.96,
+   189.6,
+   189.86,
+   190.48
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Before the truth they cannot stay"
+   }
+  ],
+  "sung": "Before the truth they cannot stay",
+  "start": 191.44,
+  "end": 196.46,
+  "words": [
+   191.44,
+   191.92,
+   192.3,
+   192.78,
+   194.02,
+   194.86
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Others came with hearts divided"
+   }
+  ],
+  "sung": "Others came with hearts divided",
+  "start": 222.08,
+  "end": 225.76,
+  "words": [
+   222.08,
+   222.08,
+   222.8,
+   223.16,
+   223.88
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "With hidden pride or silent fear"
+   }
+  ],
+  "sung": "With hidden pride or silent fear",
+  "start": 228.18,
+  "end": 232.68,
+  "words": [
+   228.18,
+   228.48,
+   228.98,
+   230.1,
+   231.1,
+   231.86
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And one by one they turned to shadow"
+   }
+  ],
+  "sung": "And one by one they turned to shadow",
+  "start": 234.56,
+  "end": 240.08,
+  "words": [
+   234.56,
+   235.44,
+   235.74,
+   236.08,
+   236.62,
+   237.14,
+   238.06,
+   238.86
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For truth reveals what they hold dear"
+   }
+  ],
+  "sung": "For truth reveals what they hold dear",
+  "start": 240.94,
+  "end": 248.16,
+  "words": [
+   240.94,
+   241.42,
+   241.92,
+   243.14,
+   243.98,
+   244.86,
+   246.1
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Some were broken by the silence"
+   }
+  ],
+  "sung": "Some were broken by the silence",
+  "start": 250.12,
+  "end": 254.62,
+  "words": [
+   250.12,
+   250.42,
+   250.74,
+   251.34,
+   252.28,
+   252.7
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Some were lost within their mind"
+   }
+  ],
+  "sung": "Some were lost within their mind",
+  "start": 255.54,
+  "end": 261.2,
+  "words": [
+   255.54,
+   255.7,
+   257.46,
+   258.12,
+   258.6,
+   259.3
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what they sought was never outward"
+   }
+  ],
+  "sung": "For what they sought was never outward",
+  "start": 261.32,
+  "end": 266.88,
+  "words": [
+   261.32,
+   261.92,
+   262.98,
+   263.28,
+   263.88,
+   264.68,
+   265.46
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But something they refused to find"
+   }
+  ],
+  "sung": "But something they refused to find",
+  "start": 268.54,
+  "end": 274.08,
+  "words": [
+   268.54,
+   268.84,
+   269.72,
+   271.18,
+   271.96,
+   272.88
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not denied…"
+   }
+  ],
+  "sung": "Not denied…",
+  "start": 275.6,
+  "end": 278.4,
+  "words": [
+   275.6,
+   275.6
+  ],
+  "p": 0.01
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But unseen…"
+   }
+  ],
+  "sung": "But unseen…",
+  "start": 279.2,
+  "end": 281.9,
+  "words": [
+   279.2,
+   279.43
+  ],
+  "p": 0.11
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not rejected…"
+   }
+  ],
+  "sung": "Not rejected…",
+  "start": 283.0,
+  "end": 285.5,
+  "words": [
+   283.0,
+   283.0
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But unclean…"
+   }
+  ],
+  "sung": "But unclean…",
+  "start": 287.0,
+  "end": 292.2,
+  "words": [
+   287.0,
+   287.19
+  ],
+  "p": 0.0
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands will fade to dust"
+   }
+  ],
+  "sung": "The unworthy hands will fade to dust",
+  "start": 295.56,
+  "end": 298.88,
+  "words": [
+   295.56,
+   295.56,
+   296.16,
+   296.88,
+   297.16,
+   297.5,
+   297.86
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For they were built on fragile trust"
+   }
+  ],
+  "sung": "For they were built on fragile trust",
+  "start": 298.88,
+  "end": 302.02,
+  "words": [
+   298.88,
+   298.92,
+   299.18,
+   299.46,
+   299.9,
+   300.44,
+   301.0
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands will never hold"
+   }
+  ],
+  "sung": "The unworthy hands will never hold",
+  "start": 302.02,
+  "end": 305.14,
+  "words": [
+   302.02,
+   302.22,
+   302.86,
+   303.54,
+   303.86,
+   304.22
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What cannot be bought, nor fought, nor told"
+   }
+  ],
+  "sung": "What cannot be bought, nor fought, nor told",
+  "start": 305.14,
+  "end": 308.42,
+  "words": [
+   305.14,
+   305.34,
+   305.86,
+   306.26,
+   306.84,
+   307.02,
+   307.7,
+   307.98
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No strength remains, no voice will plead"
+   }
+  ],
+  "sung": "No strength remains, no voice will plead",
+  "start": 308.42,
+  "end": 312.0,
+  "words": [
+   308.42,
+   308.7,
+   309.14,
+   310.08,
+   310.38,
+   310.74,
+   311.06
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where only emptiness can lead"
+   }
+  ],
+  "sung": "Where only emptiness can lead",
+  "start": 312.0,
+  "end": 315.28,
+  "words": [
+   312.0,
+   312.3,
+   312.9,
+   313.88,
+   314.4
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The unworthy hands must fall away"
+   }
+  ],
+  "sung": "The unworthy hands must fall away",
+  "start": 315.28,
+  "end": 320.42,
+  "words": [
+   315.28,
+   315.6,
+   316.2,
+   316.86,
+   317.24,
+   318.06
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Before the truth… they cannot stay…"
+   }
+  ],
+  "sung": "Before the truth… they cannot stay…",
+  "start": 321.54,
+  "end": 329.4,
+  "words": [
+   321.54,
+   322.62,
+   323.18,
+   325.82,
+   325.82,
+   326.66
+  ],
+  "p": 0.6
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And so they vanish…"
+   }
+  ],
+  "sung": "And so they vanish…",
+  "start": 331.26,
+  "end": 334.88,
+  "words": [
+   331.26,
+   331.26,
+   331.82,
+   332.36
+  ],
+  "p": 0.51
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "One by one…"
+   }
+  ],
+  "sung": "One by one…",
+  "start": 334.88,
+  "end": 338.46,
+  "words": [
+   334.88,
+   334.88,
+   335.78
+  ],
+  "p": 0.54
+ }
+]

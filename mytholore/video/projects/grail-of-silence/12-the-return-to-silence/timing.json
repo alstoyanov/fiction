@@ -1,0 +1,1329 @@
+[
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The roads lie still where once they wandered"
+   }
+  ],
+  "sung": "The roads lie still where once they wandered",
+  "start": 22.0,
+  "end": 25.26,
+  "words": [
+   22.0,
+   22.02,
+   22.42,
+   22.76,
+   23.34,
+   23.78,
+   24.1,
+   24.42
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The wind now moves through empty ground"
+   }
+  ],
+  "sung": "The wind now moves through empty ground",
+  "start": 25.26,
+  "end": 28.6,
+  "words": [
+   25.26,
+   25.5,
+   25.74,
+   26.24,
+   26.84,
+   27.16,
+   27.62
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No trace remains of those who sought it"
+   }
+  ],
+  "sung": "No trace remains of those who sought it",
+  "start": 28.64,
+  "end": 32.08,
+  "words": [
+   28.64,
+   28.76,
+   29.18,
+   30.22,
+   30.32,
+   30.8,
+   31.14,
+   31.5
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice, no step, no distant sound"
+   }
+  ],
+  "sung": "No voice, no step, no distant sound",
+  "start": 32.08,
+  "end": 35.4,
+  "words": [
+   32.08,
+   32.2,
+   32.74,
+   32.9,
+   33.56,
+   33.8,
+   34.32
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The halls of stone still stand in shadow"
+   }
+  ],
+  "sung": "The halls of stone still stand in shadow",
+  "start": 35.42,
+  "end": 38.82,
+  "words": [
+   35.42,
+   35.6,
+   36.0,
+   36.26,
+   36.84,
+   37.22,
+   37.78,
+   37.94
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The throne remains where it once stood"
+   }
+  ],
+  "sung": "The throne remains where it once stood",
+  "start": 38.82,
+  "end": 42.16,
+  "words": [
+   38.82,
+   38.98,
+   39.34,
+   40.16,
+   40.64,
+   40.94,
+   41.2
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet all that filled these silent places"
+   }
+  ],
+  "sung": "Yet all that filled these silent places",
+  "start": 42.18,
+  "end": 45.76,
+  "words": [
+   42.18,
+   42.48,
+   42.86,
+   43.1,
+   43.62,
+   43.94,
+   44.62
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Has changed in ways not understood"
+   }
+  ],
+  "sung": "Has changed in ways not understood",
+  "start": 45.76,
+  "end": 48.78,
+  "words": [
+   45.76,
+   45.76,
+   46.4,
+   46.66,
+   47.12,
+   47.56
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Nothing gained"
+   }
+  ],
+  "sung": "Nothing gained",
+  "start": 49.18,
+  "end": 51.88,
+  "words": [
+   49.18,
+   50.32
+  ],
+  "p": 0.33
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Nothing lost"
+   }
+  ],
+  "sung": "Nothing lost",
+  "start": 52.98,
+  "end": 55.56,
+  "words": [
+   52.98,
+   53.58
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence leaves no sign"
+   }
+  ],
+  "sung": "The return to silence leaves no sign",
+  "start": 55.76,
+  "end": 59.26,
+  "words": [
+   55.76,
+   55.76,
+   56.22,
+   56.68,
+   57.18,
+   57.76,
+   58.18
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No truth to hold, no sacred line"
+   }
+  ],
+  "sung": "No truth to hold, no sacred line",
+  "start": 59.28,
+  "end": 62.58,
+  "words": [
+   59.28,
+   59.28,
+   59.62,
+   60.0,
+   60.5,
+   60.72,
+   61.4
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence ends the call"
+   }
+  ],
+  "sung": "The return to silence ends the call",
+  "start": 62.6,
+  "end": 65.46,
+  "words": [
+   62.6,
+   62.6,
+   63.0,
+   63.46,
+   63.84,
+   64.78,
+   65.06
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where none remain… who sought it all"
+   }
+  ],
+  "sung": "Where none remain… who sought it all",
+  "start": 65.46,
+  "end": 69.08,
+  "words": [
+   65.46,
+   65.88,
+   66.5,
+   67.66,
+   67.66,
+   68.3,
+   68.64
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No Grail remains, no path is shown"
+   }
+  ],
+  "sung": "No Grail remains, no path is shown",
+  "start": 69.08,
+  "end": 72.46,
+  "words": [
+   69.08,
+   69.5,
+   69.9,
+   70.7,
+   71.08,
+   71.4,
+   71.88
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No meaning carved in flesh or stone"
+   }
+  ],
+  "sung": "No meaning carved in flesh or stone",
+  "start": 72.46,
+  "end": 75.96,
+  "words": [
+   72.46,
+   72.92,
+   73.5,
+   73.98,
+   74.46,
+   74.76,
+   75.16
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence gently falls"
+   }
+  ],
+  "sung": "The return to silence gently falls",
+  "start": 75.96,
+  "end": 79.32,
+  "words": [
+   75.96,
+   76.18,
+   76.6,
+   77.0,
+   77.54,
+   78.38
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And stillness answers… all that calls"
+   }
+  ],
+  "sung": "And stillness answers… all that calls",
+  "start": 79.32,
+  "end": 88.44,
+  "words": [
+   79.32,
+   79.6,
+   81.42,
+   83.86,
+   84.9,
+   86.6
+  ],
+  "p": 0.43
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Feels the absence deeply"
+   }
+  ],
+  "sung": "Feels the absence deeply",
+  "start": 93.04,
+  "end": 95.1,
+  "words": [
+   93.04,
+   93.04,
+   93.42,
+   93.82
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Though none can name what has been lost"
+   }
+  ],
+  "sung": "Though none can name what has been lost",
+  "start": 95.3,
+  "end": 98.92,
+  "words": [
+   95.3,
+   95.72,
+   96.14,
+   96.6,
+   97.18,
+   97.52,
+   97.84,
+   98.1
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For those who left did not return"
+   }
+  ],
+  "sung": "For those who left did not return",
+  "start": 99.9,
+  "end": 103.24,
+  "words": [
+   99.9,
+   100.04,
+   100.48,
+   100.76,
+   101.08,
+   101.44,
+   101.94
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And none can speak of what it cost"
+   }
+  ],
+  "sung": "And none can speak of what it cost",
+  "start": 103.4,
+  "end": 106.54,
+  "words": [
+   103.4,
+   103.4,
+   103.8,
+   104.2,
+   104.72,
+   105.06,
+   105.48,
+   105.86
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Walks among the living"
+   }
+  ],
+  "sung": "Walks among the living",
+  "start": 106.68,
+  "end": 108.86,
+  "words": [
+   106.68,
+   106.68,
+   107.22,
+   107.7
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet not as he once was before"
+   }
+  ],
+  "sung": "Yet not as he once was before",
+  "start": 109.06,
+  "end": 113.08,
+  "words": [
+   109.06,
+   109.28,
+   109.86,
+   110.1,
+   110.38,
+   110.82,
+   111.54
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For something in him now is quiet"
+   }
+  ],
+  "sung": "For something in him now is quiet",
+  "start": 113.44,
+  "end": 116.74,
+  "words": [
+   113.44,
+   113.58,
+   114.24,
+   114.72,
+   115.06,
+   115.7,
+   115.98
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That once was searching evermore"
+   }
+  ],
+  "sung": "That once was searching evermore",
+  "start": 116.74,
+  "end": 120.38,
+  "words": [
+   116.74,
+   117.04,
+   117.42,
+   117.92,
+   118.62
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The path is gone"
+   }
+  ],
+  "sung": "The path is gone",
+  "start": 120.41,
+  "end": 123.23,
+  "words": [
+   120.41,
+   120.41,
+   121.23,
+   122.05
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The self is still"
+   }
+  ],
+  "sung": "The self is still",
+  "start": 123.51,
+  "end": 126.75,
+  "words": [
+   123.51,
+   123.67,
+   124.67,
+   125.35
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence leaves no sign"
+   }
+  ],
+  "sung": "The return to silence leaves no sign",
+  "start": 127.06,
+  "end": 130.56,
+  "words": [
+   127.06,
+   127.06,
+   127.46,
+   127.86,
+   128.46,
+   129.06,
+   129.44
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No truth to hold, no sacred line"
+   }
+  ],
+  "sung": "No truth to hold, no sacred line",
+  "start": 130.56,
+  "end": 133.86,
+  "words": [
+   130.56,
+   130.56,
+   130.94,
+   131.3,
+   131.82,
+   132.0,
+   132.72
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence ends the call"
+   }
+  ],
+  "sung": "The return to silence ends the call",
+  "start": 134.04,
+  "end": 136.8,
+  "words": [
+   134.04,
+   134.04,
+   134.32,
+   134.72,
+   135.2,
+   136.08,
+   136.38
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where none remain… who sought it all"
+   }
+  ],
+  "sung": "Where none remain… who sought it all",
+  "start": 136.8,
+  "end": 140.36,
+  "words": [
+   136.8,
+   137.22,
+   137.74,
+   138.92,
+   138.92,
+   139.58,
+   139.94
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No Grail remains, no path is shown"
+   }
+  ],
+  "sung": "No Grail remains, no path is shown",
+  "start": 140.36,
+  "end": 143.76,
+  "words": [
+   140.36,
+   140.78,
+   141.14,
+   141.92,
+   142.28,
+   142.72,
+   143.08
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No meaning carved in flesh or stone"
+   }
+  ],
+  "sung": "No meaning carved in flesh or stone",
+  "start": 143.76,
+  "end": 147.22,
+  "words": [
+   143.76,
+   144.22,
+   144.78,
+   145.26,
+   145.64,
+   146.02,
+   146.48
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence gently falls"
+   }
+  ],
+  "sung": "The return to silence gently falls",
+  "start": 147.22,
+  "end": 150.76,
+  "words": [
+   147.22,
+   147.44,
+   147.86,
+   148.28,
+   148.8,
+   149.64
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And stillness answers… all that calls"
+   }
+  ],
+  "sung": "And stillness answers… all that calls",
+  "start": 150.76,
+  "end": 159.24,
+  "words": [
+   150.76,
+   150.92,
+   152.72,
+   154.4,
+   156.14,
+   157.92
+  ],
+  "p": 0.21
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No lesson carved in final telling"
+   }
+  ],
+  "sung": "No lesson carved in final telling",
+  "start": 164.96,
+  "end": 167.98,
+  "words": [
+   164.96,
+   164.96,
+   165.32,
+   165.84,
+   166.1,
+   166.72
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No wisdom left for those who hear"
+   }
+  ],
+  "sung": "No wisdom left for those who hear",
+  "start": 168.34,
+  "end": 171.08,
+  "words": [
+   168.34,
+   168.4,
+   168.72,
+   169.12,
+   169.46,
+   169.88,
+   170.28
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For what was found cannot be spoken"
+   }
+  ],
+  "sung": "For what was found cannot be spoken",
+  "start": 171.64,
+  "end": 174.62,
+  "words": [
+   171.64,
+   171.8,
+   171.98,
+   172.2,
+   172.56,
+   173.0,
+   173.56
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And what was lost is never clear"
+   }
+  ],
+  "sung": "And what was lost is never clear",
+  "start": 174.62,
+  "end": 178.0,
+  "words": [
+   174.62,
+   174.82,
+   175.02,
+   175.36,
+   175.84,
+   176.36,
+   176.82
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The world remains as it was given"
+   }
+  ],
+  "sung": "The world remains as it was given",
+  "start": 178.38,
+  "end": 181.6,
+  "words": [
+   178.38,
+   178.58,
+   178.8,
+   179.6,
+   179.7,
+   180.04,
+   180.46
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet something subtle now has changed"
+   }
+  ],
+  "sung": "Yet something subtle now has changed",
+  "start": 181.72,
+  "end": 184.74,
+  "words": [
+   181.72,
+   181.92,
+   182.3,
+   182.76,
+   183.4,
+   183.86
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For those who seek beyond its surface"
+   }
+  ],
+  "sung": "For those who seek beyond its surface",
+  "start": 184.74,
+  "end": 188.2,
+  "words": [
+   184.74,
+   184.96,
+   185.32,
+   185.66,
+   186.12,
+   186.82,
+   187.3
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Will never see it quite the same"
+   }
+  ],
+  "sung": "Will never see it quite the same",
+  "start": 188.2,
+  "end": 192.84,
+  "words": [
+   188.2,
+   188.32,
+   188.68,
+   189.28,
+   189.84,
+   191.12,
+   191.62
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…",
+  "start": 195.12,
+  "end": 197.52,
+  "words": [
+   195.12,
+   195.76
+  ],
+  "p": 0.23
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No start…"
+   }
+  ],
+  "sung": "No start…",
+  "start": 198.56,
+  "end": 200.86,
+  "words": [
+   198.56,
+   198.56
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only silence…"
+   }
+  ],
+  "sung": "Only silence…",
+  "start": 201.54,
+  "end": 204.58,
+  "words": [
+   201.54,
+   201.64
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "At the heart…"
+   }
+  ],
+  "sung": "At the heart…",
+  "start": 204.58,
+  "end": 206.88,
+  "words": [
+   204.58,
+   204.96,
+   205.32
+  ],
+  "p": 0.59
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence closes all"
+   }
+  ],
+  "sung": "The return to silence closes all",
+  "start": 208.46,
+  "end": 211.9,
+  "words": [
+   208.46,
+   208.46,
+   208.92,
+   209.26,
+   209.92,
+   210.74
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No rise remains, no final fall"
+   }
+  ],
+  "sung": "No rise remains, no final fall",
+  "start": 212.0,
+  "end": 215.16,
+  "words": [
+   212.0,
+   212.0,
+   212.56,
+   213.16,
+   213.48,
+   214.24
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence holds no end"
+   }
+  ],
+  "sung": "The return to silence holds no end",
+  "start": 215.16,
+  "end": 218.44,
+  "words": [
+   215.16,
+   215.34,
+   215.8,
+   216.18,
+   216.72,
+   217.3,
+   217.8
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where all dissolves… and all transcends"
+   }
+  ],
+  "sung": "Where all dissolves… and all transcends",
+  "start": 218.44,
+  "end": 221.96,
+  "words": [
+   218.44,
+   218.6,
+   219.22,
+   220.36,
+   220.46,
+   220.78
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice remains to claim or guide"
+   }
+  ],
+  "sung": "No voice remains to claim or guide",
+  "start": 221.96,
+  "end": 225.24,
+  "words": [
+   221.96,
+   222.2,
+   222.66,
+   223.3,
+   223.66,
+   224.18,
+   224.68
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No truth remains to stand beside"
+   }
+  ],
+  "sung": "No truth remains to stand beside",
+  "start": 225.24,
+  "end": 228.66,
+  "words": [
+   225.24,
+   225.6,
+   226.04,
+   226.64,
+   227.06,
+   227.58
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The return to silence softly stays…"
+   }
+  ],
+  "sung": "The return to silence softly stays…",
+  "start": 228.66,
+  "end": 232.76,
+  "words": [
+   228.66,
+   228.9,
+   229.36,
+   229.76,
+   230.28,
+   231.08
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond all words… beyond all ways…"
+   }
+  ],
+  "sung": "Beyond all words… beyond all ways…",
+  "start": 232.76,
+  "end": 238.24,
+  "words": [
+   232.76,
+   233.08,
+   234.0,
+   235.58,
+   236.18,
+   237.38
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In silence…"
+   }
+  ],
+  "sung": "In silence…",
+  "start": 238.24,
+  "end": 240.7,
+  "words": [
+   238.24,
+   239.04
+  ],
+  "p": 0.01
+ },
+ {
+  "id": 61,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It remains…"
+   }
+  ],
+  "sung": "It remains…",
+  "start": 242.2,
+  "end": 245.5,
+  "words": [
+   242.2,
+   245.29
+  ],
+  "p": 0.0
+ },
+ {
+  "id": 62,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It remains…"
+   }
+  ],
+  "sung": "It remains…",
+  "start": 245.64,
+  "end": 249.2,
+  "words": [
+   245.64,
+   248.97
+  ],
+  "p": 0.0
+ },
+ {
+  "id": 63,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It remains…"
+   }
+  ],
+  "sung": "It remains…",
+  "start": 249.4,
+  "end": 252.7,
+  "words": [
+   249.4,
+   252.49
+  ],
+  "p": 0.0
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It remains…"
+   }
+  ],
+  "sung": "It remains…",
+  "start": 252.88,
+  "end": 256.6,
+  "words": [
+   252.88,
+   256.36
+  ],
+  "p": 0.0
+ }
+]

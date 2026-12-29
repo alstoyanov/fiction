@@ -1,0 +1,673 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No voice…"
+   }
+  ],
+  "sung": "No voice…"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No prayer…"
+   }
+  ],
+  "sung": "No prayer…"
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only silence…"
+   }
+  ],
+  "sung": "Only silence…"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond the road where sound has faded"
+   }
+  ],
+  "sung": "Beyond the road where sound has faded"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where even wind forgets to speak"
+   }
+  ],
+  "sung": "Where even wind forgets to speak"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There stands a place untouched by longing"
+   }
+  ],
+  "sung": "There stands a place untouched by longing"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where none may find what they still seek"
+   }
+  ],
+  "sung": "Where none may find what they still seek"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No candle burns, yet light remains there"
+   }
+  ],
+  "sung": "No candle burns, yet light remains there"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No altar calls, no priest declares"
+   }
+  ],
+  "sung": "No altar calls, no priest declares"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet something lingers in the stillness"
+   }
+  ],
+  "sung": "Yet something lingers in the stillness"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "As if the truth itself is there"
+   }
+  ],
+  "sung": "As if the truth itself is there"
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Do not speak"
+   }
+  ],
+  "sung": "Do not speak"
+ },
+ {
+  "id": 13,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Do not ask"
+   }
+  ],
+  "sung": "Do not ask"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel walls"
+   }
+  ],
+  "sung": "Within the silent chapel walls"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No echo answers, no voice calls"
+   }
+  ],
+  "sung": "No echo answers, no voice calls"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel’s breath"
+   }
+  ],
+  "sung": "Within the silent chapel’s breath"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The self dissolves in living death"
+   }
+  ],
+  "sung": "The self dissolves in living death"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No plea is heard, no truth is shown"
+   }
+  ],
+  "sung": "No plea is heard, no truth is shown"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For here, you stand… completely alone"
+   }
+  ],
+  "sung": "For here, you stand… completely alone"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel’s gaze"
+   }
+  ],
+  "sung": "Within the silent chapel’s gaze"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "All that you are begins to fade"
+   }
+  ],
+  "sung": "All that you are begins to fade"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Percival steps into the stillness"
+   }
+  ],
+  "sung": "Percival steps into the stillness"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not with courage, not with fear"
+   }
+  ],
+  "sung": "Not with courage, not with fear"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For something deeper holds him steady"
+   }
+  ],
+  "sung": "For something deeper holds him steady"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Something he cannot define or hear"
+   }
+  ],
+  "sung": "Something he cannot define or hear"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He does not kneel, he does not question"
+   }
+  ],
+  "sung": "He does not kneel, he does not question"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He does not reach for what may be"
+   }
+  ],
+  "sung": "He does not reach for what may be"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For in this place of empty presence"
+   }
+  ],
+  "sung": "For in this place of empty presence"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no “why,” no “you,” no “me”"
+   }
+  ],
+  "sung": "There is no “why,” no “you,” no “me”"
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Release the need"
+   }
+  ],
+  "sung": "Release the need"
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To understand"
+   }
+  ],
+  "sung": "To understand"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel walls"
+   }
+  ],
+  "sung": "Within the silent chapel walls"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No echo answers, no voice calls"
+   }
+  ],
+  "sung": "No echo answers, no voice calls"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Within the silent chapel’s breath"
+   }
+  ],
+  "sung": "Within the silent chapel’s breath"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The self dissolves in living death"
+   }
+  ],
+  "sung": "The self dissolves in living death"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No plea is heard, no truth is shown"
+   }
+  ],
+  "sung": "No plea is heard, no truth is shown"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For here, you stand… completely alone"
+   }
+  ],
+  "sung": "For here, you stand… completely alone"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Within the silent chapel’s gaze"
+   }
+  ],
+  "sung": "Within the silent chapel’s gaze"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "All that you are begins to fade"
+   }
+  ],
+  "sung": "All that you are begins to fade"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knights who came with pride and purpose"
+   }
+  ],
+  "sung": "The knights who came with pride and purpose"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Could not endure what was not said"
+   }
+  ],
+  "sung": "Could not endure what was not said"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For silence weighs more than any burden"
+   }
+  ],
+  "sung": "For silence weighs more than any burden"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When all illusions must be shed"
+   }
+  ],
+  "sung": "When all illusions must be shed"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And those who sought a sign or meaning"
+   }
+  ],
+  "sung": "And those who sought a sign or meaning"
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Turned away and lost the way"
+   }
+  ],
+  "sung": "Turned away and lost the way"
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what resides within this stillness"
+   }
+  ],
+  "sung": "For what resides within this stillness"
+ },
+ {
+  "id": 47,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Cannot be grasped… nor held… nor named"
+   }
+  ],
+  "sung": "Cannot be grasped… nor held… nor named"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No form…"
+   }
+  ],
+  "sung": "No form…"
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No name…"
+   }
+  ],
+  "sung": "No name…"
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No self…"
+   }
+  ],
+  "sung": "No self…"
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No claim…"
+   }
+  ],
+  "sung": "No claim…"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel’s core"
+   }
+  ],
+  "sung": "Within the silent chapel’s core"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "You are not what you were before"
+   }
+  ],
+  "sung": "You are not what you were before"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silence, truth is near"
+   }
+  ],
+  "sung": "Within the silence, truth is near"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But only for those who disappear"
+   }
+  ],
+  "sung": "But only for those who disappear"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No path remains, no voice to guide"
+   }
+  ],
+  "sung": "No path remains, no voice to guide"
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No place for truth or self to hide"
+   }
+  ],
+  "sung": "No place for truth or self to hide"
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Within the silent chapel’s breath"
+   }
+  ],
+  "sung": "Within the silent chapel’s breath"
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The end of self… becomes the test…"
+   }
+  ],
+  "sung": "The end of self… becomes the test…"
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And in that silence…"
+   }
+  ],
+  "sung": "And in that silence…"
+ },
+ {
+  "id": 61,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Something begins…"
+   }
+  ],
+  "sung": "Something begins…"
+ }
+]

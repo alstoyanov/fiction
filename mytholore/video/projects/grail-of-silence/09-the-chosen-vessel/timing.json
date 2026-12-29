@@ -1,0 +1,1280 @@
+[
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No banners mark his quiet passing"
+   }
+  ],
+  "sung": "No banners mark his quiet passing",
+  "start": 18.97,
+  "end": 21.18,
+  "words": [
+   18.97,
+   18.97,
+   19.47,
+   20.05,
+   20.41,
+   20.93
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No songs were sung to raise his name"
+   }
+  ],
+  "sung": "No songs were sung to raise his name",
+  "start": 24.57,
+  "end": 28.29,
+  "words": [
+   24.57,
+   24.89,
+   25.45,
+   25.59,
+   26.01,
+   26.43,
+   26.91,
+   27.17
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No legend forged in war or glory"
+   }
+  ],
+  "sung": "No legend forged in war or glory",
+  "start": 30.53,
+  "end": 34.29,
+  "words": [
+   30.53,
+   30.95,
+   31.47,
+   32.05,
+   32.43,
+   32.91,
+   33.19
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No crown, no pride, no claim to fame"
+   }
+  ],
+  "sung": "No crown, no pride, no claim to fame",
+  "start": 35.85,
+  "end": 40.21,
+  "words": [
+   35.85,
+   36.13,
+   37.43,
+   37.65,
+   38.31,
+   38.43,
+   38.93,
+   39.29
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet where the mighty fell in shadow"
+   }
+  ],
+  "sung": "Yet where the mighty fell in shadow",
+  "start": 42.69,
+  "end": 46.43,
+  "words": [
+   42.69,
+   42.99,
+   43.45,
+   43.79,
+   44.31,
+   44.83,
+   45.15
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And where the wise could not perceive"
+   }
+  ],
+  "sung": "And where the wise could not perceive",
+  "start": 48.65,
+  "end": 52.29,
+  "words": [
+   48.65,
+   48.93,
+   49.41,
+   49.77,
+   50.11,
+   50.47,
+   51.03
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He walks untouched by need or longing"
+   }
+  ],
+  "sung": "He walks untouched by need or longing",
+  "start": 54.63,
+  "end": 58.37,
+  "words": [
+   54.63,
+   54.99,
+   55.45,
+   56.05,
+   56.45,
+   56.95,
+   57.27
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "With nothing left to lose or keep"
+   }
+  ],
+  "sung": "With nothing left to lose or keep",
+  "start": 60.09,
+  "end": 64.41,
+  "words": [
+   60.09,
+   60.27,
+   60.75,
+   62.25,
+   62.47,
+   62.97,
+   63.45
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Empty hands"
+   }
+  ],
+  "sung": "Empty hands",
+  "start": 66.18,
+  "end": 68.6,
+  "words": [
+   66.18,
+   66.18
+  ],
+  "p": 0.42
+ },
+ {
+  "id": 13,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Unburdened soul"
+   }
+  ],
+  "sung": "Unburdened soul",
+  "start": 71.16,
+  "end": 73.14,
+  "words": [
+   71.16,
+   72.34
+  ],
+  "p": 0.54
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel walks in light"
+   }
+  ],
+  "sung": "The chosen vessel walks in light",
+  "start": 75.88,
+  "end": 80.36,
+  "words": [
+   75.88,
+   77.38,
+   78.08,
+   78.6,
+   79.2,
+   79.58
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Unseen by those who seek through sight"
+   }
+  ],
+  "sung": "Unseen by those who seek through sight",
+  "start": 80.36,
+  "end": 82.96,
+  "words": [
+   80.36,
+   80.84,
+   81.12,
+   81.64,
+   81.84,
+   82.14,
+   82.48
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel does not claim"
+   }
+  ],
+  "sung": "The chosen vessel does not claim",
+  "start": 83.3,
+  "end": 86.24,
+  "words": [
+   83.3,
+   83.5,
+   84.04,
+   84.72,
+   85.18,
+   85.54
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he and truth are not the same"
+   }
+  ],
+  "sung": "For he and truth are not the same",
+  "start": 86.24,
+  "end": 89.18,
+  "words": [
+   86.24,
+   86.56,
+   86.88,
+   87.1,
+   87.5,
+   87.98,
+   88.52,
+   88.62
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No past to bind, no self to prove"
+   }
+  ],
+  "sung": "No past to bind, no self to prove",
+  "start": 89.18,
+  "end": 92.16,
+  "words": [
+   89.18,
+   89.48,
+   89.9,
+   90.26,
+   90.72,
+   90.94,
+   91.36,
+   91.68
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No need to take, no need to move"
+   }
+  ],
+  "sung": "No need to take, no need to move",
+  "start": 92.16,
+  "end": 95.36,
+  "words": [
+   92.16,
+   92.5,
+   92.84,
+   93.12,
+   93.72,
+   93.98,
+   94.34,
+   94.66
+  ],
+  "p": 1.0
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel simply stands"
+   }
+  ],
+  "sung": "The chosen vessel simply stands",
+  "start": 95.36,
+  "end": 98.54,
+  "words": [
+   95.36,
+   95.6,
+   96.08,
+   96.74,
+   97.52
+  ],
+  "p": 1.0
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond all will, beyond all hands"
+   }
+  ],
+  "sung": "Beyond all will, beyond all hands",
+  "start": 98.72,
+  "end": 103.82,
+  "words": [
+   98.72,
+   98.72,
+   99.24,
+   101.28,
+   101.62,
+   102.26
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Galahad, the name but not the meaning"
+   }
+  ],
+  "sung": "Galahad, the name but not the meaning",
+  "start": 108.96,
+  "end": 112.12,
+  "words": [
+   108.96,
+   109.66,
+   109.72,
+   110.08,
+   110.42,
+   110.8,
+   111.2
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For even names must fall away"
+   }
+  ],
+  "sung": "For even names must fall away",
+  "start": 114.66,
+  "end": 118.44,
+  "words": [
+   114.66,
+   115.04,
+   115.42,
+   116.08,
+   116.42,
+   117.1
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What stands before the sacred presence"
+   }
+  ],
+  "sung": "What stands before the sacred presence",
+  "start": 120.5,
+  "end": 124.46,
+  "words": [
+   120.5,
+   120.88,
+   121.38,
+   122.04,
+   122.44,
+   123.0
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Is not the man they knew as they"
+   }
+  ],
+  "sung": "Is not the man they knew as they",
+  "start": 125.9,
+  "end": 130.8,
+  "words": [
+   125.9,
+   126.18,
+   126.56,
+   126.9,
+   127.42,
+   128.44,
+   128.92,
+   129.58
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No fear remains, no doubt surrounds him"
+   }
+  ],
+  "sung": "No fear remains, no doubt surrounds him",
+  "start": 132.44,
+  "end": 136.72,
+  "words": [
+   132.44,
+   132.94,
+   133.4,
+   134.34,
+   134.56,
+   134.86,
+   135.64
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No hidden truth to rise or break"
+   }
+  ],
+  "sung": "No hidden truth to rise or break",
+  "start": 138.9,
+  "end": 142.86,
+  "words": [
+   138.9,
+   138.9,
+   139.36,
+   139.94,
+   140.46,
+   141.12,
+   141.54
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he has passed through silent knowing"
+   }
+  ],
+  "sung": "For he has passed through silent knowing",
+  "start": 144.72,
+  "end": 148.54,
+  "words": [
+   144.72,
+   144.98,
+   145.36,
+   145.58,
+   146.1,
+   146.4,
+   147.14
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where self dissolves and does not wake"
+   }
+  ],
+  "sung": "Where self dissolves and does not wake",
+  "start": 149.86,
+  "end": 154.56,
+  "words": [
+   149.86,
+   150.2,
+   150.66,
+   151.82,
+   152.44,
+   152.72,
+   153.18
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No shadow left"
+   }
+  ],
+  "sung": "No shadow left",
+  "start": 155.38,
+  "end": 158.1,
+  "words": [
+   155.38,
+   155.38,
+   155.94
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth denied"
+   }
+  ],
+  "sung": "No truth denied",
+  "start": 160.28,
+  "end": 163.0,
+  "words": [
+   160.28,
+   161.38,
+   161.96
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel walks in light"
+   }
+  ],
+  "sung": "The chosen vessel walks in light",
+  "start": 167.4,
+  "end": 170.04,
+  "words": [
+   167.4,
+   167.4,
+   168.06,
+   168.7,
+   169.16,
+   169.56
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Unseen by those who seek through sight"
+   }
+  ],
+  "sung": "Unseen by those who seek through sight",
+  "start": 170.04,
+  "end": 173.26,
+  "words": [
+   170.04,
+   170.82,
+   171.12,
+   171.64,
+   171.88,
+   172.14,
+   172.5
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel does not claim"
+   }
+  ],
+  "sung": "The chosen vessel does not claim",
+  "start": 173.26,
+  "end": 176.34,
+  "words": [
+   173.26,
+   173.46,
+   174.06,
+   174.7,
+   175.18,
+   175.52
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he and truth are not the same"
+   }
+  ],
+  "sung": "For he and truth are not the same",
+  "start": 176.34,
+  "end": 179.22,
+  "words": [
+   176.34,
+   176.54,
+   176.92,
+   177.14,
+   177.52,
+   178.0,
+   178.38,
+   178.6
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No past to bind, no self to prove"
+   }
+  ],
+  "sung": "No past to bind, no self to prove",
+  "start": 179.22,
+  "end": 182.22,
+  "words": [
+   179.22,
+   179.48,
+   179.92,
+   180.22,
+   180.74,
+   180.98,
+   181.36,
+   181.6
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No need to take, no need to move"
+   }
+  ],
+  "sung": "No need to take, no need to move",
+  "start": 182.22,
+  "end": 185.4,
+  "words": [
+   182.22,
+   182.5,
+   182.82,
+   183.08,
+   183.72,
+   183.98,
+   184.32,
+   184.6
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel simply stands"
+   }
+  ],
+  "sung": "The chosen vessel simply stands",
+  "start": 185.4,
+  "end": 188.52,
+  "words": [
+   185.4,
+   185.58,
+   186.08,
+   186.72,
+   187.5
+  ],
+  "p": 1.0
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond all will, beyond all hands"
+   }
+  ],
+  "sung": "Beyond all will, beyond all hands",
+  "start": 188.7,
+  "end": 193.18,
+  "words": [
+   188.7,
+   188.72,
+   189.26,
+   191.26,
+   191.68,
+   192.26
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where others reached and found division"
+   }
+  ],
+  "sung": "Where others reached and found division",
+  "start": 198.98,
+  "end": 202.12,
+  "words": [
+   198.98,
+   198.98,
+   199.48,
+   199.94,
+   200.26,
+   200.86
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where others saw and turned away"
+   }
+  ],
+  "sung": "Where others saw and turned away",
+  "start": 204.7,
+  "end": 208.4,
+  "words": [
+   204.7,
+   204.96,
+   205.52,
+   206.08,
+   206.5,
+   207.06
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He does not look to understand it"
+   }
+  ],
+  "sung": "He does not look to understand it",
+  "start": 210.66,
+  "end": 214.4,
+  "words": [
+   210.66,
+   210.94,
+   211.26,
+   211.58,
+   211.88,
+   212.38,
+   213.34
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He does not ask the light to stay"
+   }
+  ],
+  "sung": "He does not ask the light to stay",
+  "start": 215.92,
+  "end": 219.98,
+  "words": [
+   215.92,
+   216.12,
+   216.48,
+   217.06,
+   217.44,
+   217.76,
+   218.32,
+   219.16
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what he meets is not a vision"
+   }
+  ],
+  "sung": "For what he meets is not a vision",
+  "start": 222.66,
+  "end": 226.14,
+  "words": [
+   222.66,
+   222.94,
+   223.32,
+   223.56,
+   224.1,
+   224.46,
+   224.8,
+   225.16
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not something seen, nor something known"
+   }
+  ],
+  "sung": "Not something seen, nor something known",
+  "start": 228.68,
+  "end": 232.28,
+  "words": [
+   228.68,
+   228.92,
+   229.48,
+   230.1,
+   230.42,
+   231.16
+  ],
+  "p": 0.02
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But something that no mind can carry"
+   }
+  ],
+  "sung": "But something that no mind can carry",
+  "start": 234.66,
+  "end": 238.36,
+  "words": [
+   234.66,
+   234.88,
+   235.46,
+   235.9,
+   236.26,
+   236.78,
+   237.2
+  ],
+  "p": 0.09
+ },
+ {
+  "id": 47,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And no soul can call its own"
+   }
+  ],
+  "sung": "And no soul can call its own",
+  "start": 240.32,
+  "end": 248.5,
+  "words": [
+   240.32,
+   240.54,
+   240.82,
+   244.4,
+   244.62,
+   245.62,
+   246.44
+  ],
+  "p": 0.12
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No self…"
+   }
+  ],
+  "sung": "No self…",
+  "start": 250.92,
+  "end": 254.14,
+  "words": [
+   250.92,
+   252.06
+  ],
+  "p": 0.2
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No name…"
+   }
+  ],
+  "sung": "No name…",
+  "start": 254.84,
+  "end": 257.58,
+  "words": [
+   254.84,
+   255.14
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No loss…"
+   }
+  ],
+  "sung": "No loss…",
+  "start": 257.58,
+  "end": 260.32,
+  "words": [
+   257.58,
+   258.08
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No gain…"
+   }
+  ],
+  "sung": "No gain…",
+  "start": 260.56,
+  "end": 263.46,
+  "words": [
+   260.56,
+   261.2
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel fades from sight"
+   }
+  ],
+  "sung": "The chosen vessel fades from sight",
+  "start": 263.46,
+  "end": 268.98,
+  "words": [
+   263.46,
+   263.46,
+   264.08,
+   265.2,
+   266.42,
+   267.12
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he has passed beyond the light"
+   }
+  ],
+  "sung": "For he has passed beyond the light",
+  "start": 269.26,
+  "end": 274.86,
+  "words": [
+   269.26,
+   269.52,
+   269.84,
+   270.1,
+   270.94,
+   272.32,
+   273.26
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel cannot remain"
+   }
+  ],
+  "sung": "The chosen vessel cannot remain",
+  "start": 275.22,
+  "end": 280.8,
+  "words": [
+   275.22,
+   275.42,
+   276.08,
+   276.86,
+   278.22
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where form and self still bear a name"
+   }
+  ],
+  "sung": "Where form and self still bear a name",
+  "start": 281.14,
+  "end": 287.02,
+  "words": [
+   281.14,
+   281.42,
+   282.02,
+   282.36,
+   282.78,
+   283.78,
+   284.66,
+   285.5
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No path returns, no voice can call"
+   }
+  ],
+  "sung": "No path returns, no voice can call",
+  "start": 287.02,
+  "end": 290.2,
+  "words": [
+   287.02,
+   287.5,
+   287.88,
+   288.74,
+   289.02,
+   289.36,
+   289.62
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he has stepped beyond it all"
+   }
+  ],
+  "sung": "For he has stepped beyond it all",
+  "start": 290.2,
+  "end": 293.54,
+  "words": [
+   290.2,
+   290.54,
+   290.88,
+   291.1,
+   291.48,
+   292.44,
+   292.7
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel is no more…"
+   }
+  ],
+  "sung": "The chosen vessel is no more…",
+  "start": 293.54,
+  "end": 296.5,
+  "words": [
+   293.54,
+   293.54,
+   294.06,
+   294.76,
+   295.26,
+   295.52
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And yet is everything before…"
+   }
+  ],
+  "sung": "And yet is everything before…",
+  "start": 296.5,
+  "end": 301.88,
+  "words": [
+   296.5,
+   296.56,
+   296.8,
+   297.42,
+   298.96
+  ],
+  "p": 0.6
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And in that absence…"
+   }
+  ],
+  "sung": "And in that absence…",
+  "start": 301.88,
+  "end": 305.48,
+  "words": [
+   301.88,
+   302.44,
+   302.7,
+   303.44
+  ],
+  "p": 0.26
+ },
+ {
+  "id": 61,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He becomes…"
+   }
+  ],
+  "sung": "He becomes…",
+  "start": 308.58,
+  "end": 310.04,
+  "words": [
+   308.58,
+   308.76
+  ],
+  "p": 0.3
+ }
+]

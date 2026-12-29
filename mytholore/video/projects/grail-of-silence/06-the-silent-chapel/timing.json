@@ -1,0 +1,1265 @@
+[
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond the road where sound has faded"
+   }
+  ],
+  "sung": "Beyond the road where sound has faded",
+  "start": 25.93,
+  "end": 30.25,
+  "words": [
+   25.93,
+   25.93,
+   26.33,
+   26.97,
+   27.69,
+   28.49,
+   28.99
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where even wind forgets to speak"
+   }
+  ],
+  "sung": "Where even wind forgets to speak",
+  "start": 30.97,
+  "end": 35.07,
+  "words": [
+   30.97,
+   31.11,
+   31.57,
+   32.51,
+   33.75,
+   34.29
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There stands a place untouched by longing"
+   }
+  ],
+  "sung": "There stands a place untouched by longing",
+  "start": 36.19,
+  "end": 40.89,
+  "words": [
+   36.19,
+   36.31,
+   36.79,
+   37.05,
+   37.85,
+   38.99,
+   39.59
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where none may find what they still seek"
+   }
+  ],
+  "sung": "Where none may find what they still seek",
+  "start": 41.35,
+  "end": 45.89,
+  "words": [
+   41.35,
+   41.69,
+   41.99,
+   42.33,
+   43.11,
+   43.67,
+   44.11,
+   44.81
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No candle burns, yet light remains there"
+   }
+  ],
+  "sung": "No candle burns, yet light remains there",
+  "start": 46.57,
+  "end": 51.97,
+  "words": [
+   46.57,
+   46.95,
+   47.57,
+   48.71,
+   48.97,
+   49.67,
+   50.73
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No altar calls, no priest declares"
+   }
+  ],
+  "sung": "No altar calls, no priest declares",
+  "start": 51.97,
+  "end": 56.65,
+  "words": [
+   51.97,
+   52.41,
+   52.89,
+   54.03,
+   54.31,
+   55.23
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet something lingers in the stillness"
+   }
+  ],
+  "sung": "Yet something lingers in the stillness",
+  "start": 57.49,
+  "end": 62.65,
+  "words": [
+   57.49,
+   57.55,
+   58.23,
+   59.69,
+   60.47,
+   60.95
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "As if the truth itself is there"
+   }
+  ],
+  "sung": "As if the truth itself is there",
+  "start": 62.91,
+  "end": 67.79,
+  "words": [
+   62.91,
+   63.05,
+   63.37,
+   63.63,
+   64.47,
+   65.43,
+   66.27
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Do not speak"
+   }
+  ],
+  "sung": "Do not speak",
+  "start": 68.02,
+  "end": 69.58,
+  "words": [
+   68.02,
+   68.02,
+   68.76
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 13,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Do not ask"
+   }
+  ],
+  "sung": "Do not ask",
+  "start": 70.44,
+  "end": 72.74,
+  "words": [
+   70.44,
+   70.6,
+   71.68
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel walls"
+   }
+  ],
+  "sung": "Within the silent chapel walls",
+  "start": 73.74,
+  "end": 77.94,
+  "words": [
+   73.74,
+   73.74,
+   74.2,
+   75.44,
+   76.06
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No echo answers, no voice calls"
+   }
+  ],
+  "sung": "No echo answers, no voice calls",
+  "start": 78.74,
+  "end": 83.0,
+  "words": [
+   78.74,
+   78.84,
+   79.34,
+   80.86,
+   81.1,
+   81.68
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel’s breath"
+   }
+  ],
+  "sung": "Within the silent chapel’s breath",
+  "start": 83.9,
+  "end": 87.9,
+  "words": [
+   83.9,
+   84.28,
+   84.8,
+   85.98,
+   87.18
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The self dissolves in living death"
+   }
+  ],
+  "sung": "The self dissolves in living death",
+  "start": 88.88,
+  "end": 93.46,
+  "words": [
+   88.88,
+   89.2,
+   89.64,
+   90.86,
+   91.36,
+   92.06
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No plea is heard, no truth is shown"
+   }
+  ],
+  "sung": "No plea is heard, no truth is shown",
+  "start": 93.46,
+  "end": 98.76,
+  "words": [
+   93.46,
+   93.8,
+   94.48,
+   95.02,
+   96.2,
+   96.46,
+   97.0,
+   97.44
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For here, you stand… completely alone"
+   }
+  ],
+  "sung": "For here, you stand… completely alone",
+  "start": 98.82,
+  "end": 104.62,
+  "words": [
+   98.82,
+   99.14,
+   99.78,
+   100.02,
+   101.54,
+   102.38
+  ],
+  "p": 0.52
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel’s gaze"
+   }
+  ],
+  "sung": "Within the silent chapel’s gaze",
+  "start": 105.14,
+  "end": 109.5,
+  "words": [
+   105.14,
+   105.14,
+   105.8,
+   106.8,
+   108.12
+  ],
+  "p": 0.62
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "All that you are begins to fade"
+   }
+  ],
+  "sung": "All that you are begins to fade",
+  "start": 110.1,
+  "end": 117.16,
+  "words": [
+   110.1,
+   110.3,
+   110.62,
+   111.0,
+   112.86,
+   115.3,
+   116.1
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Percival steps into the stillness"
+   }
+  ],
+  "sung": "Percival steps into the stillness",
+  "start": 125.92,
+  "end": 130.64,
+  "words": [
+   125.92,
+   126.38,
+   127.16,
+   128.52,
+   129.18
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not with courage, not with fear"
+   }
+  ],
+  "sung": "Not with courage, not with fear",
+  "start": 131.4,
+  "end": 134.88,
+  "words": [
+   131.4,
+   131.46,
+   131.76,
+   133.24,
+   133.46,
+   134.0
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For something deeper holds him steady"
+   }
+  ],
+  "sung": "For something deeper holds him steady",
+  "start": 135.96,
+  "end": 140.42,
+  "words": [
+   135.96,
+   136.28,
+   136.94,
+   137.72,
+   139.2,
+   139.56
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Something he cannot define or hear"
+   }
+  ],
+  "sung": "Something he cannot define or hear",
+  "start": 141.2,
+  "end": 145.84,
+  "words": [
+   141.2,
+   141.8,
+   142.2,
+   142.86,
+   144.04,
+   144.64
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He does not kneel, he does not question"
+   }
+  ],
+  "sung": "He does not kneel, he does not question",
+  "start": 145.84,
+  "end": 150.88,
+  "words": [
+   145.84,
+   146.12,
+   146.52,
+   147.0,
+   148.38,
+   148.78,
+   149.1,
+   149.64
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He does not reach for what may be"
+   }
+  ],
+  "sung": "He does not reach for what may be",
+  "start": 151.0,
+  "end": 156.3,
+  "words": [
+   151.0,
+   151.36,
+   151.74,
+   152.2,
+   153.06,
+   154.1,
+   154.38,
+   154.76
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For in this place of empty presence"
+   }
+  ],
+  "sung": "For in this place of empty presence",
+  "start": 156.3,
+  "end": 161.34,
+  "words": [
+   156.3,
+   156.64,
+   157.04,
+   157.4,
+   158.78,
+   159.28,
+   159.94
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no “why,” no “you,” no “me”"
+   }
+  ],
+  "sung": "There is no “why,” no “you,” no “me”",
+  "start": 161.7,
+  "end": 166.98,
+  "words": [
+   161.7,
+   161.82,
+   162.06,
+   162.7,
+   163.56,
+   163.96,
+   164.86,
+   165.2
+  ],
+  "p": 0.64
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Release the need"
+   }
+  ],
+  "sung": "Release the need",
+  "start": 167.42,
+  "end": 169.12,
+  "words": [
+   167.42,
+   167.42,
+   168.38
+  ],
+  "p": 0.58
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To understand"
+   }
+  ],
+  "sung": "To understand",
+  "start": 169.12,
+  "end": 171.4,
+  "words": [
+   169.12,
+   169.64
+  ],
+  "p": 0.31
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel walls"
+   }
+  ],
+  "sung": "Within the silent chapel walls",
+  "start": 173.0,
+  "end": 176.9,
+  "words": [
+   173.0,
+   173.0,
+   173.42,
+   174.6,
+   175.24
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No echo answers, no voice calls"
+   }
+  ],
+  "sung": "No echo answers, no voice calls",
+  "start": 177.84,
+  "end": 182.12,
+  "words": [
+   177.84,
+   177.98,
+   178.38,
+   179.98,
+   180.2,
+   180.78
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Within the silent chapel’s breath"
+   }
+  ],
+  "sung": "Within the silent chapel’s breath",
+  "start": 182.84,
+  "end": 186.66,
+  "words": [
+   182.84,
+   183.28,
+   183.72,
+   184.96,
+   186.0
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The self dissolves in living death"
+   }
+  ],
+  "sung": "The self dissolves in living death",
+  "start": 187.84,
+  "end": 192.38,
+  "words": [
+   187.84,
+   188.16,
+   188.6,
+   189.52,
+   190.2,
+   190.98
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No plea is heard, no truth is shown"
+   }
+  ],
+  "sung": "No plea is heard, no truth is shown",
+  "start": 192.38,
+  "end": 197.52,
+  "words": [
+   192.38,
+   192.76,
+   193.28,
+   193.76,
+   194.94,
+   195.32,
+   195.82,
+   196.24
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For here, you stand… completely alone"
+   }
+  ],
+  "sung": "For here, you stand… completely alone",
+  "start": 197.52,
+  "end": 202.06,
+  "words": [
+   197.52,
+   197.92,
+   198.66,
+   198.78,
+   200.54,
+   200.86
+  ],
+  "p": 0.65
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Within the silent chapel’s gaze"
+   }
+  ],
+  "sung": "Within the silent chapel’s gaze",
+  "start": 203.88,
+  "end": 208.62,
+  "words": [
+   203.88,
+   203.88,
+   204.26,
+   205.26,
+   207.6
+  ],
+  "p": 0.56
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "All that you are begins to fade"
+   }
+  ],
+  "sung": "All that you are begins to fade",
+  "start": 208.64,
+  "end": 215.64,
+  "words": [
+   208.64,
+   208.86,
+   209.22,
+   209.58,
+   213.02,
+   213.68,
+   214.58
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knights who came with pride and purpose"
+   }
+  ],
+  "sung": "The knights who came with pride and purpose",
+  "start": 224.19,
+  "end": 228.91,
+  "words": [
+   224.19,
+   224.19,
+   224.65,
+   224.89,
+   225.49,
+   225.75,
+   226.47,
+   227.61
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Could not endure what was not said"
+   }
+  ],
+  "sung": "Could not endure what was not said",
+  "start": 229.13,
+  "end": 233.63,
+  "words": [
+   229.13,
+   229.29,
+   229.81,
+   230.59,
+   231.35,
+   231.77,
+   232.17
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For silence weighs more than any burden"
+   }
+  ],
+  "sung": "For silence weighs more than any burden",
+  "start": 233.63,
+  "end": 238.69,
+  "words": [
+   233.63,
+   233.83,
+   234.43,
+   235.57,
+   236.19,
+   236.57,
+   237.39
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "When all illusions must be shed"
+   }
+  ],
+  "sung": "When all illusions must be shed",
+  "start": 239.31,
+  "end": 243.87,
+  "words": [
+   239.31,
+   239.71,
+   240.11,
+   241.03,
+   242.03,
+   242.51
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And those who sought a sign or meaning"
+   }
+  ],
+  "sung": "And those who sought a sign or meaning",
+  "start": 243.87,
+  "end": 249.05,
+  "words": [
+   243.87,
+   244.17,
+   244.83,
+   245.11,
+   245.85,
+   246.61,
+   247.39,
+   247.75
+  ],
+  "p": 0.87
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Turned away and lost the way"
+   }
+  ],
+  "sung": "Turned away and lost the way",
+  "start": 249.77,
+  "end": 254.19,
+  "words": [
+   249.77,
+   250.29,
+   251.47,
+   251.95,
+   252.67,
+   253.03
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what resides within this stillness"
+   }
+  ],
+  "sung": "For what resides within this stillness",
+  "start": 254.21,
+  "end": 259.37,
+  "words": [
+   254.21,
+   254.47,
+   254.79,
+   256.17,
+   257.31,
+   257.81
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 47,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Cannot be grasped… nor held… nor named"
+   }
+  ],
+  "sung": "Cannot be grasped… nor held… nor named",
+  "start": 259.37,
+  "end": 264.41,
+  "words": [
+   259.37,
+   259.71,
+   260.45,
+   261.93,
+   262.17,
+   263.29,
+   263.43
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No form…"
+   }
+  ],
+  "sung": "No form…",
+  "start": 266.06,
+  "end": 267.48,
+  "words": [
+   266.06,
+   266.06
+  ],
+  "p": 0.04
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No name…"
+   }
+  ],
+  "sung": "No name…",
+  "start": 267.48,
+  "end": 268.84,
+  "words": [
+   267.48,
+   267.66
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No self…"
+   }
+  ],
+  "sung": "No self…",
+  "start": 268.84,
+  "end": 270.54,
+  "words": [
+   268.84,
+   268.96
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No claim…"
+   }
+  ],
+  "sung": "No claim…",
+  "start": 270.54,
+  "end": 271.04,
+  "words": [
+   270.54,
+   270.54
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silent chapel’s core"
+   }
+  ],
+  "sung": "Within the silent chapel’s core",
+  "start": 271.59,
+  "end": 275.71,
+  "words": [
+   271.59,
+   271.59,
+   272.15,
+   273.21,
+   274.47
+  ],
+  "p": 0.55
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "You are not what you were before"
+   }
+  ],
+  "sung": "You are not what you were before",
+  "start": 276.25,
+  "end": 280.49,
+  "words": [
+   276.25,
+   276.67,
+   277.05,
+   277.31,
+   278.13,
+   278.51,
+   279.11
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Within the silence, truth is near"
+   }
+  ],
+  "sung": "Within the silence, truth is near",
+  "start": 280.85,
+  "end": 285.73,
+  "words": [
+   280.85,
+   281.41,
+   282.17,
+   283.65,
+   283.93,
+   284.49
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But only for those who disappear"
+   }
+  ],
+  "sung": "But only for those who disappear",
+  "start": 285.93,
+  "end": 290.35,
+  "words": [
+   285.93,
+   286.31,
+   286.79,
+   287.31,
+   288.39,
+   288.85
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No path remains, no voice to guide"
+   }
+  ],
+  "sung": "No path remains, no voice to guide",
+  "start": 290.91,
+  "end": 296.09,
+  "words": [
+   290.91,
+   291.35,
+   291.89,
+   293.59,
+   293.97,
+   294.45,
+   294.85
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No place for truth or self to hide"
+   }
+  ],
+  "sung": "No place for truth or self to hide",
+  "start": 296.09,
+  "end": 301.23,
+  "words": [
+   296.09,
+   296.37,
+   296.87,
+   297.33,
+   298.47,
+   298.97,
+   299.55,
+   300.09
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Within the silent chapel’s breath"
+   }
+  ],
+  "sung": "Within the silent chapel’s breath",
+  "start": 301.75,
+  "end": 306.45,
+  "words": [
+   301.75,
+   301.75,
+   302.71,
+   303.99,
+   305.09
+  ],
+  "p": 0.4
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The end of self… becomes the test…"
+   }
+  ],
+  "sung": "The end of self… becomes the test…",
+  "start": 306.45,
+  "end": 314.2,
+  "words": [
+   306.45,
+   306.79,
+   307.23,
+   307.81,
+   310.99,
+   311.01,
+   313.11
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And in that silence…"
+   }
+  ],
+  "sung": "And in that silence…",
+  "start": 314.2,
+  "end": 316.12,
+  "words": [
+   314.2,
+   314.82,
+   314.98,
+   315.76
+  ],
+  "p": 0.52
+ },
+ {
+  "id": 61,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Something begins…"
+   }
+  ],
+  "sung": "Something begins…",
+  "start": 316.12,
+  "end": 319.88,
+  "words": [
+   316.12,
+   318.7
+  ],
+  "p": 0.26
+ }
+]

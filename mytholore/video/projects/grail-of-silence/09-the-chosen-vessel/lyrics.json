@@ -1,0 +1,673 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not by strength…"
+   }
+  ],
+  "sung": "Not by strength…"
+ },
+ {
+  "id": 2,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not by name…"
+   }
+  ],
+  "sung": "Not by name…"
+ },
+ {
+  "id": 3,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But by what remains…"
+   }
+  ],
+  "sung": "But by what remains…"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No banners mark his quiet passing"
+   }
+  ],
+  "sung": "No banners mark his quiet passing"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No songs were sung to raise his name"
+   }
+  ],
+  "sung": "No songs were sung to raise his name"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No legend forged in war or glory"
+   }
+  ],
+  "sung": "No legend forged in war or glory"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No crown, no pride, no claim to fame"
+   }
+  ],
+  "sung": "No crown, no pride, no claim to fame"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet where the mighty fell in shadow"
+   }
+  ],
+  "sung": "Yet where the mighty fell in shadow"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And where the wise could not perceive"
+   }
+  ],
+  "sung": "And where the wise could not perceive"
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He walks untouched by need or longing"
+   }
+  ],
+  "sung": "He walks untouched by need or longing"
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "With nothing left to lose or keep"
+   }
+  ],
+  "sung": "With nothing left to lose or keep"
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Empty hands"
+   }
+  ],
+  "sung": "Empty hands"
+ },
+ {
+  "id": 13,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Unburdened soul"
+   }
+  ],
+  "sung": "Unburdened soul"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel walks in light"
+   }
+  ],
+  "sung": "The chosen vessel walks in light"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Unseen by those who seek through sight"
+   }
+  ],
+  "sung": "Unseen by those who seek through sight"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel does not claim"
+   }
+  ],
+  "sung": "The chosen vessel does not claim"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he and truth are not the same"
+   }
+  ],
+  "sung": "For he and truth are not the same"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No past to bind, no self to prove"
+   }
+  ],
+  "sung": "No past to bind, no self to prove"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No need to take, no need to move"
+   }
+  ],
+  "sung": "No need to take, no need to move"
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel simply stands"
+   }
+  ],
+  "sung": "The chosen vessel simply stands"
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond all will, beyond all hands"
+   }
+  ],
+  "sung": "Beyond all will, beyond all hands"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Galahad, the name but not the meaning"
+   }
+  ],
+  "sung": "Galahad, the name but not the meaning"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For even names must fall away"
+   }
+  ],
+  "sung": "For even names must fall away"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What stands before the sacred presence"
+   }
+  ],
+  "sung": "What stands before the sacred presence"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Is not the man they knew as they"
+   }
+  ],
+  "sung": "Is not the man they knew as they"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No fear remains, no doubt surrounds him"
+   }
+  ],
+  "sung": "No fear remains, no doubt surrounds him"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No hidden truth to rise or break"
+   }
+  ],
+  "sung": "No hidden truth to rise or break"
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he has passed through silent knowing"
+   }
+  ],
+  "sung": "For he has passed through silent knowing"
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where self dissolves and does not wake"
+   }
+  ],
+  "sung": "Where self dissolves and does not wake"
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No shadow left"
+   }
+  ],
+  "sung": "No shadow left"
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth denied"
+   }
+  ],
+  "sung": "No truth denied"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel walks in light"
+   }
+  ],
+  "sung": "The chosen vessel walks in light"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Unseen by those who seek through sight"
+   }
+  ],
+  "sung": "Unseen by those who seek through sight"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel does not claim"
+   }
+  ],
+  "sung": "The chosen vessel does not claim"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he and truth are not the same"
+   }
+  ],
+  "sung": "For he and truth are not the same"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No past to bind, no self to prove"
+   }
+  ],
+  "sung": "No past to bind, no self to prove"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No need to take, no need to move"
+   }
+  ],
+  "sung": "No need to take, no need to move"
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel simply stands"
+   }
+  ],
+  "sung": "The chosen vessel simply stands"
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond all will, beyond all hands"
+   }
+  ],
+  "sung": "Beyond all will, beyond all hands"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where others reached and found division"
+   }
+  ],
+  "sung": "Where others reached and found division"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where others saw and turned away"
+   }
+  ],
+  "sung": "Where others saw and turned away"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He does not look to understand it"
+   }
+  ],
+  "sung": "He does not look to understand it"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He does not ask the light to stay"
+   }
+  ],
+  "sung": "He does not ask the light to stay"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what he meets is not a vision"
+   }
+  ],
+  "sung": "For what he meets is not a vision"
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not something seen, nor something known"
+   }
+  ],
+  "sung": "Not something seen, nor something known"
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But something that no mind can carry"
+   }
+  ],
+  "sung": "But something that no mind can carry"
+ },
+ {
+  "id": 47,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And no soul can call its own"
+   }
+  ],
+  "sung": "And no soul can call its own"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No self…"
+   }
+  ],
+  "sung": "No self…"
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No name…"
+   }
+  ],
+  "sung": "No name…"
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No loss…"
+   }
+  ],
+  "sung": "No loss…"
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No gain…"
+   }
+  ],
+  "sung": "No gain…"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel fades from sight"
+   }
+  ],
+  "sung": "The chosen vessel fades from sight"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he has passed beyond the light"
+   }
+  ],
+  "sung": "For he has passed beyond the light"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel cannot remain"
+   }
+  ],
+  "sung": "The chosen vessel cannot remain"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where form and self still bear a name"
+   }
+  ],
+  "sung": "Where form and self still bear a name"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No path returns, no voice can call"
+   }
+  ],
+  "sung": "No path returns, no voice can call"
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For he has stepped beyond it all"
+   }
+  ],
+  "sung": "For he has stepped beyond it all"
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The chosen vessel is no more…"
+   }
+  ],
+  "sung": "The chosen vessel is no more…"
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And yet is everything before…"
+   }
+  ],
+  "sung": "And yet is everything before…"
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And in that absence…"
+   }
+  ],
+  "sung": "And in that absence…"
+ },
+ {
+  "id": 61,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "He becomes…"
+   }
+  ],
+  "sung": "He becomes…"
+ }
+]

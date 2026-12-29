@@ -1,0 +1,1286 @@
+[
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Through winding roads and silent valleys"
+   }
+  ],
+  "sung": "Through winding roads and silent valleys",
+  "start": 27.01,
+  "end": 29.91,
+  "words": [
+   27.01,
+   27.05,
+   27.65,
+   28.31,
+   28.61,
+   29.23
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where no clear sign can guide the way"
+   }
+  ],
+  "sung": "Where no clear sign can guide the way",
+  "start": 29.91,
+  "end": 33.09,
+  "words": [
+   29.91,
+   30.23,
+   30.39,
+   30.69,
+   31.23,
+   31.59,
+   32.09,
+   32.37
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I walk between the doubt and calling"
+   }
+  ],
+  "sung": "I walk between the doubt and calling",
+  "start": 33.11,
+  "end": 36.19,
+  "words": [
+   33.11,
+   33.29,
+   33.57,
+   34.07,
+   34.55,
+   34.95,
+   35.33
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unsure of what I’m meant to face"
+   }
+  ],
+  "sung": "Unsure of what I’m meant to face",
+  "start": 36.19,
+  "end": 39.21,
+  "words": [
+   36.19,
+   36.53,
+   36.91,
+   37.29,
+   37.75,
+   38.07,
+   38.33
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice declares what truth awaits me"
+   }
+  ],
+  "sung": "No voice declares what truth awaits me",
+  "start": 39.21,
+  "end": 42.23,
+  "words": [
+   39.21,
+   39.31,
+   39.65,
+   40.27,
+   40.71,
+   41.13,
+   41.63
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No light reveals what I must see"
+   }
+  ],
+  "sung": "No light reveals what I must see",
+  "start": 42.23,
+  "end": 45.27,
+  "words": [
+   42.23,
+   42.35,
+   42.65,
+   43.39,
+   43.75,
+   44.11,
+   44.29
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only the weight of every question"
+   }
+  ],
+  "sung": "Only the weight of every question",
+  "start": 45.27,
+  "end": 48.29,
+  "words": [
+   45.27,
+   45.69,
+   46.05,
+   46.59,
+   46.99,
+   47.33
+  ],
+  "p": 1.0
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That grows the more it follows me"
+   }
+  ],
+  "sung": "That grows the more it follows me",
+  "start": 48.29,
+  "end": 51.33,
+  "words": [
+   48.29,
+   48.39,
+   48.75,
+   49.01,
+   49.53,
+   49.85,
+   50.41
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Each step you take"
+   }
+  ],
+  "sung": "Each step you take",
+  "start": 51.4,
+  "end": 53.04,
+  "words": [
+   51.4,
+   51.4,
+   51.86,
+   52.04
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Removes the ground"
+   }
+  ],
+  "sung": "Removes the ground",
+  "start": 54.5,
+  "end": 56.46,
+  "words": [
+   54.5,
+   55.12,
+   55.42
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Walk the path of thorns alone"
+   }
+  ],
+  "sung": "Walk the path of thorns alone",
+  "start": 58.78,
+  "end": 63.16,
+  "words": [
+   58.78,
+   58.78,
+   59.6,
+   60.18,
+   60.46,
+   60.98
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where truth is carved in flesh and bone"
+   }
+  ],
+  "sung": "Where truth is carved in flesh and bone",
+  "start": 63.48,
+  "end": 69.4,
+  "words": [
+   63.48,
+   64.26,
+   64.92,
+   65.8,
+   66.24,
+   66.56,
+   66.86,
+   67.48
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Walk the path where none can lead"
+   }
+  ],
+  "sung": "Walk the path where none can lead",
+  "start": 70.32,
+  "end": 75.28,
+  "words": [
+   70.32,
+   71.46,
+   71.74,
+   72.24,
+   72.66,
+   73.0,
+   73.38
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where loss becomes the only key"
+   }
+  ],
+  "sung": "Where loss becomes the only key",
+  "start": 76.08,
+  "end": 81.34,
+  "words": [
+   76.08,
+   76.48,
+   77.52,
+   78.34,
+   78.8,
+   79.3
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Through pain and doubt, through night and fear"
+   }
+  ],
+  "sung": "Through pain and doubt, through night and fear",
+  "start": 81.34,
+  "end": 84.56,
+  "words": [
+   81.34,
+   81.68,
+   82.24,
+   82.54,
+   83.08,
+   83.24,
+   83.64,
+   83.94
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The sacred path is never clear"
+   }
+  ],
+  "sung": "The sacred path is never clear",
+  "start": 84.56,
+  "end": 88.16,
+  "words": [
+   84.56,
+   84.78,
+   85.26,
+   85.94,
+   86.28,
+   86.86
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Walk the path and understand"
+   }
+  ],
+  "sung": "Walk the path and understand",
+  "start": 88.3,
+  "end": 92.56,
+  "words": [
+   88.3,
+   88.3,
+   88.62,
+   90.0,
+   91.04
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No Grail is found by steady hand"
+   }
+  ],
+  "sung": "No Grail is found by steady hand",
+  "start": 93.56,
+  "end": 99.46,
+  "words": [
+   93.56,
+   93.86,
+   94.36,
+   94.74,
+   96.46,
+   96.88,
+   97.44
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Percival, a name without a legend"
+   }
+  ],
+  "sung": "Percival, a name without a legend",
+  "start": 103.08,
+  "end": 106.04,
+  "words": [
+   103.08,
+   103.76,
+   103.88,
+   104.2,
+   104.76,
+   105.32
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No tale of glory, none to claim"
+   }
+  ],
+  "sung": "No tale of glory, none to claim",
+  "start": 106.04,
+  "end": 109.04,
+  "words": [
+   106.04,
+   106.08,
+   106.48,
+   106.7,
+   107.58,
+   107.74,
+   108.02
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Yet in his heart a quiet question"
+   }
+  ],
+  "sung": "Yet in his heart a quiet question",
+  "start": 109.04,
+  "end": 112.16,
+  "words": [
+   109.04,
+   109.24,
+   109.44,
+   109.7,
+   110.32,
+   110.7,
+   111.04
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Burns far beyond the need for fame"
+   }
+  ],
+  "sung": "Burns far beyond the need for fame",
+  "start": 112.16,
+  "end": 115.14,
+  "words": [
+   112.16,
+   112.32,
+   112.76,
+   113.32,
+   113.58,
+   113.84,
+   114.2
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He stumbles not from pride or failure"
+   }
+  ],
+  "sung": "He stumbles not from pride or failure",
+  "start": 115.14,
+  "end": 118.12,
+  "words": [
+   115.14,
+   115.24,
+   115.6,
+   116.06,
+   116.46,
+   116.96,
+   117.28
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But from not knowing what is right"
+   }
+  ],
+  "sung": "But from not knowing what is right",
+  "start": 118.12,
+  "end": 121.18,
+  "words": [
+   118.12,
+   118.26,
+   118.54,
+   118.74,
+   119.56,
+   120.06,
+   120.28
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For innocence can be a burden"
+   }
+  ],
+  "sung": "For innocence can be a burden",
+  "start": 121.18,
+  "end": 124.26,
+  "words": [
+   121.18,
+   121.44,
+   122.0,
+   122.56,
+   123.2,
+   123.44
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "When cast into the endless night"
+   }
+  ],
+  "sung": "When cast into the endless night",
+  "start": 124.26,
+  "end": 127.14,
+  "words": [
+   124.26,
+   124.32,
+   124.76,
+   125.26,
+   125.82,
+   126.34
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "To not know truth"
+   }
+  ],
+  "sung": "To not know truth",
+  "start": 127.14,
+  "end": 129.46,
+  "words": [
+   127.14,
+   127.32,
+   127.62,
+   127.94
+  ],
+  "p": 0.23
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Is still to seek"
+   }
+  ],
+  "sung": "Is still to seek",
+  "start": 130.08,
+  "end": 132.74,
+  "words": [
+   130.08,
+   130.3,
+   131.14,
+   131.52
+  ],
+  "p": 0.53
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Walk the path of thorns alone"
+   }
+  ],
+  "sung": "Walk the path of thorns alone",
+  "start": 134.78,
+  "end": 138.76,
+  "words": [
+   134.78,
+   134.78,
+   135.54,
+   136.1,
+   136.4,
+   136.9
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where truth is carved in flesh and bone"
+   }
+  ],
+  "sung": "Where truth is carved in flesh and bone",
+  "start": 139.4,
+  "end": 145.04,
+  "words": [
+   139.4,
+   140.18,
+   140.74,
+   141.7,
+   142.16,
+   142.5,
+   142.8,
+   143.42
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Walk the path where none can lead"
+   }
+  ],
+  "sung": "Walk the path where none can lead",
+  "start": 146.08,
+  "end": 151.18,
+  "words": [
+   146.08,
+   146.98,
+   147.7,
+   148.16,
+   148.6,
+   148.92,
+   149.48
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where loss becomes the only key"
+   }
+  ],
+  "sung": "Where loss becomes the only key",
+  "start": 152.0,
+  "end": 157.08,
+  "words": [
+   152.0,
+   152.36,
+   153.46,
+   154.24,
+   154.7,
+   155.14
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Through pain and doubt, through night and fear"
+   }
+  ],
+  "sung": "Through pain and doubt, through night and fear",
+  "start": 157.4,
+  "end": 160.42,
+  "words": [
+   157.4,
+   157.6,
+   158.16,
+   158.48,
+   159.04,
+   159.18,
+   159.52,
+   159.92
+  ],
+  "p": 0.68
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The sacred path is never clear"
+   }
+  ],
+  "sung": "The sacred path is never clear",
+  "start": 160.42,
+  "end": 163.42,
+  "words": [
+   160.42,
+   160.66,
+   161.12,
+   161.84,
+   162.18,
+   162.64
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Walk the path and understand"
+   }
+  ],
+  "sung": "Walk the path and understand",
+  "start": 163.96,
+  "end": 168.58,
+  "words": [
+   163.96,
+   164.18,
+   164.44,
+   166.34,
+   166.94
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No Grail is found by steady hand"
+   }
+  ],
+  "sung": "No Grail is found by steady hand",
+  "start": 169.58,
+  "end": 175.48,
+  "words": [
+   169.58,
+   169.76,
+   170.2,
+   170.66,
+   172.36,
+   172.76,
+   173.32
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He sees the fall of greater warriors"
+   }
+  ],
+  "sung": "He sees the fall of greater warriors",
+  "start": 179.3,
+  "end": 182.36,
+  "words": [
+   179.3,
+   179.3,
+   179.54,
+   179.76,
+   180.14,
+   180.46,
+   181.0
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "He hears the echoes of their cries"
+   }
+  ],
+  "sung": "He hears the echoes of their cries",
+  "start": 182.36,
+  "end": 185.2,
+  "words": [
+   182.36,
+   182.42,
+   182.62,
+   182.84,
+   183.3,
+   183.76,
+   184.02
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For those who thought themselves the strongest"
+   }
+  ],
+  "sung": "For those who thought themselves the strongest",
+  "start": 185.28,
+  "end": 188.14,
+  "words": [
+   185.28,
+   185.46,
+   185.66,
+   185.86,
+   186.1,
+   186.92,
+   187.14
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Were the first to realize"
+   }
+  ],
+  "sung": "Were the first to realize",
+  "start": 188.42,
+  "end": 190.98,
+  "words": [
+   188.42,
+   188.44,
+   188.7,
+   189.14,
+   189.54
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That strength will fail where faith is needed"
+   }
+  ],
+  "sung": "That strength will fail where faith is needed",
+  "start": 191.36,
+  "end": 194.2,
+  "words": [
+   191.36,
+   191.46,
+   191.66,
+   191.86,
+   192.2,
+   192.64,
+   192.86,
+   193.14
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And knowledge breaks where trust must be"
+   }
+  ],
+  "sung": "And knowledge breaks where trust must be",
+  "start": 194.2,
+  "end": 197.18,
+  "words": [
+   194.2,
+   194.22,
+   194.54,
+   195.18,
+   195.56,
+   195.94,
+   196.16
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And only those who walk in question"
+   }
+  ],
+  "sung": "And only those who walk in question",
+  "start": 197.44,
+  "end": 200.28,
+  "words": [
+   197.44,
+   197.64,
+   197.9,
+   198.3,
+   198.6,
+   198.94,
+   199.22
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "May find what others cannot see"
+   }
+  ],
+  "sung": "May find what others cannot see",
+  "start": 200.52,
+  "end": 203.4,
+  "words": [
+   200.52,
+   200.56,
+   200.8,
+   201.06,
+   201.6,
+   202.08
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not in certainty"
+   }
+  ],
+  "sung": "Not in certainty",
+  "start": 203.7,
+  "end": 206.32,
+  "words": [
+   203.7,
+   203.7,
+   204.22
+  ],
+  "p": 0.46
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not in might"
+   }
+  ],
+  "sung": "Not in might",
+  "start": 208.14,
+  "end": 210.48,
+  "words": [
+   208.14,
+   208.6,
+   209.04
+  ],
+  "p": 0.54
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But in the soul"
+   }
+  ],
+  "sung": "But in the soul",
+  "start": 210.82,
+  "end": 213.64,
+  "words": [
+   210.82,
+   211.06,
+   211.44,
+   211.98
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "That seeks the light"
+   }
+  ],
+  "sung": "That seeks the light",
+  "start": 213.96,
+  "end": 217.22,
+  "words": [
+   213.96,
+   214.18,
+   215.16,
+   216.28
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Walk the path of thorns alone"
+   }
+  ],
+  "sung": "Walk the path of thorns alone",
+  "start": 222.88,
+  "end": 227.36,
+  "words": [
+   222.88,
+   222.88,
+   223.72,
+   224.32,
+   224.6,
+   225.12
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where self is stripped to what is known"
+   }
+  ],
+  "sung": "Where self is stripped to what is known",
+  "start": 227.36,
+  "end": 234.56,
+  "words": [
+   227.36,
+   228.32,
+   229.54,
+   229.92,
+   230.3,
+   230.7,
+   231.02,
+   231.38
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Walk the path where none remain"
+   }
+  ],
+  "sung": "Walk the path where none remain",
+  "start": 234.9,
+  "end": 238.34,
+  "words": [
+   234.9,
+   235.26,
+   235.86,
+   236.38,
+   236.78,
+   237.12
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Unchanged by loss, untouched by pain"
+   }
+  ],
+  "sung": "Unchanged by loss, untouched by pain",
+  "start": 240.04,
+  "end": 245.2,
+  "words": [
+   240.04,
+   241.52,
+   241.9,
+   242.76,
+   243.14,
+   243.6
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Through shadowed ground and endless night"
+   }
+  ],
+  "sung": "Through shadowed ground and endless night",
+  "start": 245.26,
+  "end": 248.8,
+  "words": [
+   245.26,
+   245.78,
+   246.78,
+   247.02,
+   247.48,
+   247.9
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The broken heart may find the light"
+   }
+  ],
+  "sung": "The broken heart may find the light",
+  "start": 248.8,
+  "end": 252.1,
+  "words": [
+   248.8,
+   249.02,
+   249.38,
+   249.98,
+   250.32,
+   251.1,
+   251.88
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Walk the path and understand"
+   }
+  ],
+  "sung": "Walk the path and understand",
+  "start": 252.1,
+  "end": 256.26,
+  "words": [
+   252.1,
+   252.34,
+   252.68,
+   254.14,
+   255.1
+  ],
+  "p": 0.34
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail is not… within your hand…"
+   }
+  ],
+  "sung": "The Grail is not… within your hand…",
+  "start": 257.58,
+  "end": 263.29,
+  "words": [
+   257.58,
+   257.9,
+   258.38,
+   258.78,
+   260.84,
+   261.14,
+   261.8
+  ],
+  "p": 0.57
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But in the one…"
+   }
+  ],
+  "sung": "But in the one…",
+  "start": 263.29,
+  "end": 267.27,
+  "words": [
+   263.29,
+   263.29,
+   264.55,
+   264.99
+  ],
+  "p": 0.18
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Who learns to seek…"
+   }
+  ],
+  "sung": "Who learns to seek…",
+  "start": 267.27,
+  "end": 270.39,
+  "words": [
+   267.27,
+   267.27,
+   267.79,
+   268.17
+  ],
+  "p": 0.61
+ }
+]

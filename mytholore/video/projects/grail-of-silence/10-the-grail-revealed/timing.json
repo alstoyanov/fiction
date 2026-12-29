@@ -1,0 +1,1268 @@
+[
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "There is no chamber, no horizon"
+   }
+  ],
+  "sung": "There is no chamber, no horizon",
+  "start": 24.73,
+  "end": 28.11,
+  "words": [
+   24.73,
+   24.73,
+   24.99,
+   25.27,
+   26.43,
+   26.67
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No place where this moment begins"
+   }
+  ],
+  "sung": "No place where this moment begins",
+  "start": 29.99,
+  "end": 33.95,
+  "words": [
+   29.99,
+   30.31,
+   30.75,
+   31.13,
+   31.47,
+   32.35
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No sound to mark the passing instant"
+   }
+  ],
+  "sung": "No sound to mark the passing instant",
+  "start": 35.59,
+  "end": 39.33,
+  "words": [
+   35.59,
+   35.91,
+   36.53,
+   36.89,
+   37.21,
+   37.47,
+   38.11
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No boundary held between within"
+   }
+  ],
+  "sung": "No boundary held between within",
+  "start": 39.51,
+  "end": 42.79,
+  "words": [
+   39.51,
+   39.79,
+   40.39,
+   40.91,
+   41.57
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "What stands before is not a presence"
+   }
+  ],
+  "sung": "What stands before is not a presence",
+  "start": 47.73,
+  "end": 50.81,
+  "words": [
+   47.73,
+   47.93,
+   48.43,
+   49.13,
+   49.49,
+   49.87,
+   50.23
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not something seen, nor something known"
+   }
+  ],
+  "sung": "Not something seen, nor something known",
+  "start": 50.81,
+  "end": 53.71,
+  "words": [
+   50.81,
+   50.99,
+   51.51,
+   52.35,
+   52.49,
+   53.03
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For all that once defined existence"
+   }
+  ],
+  "sung": "For all that once defined existence",
+  "start": 53.71,
+  "end": 57.15,
+  "words": [
+   53.71,
+   54.17,
+   54.49,
+   54.77,
+   55.17,
+   55.85
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 11,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Falls away, is overthrown"
+   }
+  ],
+  "sung": "Falls away, is overthrown",
+  "start": 57.15,
+  "end": 60.58,
+  "words": [
+   57.15,
+   57.49,
+   58.43,
+   58.65
+  ],
+  "p": 0.61
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Do not reach"
+   }
+  ],
+  "sung": "Do not reach",
+  "start": 60.58,
+  "end": 62.68,
+  "words": [
+   60.58,
+   60.7,
+   61.52
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 13,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Do not name"
+   }
+  ],
+  "sung": "Do not name",
+  "start": 63.52,
+  "end": 65.46,
+  "words": [
+   63.52,
+   63.74,
+   64.54
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail revealed beyond all sight"
+   }
+  ],
+  "sung": "The Grail revealed beyond all sight",
+  "start": 65.92,
+  "end": 68.96,
+  "words": [
+   65.92,
+   65.92,
+   66.4,
+   67.12,
+   67.68,
+   68.24
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No form, no shape, no dark, no light"
+   }
+  ],
+  "sung": "No form, no shape, no dark, no light",
+  "start": 68.96,
+  "end": 71.98,
+  "words": [
+   68.96,
+   68.98,
+   69.58,
+   69.7,
+   70.34,
+   70.42,
+   70.9,
+   71.18
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail revealed where none remain"
+   }
+  ],
+  "sung": "The Grail revealed where none remain",
+  "start": 71.98,
+  "end": 74.78,
+  "words": [
+   71.98,
+   72.1,
+   72.46,
+   73.18,
+   73.54,
+   73.88
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To seek, to hold, to speak its name"
+   }
+  ],
+  "sung": "To seek, to hold, to speak its name",
+  "start": 74.78,
+  "end": 77.8,
+  "words": [
+   74.78,
+   74.98,
+   75.6,
+   75.72,
+   76.34,
+   76.48,
+   76.84,
+   77.14
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth to grasp, no path to find"
+   }
+  ],
+  "sung": "No truth to grasp, no path to find",
+  "start": 77.8,
+  "end": 80.98,
+  "words": [
+   77.8,
+   78.0,
+   78.38,
+   78.66,
+   79.32,
+   79.56,
+   79.86,
+   80.28
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond the edge of self and mind"
+   }
+  ],
+  "sung": "Beyond the edge of self and mind",
+  "start": 80.98,
+  "end": 84.0,
+  "words": [
+   80.98,
+   81.38,
+   81.82,
+   82.08,
+   82.4,
+   82.74,
+   83.3
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail revealed cannot be known"
+   }
+  ],
+  "sung": "The Grail revealed cannot be known",
+  "start": 84.0,
+  "end": 87.5,
+  "words": [
+   84.0,
+   84.14,
+   84.46,
+   85.14,
+   85.58,
+   86.26
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 21,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For it exists… when you are gone"
+   }
+  ],
+  "sung": "For it exists… when you are gone",
+  "start": 87.9,
+  "end": 91.12,
+  "words": [
+   87.9,
+   88.12,
+   88.38,
+   89.3,
+   89.42,
+   89.7,
+   90.08
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Galahad stands without distinction"
+   }
+  ],
+  "sung": "Galahad stands without distinction",
+  "start": 102.44,
+  "end": 105.9,
+  "words": [
+   102.44,
+   103.08,
+   103.92,
+   104.54
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No thought divides, no self remains"
+   }
+  ],
+  "sung": "No thought divides, no self remains",
+  "start": 106.38,
+  "end": 111.78,
+  "words": [
+   106.38,
+   107.92,
+   108.42,
+   109.32,
+   109.46,
+   110.16
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what he was has long been silent"
+   }
+  ],
+  "sung": "For what he was has long been silent",
+  "start": 113.74,
+  "end": 117.14,
+  "words": [
+   113.74,
+   114.1,
+   114.44,
+   114.6,
+   115.04,
+   115.38,
+   115.74,
+   116.06
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And nothing here his name contains"
+   }
+  ],
+  "sung": "And nothing here his name contains",
+  "start": 117.54,
+  "end": 121.74,
+  "words": [
+   117.54,
+   117.84,
+   118.22,
+   118.9,
+   119.22,
+   119.82
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice declares that he has found it"
+   }
+  ],
+  "sung": "No voice declares that he has found it",
+  "start": 125.62,
+  "end": 128.78,
+  "words": [
+   125.62,
+   126.0,
+   126.42,
+   127.02,
+   127.44,
+   127.7,
+   128.04,
+   128.46
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No sign confirms what has been seen"
+   }
+  ],
+  "sung": "No sign confirms what has been seen",
+  "start": 128.78,
+  "end": 131.94,
+  "words": [
+   128.78,
+   128.94,
+   129.4,
+   130.06,
+   130.42,
+   130.72,
+   131.12
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For in this place there is no difference"
+   }
+  ],
+  "sung": "For in this place there is no difference",
+  "start": 131.98,
+  "end": 134.96,
+  "words": [
+   131.98,
+   132.14,
+   132.38,
+   132.6,
+   133.08,
+   133.48,
+   133.76,
+   134.04
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 29,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Between the Grail… and what has been"
+   }
+  ],
+  "sung": "Between the Grail… and what has been",
+  "start": 134.96,
+  "end": 138.96,
+  "words": [
+   134.96,
+   135.34,
+   135.66,
+   136.6,
+   136.6,
+   136.98,
+   137.96
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No seeker"
+   }
+  ],
+  "sung": "No seeker",
+  "start": 138.96,
+  "end": 140.54,
+  "words": [
+   138.96,
+   139.3
+  ],
+  "p": 0.03
+ },
+ {
+  "id": 31,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No sought"
+   }
+  ],
+  "sung": "No sought",
+  "start": 141.84,
+  "end": 143.38,
+  "words": [
+   141.84,
+   142.34
+  ],
+  "p": 0.32
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail revealed beyond all sight"
+   }
+  ],
+  "sung": "The Grail revealed beyond all sight",
+  "start": 143.92,
+  "end": 146.94,
+  "words": [
+   143.92,
+   143.92,
+   144.42,
+   145.16,
+   145.66,
+   146.24
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No form, no shape, no dark, no light"
+   }
+  ],
+  "sung": "No form, no shape, no dark, no light",
+  "start": 146.94,
+  "end": 150.0,
+  "words": [
+   146.94,
+   146.96,
+   147.62,
+   147.7,
+   148.34,
+   148.42,
+   148.9,
+   149.14
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail revealed where none remain"
+   }
+  ],
+  "sung": "The Grail revealed where none remain",
+  "start": 150.0,
+  "end": 152.78,
+  "words": [
+   150.0,
+   150.1,
+   150.46,
+   151.2,
+   151.52,
+   151.86
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To seek, to hold, to speak its name"
+   }
+  ],
+  "sung": "To seek, to hold, to speak its name",
+  "start": 152.78,
+  "end": 155.8,
+  "words": [
+   152.78,
+   152.96,
+   153.58,
+   153.68,
+   154.36,
+   154.5,
+   155.02,
+   155.12
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No truth to grasp, no path to find"
+   }
+  ],
+  "sung": "No truth to grasp, no path to find",
+  "start": 155.8,
+  "end": 159.0,
+  "words": [
+   155.8,
+   156.0,
+   156.42,
+   156.68,
+   157.32,
+   157.54,
+   157.88,
+   158.26
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Beyond the edge of self and mind"
+   }
+  ],
+  "sung": "Beyond the edge of self and mind",
+  "start": 159.0,
+  "end": 161.98,
+  "words": [
+   159.0,
+   159.4,
+   159.8,
+   160.08,
+   160.42,
+   160.74,
+   161.3
+  ],
+  "p": 0.99
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail revealed cannot be known"
+   }
+  ],
+  "sung": "The Grail revealed cannot be known",
+  "start": 161.98,
+  "end": 165.54,
+  "words": [
+   161.98,
+   162.12,
+   162.46,
+   163.14,
+   163.56,
+   164.24
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 39,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For it exists… when you are gone"
+   }
+  ],
+  "sung": "For it exists… when you are gone",
+  "start": 165.92,
+  "end": 169.12,
+  "words": [
+   165.92,
+   166.12,
+   166.38,
+   167.32,
+   167.42,
+   167.7,
+   168.04
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No memory can carry forward"
+   }
+  ],
+  "sung": "No memory can carry forward",
+  "start": 180.14,
+  "end": 183.1,
+  "words": [
+   180.14,
+   180.14,
+   180.8,
+   181.38,
+   182.02
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No word can hold what passes here"
+   }
+  ],
+  "sung": "No word can hold what passes here",
+  "start": 185.66,
+  "end": 189.3,
+  "words": [
+   185.66,
+   185.98,
+   186.38,
+   186.66,
+   187.02,
+   187.56,
+   188.34
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what is touched dissolves the toucher"
+   }
+  ],
+  "sung": "For what is touched dissolves the toucher",
+  "start": 191.74,
+  "end": 194.82,
+  "words": [
+   191.74,
+   192.04,
+   192.4,
+   192.62,
+   193.08,
+   193.96,
+   194.26
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And leaves behind no trace of fear"
+   }
+  ],
+  "sung": "And leaves behind no trace of fear",
+  "start": 195.46,
+  "end": 198.64,
+  "words": [
+   195.46,
+   195.76,
+   196.16,
+   196.72,
+   197.12,
+   197.66,
+   198.14
+  ],
+  "p": 0.94
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "This is not vision, nor attainment"
+   }
+  ],
+  "sung": "This is not vision, nor attainment",
+  "start": 203.7,
+  "end": 206.7,
+  "words": [
+   203.7,
+   203.96,
+   204.26,
+   204.74,
+   205.84,
+   205.96
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not something gained, nor something earned"
+   }
+  ],
+  "sung": "Not something gained, nor something earned",
+  "start": 206.7,
+  "end": 210.1,
+  "words": [
+   206.7,
+   206.98,
+   207.58,
+   208.42,
+   208.46,
+   209.08
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But the end of all becoming"
+   }
+  ],
+  "sung": "But the end of all becoming",
+  "start": 210.3,
+  "end": 212.88,
+  "words": [
+   210.3,
+   210.38,
+   210.8,
+   211.1,
+   211.5,
+   211.78
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 47,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Where nothing lives… and nothing burns"
+   }
+  ],
+  "sung": "Where nothing lives… and nothing burns",
+  "start": 212.88,
+  "end": 216.84,
+  "words": [
+   212.88,
+   212.98,
+   213.5,
+   214.56,
+   214.56,
+   215.62
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No beginning…"
+   }
+  ],
+  "sung": "No beginning…",
+  "start": 216.84,
+  "end": 218.78,
+  "words": [
+   216.84,
+   217.3
+  ],
+  "p": 0.26
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No end…"
+   }
+  ],
+  "sung": "No end…",
+  "start": 220.06,
+  "end": 221.2,
+  "words": [
+   220.06,
+   220.34
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No self…"
+   }
+  ],
+  "sung": "No self…",
+  "start": 222.98,
+  "end": 224.06,
+  "words": [
+   222.98,
+   223.3
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 51,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No form…"
+   }
+  ],
+  "sung": "No form…",
+  "start": 225.94,
+  "end": 227.34,
+  "words": [
+   225.94,
+   226.32
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The Grail revealed beyond all sight"
+   }
+  ],
+  "sung": "The Grail revealed beyond all sight",
+  "start": 227.98,
+  "end": 231.04,
+  "words": [
+   227.98,
+   228.06,
+   228.5,
+   228.98,
+   229.68,
+   230.2
+  ],
+  "p": 0.58
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Where all dissolves into the infinite"
+   }
+  ],
+  "sung": "Where all dissolves into the infinite",
+  "start": 231.04,
+  "end": 233.52,
+  "words": [
+   231.04,
+   231.06,
+   231.46,
+   231.98,
+   232.42,
+   232.78
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The Grail revealed where silence reigns"
+   }
+  ],
+  "sung": "The Grail revealed where silence reigns",
+  "start": 234.08,
+  "end": 237.06,
+  "words": [
+   234.08,
+   234.18,
+   234.44,
+   235.16,
+   235.5,
+   236.1
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Beyond all loss, beyond all gains"
+   }
+  ],
+  "sung": "Beyond all loss, beyond all gains",
+  "start": 237.06,
+  "end": 239.78,
+  "words": [
+   237.06,
+   237.26,
+   237.76,
+   238.34,
+   238.74,
+   239.2
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No path returns, no voice remains"
+   }
+  ],
+  "sung": "No path returns, no voice remains",
+  "start": 239.78,
+  "end": 242.74,
+  "words": [
+   239.78,
+   240.1,
+   240.44,
+   241.32,
+   241.84,
+   241.94
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No soul confined, no binding chains"
+   }
+  ],
+  "sung": "No soul confined, no binding chains",
+  "start": 242.74,
+  "end": 245.8,
+  "words": [
+   242.74,
+   243.02,
+   243.42,
+   244.3,
+   244.54,
+   245.1
+  ],
+  "p": 0.96
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The Grail revealed is not to find…"
+   }
+  ],
+  "sung": "The Grail revealed is not to find…",
+  "start": 245.8,
+  "end": 250.34,
+  "words": [
+   245.8,
+   246.1,
+   246.46,
+   247.2,
+   247.56,
+   247.92,
+   248.2
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 59,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But what remains… when none is mind…"
+   }
+  ],
+  "sung": "But what remains… when none is mind…",
+  "start": 251.0,
+  "end": 256.2,
+  "words": [
+   251.0,
+   251.3,
+   251.68,
+   254.12,
+   254.28,
+   254.66,
+   255.06
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And in that stillness…"
+   }
+  ],
+  "sung": "And in that stillness…",
+  "start": 260.06,
+  "end": 262.6,
+  "words": [
+   260.06,
+   260.38,
+   261.52,
+   262.0
+  ],
+  "p": 0.02
+ },
+ {
+  "id": 61,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "All is one…"
+   }
+  ],
+  "sung": "All is one…",
+  "start": 266.38,
+  "end": 270.6,
+  "words": [
+   266.38,
+   266.82,
+   267.61
+  ],
+  "p": 0.36
+ }
+]

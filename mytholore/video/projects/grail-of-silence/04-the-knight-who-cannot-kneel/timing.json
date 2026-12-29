@@ -1,0 +1,1298 @@
+[
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Through shattered lands and silent forests"
+   }
+  ],
+  "sung": "Through shattered lands and silent forests",
+  "start": 33.73,
+  "end": 37.51,
+  "words": [
+   33.73,
+   33.73,
+   34.23,
+   35.07,
+   35.51,
+   36.23
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "I walk a path I cannot name"
+   }
+  ],
+  "sung": "I walk a path I cannot name",
+  "start": 38.11,
+  "end": 41.55,
+  "words": [
+   38.11,
+   38.11,
+   38.51,
+   38.83,
+   39.41,
+   39.79,
+   40.31
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Once crowned in honor, praised in legend"
+   }
+  ],
+  "sung": "Once crowned in honor, praised in legend",
+  "start": 42.25,
+  "end": 46.15,
+  "words": [
+   42.25,
+   42.45,
+   42.89,
+   43.29,
+   44.21,
+   44.95,
+   45.25
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now bound within a hidden shame"
+   }
+  ],
+  "sung": "Now bound within a hidden shame",
+  "start": 46.65,
+  "end": 50.35,
+  "words": [
+   46.65,
+   46.89,
+   47.33,
+   47.85,
+   48.69,
+   49.21
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No blade can cut what lies within me"
+   }
+  ],
+  "sung": "No blade can cut what lies within me",
+  "start": 51.07,
+  "end": 55.41,
+  "words": [
+   51.07,
+   51.33,
+   51.73,
+   51.99,
+   52.45,
+   52.95,
+   53.65,
+   54.23
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No war can cleanse what I have done"
+   }
+  ],
+  "sung": "No war can cleanse what I have done",
+  "start": 55.53,
+  "end": 59.27,
+  "words": [
+   55.53,
+   55.85,
+   56.11,
+   56.35,
+   57.15,
+   57.55,
+   57.97,
+   58.49
+  ],
+  "p": 0.89
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For every step toward something sacred"
+   }
+  ],
+  "sung": "For every step toward something sacred",
+  "start": 59.81,
+  "end": 63.65,
+  "words": [
+   59.81,
+   60.29,
+   60.59,
+   61.25,
+   61.69,
+   62.61
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 10,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Reveals the man I’ve now become"
+   }
+  ],
+  "sung": "Reveals the man I’ve now become",
+  "start": 64.57,
+  "end": 68.29,
+  "words": [
+   64.57,
+   65.03,
+   65.19,
+   65.79,
+   66.33,
+   66.87
+  ],
+  "p": 0.78
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The closer you stand"
+   }
+  ],
+  "sung": "The closer you stand",
+  "start": 68.4,
+  "end": 71.82,
+  "words": [
+   68.4,
+   68.4,
+   69.02,
+   69.44
+  ],
+  "p": 0.63
+ },
+ {
+  "id": 12,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The less you can see"
+   }
+  ],
+  "sung": "The less you can see",
+  "start": 72.68,
+  "end": 75.62,
+  "words": [
+   72.68,
+   72.84,
+   73.22,
+   73.5,
+   74.1
+  ],
+  "p": 0.91
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knight who cannot kneel in light"
+   }
+  ],
+  "sung": "The knight who cannot kneel in light",
+  "start": 78.38,
+  "end": 82.54,
+  "words": [
+   78.38,
+   78.38,
+   78.9,
+   79.48,
+   80.26,
+   81.04,
+   81.32
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Stands broken in the holy sight"
+   }
+  ],
+  "sung": "Stands broken in the holy sight",
+  "start": 82.62,
+  "end": 86.94,
+  "words": [
+   82.62,
+   82.8,
+   83.56,
+   84.46,
+   84.84,
+   85.64
+  ],
+  "p": 0.83
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knight who cannot bow his head"
+   }
+  ],
+  "sung": "The knight who cannot bow his head",
+  "start": 87.08,
+  "end": 91.34,
+  "words": [
+   87.08,
+   87.24,
+   87.74,
+   88.32,
+   89.06,
+   89.68,
+   90.22
+  ],
+  "p": 0.97
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Is bound by all the paths he’s tread"
+   }
+  ],
+  "sung": "Is bound by all the paths he’s tread",
+  "start": 91.42,
+  "end": 95.42,
+  "words": [
+   91.42,
+   91.6,
+   92.02,
+   92.54,
+   93.32,
+   93.68,
+   94.18,
+   94.54
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No strength remains, no glory stays"
+   }
+  ],
+  "sung": "No strength remains, no glory stays",
+  "start": 95.42,
+  "end": 100.1,
+  "words": [
+   95.42,
+   95.78,
+   96.46,
+   97.8,
+   98.06,
+   98.76
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Before the truth that strips away"
+   }
+  ],
+  "sung": "Before the truth that strips away",
+  "start": 100.1,
+  "end": 104.22,
+  "words": [
+   100.1,
+   100.72,
+   101.46,
+   101.88,
+   102.28,
+   102.8
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knight who cannot kneel will fall"
+   }
+  ],
+  "sung": "The knight who cannot kneel will fall",
+  "start": 104.42,
+  "end": 109.04,
+  "words": [
+   104.42,
+   104.8,
+   105.26,
+   105.86,
+   106.6,
+   107.42,
+   107.58
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 20,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For he has never knelt at all"
+   }
+  ],
+  "sung": "For he has never knelt at all",
+  "start": 109.04,
+  "end": 114.84,
+  "words": [
+   109.04,
+   109.24,
+   109.78,
+   110.26,
+   110.96,
+   113.0,
+   113.52
+  ],
+  "p": 0.82
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Lancelot, the name they gave me"
+   }
+  ],
+  "sung": "Lancelot, the name they gave me",
+  "start": 123.34,
+  "end": 126.64,
+  "words": [
+   123.34,
+   124.26,
+   124.58,
+   125.04,
+   125.46,
+   125.86
+  ],
+  "p": 0.92
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A title forged in war and flame"
+   }
+  ],
+  "sung": "A title forged in war and flame",
+  "start": 127.22,
+  "end": 130.86,
+  "words": [
+   127.22,
+   127.3,
+   127.76,
+   128.42,
+   128.94,
+   129.44,
+   129.82
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But here, before what lies beyond me"
+   }
+  ],
+  "sung": "But here, before what lies beyond me",
+  "start": 131.38,
+  "end": 135.8,
+  "words": [
+   131.38,
+   131.68,
+   132.14,
+   132.68,
+   133.14,
+   133.82,
+   134.56
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That name dissolves, becomes my shame"
+   }
+  ],
+  "sung": "That name dissolves, becomes my shame",
+  "start": 135.82,
+  "end": 139.26,
+  "words": [
+   135.82,
+   136.08,
+   136.42,
+   137.6,
+   138.2,
+   138.56
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I see the light, yet cannot reach it"
+   }
+  ],
+  "sung": "I see the light, yet cannot reach it",
+  "start": 139.26,
+  "end": 142.9,
+  "words": [
+   139.26,
+   139.4,
+   139.72,
+   140.04,
+   140.94,
+   141.02,
+   141.74,
+   142.5
+  ],
+  "p": 0.85
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "I feel its pull, yet stand denied"
+   }
+  ],
+  "sung": "I feel its pull, yet stand denied",
+  "start": 143.46,
+  "end": 147.54,
+  "words": [
+   143.46,
+   143.7,
+   144.1,
+   144.42,
+   145.3,
+   145.36,
+   146.34
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For what I seek is not before me"
+   }
+  ],
+  "sung": "For what I seek is not before me",
+  "start": 148.06,
+  "end": 152.1,
+  "words": [
+   148.06,
+   148.32,
+   148.52,
+   148.66,
+   149.24,
+   149.76,
+   150.26,
+   151.0
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 28,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But buried deep in what I hide"
+   }
+  ],
+  "sung": "But buried deep in what I hide",
+  "start": 152.4,
+  "end": 156.7,
+  "words": [
+   152.4,
+   152.5,
+   153.02,
+   153.82,
+   154.28,
+   154.62,
+   155.32
+  ],
+  "p": 0.74
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not the world"
+   }
+  ],
+  "sung": "Not the world",
+  "start": 157.26,
+  "end": 159.08,
+  "words": [
+   157.26,
+   157.26,
+   157.48
+  ],
+  "p": 0.03
+ },
+ {
+  "id": 30,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But the self must break"
+   }
+  ],
+  "sung": "But the self must break",
+  "start": 160.26,
+  "end": 163.1,
+  "words": [
+   160.26,
+   160.48,
+   160.76,
+   161.28,
+   161.82
+  ],
+  "p": 0.7
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knight who cannot kneel in light"
+   }
+  ],
+  "sung": "The knight who cannot kneel in light",
+  "start": 166.32,
+  "end": 170.34,
+  "words": [
+   166.32,
+   166.32,
+   166.78,
+   167.34,
+   168.14,
+   168.92,
+   169.14
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Stands broken in the holy sight"
+   }
+  ],
+  "sung": "Stands broken in the holy sight",
+  "start": 170.48,
+  "end": 174.84,
+  "words": [
+   170.48,
+   170.66,
+   171.42,
+   172.34,
+   172.8,
+   173.42
+  ],
+  "p": 0.72
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knight who cannot bow his head"
+   }
+  ],
+  "sung": "The knight who cannot bow his head",
+  "start": 174.94,
+  "end": 179.22,
+  "words": [
+   174.94,
+   175.06,
+   175.58,
+   176.18,
+   176.92,
+   177.52,
+   178.08
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Is bound by all the paths he’s tread"
+   }
+  ],
+  "sung": "Is bound by all the paths he’s tread",
+  "start": 179.22,
+  "end": 183.46,
+  "words": [
+   179.22,
+   179.44,
+   179.96,
+   180.4,
+   181.16,
+   181.56,
+   182.02,
+   182.38
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No strength remains, no glory stays"
+   }
+  ],
+  "sung": "No strength remains, no glory stays",
+  "start": 183.46,
+  "end": 187.98,
+  "words": [
+   183.46,
+   183.68,
+   184.26,
+   185.62,
+   185.88,
+   186.54
+  ],
+  "p": 0.55
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Before the truth that strips away"
+   }
+  ],
+  "sung": "Before the truth that strips away",
+  "start": 187.98,
+  "end": 192.1,
+  "words": [
+   187.98,
+   188.54,
+   189.38,
+   189.76,
+   190.14,
+   190.62
+  ],
+  "p": 0.9
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knight who cannot kneel will fall"
+   }
+  ],
+  "sung": "The knight who cannot kneel will fall",
+  "start": 192.28,
+  "end": 196.92,
+  "words": [
+   192.28,
+   192.6,
+   193.12,
+   193.72,
+   194.46,
+   195.48,
+   195.48
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 38,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For he has never knelt at all"
+   }
+  ],
+  "sung": "For he has never knelt at all",
+  "start": 197.1,
+  "end": 202.18,
+  "words": [
+   197.1,
+   197.1,
+   197.68,
+   198.1,
+   198.8,
+   200.86,
+   201.38
+  ],
+  "p": 0.79
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "In distant halls I glimpsed its presence"
+   }
+  ],
+  "sung": "In distant halls I glimpsed its presence",
+  "start": 218.36,
+  "end": 221.64,
+  "words": [
+   218.36,
+   218.36,
+   218.84,
+   219.62,
+   220.04,
+   220.68,
+   220.94
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A fleeting grace I could not hold"
+   }
+  ],
+  "sung": "A fleeting grace I could not hold",
+  "start": 222.66,
+  "end": 226.34,
+  "words": [
+   222.66,
+   222.72,
+   223.18,
+   223.84,
+   224.36,
+   224.72,
+   225.2
+  ],
+  "p": 0.77
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The Grail stood near, yet turned away"
+   }
+  ],
+  "sung": "The Grail stood near, yet turned away",
+  "start": 226.86,
+  "end": 230.76,
+  "words": [
+   226.86,
+   227.04,
+   227.32,
+   227.7,
+   228.42,
+   228.74,
+   229.62
+  ],
+  "p": 0.8
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "As if it knew what I had sold"
+   }
+  ],
+  "sung": "As if it knew what I had sold",
+  "start": 231.3,
+  "end": 235.48,
+  "words": [
+   231.3,
+   231.54,
+   231.8,
+   232.08,
+   232.7,
+   233.28,
+   233.8,
+   234.22
+  ],
+  "p": 0.88
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No enemy stands here to face me"
+   }
+  ],
+  "sung": "No enemy stands here to face me",
+  "start": 235.78,
+  "end": 239.54,
+  "words": [
+   235.78,
+   236.08,
+   236.66,
+   237.6,
+   238.32,
+   238.74,
+   239.08
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No sword to raise, no war to win"
+   }
+  ],
+  "sung": "No sword to raise, no war to win",
+  "start": 240.08,
+  "end": 244.48,
+  "words": [
+   240.08,
+   240.28,
+   240.74,
+   241.18,
+   242.34,
+   242.72,
+   243.22,
+   243.76
+  ],
+  "p": 0.95
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Only the weight of silent knowing"
+   }
+  ],
+  "sung": "Only the weight of silent knowing",
+  "start": 244.48,
+  "end": 248.56,
+  "words": [
+   244.48,
+   245.04,
+   245.42,
+   246.0,
+   246.24,
+   247.16
+  ],
+  "p": 0.71
+ },
+ {
+  "id": 46,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That I must face what lies within"
+   }
+  ],
+  "sung": "That I must face what lies within",
+  "start": 249.0,
+  "end": 254.98,
+  "words": [
+   249.0,
+   249.14,
+   249.38,
+   249.66,
+   251.62,
+   252.78,
+   253.86
+  ],
+  "p": 0.75
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Kneel not in body"
+   }
+  ],
+  "sung": "Kneel not in body",
+  "start": 259.44,
+  "end": 262.56,
+  "words": [
+   259.44,
+   259.62,
+   260.3,
+   260.86
+  ],
+  "p": 0.86
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "But in soul"
+   }
+  ],
+  "sung": "But in soul",
+  "start": 264.2,
+  "end": 266.9,
+  "words": [
+   264.2,
+   264.62,
+   265.18
+  ],
+  "p": 0.73
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For only then"
+   }
+  ],
+  "sung": "For only then",
+  "start": 268.0,
+  "end": 271.84,
+  "words": [
+   268.0,
+   268.54,
+   269.3
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 50,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Can you be whole"
+   }
+  ],
+  "sung": "Can you be whole",
+  "start": 274.3,
+  "end": 276.56,
+  "words": [
+   274.3,
+   274.78,
+   275.4,
+   276.12
+  ],
+  "p": 0.76
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knight who cannot kneel must see"
+   }
+  ],
+  "sung": "The knight who cannot kneel must see",
+  "start": 276.56,
+  "end": 281.66,
+  "words": [
+   276.56,
+   277.22,
+   277.8,
+   278.2,
+   279.2,
+   280.02,
+   280.44
+  ],
+  "p": 0.69
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "That truth is not in what will be"
+   }
+  ],
+  "sung": "That truth is not in what will be",
+  "start": 281.68,
+  "end": 285.9,
+  "words": [
+   281.68,
+   281.68,
+   282.2,
+   282.56,
+   283.3,
+   283.7,
+   284.04,
+   284.58
+  ],
+  "p": 0.84
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "The knight who cannot bow his pride"
+   }
+  ],
+  "sung": "The knight who cannot bow his pride",
+  "start": 285.92,
+  "end": 290.22,
+  "words": [
+   285.92,
+   286.1,
+   286.58,
+   287.1,
+   288.24,
+   289.24,
+   289.34
+  ],
+  "p": 0.66
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Will never stand in sacred light"
+   }
+  ],
+  "sung": "Will never stand in sacred light",
+  "start": 290.22,
+  "end": 294.64,
+  "words": [
+   290.22,
+   290.5,
+   291.0,
+   292.22,
+   292.54,
+   293.18
+  ],
+  "p": 0.93
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No war can grant, no king bestow"
+   }
+  ],
+  "sung": "No war can grant, no king bestow",
+  "start": 294.64,
+  "end": 298.94,
+  "words": [
+   294.64,
+   295.04,
+   295.48,
+   295.78,
+   296.8,
+   297.18,
+   297.66
+  ],
+  "p": 0.67
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "What only broken souls may know"
+   }
+  ],
+  "sung": "What only broken souls may know",
+  "start": 299.12,
+  "end": 303.54,
+  "words": [
+   299.12,
+   299.48,
+   300.2,
+   300.98,
+   302.0,
+   302.48
+  ],
+  "p": 0.81
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knight who cannot kneel must fall"
+   }
+  ],
+  "sung": "The knight who cannot kneel must fall",
+  "start": 303.54,
+  "end": 309.36,
+  "words": [
+   303.54,
+   303.88,
+   304.3,
+   304.8,
+   305.48,
+   306.32,
+   306.76
+  ],
+  "p": 0.98
+ },
+ {
+  "id": 58,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "To ever rise… beyond it all…"
+   }
+  ],
+  "sung": "To ever rise… beyond it all…",
+  "start": 311.28,
+  "end": 319.68,
+  "words": [
+   311.28,
+   311.5,
+   312.38,
+   314.64,
+   315.08,
+   316.68
+  ],
+  "p": 0.42
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "If I must break…"
+   }
+  ],
+  "sung": "If I must break…",
+  "start": 325.5,
+  "end": 329.46,
+  "words": [
+   325.5,
+   326.02,
+   326.74,
+   327.26
+  ],
+  "p": 0.32
+ },
+ {
+  "id": 60,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Then let me break…"
+   }
+  ],
+  "sung": "Then let me break…",
+  "start": 331.44,
+  "end": 334.58,
+  "words": [
+   331.44,
+   331.44,
+   332.1,
+   332.8
+  ],
+  "p": 0.61
+ }
+]

@@ -1,0 +1,651 @@
+[
+ {
+  "id": 1,
+  "section": "intro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "In silence… it appears…"
+   }
+  ],
+  "sung": "In silence… it appears…"
+ },
+ {
+  "id": 2,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No wind had stirred within the chamber"
+   }
+  ],
+  "sung": "No wind had stirred within the chamber"
+ },
+ {
+  "id": 3,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No voice had called, no door had moved"
+   }
+  ],
+  "sung": "No voice had called, no door had moved"
+ },
+ {
+  "id": 4,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet in the heart of gathered stillness"
+   }
+  ],
+  "sung": "Yet in the heart of gathered stillness"
+ },
+ {
+  "id": 5,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Something unseen began to bloom"
+   }
+  ],
+  "sung": "Something unseen began to bloom"
+ },
+ {
+  "id": 6,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A light not cast by fire or candle"
+   }
+  ],
+  "sung": "A light not cast by fire or candle"
+ },
+ {
+  "id": 7,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A glow no earthly flame could hold"
+   }
+  ],
+  "sung": "A glow no earthly flame could hold"
+ },
+ {
+  "id": 8,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It rose between the silent watchers"
+   }
+  ],
+  "sung": "It rose between the silent watchers"
+ },
+ {
+  "id": 9,
+  "section": "verse 1",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A presence neither warm nor cold"
+   }
+  ],
+  "sung": "A presence neither warm nor cold"
+ },
+ {
+  "id": 10,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not seen… but known"
+   }
+  ],
+  "sung": "Not seen… but known"
+ },
+ {
+  "id": 11,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not held… but felt"
+   }
+  ],
+  "sung": "Not held… but felt"
+ },
+ {
+  "id": 12,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Behold the vision, pure and bright"
+   }
+  ],
+  "sung": "Behold the vision, pure and bright"
+ },
+ {
+  "id": 13,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A sacred form beyond all sight"
+   }
+  ],
+  "sung": "A sacred form beyond all sight"
+ },
+ {
+  "id": 14,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Behold the Grail, no hand may claim"
+   }
+  ],
+  "sung": "Behold the Grail, no hand may claim"
+ },
+ {
+  "id": 15,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No soul unchanged will leave the same"
+   }
+  ],
+  "sung": "No soul unchanged will leave the same"
+ },
+ {
+  "id": 16,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It does not speak, it does not call"
+   }
+  ],
+  "sung": "It does not speak, it does not call"
+ },
+ {
+  "id": 17,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet it awakens something in all"
+   }
+  ],
+  "sung": "Yet it awakens something in all"
+ },
+ {
+  "id": 18,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The vision comes, then fades away"
+   }
+  ],
+  "sung": "The vision comes, then fades away"
+ },
+ {
+  "id": 19,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But leaves a truth no words can say"
+   }
+  ],
+  "sung": "But leaves a truth no words can say"
+ },
+ {
+  "id": 20,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The knights who sat in solemn order"
+   }
+  ],
+  "sung": "The knights who sat in solemn order"
+ },
+ {
+  "id": 21,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Now tremble not from fear, but awe"
+   }
+  ],
+  "sung": "Now tremble not from fear, but awe"
+ },
+ {
+  "id": 22,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For what appeared before their presence"
+   }
+  ],
+  "sung": "For what appeared before their presence"
+ },
+ {
+  "id": 23,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Was more than law, was more than war"
+   }
+  ],
+  "sung": "Was more than law, was more than war"
+ },
+ {
+  "id": 24,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A fleeting glimpse of something endless"
+   }
+  ],
+  "sung": "A fleeting glimpse of something endless"
+ },
+ {
+  "id": 25,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A truth no blade could ever find"
+   }
+  ],
+  "sung": "A truth no blade could ever find"
+ },
+ {
+  "id": 26,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A call that reaches past the body"
+   }
+  ],
+  "sung": "A call that reaches past the body"
+ },
+ {
+  "id": 27,
+  "section": "verse 2",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And strikes the depths of soul and mind"
+   }
+  ],
+  "sung": "And strikes the depths of soul and mind"
+ },
+ {
+  "id": 28,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No crown, no throne"
+   }
+  ],
+  "sung": "No crown, no throne"
+ },
+ {
+  "id": 29,
+  "section": "pre-chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Can lead the way"
+   }
+  ],
+  "sung": "Can lead the way"
+ },
+ {
+  "id": 30,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Behold the vision, pure and bright"
+   }
+  ],
+  "sung": "Behold the vision, pure and bright"
+ },
+ {
+  "id": 31,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A sacred form beyond all sight"
+   }
+  ],
+  "sung": "A sacred form beyond all sight"
+ },
+ {
+  "id": 32,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Behold the Grail, no hand may claim"
+   }
+  ],
+  "sung": "Behold the Grail, no hand may claim"
+ },
+ {
+  "id": 33,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "No soul unchanged will leave the same"
+   }
+  ],
+  "sung": "No soul unchanged will leave the same"
+ },
+ {
+  "id": 34,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It does not speak, it does not call"
+   }
+  ],
+  "sung": "It does not speak, it does not call"
+ },
+ {
+  "id": 35,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Yet it awakens something in all"
+   }
+  ],
+  "sung": "Yet it awakens something in all"
+ },
+ {
+  "id": 36,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The vision comes, then fades away"
+   }
+  ],
+  "sung": "The vision comes, then fades away"
+ },
+ {
+  "id": 37,
+  "section": "chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But leaves a truth no words can say"
+   }
+  ],
+  "sung": "But leaves a truth no words can say"
+ },
+ {
+  "id": 38,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Lancelot feels the weight within him"
+   }
+  ],
+  "sung": "Lancelot feels the weight within him"
+ },
+ {
+  "id": 39,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A silent wound he cannot hide"
+   }
+  ],
+  "sung": "A silent wound he cannot hide"
+ },
+ {
+  "id": 40,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "For though his name is sung as greatest"
+   }
+  ],
+  "sung": "For though his name is sung as greatest"
+ },
+ {
+  "id": 41,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Something within him stands denied"
+   }
+  ],
+  "sung": "Something within him stands denied"
+ },
+ {
+  "id": 42,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "And others feel a quiet calling"
+   }
+  ],
+  "sung": "And others feel a quiet calling"
+ },
+ {
+  "id": 43,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A pull they cannot understand"
+   }
+  ],
+  "sung": "A pull they cannot understand"
+ },
+ {
+  "id": 44,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "For what they saw was not a treasure"
+   }
+  ],
+  "sung": "For what they saw was not a treasure"
+ },
+ {
+  "id": 45,
+  "section": "verse 3",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "But something no one can command"
+   }
+  ],
+  "sung": "But something no one can command"
+ },
+ {
+  "id": 46,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Not for the strong"
+   }
+  ],
+  "sung": "Not for the strong"
+ },
+ {
+  "id": 47,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Not for the crowned"
+   }
+  ],
+  "sung": "Not for the crowned"
+ },
+ {
+  "id": 48,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Only the pure"
+   }
+  ],
+  "sung": "Only the pure"
+ },
+ {
+  "id": 49,
+  "section": "bridge",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "May stand unbound"
+   }
+  ],
+  "sung": "May stand unbound"
+ },
+ {
+  "id": 50,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "Behold the vision, fleeting, divine"
+   }
+  ],
+  "sung": "Behold the vision, fleeting, divine"
+ },
+ {
+  "id": 51,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "A spark beyond all space and time"
+   }
+  ],
+  "sung": "A spark beyond all space and time"
+ },
+ {
+  "id": 52,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Behold the Grail, forever veiled"
+   }
+  ],
+  "sung": "Behold the Grail, forever veiled"
+ },
+ {
+  "id": 53,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "Before the proud, it shall be failed"
+   }
+  ],
+  "sung": "Before the proud, it shall be failed"
+ },
+ {
+  "id": 54,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "It came in light, it left in grace"
+   }
+  ],
+  "sung": "It came in light, it left in grace"
+ },
+ {
+  "id": 55,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "No mortal soul can take its place"
+   }
+  ],
+  "sung": "No mortal soul can take its place"
+ },
+ {
+  "id": 56,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The vision fades, but leaves behind"
+   }
+  ],
+  "sung": "The vision fades, but leaves behind"
+ },
+ {
+  "id": 57,
+  "section": "final chorus",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "A path no earthly eye can find"
+   }
+  ],
+  "sung": "A path no earthly eye can find"
+ },
+ {
+  "id": 58,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "female",
+    "text": "And in that light…"
+   }
+  ],
+  "sung": "And in that light…"
+ },
+ {
+  "id": 59,
+  "section": "outro",
+  "parts": [
+   {
+    "voice": "male",
+    "text": "The quest begins…"
+   }
+  ],
+  "sung": "The quest begins…"
+ }
+]
